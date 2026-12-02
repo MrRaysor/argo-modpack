@@ -1,0 +1,23 @@
+{
+  "parent": "argo:guide/creatures_200",
+  "display": {
+    "icon": {
+      "id": "divinerpg:basilisk_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.argo.guide.creatures_250.title"
+    },
+    "description": {
+      "translate": "advancements.argo.guide.creatures_250.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "accorde": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

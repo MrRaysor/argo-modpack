@@ -1,0 +1,13 @@
+name = "Integrated Dungeons and Structures"
+filename = "idas-1.14.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "381a8d568a7b0fe9567c8be0c7aac5ce3be21d3a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9804397
+project-id = 605375

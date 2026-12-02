@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_25",
+    "color": "#D8D8D8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "25"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:fox"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#6E4B2A",
+    "accent": "#D8D8D8"
+  }
+}

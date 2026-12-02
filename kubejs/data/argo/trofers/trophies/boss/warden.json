@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.warden",
+    "color": "#00989B"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:warden"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#606060",
+    "accent": "#00989B"
+  }
+}

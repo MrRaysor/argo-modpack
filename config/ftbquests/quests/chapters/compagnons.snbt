@@ -1,0 +1,1248 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "compagnons"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "doggytalents:training_treat"
+	}
+	id: "52E10E94DE4850D0"
+	order_index: 18
+	quest_links: [
+		{
+			id: "0A7B2286A7A2A386"
+			linked_quest: "1B47B68E9BC437FC"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "4845AF9FD30CF5C0"
+			linked_quest: "5F930E386F604A14"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "658CCBD324C7262D"
+			linked_quest: "576931E448B4F30A"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			id: "0BB6BD11418B3CF3"
+			linked_quest: "1EDED32555BE06F7"
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			id: "0237BC18F71D38DA"
+			linked_quest: "3CF63A503578481F"
+			x: 0.0d
+			y: 13.5d
+		}
+	]
+	quests: [
+		{
+			id: "1F72B54A841037FC"
+			rewards: [
+				{
+					id: "4B95288DEF361BF8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1DB5A355EAA6C375"
+					item: {
+						count: 1
+						id: "doggytalents:training_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1F72B54A841037FC"]
+			id: "712CAECB492FECAB"
+			rewards: [
+				{
+					id: "29DA305401C14482"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1935BCE7DD3479C0"
+					item: {
+						count: 1
+						id: "doggytalents:super_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["712CAECB492FECAB"]
+			id: "5DE9D32621D888B7"
+			rewards: [
+				{
+					id: "1B8BBFFA9E0E9A54"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					elevate_perms: true
+					id: "6F8A6D4C3155938A"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1A7921E0A2AFE198"
+					item: {
+						count: 1
+						id: "doggytalents:master_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DE9D32621D888B7", "1565F70CAAE19607"]
+			icon: {
+				id: "doggytalents:kami_treat"
+			}
+			id: "13577B1DCEB18C9E"
+			rewards: [
+				{
+					id: "0C390EC0C247281E"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "5B2EC05AC86CFCBA"
+					item: {
+						count: 1
+						id: "doggytalents:kami_treat"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			id: "6110C6136FA7C802"
+			rewards: [
+				{
+					id: "2654C64A947DF8D4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "314195A29A585F32"
+					item: {
+						count: 1
+						id: "doggytalents:whistle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "doggytalents:dog_bed"
+			}
+			id: "7D20A380DA786861"
+			rewards: [
+				{
+					id: "0D99BF8EF7E19588"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4F7B9907B6B58AD0"
+					item: {
+						count: 1
+						id: "doggytalents:dog_bed"
+					}
+					type: "item"
+				}
+				{
+					id: "2ABB7AA572189A1D"
+					item: {
+						count: 1
+						id: "doggytalents:food_bowl"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "17C149074C2EC2F2"
+			rewards: [
+				{
+					id: "3893CC2F375E7939"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "31BAF3DDD6888460"
+					item: {
+						count: 1
+						id: "doggytalents:canine_tracker"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "3775C7FBA5984C2B"
+			rewards: [
+				{
+					id: "78455878A50CEABD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "529DEDBF2BDDBAC8"
+					item: {
+						count: 1
+						id: "adorablehamsterpets:sliced_cucumber"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3775C7FBA5984C2B"]
+			icon: {
+				id: "adorablehamsterpets:hamster_guide_book"
+			}
+			id: "79501DCF086D5887"
+			rewards: [
+				{
+					id: "7BF6765F4B559366"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "adorablehamsterpets:husbandry/tame_hamster"
+					criterion: ""
+					id: "65D6DD376F05195F"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["79501DCF086D5887"]
+			icon: {
+				id: "adorablehamsterpets:cheese"
+			}
+			id: "50663A92521505B8"
+			rewards: [
+				{
+					id: "522B4B78E71EBE27"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "adorablehamsterpets:husbandry/shoulder_hamster"
+					criterion: ""
+					id: "34114343ECAD8800"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["50663A92521505B8"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "548F1851F16740A6"
+			rewards: [
+				{
+					id: "60369B7044BEBA71"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "adorablehamsterpets:husbandry/canine_aspirations"
+					criterion: ""
+					id: "27F65BE164657D8D"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["79501DCF086D5887"]
+			icon: {
+				id: "adorablehamsterpets:hamster_food_mix"
+			}
+			id: "11FCED7C06BD35BD"
+			rewards: [
+				{
+					id: "49A59F9163624BE7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "60BFFA49CE34F36C"
+					item: {
+						count: 1
+						id: "adorablehamsterpets:hamster_food_mix"
+					}
+					type: "item"
+				}
+				{
+					advancement: "adorablehamsterpets:husbandry/cheeky_storage"
+					criterion: ""
+					id: "27CD1CF7BEE16E20"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79501DCF086D5887"]
+			icon: {
+				id: "adorablehamsterpets:steamed_green_beans"
+			}
+			id: "48691A01A6061AF4"
+			rewards: [
+				{
+					id: "1F50081CF5E4FE89"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "adorablehamsterpets:husbandry/supercharged_squeaker"
+					criterion: ""
+					id: "083001D4FEE01D53"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79501DCF086D5887"]
+			icon: {
+				id: "adorablehamsterpets:hamster_bed_oak"
+			}
+			id: "77BBC9F6BCC4ACA3"
+			rewards: [
+				{
+					id: "628FD8D24C40A9F7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "adorablehamsterpets:husbandry/hamster_bed_linked"
+					criterion: ""
+					id: "5E2301AAACC4F329"
+					type: "advancement"
+				}
+				{
+					advancement: "adorablehamsterpets:husbandry/hamster_slept_in_bed"
+					criterion: ""
+					id: "1584203914C01787"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "2B8F4D3FFF5B6056"
+			rewards: [
+				{
+					id: "26A269B5F3A36A48"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:base/craft_gohei"
+					criterion: ""
+					id: "051B56C8A7DB120F"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 9.75d
+		}
+		{
+			icon: {
+				id: "touhou_little_maid:power_point"
+			}
+			id: "1E4B07CE2BEF41F5"
+			rewards: [
+				{
+					id: "2984349BA84C38F7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:base/kill_maid_fairy"
+					criterion: ""
+					id: "63F237CBD8CE234F"
+					type: "advancement"
+				}
+				{
+					advancement: "touhou_little_maid:base/pickup_power_point"
+					criterion: ""
+					id: "2B60E44BE1F1691A"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["2B8F4D3FFF5B6056"]
+			icon: {
+				id: "touhou_little_maid:shrine"
+			}
+			id: "5A8D685A365539CE"
+			rewards: [
+				{
+					id: "24D4BFD004600C25"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:base/build_altar"
+					criterion: ""
+					id: "313126CE5DD55650"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["5A8D685A365539CE"]
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "56EEFD299B31E7BB"
+			rewards: [
+				{
+					id: "2D3D8285C9698AB7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					elevate_perms: true
+					id: "0EA3EE1140B07D5C"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:base/spawn_maid"
+					criterion: ""
+					id: "5644E6B22F7C779E"
+					type: "advancement"
+				}
+				{
+					advancement: "touhou_little_maid:base/tamed_maid"
+					criterion: ""
+					id: "28953995F115FE28"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["56EEFD299B31E7BB"]
+			icon: {
+				id: "minecraft:iron_hoe"
+			}
+			id: "448FBDD21E33C722"
+			rewards: [
+				{
+					id: "3F7155496CEF2A8F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:maid_base/switch_task"
+					criterion: ""
+					id: "56122E14D8928E09"
+					type: "advancement"
+				}
+				{
+					advancement: "touhou_little_maid:maid_base/maid_farm"
+					criterion: ""
+					id: "066D8C9F490942FF"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["56EEFD299B31E7BB"]
+			icon: {
+				id: "touhou_little_maid:maid_backpack_small"
+			}
+			id: "1DFFEA2618739A3D"
+			rewards: [
+				{
+					id: "3B66EAB9ACC83CF2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:maid_base/maid_backpack"
+					criterion: ""
+					id: "355D492E5BAB5729"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["56EEFD299B31E7BB"]
+			icon: {
+				id: "touhou_little_maid:maid_bed"
+			}
+			id: "1C6BC08A0AABD3A5"
+			rewards: [
+				{
+					id: "737E50E4E2C7BAC9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:favorability/maid_sleep"
+					criterion: ""
+					id: "2C9A7EEF61A0B77A"
+					type: "advancement"
+				}
+				{
+					advancement: "touhou_little_maid:favorability/favorability_increased"
+					criterion: ""
+					id: "43F4CB383203AD3F"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["56EEFD299B31E7BB"]
+			icon: {
+				id: "touhou_little_maid:film"
+			}
+			id: "3A510CC63CE80B30"
+			rewards: [
+				{
+					id: "2DD1D31A6E4111E8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:maid_base/reborn_maid"
+					criterion: ""
+					id: "440D31A9570A25E2"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["56EEFD299B31E7BB"]
+			icon: {
+				id: "touhou_little_maid:wchess"
+			}
+			id: "5C9DE4E71749172C"
+			optional: true
+			rewards: [
+				{
+					id: "1B6EE3478C7CDC87"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:favorability/win_wchess"
+					criterion: ""
+					id: "604F12DDB5ADC822"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1C6BC08A0AABD3A5"]
+			icon: {
+				id: "touhou_little_maid:picnic_basket"
+			}
+			id: "5A42BEB02B13F687"
+			optional: true
+			rewards: [
+				{
+					id: "488E8B7EA13971BB"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "touhou_little_maid:favorability/favorability_increased_max"
+					criterion: ""
+					id: "725D90CC7FD9C808"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				id: "modulargolems:metal_golem_template"
+			}
+			id: "3CD8948AD5D707AE"
+			rewards: [
+				{
+					id: "52A2C4F58B1CAA0D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/start"
+					criterion: ""
+					id: "5F3BB1B3DC979811"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3CD8948AD5D707AE"]
+			id: "0B07A6589D3DF8A4"
+			rewards: [
+				{
+					id: "1C4B78350D33E15C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7C048331E4B245E8"
+					item: {
+						count: 1
+						id: "modulargolems:golem_workbench_simple"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0B07A6589D3DF8A4"]
+			icon: {
+				id: "modulargolems:dog_golem_holder"
+			}
+			id: "41435FF4AB07B7C6"
+			rewards: [
+				{
+					id: "0CD5C53D984D00FD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/dog"
+					criterion: ""
+					id: "1CF66BC6D501A089"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["0B07A6589D3DF8A4"]
+			icon: {
+				id: "modulargolems:humanoid_golem_holder"
+			}
+			id: "436969CEFC6013E5"
+			rewards: [
+				{
+					id: "5F7AA09543107D7C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/humanoid"
+					criterion: ""
+					id: "73E29BB6C8BDDB16"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["0B07A6589D3DF8A4"]
+			icon: {
+				id: "modulargolems:empty_upgrade"
+			}
+			id: "2C2413FB51004C2C"
+			rewards: [
+				{
+					id: "091F5D15C70B830D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/upgrade"
+					criterion: ""
+					id: "0DB9726C0F7FEE3E"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["3CD8948AD5D707AE"]
+			icon: {
+				id: "modulargolems:command_wand"
+			}
+			id: "3C68A664F03BB8B8"
+			rewards: [
+				{
+					id: "754BC0189F9B58CD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/command"
+					criterion: ""
+					id: "158007512F65B093"
+					type: "advancement"
+				}
+				{
+					advancement: "modulargolems:golems/summon"
+					criterion: ""
+					id: "7DFE974D500E6610"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2C2413FB51004C2C", "59B31C2D59053182"]
+			icon: {
+				id: "modulargolems:fire_immune"
+			}
+			id: "6F71AEE4F4B11A36"
+			rewards: [
+				{
+					id: "1F8E084886E957E8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "053D0E8216AF2BD3"
+					item: {
+						count: 1
+						id: "modulargolems:fire_immune"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2C2413FB51004C2C"]
+			icon: {
+				id: "modulargolems:thunder_immune"
+			}
+			id: "54369ED9D7BDBBDB"
+			optional: true
+			rewards: [
+				{
+					id: "6C884F2DB8CB29DB"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "modulargolems:golems/thunder"
+					criterion: ""
+					id: "4290199FA5F29871"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "redomesticate:collar_tag"
+			}
+			id: "2F36C86ADCDC1574"
+			rewards: [
+				{
+					id: "096E53BB5D6C98CC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "46E9755981B93405"
+					item: {
+						count: 1
+						id: "redomesticate:collar_tag"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			icon: {
+				id: "redomesticate:pet_bed_red"
+			}
+			id: "1368E1C62B36263E"
+			rewards: [
+				{
+					id: "6AC1EAFF06EB0FDF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2406C390E6199406"
+					item: {
+						count: 1
+						id: "redomesticate:pet_bed_red"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "redomesticate:drum"
+			}
+			id: "2937B6ABDAAC767F"
+			rewards: [
+				{
+					id: "073302A16CC48CB3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6E8470497199B200"
+					item: {
+						count: 1
+						id: "redomesticate:drum"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "tombstone:grave_dust"
+			}
+			id: "410CE9D1A4A59F1F"
+			rewards: [
+				{
+					id: "29698CA60D99D9C6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2DCE16A4EAEC4AE6"
+					item: {
+						count: 1
+						id: "tombstone:grave_dust"
+					}
+					type: "item"
+				}
+				{
+					id: "20B3B3CA23E5AF2C"
+					item: {
+						count: 1
+						id: "tombstone:impregnated_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["410CE9D1A4A59F1F"]
+			icon: {
+				id: "tombstone:receptacle_of_familiar"
+			}
+			id: "55A755D595DCE767"
+			rewards: [
+				{
+					id: "5A3F44FB132E669E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:elevage 1"
+					elevate_perms: true
+					id: "790B013B2CB87E62"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "30C147439E75CB39"
+					item: {
+						count: 1
+						id: "tombstone:bone_needle"
+					}
+					type: "item"
+				}
+				{
+					id: "3DB774CB23C1B2BF"
+					item: {
+						count: 1
+						id: "tombstone:receptacle_of_familiar"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.75d
+		}
+		{
+			icon: {
+				id: "easy_villagers:villager"
+			}
+			id: "3EF7FBB102FA701B"
+			rewards: [
+				{
+					id: "67B606340585014D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5A38007135FD3C6E"
+					item: {
+						count: 1
+						id: "easy_villagers:villager"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["3EF7FBB102FA701B"]
+			icon: {
+				id: "easy_villagers:trader"
+			}
+			id: "6D860F3D9F5F5B9B"
+			rewards: [
+				{
+					id: "4F683CF9B06DA8CB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3A34DFF6A155383E"
+					item: {
+						count: 1
+						id: "easy_villagers:trader"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["3EF7FBB102FA701B"]
+			icon: {
+				id: "easy_villagers:farmer"
+			}
+			id: "4220D683322FF7B4"
+			rewards: [
+				{
+					id: "438ACCE6C89FB508"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3D277862874165E6"
+					item: {
+						count: 1
+						id: "easy_villagers:farmer"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3EF7FBB102FA701B"]
+			icon: {
+				id: "easy_villagers:breeder"
+			}
+			id: "2541477BD8AA0F92"
+			rewards: [
+				{
+					id: "152AE61E9617E84E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					command: "/puffish_skills points add {p} argo:elevage 1"
+					elevate_perms: true
+					id: "70A899F67BFED376"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1F4EF7F02AED0901"
+					item: {
+						count: 1
+						id: "easy_villagers:breeder"
+					}
+					type: "item"
+				}
+				{
+					id: "4EDDE73243633BD8"
+					item: {
+						count: 1
+						id: "easy_villagers:incubator"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["3EF7FBB102FA701B"]
+			icon: {
+				id: "easy_villagers:converter"
+			}
+			id: "2575C329BF4FF676"
+			rewards: [
+				{
+					id: "3E4BE2D70C9B4762"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "569E1F54344127DC"
+					item: {
+						count: 1
+						id: "easy_villagers:converter"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["3EF7FBB102FA701B"]
+			icon: {
+				id: "easy_villagers:iron_farm"
+			}
+			id: "23176E8FDC113D47"
+			rewards: [
+				{
+					id: "700BCA05202B1002"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "110BBD8EC1B915FE"
+					item: {
+						count: 1
+						id: "easy_villagers:iron_farm"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["6D860F3D9F5F5B9B", "59B31C2D59053182"]
+			icon: {
+				id: "easy_villagers:auto_trader"
+			}
+			id: "260CC1A54DF018F9"
+			rewards: [
+				{
+					id: "0366E1D6392716C0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "258C823F6F0EF4FC"
+					item: {
+						count: 1
+						id: "easy_villagers:auto_trader"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "easy_piglins:barterer"
+			}
+			id: "393275BCD7FF9626"
+			rewards: [
+				{
+					id: "5A0628CE0B02EE50"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "6FF4C8AD8FC22BF0"
+					item: {
+						count: 1
+						id: "easy_piglins:piglin"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 20.25d
+		}
+	]
+}

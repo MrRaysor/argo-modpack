@@ -1,0 +1,133 @@
+{
+	"foulee": {
+		"x": 0,
+		"y": 0,
+		"definition": "foulee",
+		"root": true
+	},
+	"poumons": {
+		"x": -20,
+		"y": 36,
+		"definition": "poumons"
+	},
+	"reception": {
+		"x": 20,
+		"y": 36,
+		"definition": "reception"
+	},
+	"bond": {
+		"x": 0,
+		"y": 72,
+		"definition": "bond"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"course": {
+		"x": 0,
+		"y": 174,
+		"definition": "course"
+	},
+	"pas_de_velours": {
+		"x": -20,
+		"y": 210,
+		"definition": "pas_de_velours"
+	},
+	"plongee": {
+		"x": 20,
+		"y": 210,
+		"definition": "plongee"
+	},
+	"atterrissage": {
+		"x": 0,
+		"y": 246,
+		"definition": "atterrissage"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 312,
+		"definition": "palier_3"
+	},
+	"marche_sure": {
+		"x": 0,
+		"y": 348,
+		"definition": "marche_sure"
+	},
+	"course_longue": {
+		"x": -20,
+		"y": 384,
+		"definition": "course_longue"
+	},
+	"apnee": {
+		"x": 20,
+		"y": 384,
+		"definition": "apnee"
+	},
+	"chute_amortie": {
+		"x": 0,
+		"y": 420,
+		"definition": "chute_amortie"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 486,
+		"definition": "palier_4"
+	},
+	"nageur": {
+		"x": 0,
+		"y": 522,
+		"definition": "nageur"
+	},
+	"ombre": {
+		"x": -20,
+		"y": 558,
+		"definition": "ombre"
+	},
+	"course_rapide": {
+		"x": 20,
+		"y": 558,
+		"definition": "course_rapide"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 624,
+		"definition": "palier_5"
+	},
+	"plongeur": {
+		"x": 0,
+		"y": 660,
+		"definition": "plongeur"
+	},
+	"chat": {
+		"x": 0,
+		"y": 696,
+		"definition": "chat"
+	},
+	"vent": {
+		"x": 0,
+		"y": 732,
+		"definition": "vent"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 798,
+		"definition": "palier_6"
+	},
+	"dauphin": {
+		"x": 0,
+		"y": 834,
+		"definition": "dauphin"
+	},
+	"fantome": {
+		"x": 0,
+		"y": 870,
+		"definition": "fantome"
+	},
+	"voyageur": {
+		"x": 0,
+		"y": 906,
+		"definition": "voyageur"
+	}
+}

@@ -1,0 +1,328 @@
+{
+	"jumeaux": {
+		"title": "Jumeaux",
+		"description": "Naissance : 10 % de chances d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux"
+				}
+			}
+		]
+	},
+	"croissance": {
+		"title": "Croissance",
+		"description": "Les petits nés grâce à vous grandissent 25 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_croissance"
+				}
+			}
+		]
+	},
+	"boucher": {
+		"title": "Boucher",
+		"description": "Animal d'élevage tué : 10 % de chances d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher"
+				}
+			}
+		]
+	},
+	"troupeau": {
+		"title": "Troupeau",
+		"description": "Naissance : 10 % de chances de plus d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"troupeau_2": {
+		"title": "Grand troupeau",
+		"description": "Naissance : 10 % de chances de plus d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau_2"
+				}
+			}
+		]
+	},
+	"croissance_2": {
+		"title": "Croissance rapide",
+		"description": "Les petits nés grâce à vous grandissent deux fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_croissance_2"
+				}
+			}
+		]
+	},
+	"boucher_2": {
+		"title": "Maître boucher",
+		"description": "Animal d'élevage tué : 10 % de chances de plus d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_2"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"tondeur": {
+		"title": "Tondeur",
+		"description": "Tondre un mouton donne une laine de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_tondeur"
+				}
+			}
+		]
+	},
+	"troupeau_3": {
+		"title": "Grand troupeau",
+		"description": "Jumeaux : +10 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau_3"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"croissance_3": {
+		"title": "Croissance vive",
+		"description": "Les petits grandissent quatre fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_croissance_3"
+				}
+			}
+		]
+	},
+	"boucher_3": {
+		"title": "Boucher expert",
+		"description": "Animaux abattus : +10 % de chances d'un second butin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_3"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"troupeau_4": {
+		"title": "Troupeau immense",
+		"description": "Jumeaux : +10 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau_4"
+				}
+			}
+		]
+	},
+	"boucher_4": {
+		"title": "Maître boucher",
+		"description": "Animaux abattus : +10 % de chances d'un second butin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_stew"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_4"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"tondeur_2": {
+		"title": "Maître tondeur",
+		"description": "Tondre un mouton donne encore une laine de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_tondeur_2"
+				}
+			}
+		]
+	}
+}

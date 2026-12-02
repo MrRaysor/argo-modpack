@@ -1,0 +1,13 @@
+name = "DivineRPG (Official)"
+filename = "divinerpg-1.10.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "04601e9ae4deaf3caa021ceeae1822a38dfb1948"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8871764
+project-id = 363543

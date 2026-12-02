@@ -1,0 +1,370 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "trophees"
+	group: "3C8E26B719BE2D22"
+	icon: {
+		id: "lootr:trophy"
+	}
+	id: "20723700D8375A7A"
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			icon: {
+				id: "lootr:trophy"
+			}
+			id: "35F32F8029E0D84D"
+			rewards: [
+				{
+					id: "06E859AE69C0249B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [ ]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["35F32F8029E0D84D"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "31C05849ECF480AA"
+			rewards: [
+				{
+					id: "62C3DBD4D400F302"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "35077B63CCE9F438"
+					item: {
+						count: 1
+						id: "minecraft:spyglass"
+					}
+					type: "item"
+				}
+				{
+					advancement: "fieldguide:first_discovery"
+					criterion: ""
+					id: "74372F23751ECB14"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["31C05849ECF480AA"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "0F31364CA5DA1D28"
+			rewards: [
+				{
+					id: "019F9AA24F440FA5"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_10"
+						}
+						count: 1
+						id: "trofers:small_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "216139F2E5D8149A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_10"
+					criterion: ""
+					id: "48012526D1062D86"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["0F31364CA5DA1D28"]
+			icon: {
+				id: "minecraft:fox_spawn_egg"
+			}
+			id: "33F7FF8160063B2C"
+			rewards: [
+				{
+					id: "2BDD571FA012C02B"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_25"
+						}
+						count: 1
+						id: "trofers:small_pillar"
+					}
+					type: "item"
+				}
+				{
+					id: "69240FDAE4086411"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_25"
+					criterion: ""
+					id: "5584D4456B49B403"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["33F7FF8160063B2C"]
+			icon: {
+				id: "minecraft:sniffer_spawn_egg"
+			}
+			id: "5B0036CA232129FF"
+			rewards: [
+				{
+					id: "693C4481377AB586"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_50"
+						}
+						count: 1
+						id: "trofers:medium_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "50738182F27A939B"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_50"
+					criterion: ""
+					id: "6C44784BF92AD6CE"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["5B0036CA232129FF"]
+			icon: {
+				id: "minecraft:panda_spawn_egg"
+			}
+			id: "359148849F8BABB9"
+			rewards: [
+				{
+					id: "0BC229BA01075B06"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_100"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+				{
+					id: "43E2123A4465080D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_100"
+					criterion: ""
+					id: "66F472E4CD4C7CF4"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["359148849F8BABB9"]
+			icon: {
+				id: "minecraft:strider_spawn_egg"
+			}
+			id: "34BA214F3F78070D"
+			rewards: [
+				{
+					id: "74243DB56FDAF7B5"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_150"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+				{
+					id: "6ADC1F6391F20787"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_150"
+					criterion: ""
+					id: "64F56CEA5E161783"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["34BA214F3F78070D"]
+			icon: {
+				id: "divinerpg:wolpertinger_spawn_egg"
+			}
+			id: "6086452206325582"
+			rewards: [
+				{
+					id: "3FBA6E121B4BC706"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_200"
+						}
+						count: 1
+						id: "trofers:large_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "20D2A20914ED91C5"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_200"
+					criterion: ""
+					id: "4B0723E5CE901DAD"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["6086452206325582"]
+			icon: {
+				id: "divinerpg:basilisk_spawn_egg"
+			}
+			id: "7C2991468D40901E"
+			rewards: [
+				{
+					id: "638BEACA29BEA897"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_250"
+						}
+						count: 1
+						id: "trofers:large_plate"
+					}
+					type: "item"
+				}
+				{
+					id: "685CC5EEB16B58C0"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_250"
+					criterion: ""
+					id: "39CAFBDCE326751A"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7C2991468D40901E"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "2449F02A797F7448"
+			rewards: [
+				{
+					id: "36C1DF34656944E6"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_390"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					id: "306026042536E0FB"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_390"
+					criterion: ""
+					id: "3558B496848D9726"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["35F32F8029E0D84D"]
+			icon: {
+				id: "lootr:trophy"
+			}
+			id: "63866F4C676F87D6"
+			optional: true
+			rewards: [
+				{
+					id: "25CBA1DCFF716F6A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "lootr:100loot"
+					criterion: ""
+					id: "0F02492596844BDC"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+	]
+}

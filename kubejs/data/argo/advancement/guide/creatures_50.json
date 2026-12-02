@@ -1,0 +1,23 @@
+{
+  "parent": "argo:guide/creatures_25",
+  "display": {
+    "icon": {
+      "id": "minecraft:sniffer_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.argo.guide.creatures_50.title"
+    },
+    "description": {
+      "translate": "advancements.argo.guide.creatures_50.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "accorde": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

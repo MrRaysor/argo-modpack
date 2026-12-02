@@ -1,0 +1,9 @@
+{
+	/* Argo (run/propositions/trophees/) : aucun trophée au hasard des créatures tuées (Trofers : 1 sur 1 000 par défaut).
+	   Les trophées viennent des boss et du Guide de terrain ; les fermes à monstres (joueur factice) n'en sortent pas. */
+	"trophyChance": 0.0,
+	"enableAdvancementDrops": true,
+	/* Aucun trophée ne donne de butin ni d'effet au clic droit : décoratifs seulement. */
+	"enableTrophyLoot": false,
+	"enableTrophyEffects": false
+}

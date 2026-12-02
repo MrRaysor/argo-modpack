@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_100",
+    "color": "#3DDC84"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "100"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:panda"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#2F4F3A",
+    "accent": "#3DDC84"
+  }
+}

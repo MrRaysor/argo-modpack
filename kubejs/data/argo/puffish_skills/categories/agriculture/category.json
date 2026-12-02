@@ -1,0 +1,13 @@
+{
+	"title": "Agriculture",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:wheat"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/husbandry.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en récoltant à la main des cultures mûres."
+}

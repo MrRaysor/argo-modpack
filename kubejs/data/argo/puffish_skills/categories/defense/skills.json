@@ -1,0 +1,143 @@
+{
+	"cuir": {
+		"x": 0,
+		"y": 0,
+		"definition": "cuir",
+		"root": true
+	},
+	"encaisser": {
+		"x": 0,
+		"y": 36,
+		"definition": "encaisser"
+	},
+	"parade": {
+		"x": -20,
+		"y": 72,
+		"definition": "parade"
+	},
+	"couvert": {
+		"x": 20,
+		"y": 72,
+		"definition": "couvert"
+	},
+	"roc": {
+		"x": 0,
+		"y": 108,
+		"definition": "roc"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 174,
+		"definition": "palier_2"
+	},
+	"carapace": {
+		"x": 0,
+		"y": 210,
+		"definition": "carapace"
+	},
+	"garde": {
+		"x": -20,
+		"y": 246,
+		"definition": "garde"
+	},
+	"esquive": {
+		"x": 20,
+		"y": 246,
+		"definition": "esquive"
+	},
+	"coeur_vaillant": {
+		"x": 0,
+		"y": 282,
+		"definition": "coeur_vaillant"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 348,
+		"definition": "palier_3"
+	},
+	"cuirasse": {
+		"x": 0,
+		"y": 384,
+		"definition": "cuirasse"
+	},
+	"parade_ferme": {
+		"x": -20,
+		"y": 420,
+		"definition": "parade_ferme"
+	},
+	"abri": {
+		"x": 20,
+		"y": 420,
+		"definition": "abri"
+	},
+	"endurance": {
+		"x": 0,
+		"y": 456,
+		"definition": "endurance"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 522,
+		"definition": "palier_4"
+	},
+	"coeur_de_pierre": {
+		"x": 0,
+		"y": 558,
+		"definition": "coeur_de_pierre"
+	},
+	"inebranlable": {
+		"x": 0,
+		"y": 594,
+		"definition": "inebranlable"
+	},
+	"dernier_rempart": {
+		"x": 0,
+		"y": 630,
+		"definition": "dernier_rempart"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 696,
+		"definition": "palier_5"
+	},
+	"forteresse": {
+		"x": 0,
+		"y": 732,
+		"definition": "forteresse"
+	},
+	"garde_d_acier": {
+		"x": -20,
+		"y": 768,
+		"definition": "garde_d_acier"
+	},
+	"bouclier_vivant_def": {
+		"x": 20,
+		"y": 768,
+		"definition": "bouclier_vivant_def"
+	},
+	"peau_ignifugee": {
+		"x": 0,
+		"y": 804,
+		"definition": "peau_ignifugee"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 870,
+		"definition": "palier_6"
+	},
+	"titan": {
+		"x": 0,
+		"y": 906,
+		"definition": "titan"
+	},
+	"egide": {
+		"x": 0,
+		"y": 942,
+		"definition": "egide"
+	},
+	"bastion": {
+		"x": 0,
+		"y": 978,
+		"definition": "bastion"
+	}
+}

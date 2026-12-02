@@ -1,0 +1,13 @@
+name = "Argo"
+author = "Argo"
+version = "0.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1a11e1cafb74a922ac1011ab1079ef0d4e294781f53fa1202ad34e5cdf268b9a"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

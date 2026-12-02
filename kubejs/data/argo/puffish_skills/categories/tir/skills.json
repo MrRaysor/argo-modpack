@@ -1,0 +1,138 @@
+{
+	"oeil": {
+		"x": 0,
+		"y": 0,
+		"definition": "oeil",
+		"root": true
+	},
+	"arc": {
+		"x": -20,
+		"y": 36,
+		"definition": "arc"
+	},
+	"carreau": {
+		"x": 20,
+		"y": 36,
+		"definition": "carreau"
+	},
+	"tireur": {
+		"x": 0,
+		"y": 72,
+		"definition": "tireur"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"fleche_lourde": {
+		"x": 0,
+		"y": 174,
+		"definition": "fleche_lourde"
+	},
+	"arc_long": {
+		"x": -20,
+		"y": 210,
+		"definition": "arc_long"
+	},
+	"arbalete_lourde": {
+		"x": 20,
+		"y": 210,
+		"definition": "arbalete_lourde"
+	},
+	"oeil_de_faucon": {
+		"x": 0,
+		"y": 246,
+		"definition": "oeil_de_faucon"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 312,
+		"definition": "palier_3"
+	},
+	"visee": {
+		"x": 0,
+		"y": 348,
+		"definition": "visee"
+	},
+	"arc_composite": {
+		"x": -20,
+		"y": 384,
+		"definition": "arc_composite"
+	},
+	"arbalete_composite": {
+		"x": 20,
+		"y": 384,
+		"definition": "arbalete_composite"
+	},
+	"tireur_embusque": {
+		"x": 0,
+		"y": 420,
+		"definition": "tireur_embusque"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 486,
+		"definition": "palier_4"
+	},
+	"tir_precis": {
+		"x": 0,
+		"y": 522,
+		"definition": "tir_precis"
+	},
+	"arc_tendu": {
+		"x": -20,
+		"y": 558,
+		"definition": "arc_tendu"
+	},
+	"carreau_lourd": {
+		"x": 20,
+		"y": 558,
+		"definition": "carreau_lourd"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 624,
+		"definition": "palier_5"
+	},
+	"oeil_d_aigle": {
+		"x": 0,
+		"y": 660,
+		"definition": "oeil_d_aigle"
+	},
+	"arc_de_guerre": {
+		"x": -20,
+		"y": 696,
+		"definition": "arc_de_guerre"
+	},
+	"arbalete_de_siege": {
+		"x": 20,
+		"y": 696,
+		"definition": "arbalete_de_siege"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 762,
+		"definition": "palier_6"
+	},
+	"tireur_d_elite": {
+		"x": 0,
+		"y": 798,
+		"definition": "tireur_d_elite"
+	},
+	"arc_legendaire": {
+		"x": -20,
+		"y": 834,
+		"definition": "arc_legendaire"
+	},
+	"arbalete_legendaire": {
+		"x": 20,
+		"y": 834,
+		"definition": "arbalete_legendaire"
+	},
+	"oeil_divin": {
+		"x": 0,
+		"y": 870,
+		"definition": "oeil_divin"
+	}
+}

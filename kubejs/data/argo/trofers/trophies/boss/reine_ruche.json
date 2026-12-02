@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.reine_ruche",
+    "color": "#F2A93B"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:hive_queen"
+  },
+  "display": {
+    "scale": 0.15
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#F2A93B"
+  }
+}

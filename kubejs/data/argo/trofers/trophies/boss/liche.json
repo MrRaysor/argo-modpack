@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.liche",
+    "color": "#88C0D0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "bosses_of_mass_destruction:lich"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#3B4252",
+    "accent": "#88C0D0"
+  }
+}

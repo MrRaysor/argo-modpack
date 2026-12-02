@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.chevalier_enfers",
+    "color": "#C9302C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte2",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "block_factorys_bosses:underworld_knight"
+  },
+  "display": {
+    "scale": 0.15
+  },
+  "colors": {
+    "base": "#3A1414",
+    "accent": "#C9302C"
+  }
+}

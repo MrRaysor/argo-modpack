@@ -1,0 +1,13 @@
+{
+	"title": "Magie",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "ars_nouveau:novice_spell_book"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/end.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en lançant des sorts et en tuant par la magie."
+}

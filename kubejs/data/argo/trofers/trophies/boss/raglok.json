@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.raglok",
+    "color": "#6BD6A6"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:raglok"
+  },
+  "display": {
+    "scale": 0.15
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#6BD6A6"
+  }
+}

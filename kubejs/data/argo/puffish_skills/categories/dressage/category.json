@@ -1,0 +1,13 @@
+{
+	"title": "Dressage",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:bone"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/husbandry.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en apprivoisant et quand vos compagnons tuent des créatures."
+}

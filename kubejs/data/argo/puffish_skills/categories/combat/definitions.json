@@ -1,0 +1,566 @@
+{
+	"frappe": {
+		"title": "Frappe sûre",
+		"description": "Corps à corps : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_sword"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame": {
+		"title": "Lame",
+		"description": "Épées : +6 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendoir": {
+		"title": "Fendoir",
+		"description": "Haches : +6 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"balayage": {
+		"title": "Balayage",
+		"description": "Coup balayé : +15 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif": {
+		"title": "Soif de sang",
+		"description": "2 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"coup_puissant": {
+		"title": "Coup puissant",
+		"description": "Corps à corps : +6 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame_affutee": {
+		"title": "Lame affûtée",
+		"description": "Épées : +8 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"hache_lourde": {
+		"title": "Hache lourde",
+		"description": "Haches : +8 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"vampire": {
+		"title": "Vampire",
+		"description": "3 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_wart"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"estoc": {
+		"title": "Estoc",
+		"description": "Corps à corps : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame_runique": {
+		"title": "Lame runique",
+		"description": "Épées : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"hache_runique": {
+		"title": "Hache runique",
+		"description": "Haches : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"saignee": {
+		"title": "Saignée",
+		"description": "Vol de vie : 2 % des dégâts infligés.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"force_brute": {
+		"title": "Force brute",
+		"description": "Corps à corps : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"tranchant": {
+		"title": "Tranchant",
+		"description": "Épées : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendeur": {
+		"title": "Fendeur",
+		"description": "Haches : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"recul": {
+		"title": "Coup de bélier",
+		"description": "Les coups repoussent davantage.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.3,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"maitrise": {
+		"title": "Maîtrise",
+		"description": "Corps à corps : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_sword"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"tourbillon": {
+		"title": "Tourbillon",
+		"description": "Balayage : +15 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wind_charge"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_ardente": {
+		"title": "Soif ardente",
+		"description": "Vol de vie : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crimson_fungus"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"legende": {
+		"title": "Légende",
+		"description": "Corps à corps : +6 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_star"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame_legendaire": {
+		"title": "Lame légendaire",
+		"description": "Épées : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_sword"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"hache_legendaire": {
+		"title": "Hache légendaire",
+		"description": "Haches : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_axe"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"vampire_ancien": {
+		"title": "Vampire ancien",
+		"description": "Vol de vie : +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wither_rose"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	}
+}

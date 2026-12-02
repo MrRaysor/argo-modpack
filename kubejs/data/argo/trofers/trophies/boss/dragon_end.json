@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.dragon_end",
+    "color": "#CC66FF"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte5",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "minecraft:dragon_head",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#1A1029",
+    "accent": "#CC66FF"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.super_lunarian",
+    "color": "#E8EAED"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte6",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "ad_astra:corrupted_lunarian"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#9AA0A6",
+    "accent": "#E8EAED"
+  }
+}

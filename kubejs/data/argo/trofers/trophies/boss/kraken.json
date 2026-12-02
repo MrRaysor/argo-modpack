@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.kraken",
+    "color": "#3FA7A0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "block_factorys_bosses:kraken_tooth",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#1E3A4C",
+    "accent": "#3FA7A0"
+  }
+}

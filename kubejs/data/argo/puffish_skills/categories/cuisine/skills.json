@@ -1,0 +1,108 @@
+{
+	"estomac": {
+		"x": 0,
+		"y": 0,
+		"definition": "estomac",
+		"root": true
+	},
+	"gourmet": {
+		"x": -20,
+		"y": 36,
+		"definition": "gourmet"
+	},
+	"bouchee": {
+		"x": 20,
+		"y": 36,
+		"definition": "bouchee"
+	},
+	"repos": {
+		"x": 0,
+		"y": 72,
+		"definition": "repos"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"estomac_de_fer": {
+		"x": 0,
+		"y": 174,
+		"definition": "estomac_de_fer"
+	},
+	"fin_gourmet": {
+		"x": -20,
+		"y": 210,
+		"definition": "fin_gourmet"
+	},
+	"gourmand": {
+		"x": 20,
+		"y": 210,
+		"definition": "gourmand"
+	},
+	"repos_profond": {
+		"x": 0,
+		"y": 246,
+		"definition": "repos_profond"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 312,
+		"definition": "palier_3"
+	},
+	"portion": {
+		"x": 0,
+		"y": 348,
+		"definition": "portion"
+	},
+	"estomac_solide": {
+		"x": 0,
+		"y": 384,
+		"definition": "estomac_solide"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 450,
+		"definition": "palier_4"
+	},
+	"repas_commun": {
+		"x": 0,
+		"y": 486,
+		"definition": "repas_commun"
+	},
+	"chef_soigneur": {
+		"x": 0,
+		"y": 522,
+		"definition": "chef_soigneur"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 588,
+		"definition": "palier_5"
+	},
+	"gloutonnerie": {
+		"x": 0,
+		"y": 624,
+		"definition": "gloutonnerie"
+	},
+	"sieste": {
+		"x": 0,
+		"y": 660,
+		"definition": "sieste"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 726,
+		"definition": "palier_6"
+	},
+	"festin": {
+		"x": 0,
+		"y": 762,
+		"definition": "festin"
+	},
+	"portion_2": {
+		"x": 0,
+		"y": 798,
+		"definition": "portion_2"
+	}
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.wreck",
+    "color": "#9B9B9B"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:wreck"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#9B9B9B"
+  }
+}

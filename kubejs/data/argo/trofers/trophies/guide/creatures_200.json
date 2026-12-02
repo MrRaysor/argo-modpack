@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_200",
+    "color": "#7FC8F8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "200"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:wolpertinger"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#E8F4FA",
+    "accent": "#7FC8F8"
+  }
+}

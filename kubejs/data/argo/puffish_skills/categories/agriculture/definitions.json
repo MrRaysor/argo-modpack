@@ -1,0 +1,309 @@
+{
+	"main_verte": {
+		"title": "Main verte",
+		"description": "Culture mûre : 10 % de chances d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_main_verte"
+				}
+			}
+		]
+	},
+	"semeur": {
+		"title": "Semeur",
+		"description": "Une culture récoltée mûre se replante seule (graine prise dans l'inventaire).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beetroot_seeds"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_semeur"
+				}
+			}
+		]
+	},
+	"fertile": {
+		"title": "Fertile",
+		"description": "Poudre d'os : 25 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile"
+				}
+			}
+		]
+	},
+	"abondance": {
+		"title": "Abondance",
+		"description": "Culture mûre : 10 % de chances de plus d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"abondance_2": {
+		"title": "Récolte abondante",
+		"description": "Culture mûre : 5 % de chances de plus d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_2"
+				}
+			}
+		]
+	},
+	"fertile_2": {
+		"title": "Engrais",
+		"description": "Poudre d'os : 25 % de chances de plus d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_2"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"rosee": {
+		"title": "Rosée",
+		"description": "Les cultures à moins de 3 blocs de vous poussent environ deux fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_rosee"
+				}
+			}
+		]
+	},
+	"fertile_3": {
+		"title": "Terre généreuse",
+		"description": "Poudre d'os : +25 % de chances d'un second effet.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_3"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"abondance_3": {
+		"title": "Moisson riche",
+		"description": "Récolte doublée : +5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_3"
+				}
+			}
+		]
+	},
+	"fertile_4": {
+		"title": "Terre féconde",
+		"description": "Poudre d'os : +25 % de chances d'un second effet.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_4"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"rosee_2": {
+		"title": "Rosée abondante",
+		"description": "La rosée s'étend à 5 blocs et agit plus souvent.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_rosee_2"
+				}
+			}
+		]
+	},
+	"abondance_4": {
+		"title": "Greniers pleins",
+		"description": "Récolte doublée : +5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_4"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"abondance_5": {
+		"title": "Corne d'abondance",
+		"description": "Récolte doublée : +5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_5"
+				}
+			}
+		]
+	}
+}

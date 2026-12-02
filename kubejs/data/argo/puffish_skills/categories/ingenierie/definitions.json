@@ -1,0 +1,409 @@
+{
+	"bras_articule": {
+		"title": "Bras articulé",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"batisseur": {
+		"title": "Bâtisseur",
+		"description": "Haches et pelles : +10 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitre_oeuvre": {
+		"title": "Maître d'œuvre",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:scaffolding"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"marchepied": {
+		"title": "Marchepied",
+		"description": "Monte les marches d'un bloc sans sauter.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"grue": {
+		"title": "Grue",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier": {
+		"title": "Charpentier",
+		"description": "Haches et pelles : +10 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"demolisseur": {
+		"title": "Démolisseur",
+		"description": "Casse de tout bloc : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"echafaudeur": {
+		"title": "Échafaudeur",
+		"description": "+0,5 bloc de portée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:scaffolding"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_2": {
+		"title": "Charpentier",
+		"description": "Hache et pelle : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pas_de_loup": {
+		"title": "Pas de loup",
+		"description": "Accroupi, on avance deux fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sculk_sensor"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.3,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"demolisseur_2": {
+		"title": "Démolisseur",
+		"description": "Vitesse de minage : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"bras_long": {
+		"title": "Bras long",
+		"description": "+1 bloc de portée sur les créatures et les entités.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvreur": {
+		"title": "Couvreur",
+		"description": "+2 blocs de chute sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"architecte": {
+		"title": "Architecte",
+		"description": "Hache et pelle : +20 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitre_batisseur": {
+		"title": "Maître bâtisseur",
+		"description": "Vitesse de minage : +10 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beacon"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	}
+}

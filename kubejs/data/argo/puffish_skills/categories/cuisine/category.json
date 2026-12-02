@@ -1,0 +1,13 @@
+{
+	"title": "Cuisine",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "farmersdelight:cooking_pot"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/husbandry.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en préparant et en cuisant de la nourriture."
+}

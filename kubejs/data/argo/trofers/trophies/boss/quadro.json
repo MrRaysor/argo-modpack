@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.quadro",
+    "color": "#E85D75"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:quadro"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#E85D75"
+  }
+}

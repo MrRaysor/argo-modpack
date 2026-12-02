@@ -1,0 +1,1490 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "stockage"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "refinedstorage:controller"
+	}
+	id: "1AC71021CB56D74B"
+	order_index: 9
+	quest_links: [
+		{
+			id: "01BDB1FD506D441E"
+			linked_quest: "16A6D99E714D7725"
+			x: 0.0d
+			y: 2.25d
+		}
+		{
+			id: "0B660FFC65BB8FA6"
+			linked_quest: "25E4DA2752D319D3"
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			id: "3A091B34FC7B7147"
+			linked_quest: "79B2FF7359F864E0"
+			x: 10.0d
+			y: 4.5d
+		}
+	]
+	quests: [
+		{
+			id: "7988A298BF657409"
+			rewards: [
+				{
+					id: "09CD9564081C4731"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "60862A6ABC46432A"
+					item: {
+						count: 1
+						id: "refinedstorage:quartz_enriched_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "5BCC5323B03A6D8C"
+			rewards: [
+				{
+					id: "3B60BA073E985F1C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0DB93971BBDB265B"
+					item: {
+						count: 1
+						id: "refinedstorage:basic_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "673203CCFB238F24"
+					item: {
+						count: 1
+						id: "refinedstorage:improved_processor"
+					}
+					type: "item"
+				}
+				{
+					id: "6E166CF494A78425"
+					item: {
+						count: 1
+						id: "refinedstorage:advanced_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7988A298BF657409"]
+			id: "23F2F7CF8827E8B9"
+			rewards: [
+				{
+					id: "1D535B7852E66DF2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "193E4DB34F642449"
+					item: {
+						count: 1
+						id: "refinedstorage:machine_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			icon: {
+				id: "refinedstorage:1k_storage_disk"
+			}
+			id: "3A3A667CAA080E80"
+			rewards: [
+				{
+					id: "0BBDDB0143EC1FE0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "refinedstorage:storing_items"
+					criterion: ""
+					id: "459DAAE1E9A2F0B2"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5BCC5323B03A6D8C"]
+			id: "484CA749EC51F1C7"
+			rewards: [
+				{
+					id: "776C3F7CCB541281"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "118C9DA720A46EF2"
+					item: {
+						count: 1
+						id: "refinedstorage:grid"
+					}
+					type: "item"
+				}
+				{
+					id: "758EC57F06CD973D"
+					item: {
+						count: 1
+						id: "refinedstorage:crafting_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			id: "3E2B4ADDB5A517C2"
+			rewards: [
+				{
+					id: "4034ED0757C99FE4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "18BDFE67038F4A24"
+					item: {
+						count: 1
+						id: "refinedstorage:external_storage"
+					}
+					type: "item"
+				}
+				{
+					advancement: "refinedstorage:storing_externally"
+					criterion: ""
+					id: "5761C451C31F8EA7"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A3A667CAA080E80"]
+			hide_dependency_lines: true
+			id: "4BA1F713BCE4E50D"
+			rewards: [
+				{
+					id: "108A95D48B2BDFEF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4E6F30E58B2D6CB0"
+					item: {
+						count: 1
+						id: "refinedstorage:4k_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BA1F713BCE4E50D"]
+			id: "0A1A90A165A72417"
+			rewards: [
+				{
+					id: "3ACA267F3A97F48C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "59FDE1A0E38D4A74"
+					item: {
+						count: 1
+						id: "refinedstorage:16k_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0A1A90A165A72417"]
+			id: "08058ABF4DBCC46D"
+			rewards: [
+				{
+					id: "013534908FC7A016"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "11BD4322FB66619E"
+					item: {
+						count: 1
+						id: "refinedstorage:64k_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["08058ABF4DBCC46D"]
+			id: "47C779113C5F66ED"
+			rewards: [
+				{
+					id: "25375D299628E696"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "3108899443824926"
+					item: {
+						count: 1
+						id: "extradisks:256k_item_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["47C779113C5F66ED"]
+			id: "41615376FDD51933"
+			rewards: [
+				{
+					id: "39CA236403018259"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "18A1F1021376902A"
+					item: {
+						count: 1
+						id: "extradisks:4096k_item_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["41615376FDD51933"]
+			id: "75766B4DC19FC36F"
+			rewards: [
+				{
+					id: "2615BF85D0148E54"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "0BCA5D9E3A868B30"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "4CFB2A0B0811F0E7"
+					item: {
+						count: 1
+						id: "extradisks:65536k_item_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			id: "7F6BA325A6045360"
+			rewards: [
+				{
+					id: "6D6569D4C659EF1A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0D304287C0CD459C"
+					item: {
+						count: 1
+						id: "extradisks:withering_processor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7F6BA325A6045360"]
+			id: "342C17E9CB385D27"
+			rewards: [
+				{
+					id: "4661D57E3ECFA137"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "4B8291FF2FA2789F"
+					item: {
+						count: 1
+						id: "extradisks:262144k_item_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["342C17E9CB385D27"]
+			id: "39A0680FA1972C6D"
+			rewards: [
+				{
+					id: "3AA3F9F474D10E66"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "63658B0001ABDA96"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "6F4C3433B36CB732"
+					item: {
+						count: 1
+						id: "extradisks:1048576k_item_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			icon: {
+				id: "refinedstorage:64b_fluid_storage_disk"
+			}
+			id: "01E2CA0BFC9FB5F4"
+			rewards: [
+				{
+					id: "0210F86161CF120F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "refinedstorage:storing_fluids"
+					criterion: ""
+					id: "38A1AC754464FFDD"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["01E2CA0BFC9FB5F4"]
+			id: "2BEBF12B29FB1D9E"
+			rewards: [
+				{
+					id: "36019C4FDB20DC0F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "0B64BAE056EE674C"
+					item: {
+						count: 1
+						id: "refinedstorage:4096b_fluid_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2BEBF12B29FB1D9E"]
+			id: "3C262A9EB3E88880"
+			rewards: [
+				{
+					id: "15722AB44697E70C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "408324F9479A69A0"
+					item: {
+						count: 1
+						id: "extradisks:1048576b_fluid_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5382FAFECE8606FE"]
+			icon: {
+				id: "refinedstorage_mekanism_integration:64b_chemical_storage_disk"
+			}
+			id: "1BC1F1D6F0745D4E"
+			rewards: [
+				{
+					id: "0A41E99755951A20"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "refinedstorage_mekanism_integration:storing_chemicals"
+					criterion: ""
+					id: "0D61B9EC9D3E15F4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1BC1F1D6F0745D4E", "136523592C3D5EA6"]
+			id: "7751E68FBCB9FC6F"
+			rewards: [
+				{
+					id: "0B1DACE82964A790"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "2C7128AB50C94C18"
+					item: {
+						count: 1
+						id: "refinedstorage_mekanism_integration:1024b_chemical_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7751E68FBCB9FC6F", "45F9B0BAD723D76E"]
+			id: "6738C7D162E05373"
+			rewards: [
+				{
+					id: "2476F6F7D83346E9"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "3522FD6A679B3394"
+					item: {
+						count: 1
+						id: "refinedstorage_mekanism_integration:8192b_chemical_storage_disk"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			id: "71A10BC4B399620C"
+			rewards: [
+				{
+					id: "0DA68BE8B9AA67A0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "248AC32FEC6C2A82"
+					item: {
+						count: 1
+						id: "refinedstorage:importer"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			id: "1914B3B0D5235219"
+			rewards: [
+				{
+					id: "4380C53FDDCCD204"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5870AACBC8D2FBFA"
+					item: {
+						count: 1
+						id: "refinedstorage:exporter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["71A10BC4B399620C", "1914B3B0D5235219"]
+			id: "3E263BBE1ADF1B0C"
+			rewards: [
+				{
+					id: "44C66A7D9592DF8A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "11F2DBE3EFCB0C88"
+					item: {
+						count: 1
+						id: "refinedstorage:speed_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "66BFDF5D3E9998E6"
+					item: {
+						count: 1
+						id: "refinedstorage:stack_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1914B3B0D5235219"]
+			id: "72E956A7ECDE875F"
+			rewards: [
+				{
+					id: "408E1CF5F03C04B1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "49B38D0437B97A48"
+					item: {
+						count: 1
+						id: "refinedstorage:interface"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			id: "30BA51DD41CB1F41"
+			rewards: [
+				{
+					id: "40A862CF51F6D585"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "34B346EA99E03A4B"
+					item: {
+						count: 1
+						id: "refinedstorage:constructor"
+					}
+					type: "item"
+				}
+				{
+					id: "47625F93EA8ED944"
+					item: {
+						count: 1
+						id: "refinedstorage:destructor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["71A10BC4B399620C", "1914B3B0D5235219"]
+			id: "00948D6BA61E9A8A"
+			rewards: [
+				{
+					id: "2C2E73C37605C15C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "7536DDD157D1949E"
+					item: {
+						count: 1
+						id: "extrastorage:advanced_importer"
+					}
+					type: "item"
+				}
+				{
+					id: "3B5D2BB39D42F322"
+					item: {
+						count: 1
+						id: "extrastorage:advanced_exporter"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["484CA749EC51F1C7"]
+			hide_dependency_lines: true
+			id: "430674E109E801F7"
+			rewards: [
+				{
+					id: "2348EC88C4F53E24"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "7407F773B526EE99"
+					item: {
+						count: 1
+						id: "refinedstorage:pattern_grid"
+					}
+					type: "item"
+				}
+				{
+					id: "3EF16D7891F2CCB9"
+					item: {
+						count: 1
+						id: "refinedstorage:pattern"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["430674E109E801F7"]
+			id: "55468FF811CD3441"
+			rewards: [
+				{
+					id: "55AC8966F03757FD"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "2D2868A10A1A2886"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "17E9EF97E01C133C"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafter"
+					}
+					type: "item"
+				}
+				{
+					advancement: "refinedstorage:autocrafting"
+					criterion: ""
+					id: "20D27292EE7F89DE"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["55468FF811CD3441"]
+			id: "3A021AE6CF59258C"
+			rewards: [
+				{
+					id: "17530E450C9ADCD5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "452DA46C787F787C"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafter_manager"
+					}
+					type: "item"
+				}
+				{
+					id: "542EC76CDF11A807"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafting_monitor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["55468FF811CD3441"]
+			id: "528F08C5137F52F6"
+			rewards: [
+				{
+					id: "5B603D6117A557A7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "47033E055D5FC3A2"
+					item: {
+						count: 1
+						id: "refinedstorage:autocrafting_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["55468FF811CD3441"]
+			id: "482D0639743A1E61"
+			rewards: [
+				{
+					id: "5E01E455E970CB17"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "3B43C79DAC05CB60"
+					item: {
+						count: 1
+						id: "extrastorage:iron_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["482D0639743A1E61", "59B31C2D59053182"]
+			id: "656809587766CB85"
+			rewards: [
+				{
+					id: "0D2D9B8654CBF80E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "01A66007DB266C56"
+					item: {
+						count: 1
+						id: "extrastorage:netherite_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			id: "60690591148F154A"
+			rewards: [
+				{
+					id: "617160E75B637B07"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "28C7C1DAA3A43CCB"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_transmitter"
+					}
+					type: "item"
+				}
+				{
+					id: "7CD93B7048355690"
+					item: {
+						count: 1
+						id: "refinedstorage:range_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["60690591148F154A"]
+			id: "62D6B77782412B87"
+			rewards: [
+				{
+					id: "660D244D63B88BD2"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "15AC87883FE3A04F"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "35600B131BA741F4"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["60690591148F154A"]
+			id: "1B3B8F6C4BA47B12"
+			rewards: [
+				{
+					id: "64359D7EBDF40AAF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6B9CE6470C150CFC"
+					item: {
+						count: 1
+						id: "refinedstorage:wireless_autocrafting_monitor"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["484CA749EC51F1C7"]
+			hide_dependency_lines: true
+			id: "33C3F57111EFBF19"
+			rewards: [
+				{
+					id: "17017A3F7BCBBE73"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "21A57263D4D6C7BB"
+					item: {
+						count: 1
+						id: "refinedstorage:portable_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["16A6D99E714D7725"]
+			hide_dependency_lines: true
+			id: "0A26EFD0A39478D4"
+			rewards: [
+				{
+					id: "78F2745C32915365"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "71F9506C48373A69"
+					item: {
+						count: 1
+						id: "refinedstorage:security_manager"
+					}
+					type: "item"
+				}
+				{
+					id: "5E804A48FE34A11A"
+					item: {
+						count: 1
+						id: "refinedstorage:security_card"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["68E16B7A709DAC46"]
+			id: "515B4D8AFA7523EE"
+			rewards: [
+				{
+					id: "22D6E63BAC9ACB32"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1449123344D5174D"
+					item: {
+						count: 1
+						id: "refinedstorage:network_transmitter"
+					}
+					type: "item"
+				}
+				{
+					id: "728135872C0F96DA"
+					item: {
+						count: 1
+						id: "refinedstorage:network_receiver"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			id: "68E0C9572DF0E018"
+			rewards: [
+				{
+					id: "025E6201D9FC2FF8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "1FD309A7C5A6DF72"
+					item: {
+						count: 1
+						id: "ironchest:iron_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			id: "639450DCCE67533C"
+			rewards: [
+				{
+					id: "7FF7115968841BD8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "69B7E8DAE35CB576"
+					item: {
+						count: 1
+						id: "metalbarrels:iron_barrel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			icon: {
+				id: "colossalchests:colossal_chest_wood"
+			}
+			id: "0450DE254AB893F7"
+			rewards: [
+				{
+					id: "4A318C24E80C80B1"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "colossalchests:base/wood"
+					criterion: ""
+					id: "19A4E1F255A20B10"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["0450DE254AB893F7"]
+			icon: {
+				id: "colossalchests:colossal_chest_iron"
+			}
+			id: "1A53652C09BE7D89"
+			optional: true
+			rewards: [
+				{
+					id: "262BC54804556246"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "colossalchests:size/iron"
+					criterion: ""
+					id: "47BCC3D6E369C169"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 18.75d
+		}
+		{
+			id: "68BCE5A33BC65AED"
+			rewards: [
+				{
+					id: "0F3B539C298BB113"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "688219933A98AD51"
+					item: {
+						count: 1
+						id: "storagedrawers:compacting_drawers_3"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["68BCE5A33BC65AED"]
+			id: "3F119667DA4E3F16"
+			rewards: [
+				{
+					id: "44324AFDE21CA499"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "570A228950BCCB07"
+					item: {
+						count: 1
+						id: "storagedrawers:controller"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["68BCE5A33BC65AED"]
+			id: "568FBA638E06B337"
+			rewards: [
+				{
+					id: "2F90BCF8AE839F89"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0C70C7B1A7FC2E65"
+					item: {
+						count: 1
+						id: "storagedrawers:obsidian_storage_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 21.75d
+		}
+		{
+			id: "1C42C56DC80F9AC6"
+			rewards: [
+				{
+					id: "0F2C04F56671CC72"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "5A62C1C341B81287"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["1C42C56DC80F9AC6"]
+			id: "5717A11640EB9089"
+			rewards: [
+				{
+					id: "1EB447EB6EBD53E0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4FD29322CA9160EF"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["1C42C56DC80F9AC6"]
+			id: "541DFD46DC161C76"
+			rewards: [
+				{
+					id: "0235EC0F3809B503"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "35598A7A5537A7F8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:magnet_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5717A11640EB9089", "59B31C2D59053182"]
+			id: "65EB9BDC745B42E4"
+			rewards: [
+				{
+					id: "0A28E2843CA6F4DC"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "49D6EF6AEC44C0BD"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 23.25d
+		}
+		{
+			dependencies: ["65EB9BDC745B42E4"]
+			icon: {
+				id: "sophisticatedbackpacks:everlasting_upgrade"
+			}
+			id: "14F4D26A0E43BFE9"
+			optional: true
+			rewards: [
+				{
+					id: "69F8394F26B0D234"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "0F086162F611481A"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:everlasting_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "225BA522CC6CA3B1"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:inception_upgrade"
+					}
+					type: "item"
+				}
+				{
+					id: "7F51BC82AEA24166"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:stack_upgrade_tier_4"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 23.25d
+		}
+		{
+			id: "04CF106AD013F449"
+			rewards: [
+				{
+					id: "0BDBDD27ACF4C2F8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "78C16CA781C4B4AC"
+					item: {
+						count: 1
+						id: "dankstorage:dank_1"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["04CF106AD013F449", "59B31C2D59053182"]
+			id: "471F3C01DC587632"
+			optional: true
+			rewards: [
+				{
+					id: "3AD4C11E58376AB0"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "731E5E40498160AA"
+					item: {
+						count: 1
+						id: "dankstorage:dank_7"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 24.0d
+		}
+		{
+			icon: {
+				id: "itemcollectors:basic_collector"
+			}
+			id: "15E3167368B0CFFA"
+			rewards: [
+				{
+					id: "5C165D84021A37D8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0A0A09CE50F50CBA"
+					item: {
+						count: 1
+						id: "itemcollectors:basic_collector"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 24.0d
+		}
+		{
+			id: "6292472836BDF6B4"
+			rewards: [
+				{
+					id: "7CD699553F248445"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "444DC3C42E1357CE"
+					item: {
+						count: 1
+						id: "pipez:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "29646F9E6035CD1B"
+					item: {
+						count: 1
+						id: "pipez:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["6292472836BDF6B4", "59B31C2D59053182"]
+			id: "403E77C65827F2A8"
+			rewards: [
+				{
+					id: "1EFE783C08D3B4B1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0417A3CE4F9EE638"
+					item: {
+						count: 1
+						id: "pipez:ultimate_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 25.5d
+		}
+	]
+}

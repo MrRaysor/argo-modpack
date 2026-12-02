@@ -1,0 +1,551 @@
+{
+	"cuir": {
+		"title": "Cuir épais",
+		"description": "+1 cœur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"encaisser": {
+		"title": "Encaisser",
+		"description": "Tous dégâts : 3 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"parade": {
+		"title": "Parade",
+		"description": "Corps à corps : 4 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"couvert": {
+		"title": "À couvert",
+		"description": "Distance : 4 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_helmet"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"roc": {
+		"title": "Roc",
+		"description": "+1 cœur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"carapace": {
+		"title": "Carapace",
+		"description": "Tous dégâts : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:turtle_helmet"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde": {
+		"title": "Garde",
+		"description": "Corps à corps : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"esquive": {
+		"title": "Esquive",
+		"description": "Distance : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coeur_vaillant": {
+		"title": "Cœur vaillant",
+		"description": "+2 cœurs.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanted_golden_apple"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"cuirasse": {
+		"title": "Cuirasse",
+		"description": "+1 cœur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"parade_ferme": {
+		"title": "Parade ferme",
+		"description": "Corps à corps : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"abri": {
+		"title": "Abri",
+		"description": "Distance : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_helmet"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance": {
+		"title": "Endurance",
+		"description": "Tous dégâts : 3 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"coeur_de_pierre": {
+		"title": "Cœur de pierre",
+		"description": "+2 cœurs.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"inebranlable": {
+		"title": "Inébranlable",
+		"description": "Tous dégâts : 3 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"dernier_rempart": {
+		"title": "Dernier rempart",
+		"description": "Sous 30 % de vie, Résistance II et 4 cœurs d'absorption pendant 6 s (une fois toutes les 90 s).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:totem_of_undying"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_rempart"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"forteresse": {
+		"title": "Forteresse",
+		"description": "+2 cœurs.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanted_golden_apple"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"garde_d_acier": {
+		"title": "Garde d'acier",
+		"description": "Corps à corps : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_chestplate"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_vivant_def": {
+		"title": "Pare-traits",
+		"description": "Distance : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_helmet"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_ignifugee": {
+		"title": "Peau ignifugée",
+		"description": "On brûle un quart de temps en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.25,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"titan": {
+		"title": "Titan",
+		"description": "+2 cœurs.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beacon"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"egide": {
+		"title": "Égide",
+		"description": "Tous dégâts : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_block"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion": {
+		"title": "Bastion",
+		"description": "Corps à corps et distance : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crying_obsidian"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	}
+}

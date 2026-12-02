@@ -1,0 +1,187 @@
+{
+  "biomeMap": {},
+  "levelDefaultTraits": {},
+  "levelMap": {
+    "the_bumblezone:the_bumblezone": {
+      "apply_chance": 1.0,
+      "base": 8,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 4.0
+    },
+    "divinerpg:iceika": {
+      "apply_chance": 1.0,
+      "base": 20,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:eden": {
+      "apply_chance": 1.0,
+      "base": 20,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:wildwood": {
+      "apply_chance": 1.0,
+      "base": 20,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:apalachia": {
+      "apply_chance": 1.0,
+      "base": 30,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:skythern": {
+      "apply_chance": 1.0,
+      "base": 30,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:mortum": {
+      "apply_chance": 1.0,
+      "base": 30,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "divinerpg:arcana": {
+      "apply_chance": 1.0,
+      "base": 30,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 6.0
+    },
+    "ad_astra:moon": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:moon_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:mars": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:mars_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:venus": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:venus_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:mercury": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:mercury_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:glacio": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:glacio_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "ad_astra:earth_orbit": {
+      "apply_chance": 1.0,
+      "base": 50,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "divinerpg:vethea": {
+      "apply_chance": 1.0,
+      "base": 60,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    }
+  },
+  "structureDefaultTraits": {}
+}

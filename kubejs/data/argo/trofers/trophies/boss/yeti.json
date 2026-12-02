@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.yeti",
+    "color": "#7FA8C9"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "block_factorys_bosses:yeti"
+  },
+  "display": {
+    "scale": 0.15
+  },
+  "colors": {
+    "base": "#DDE6EE",
+    "accent": "#7FA8C9"
+  }
+}

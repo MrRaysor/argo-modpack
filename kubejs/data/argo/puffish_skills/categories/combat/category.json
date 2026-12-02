@@ -1,0 +1,13 @@
+{
+	"title": "Combat rapproché",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:iron_sword"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/adventure.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en tuant des créatures au corps à corps."
+}

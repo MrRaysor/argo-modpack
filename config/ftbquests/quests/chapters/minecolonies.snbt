@@ -1,0 +1,1327 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "minecolonies"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "minecolonies:blockhuttownhall"
+	}
+	id: "3D824A6A3E69E341"
+	order_index: 15
+	quest_links: [
+		{
+			id: "66EB7E6EFC73318E"
+			linked_quest: "62FA61A5634CBC6F"
+			x: 10.0d
+			y: 3.0d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecolonies:supplycampdeployer"
+			}
+			id: "5FF4F8DB62A3A207"
+			rewards: [
+				{
+					id: "722353CE3357012D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/root"
+					criterion: ""
+					id: "31DE98D8C76E0759"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "structurize:sceptergold"
+			}
+			id: "79D8B7D1D2BABAFC"
+			rewards: [
+				{
+					id: "6D80FBA92E938D99"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3D2C32B1F7869639"
+					item: {
+						count: 1
+						id: "structurize:sceptergold"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["79D8B7D1D2BABAFC"]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "394DC8F0E594A2D3"
+			rewards: [
+				{
+					id: "46A955ACC9AB6EE9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/place_townhall"
+					criterion: ""
+					id: "01E67631987BE2B7"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["394DC8F0E594A2D3"]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "24DBDF5602B0BA67"
+			rewards: [
+				{
+					id: "794BB929C3C67970"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder"
+					criterion: ""
+					id: "7561DC29FA55E4FB"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			icon: {
+				id: "minecraft:torch"
+			}
+			id: "6D5B3CCA8EF9EF24"
+			rewards: [
+				{
+					id: "4AF4C8674E03446D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/building_add_recipe_torch"
+					criterion: ""
+					id: "55D516EC483B6C22"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			icon: {
+				id: "minecolonies:blockhuttownhall"
+			}
+			id: "66287706AFE205E4"
+			rewards: [
+				{
+					id: "216F8481D47A9AFE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "124214BB3D87D7FE"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_town_hall"
+					criterion: ""
+					id: "7BE6ABEAAB13A3AF"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			icon: {
+				id: "minecolonies:blockhutbuilder"
+			}
+			id: "1894BE1345EF1E19"
+			rewards: [
+				{
+					id: "465A2F5116167E4B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_builder_2"
+					criterion: ""
+					id: "31651EF840BC940F"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["79D8B7D1D2BABAFC"]
+			icon: {
+				id: "minecolonies:clipboard"
+			}
+			id: "78C60B5AB019EB07"
+			rewards: [
+				{
+					id: "1F0476D451558EB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "068284F968E5D28B"
+					item: {
+						count: 1
+						id: "minecolonies:clipboard"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "domum_ornamentum:architectscutter"
+			}
+			id: "3B49DFDAE8FB6802"
+			rewards: [
+				{
+					id: "664E77D319BC1DFE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6F09E7B65A7F837C"
+					item: {
+						count: 1
+						id: "domum_ornamentum:architectscutter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "structurize:sceptersteel"
+			}
+			id: "5944B8C78AB02141"
+			rewards: [
+				{
+					id: "35EF7A1DAAEF2167"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "79D39A6B3254FD65"
+					item: {
+						count: 1
+						id: "structurize:sceptersteel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhuttavern"
+			}
+			id: "0EAA5A0C53C18006"
+			rewards: [
+				{
+					id: "0D1C8D867F595D0C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_tavern"
+					criterion: ""
+					id: "06FE27DF2EF54481"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "622E54C3EFDE6410"
+			rewards: [
+				{
+					id: "7B3E23E8DBED3DEB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_citizen"
+					criterion: ""
+					id: "21249E3BC64BCF9A"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["622E54C3EFDE6410", "0EAA5A0C53C18006"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "2BDCE958077A10E8"
+			rewards: [
+				{
+					id: "5D5C29E9AB98783B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_5"
+					criterion: ""
+					id: "5DE15D3385524733"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2BDCE958077A10E8"]
+			icon: {
+				id: "minecraft:bread"
+			}
+			id: "4D1D2EE1F1789D25"
+			rewards: [
+				{
+					id: "281940CC3E6DB8A8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_10"
+					criterion: ""
+					id: "1122968B5A2C81C4"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4D1D2EE1F1789D25"]
+			icon: {
+				id: "minecolonies:blockhutcitizen"
+			}
+			id: "7BCB19912AA23823"
+			rewards: [
+				{
+					id: "64E4A46E9309962B"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "2DF23933E882C50D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_25"
+					criterion: ""
+					id: "6E73609439E7BCF0"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7BCB19912AA23823"]
+			icon: {
+				id: "minecolonies:colony_banner"
+			}
+			id: "13CA80B2839E77FA"
+			rewards: [
+				{
+					id: "32C91F69A5657A94"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/colony_population_50"
+					criterion: ""
+					id: "129F98C4A3E95E0C"
+					type: "advancement"
+				}
+			]
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutlumberjack"
+			}
+			id: "40C1112AB3F11211"
+			rewards: [
+				{
+					id: "47FDD7C1690E02E8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_lumberjack"
+					criterion: ""
+					id: "35F278507717D5AC"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutminer"
+			}
+			id: "2D494773C8C768D9"
+			rewards: [
+				{
+					id: "2BBECC2A15AE704F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_miner"
+					criterion: ""
+					id: "568487DFDC5AF1C6"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2D494773C8C768D9"]
+			icon: {
+				id: "minecraft:deepslate"
+			}
+			id: "74E078AFB24DCBF1"
+			rewards: [
+				{
+					id: "5822A304DDD13C6D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/deep_mine"
+					criterion: ""
+					id: "37DB006D83EEDA1D"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutfarmer"
+			}
+			id: "2E587D453EBD55A5"
+			rewards: [
+				{
+					id: "7EDE3CF3F4B38658"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_farmer"
+					criterion: ""
+					id: "53F24E1EFB75B8F6"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2E587D453EBD55A5"]
+			icon: {
+				id: "minecolonies:blockhutfield"
+			}
+			id: "25DBF9410D365ABA"
+			rewards: [
+				{
+					id: "61378E5E39367E4C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/max_fields"
+					criterion: ""
+					id: "197AC39947524D20"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutcowboy"
+			}
+			id: "78EA88F78DD66FF1"
+			rewards: [
+				{
+					id: "42970917F0D27CB7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_all_herders"
+					criterion: ""
+					id: "401EF0D3BB9EECAA"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutcook"
+			}
+			id: "7BB811EC459137E0"
+			rewards: [
+				{
+					id: "7E2105A8DE31682E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_cook"
+					criterion: ""
+					id: "40227AA0B33BAC52"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2E587D453EBD55A5"]
+			icon: {
+				id: "minecolonies:barrel_block"
+			}
+			id: "53DAEB4AA6B11BC5"
+			rewards: [
+				{
+					id: "558D450D6D87662D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_composter"
+					criterion: ""
+					id: "7798C96BF0A9EDF8"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutwarehouse"
+			}
+			id: "533FB4C77E2D4A6D"
+			rewards: [
+				{
+					id: "315872FD3E28CC6B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_warehouse"
+					criterion: ""
+					id: "47288B1089AD6F52"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["533FB4C77E2D4A6D"]
+			icon: {
+				id: "minecolonies:blockhutdeliveryman"
+			}
+			id: "31889469467ACB5B"
+			rewards: [
+				{
+					id: "3BB1D01375F5B063"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_delivery_person"
+					criterion: ""
+					id: "61314A6D3F6234FB"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["31889469467ACB5B"]
+			icon: {
+				id: "minecolonies:blockhutsawmill"
+			}
+			id: "7E8684837E793BF5"
+			rewards: [
+				{
+					id: "116DCA24164A422A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_sawmill"
+					criterion: ""
+					id: "073CFC79FFC3406E"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["31889469467ACB5B"]
+			icon: {
+				id: "minecolonies:blockhutblacksmith"
+			}
+			id: "2022CD1020B25637"
+			rewards: [
+				{
+					id: "1052569F2BDD77F9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_blacksmith"
+					criterion: ""
+					id: "3F55E3070F25B07B"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["31889469467ACB5B"]
+			icon: {
+				id: "minecolonies:blockhutstonemason"
+			}
+			id: "4BB3D5CD6D92F49D"
+			rewards: [
+				{
+					id: "4B62B5C5615FD9B7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_stonemason"
+					criterion: ""
+					id: "5175C09C8C18AD39"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["31889469467ACB5B"]
+			icon: {
+				id: "minecolonies:blockhutsmeltery"
+			}
+			id: "113762A3BC59C571"
+			rewards: [
+				{
+					id: "3A5EDC6F8F0102FD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_smeltery"
+					criterion: ""
+					id: "10AEA21B3D0CFFB9"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["113762A3BC59C571"]
+			icon: {
+				id: "minecraft:blast_furnace"
+			}
+			id: "20A10E88B42D8C4C"
+			optional: true
+			rewards: [
+				{
+					id: "149750F4AE96FEDC"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_smeltery_3"
+					criterion: ""
+					id: "15516D3D515EA505"
+					type: "advancement"
+				}
+				{
+					advancement: "minecolonies:production/build_smeltery_5"
+					criterion: ""
+					id: "6DEBAFFBBE657020"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["31889469467ACB5B"]
+			icon: {
+				id: "minecolonies:blockhutsifter"
+			}
+			id: "2D0CF493F3D14FA7"
+			rewards: [
+				{
+					id: "0FEB5F07103A4968"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_sifter"
+					criterion: ""
+					id: "0F59F7639E45619D"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["79D8B7D1D2BABAFC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutuniversity"
+			}
+			id: "25C7788D2192E512"
+			rewards: [
+				{
+					id: "7CC9B1B3D73CF0A7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6B2C0E77AB6BA646"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutuniversity"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["25C7788D2192E512"]
+			icon: {
+				id: "minecolonies:blockhutlibrary"
+			}
+			id: "47CF60C1B3D9AA35"
+			rewards: [
+				{
+					id: "0FFEA640198FC840"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_library"
+					criterion: ""
+					id: "666B128879E8E981"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["25C7788D2192E512"]
+			icon: {
+				id: "minecolonies:blockhuthospital"
+			}
+			id: "1B16465B363A9B3E"
+			rewards: [
+				{
+					id: "49FF064FA693375F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2E7B4AC3BC74D24A"
+					item: {
+						count: 1
+						id: "minecolonies:blockhuthospital"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["25C7788D2192E512"]
+			icon: {
+				id: "minecolonies:blockhutgraveyard"
+			}
+			id: "4B24F18882AB03C5"
+			rewards: [
+				{
+					id: "0064A6081A6CF48A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/citizen_bury"
+					criterion: ""
+					id: "3BCB4730075561F9"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["4B24F18882AB03C5"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "1FE372E9B61C4C27"
+			optional: true
+			rewards: [
+				{
+					id: "5F1A92238426ECC1"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/undertaker_totem"
+					criterion: ""
+					id: "7666EC52557AD8F8"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["25C7788D2192E512"]
+			icon: {
+				id: "minecolonies:blockhutmysticalsite"
+			}
+			id: "06EAC16F9E8C6034"
+			rewards: [
+				{
+					id: "524BC76FC9E97B22"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_mysticalsite"
+					criterion: ""
+					id: "77C97FAA92D99DB6"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["06EAC16F9E8C6034"]
+			icon: {
+				id: "minecolonies:blockhutmysticalsite"
+			}
+			id: "750295B04CB1B195"
+			optional: true
+			rewards: [
+				{
+					id: "1AEB970B192D6BF4"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_mysticalsite_5"
+					criterion: ""
+					id: "3CDF511088972E2B"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["25C7788D2192E512", "59B31C2D59053182"]
+			icon: {
+				id: "minecolonies:blockhutnetherworker"
+			}
+			id: "4C500363AACE0E37"
+			rewards: [
+				{
+					id: "38B27DC41793E288"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "19C89C8BAF2E5935"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutnetherworker"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["25C7788D2192E512", "59B31C2D59053182"]
+			icon: {
+				id: "minecolonies:blockhutalchemist"
+			}
+			id: "280E28DA8EB7B351"
+			rewards: [
+				{
+					id: "5D916186B6CD98D0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "00F2B67488CB34B5"
+					item: {
+						count: 1
+						id: "minecolonies:blockhutalchemist"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutguardtower"
+			}
+			id: "0EF2961EA77B1FF2"
+			rewards: [
+				{
+					id: "5FF36DD0D6782AE6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:minecolonies/build_guard_tower"
+					criterion: ""
+					id: "2D24E26DDFE74AF0"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["0EF2961EA77B1FF2"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "68597A05BD54B52A"
+			rewards: [
+				{
+					id: "6B56B7AA0285D37A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_8"
+					criterion: ""
+					id: "13A8D5C329CCA362"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutarchery"
+			}
+			id: "07D7F52CA8D46FC3"
+			rewards: [
+				{
+					id: "4C0EAF0238DFD0EB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_archery"
+					criterion: ""
+					id: "11D5FE20532BC966"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["24DBDF5602B0BA67"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecolonies:blockhutbarracks"
+			}
+			id: "3751DEF25D4BDF83"
+			rewards: [
+				{
+					id: "4280455E89F38F25"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "6A45737EA78AA8B4"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks"
+					criterion: ""
+					id: "5BC5BDD5B9B9A261"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3751DEF25D4BDF83"]
+			icon: {
+				id: "minecolonies:blockhutbarrackstower"
+			}
+			id: "1D1A607FB00A0777"
+			rewards: [
+				{
+					id: "45B8BFB561A313F8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/build_barracks_tower"
+					criterion: ""
+					id: "1EF168723444C731"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 17.25d
+		}
+		{
+			dependencies: ["68597A05BD54B52A"]
+			icon: {
+				id: "minecolonies:chiefsword"
+			}
+			id: "57023FD8EC35EC21"
+			optional: true
+			rewards: [
+				{
+					id: "4A4A325FE48F48D5"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:military/army_80"
+					criterion: ""
+					id: "1726D7EB1654F508"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			icon: {
+				id: "minecolonies:ancienttome"
+			}
+			id: "6A13330CEAA075AC"
+			rewards: [
+				{
+					id: "69B71D2D5325DDFD"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "38D98A41CE93C61B"
+					item: {
+						count: 1
+						id: "minecolonies:ancienttome"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["6A13330CEAA075AC"]
+			icon: {
+				id: "minecolonies:blockhutenchanter"
+			}
+			id: "4E2490CDA6E9C20A"
+			rewards: [
+				{
+					id: "6191FD2E7E73BBE4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecolonies:production/build_enchanter"
+					criterion: ""
+					id: "783B707011E1BBB1"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 20.25d
+		}
+		{
+			icon: {
+				id: "minecolonies:chiefsword"
+			}
+			id: "10927FED4109659E"
+			rewards: [
+				{
+					id: "0838193D7EF9DFD6"
+					type: "xp"
+					xp: 250
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "5FAFCBF3BD21A297"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3A13946AB990D9B8"
+					structure: "minecolonies:barbarian_camp"
+					type: "structure"
+				}
+				{
+					entity: "minecolonies:campchiefbarbarian"
+					id: "52282F5333CF6304"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["10927FED4109659E"]
+			icon: {
+				id: "minecolonies:pharaoscepter"
+			}
+			id: "28DCA76D059CF495"
+			optional: true
+			rewards: [
+				{
+					id: "1F6FCA74468BB242"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "7BF44D44A6AB099C"
+					structure: "minecolonies:amazon_camp"
+					type: "structure"
+				}
+				{
+					id: "300897ECF07F4E6A"
+					structure: "minecolonies:desert_camp"
+					type: "structure"
+				}
+				{
+					id: "5C8BF7B0B5EB0198"
+					structure: "minecolonies:ship"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 21.75d
+		}
+	]
+}

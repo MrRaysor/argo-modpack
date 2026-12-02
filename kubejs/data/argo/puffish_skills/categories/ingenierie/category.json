@@ -1,0 +1,13 @@
+{
+	"title": "Ingénierie",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "mekanism:steel_casing"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/stone.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en fabriquant des objets des mods de machines."
+}

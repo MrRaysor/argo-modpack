@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_150",
+    "color": "#E25822"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "150"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:strider"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#3A1F1F",
+    "accent": "#E25822"
+  }
+}

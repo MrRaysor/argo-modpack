@@ -1,0 +1,16 @@
+{
+	"version": 3,
+	"categories": [
+		"combat",
+		"tir",
+		"magie",
+		"defense",
+		"exploration",
+		"minage",
+		"agriculture",
+		"elevage",
+		"dressage",
+		"cuisine",
+		"ingenierie"
+	]
+}

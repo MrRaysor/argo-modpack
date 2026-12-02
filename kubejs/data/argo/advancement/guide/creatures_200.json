@@ -1,0 +1,23 @@
+{
+  "parent": "argo:guide/creatures_150",
+  "display": {
+    "icon": {
+      "id": "divinerpg:wolpertinger_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.argo.guide.creatures_200.title"
+    },
+    "description": {
+      "translate": "advancements.argo.guide.creatures_200.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "accorde": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

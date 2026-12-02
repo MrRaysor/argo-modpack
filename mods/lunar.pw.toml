@@ -1,0 +1,13 @@
+name = "Lunar"
+filename = "Lunar-neoforge-1.21.1-0.2.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d360aa4299458d4cc96b78baff32b53e72eddfef"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7199892
+project-id = 602312

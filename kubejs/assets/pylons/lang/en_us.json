@@ -1,0 +1,4 @@
+{
+  "tooltip.pylons.effect_denied": "Effect inactive for now: it opens with its act (or stays denied).",
+  "tooltip.pylons.effect_banned": "Effect is disabled by tag."
+}

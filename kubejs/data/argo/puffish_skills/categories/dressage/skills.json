@@ -1,0 +1,108 @@
+{
+	"lien": {
+		"x": 0,
+		"y": 0,
+		"definition": "lien",
+		"root": true
+	},
+	"garde_du_corps": {
+		"x": -20,
+		"y": 36,
+		"definition": "garde_du_corps"
+	},
+	"cavalier": {
+		"x": 20,
+		"y": 36,
+		"definition": "cavalier"
+	},
+	"meute": {
+		"x": 0,
+		"y": 72,
+		"definition": "meute"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"lien_fort": {
+		"x": 0,
+		"y": 174,
+		"definition": "lien_fort"
+	},
+	"bouclier_vivant": {
+		"x": -20,
+		"y": 210,
+		"definition": "bouclier_vivant"
+	},
+	"galop": {
+		"x": 20,
+		"y": 210,
+		"definition": "galop"
+	},
+	"alpha": {
+		"x": 0,
+		"y": 246,
+		"definition": "alpha"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 312,
+		"definition": "palier_3"
+	},
+	"soin_meute": {
+		"x": 0,
+		"y": 348,
+		"definition": "soin_meute"
+	},
+	"lien_runique": {
+		"x": 0,
+		"y": 384,
+		"definition": "lien_runique"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 450,
+		"definition": "palier_4"
+	},
+	"protecteur": {
+		"x": 0,
+		"y": 486,
+		"definition": "protecteur"
+	},
+	"galop_vif": {
+		"x": 0,
+		"y": 522,
+		"definition": "galop_vif"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 588,
+		"definition": "palier_5"
+	},
+	"fidele": {
+		"x": 0,
+		"y": 624,
+		"definition": "fidele"
+	},
+	"lien_eternel": {
+		"x": 0,
+		"y": 660,
+		"definition": "lien_eternel"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 726,
+		"definition": "palier_6"
+	},
+	"chef_de_meute": {
+		"x": 0,
+		"y": 762,
+		"definition": "chef_de_meute"
+	},
+	"rempart_vivant": {
+		"x": 0,
+		"y": 798,
+		"definition": "rempart_vivant"
+	}
+}

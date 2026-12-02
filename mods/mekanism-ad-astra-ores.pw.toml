@@ -1,0 +1,13 @@
+name = "Mekanism: Ad Astra Ores"
+filename = "mekanism-ad-astra-ores-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8bf953e8086e385e4fc2a5d6630d202c72def34a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9050989
+project-id = 945470

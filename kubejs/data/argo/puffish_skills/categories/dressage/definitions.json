@@ -1,0 +1,394 @@
+{
+	"lien": {
+		"title": "Lien",
+		"description": "Créatures apprivoisées : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps": {
+		"title": "Garde du corps",
+		"description": "Créatures apprivoisées : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier": {
+		"title": "Cavalier",
+		"description": "Montures : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute": {
+		"title": "Meute",
+		"description": "Créatures apprivoisées : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"lien_fort": {
+		"title": "Lien fort",
+		"description": "Créatures apprivoisées : +8 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_vivant": {
+		"title": "Bouclier vivant",
+		"description": "Créatures apprivoisées : 8 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"galop": {
+		"title": "Galop",
+		"description": "Montures : +8 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"alpha": {
+		"title": "Alpha",
+		"description": "Créatures apprivoisées : +7 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"soin_meute": {
+		"title": "Soin de la meute",
+		"description": "Vos compagnons proches regagnent 1 point de vie toutes les 5 s.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glistering_melon_slice"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_soin_meute"
+				}
+			}
+		]
+	},
+	"lien_runique": {
+		"title": "Lien runique",
+		"description": "Compagnons : +6 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"protecteur": {
+		"title": "Protecteur",
+		"description": "Compagnons : 7 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"galop_vif": {
+		"title": "Galop vif",
+		"description": "Montures : +6 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"fidele": {
+		"title": "Fidèle",
+		"description": "Un coup fatal laisse votre compagnon en vie (une fois toutes les 10 min par compagnon).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:totem_of_undying"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fidele"
+				}
+			}
+		]
+	},
+	"lien_eternel": {
+		"title": "Lien éternel",
+		"description": "Compagnons : +7 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"chef_de_meute": {
+		"title": "Chef de meute",
+		"description": "Compagnons : +7 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"rempart_vivant": {
+		"title": "Rempart vivant",
+		"description": "Compagnons : 10 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:armadillo_scute"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	}
+}

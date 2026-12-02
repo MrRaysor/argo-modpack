@@ -1,0 +1,1418 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte5"
+	group: "3C8E26B719BE2D22"
+	icon: {
+		id: "minecraft:dragon_head"
+	}
+	id: "0E2D80F6A393170A"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4E960DF6547CED82"]
+			icon: {
+				id: "argo:cle_acte4"
+			}
+			id: "1565F70CAAE19607"
+			rewards: [
+				{
+					id: "3257EDFED907AA61"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0A46C67F8CAB30CB"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:end_portal_frame"
+			}
+			id: "703A457D61A1BA9F"
+			rewards: [
+				{
+					id: "37CF8B7FB29C140E"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:story/journeys_end"
+					criterion: ""
+					id: "19C97FF5BA727454"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["703A457D61A1BA9F"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "19880487DB83AA85"
+			rewards: [
+				{
+					id: "2D6FC56B4036FFBD"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "5EC028B69EDA79F2"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "0374629065922290"
+					type: "dimension"
+				}
+			]
+			x: 4.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			icon: {
+				id: "minecraft:respawn_anchor"
+			}
+			id: "2D08C9DFCB32A2D1"
+			rewards: [
+				{
+					id: "37DF51689C844CCC"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:nether/charge_anchor_end"
+					criterion: ""
+					id: "64ADF5270E19BEC5"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "0F4B33D210AF1B6F"
+			rewards: [
+				{
+					id: "544B0CD973CBFF2B"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:ender_watcher"
+					id: "12584CA75473D95F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:ender_triplets"
+					id: "3F329567369F65C6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "4ECF30765E91FCEC"
+			rewards: [
+				{
+					id: "56967A8FB417CF70"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:dragons_den/sacrificial_ritual"
+					criterion: ""
+					id: "4F9C797CF7475619"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4ECF30765E91FCEC"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "01E6113B4DE380C9"
+			rewards: [
+				{
+					id: "04BC82D4FD15E23D"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "1F440C3966BA383A"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "36951B275B99AB3D"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/dragon_end"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:ender_dragon"
+					id: "2C839E4CEF38330F"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["4ECF30765E91FCEC"]
+			id: "5998ADC7398F0E05"
+			rewards: [
+				{
+					id: "0901C02D997F6441"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "3A0837FF66040BEF"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "656A56481F8425A2"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9"]
+			icon: {
+				id: "minecraft:dragon_egg"
+			}
+			id: "3894516B520C4221"
+			rewards: [
+				{
+					id: "701966F893EB5AA4"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "73E41435EE66B7D6"
+					item: {
+						count: 1
+						id: "minecraft:dragon_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "24E0D255EA5F2C51"
+			optional: true
+			rewards: [
+				{
+					id: "60FD6216B37F106E"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "518CAB5F314CCB57"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "2582927A68B50EB6"
+			optional: true
+			rewards: [
+				{
+					id: "5BD7D3ACE9DC8C34"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/respawn_dragon"
+					criterion: ""
+					id: "4EFE01C42EDCE719"
+					type: "advancement"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "13E9674D2866A7C2"
+			rewards: [
+				{
+					id: "02D243AE731A49B8"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "6AB8066DC8A32431"
+					structure: "bosses_of_mass_destruction:obsidilith_arena"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["13E9674D2866A7C2"]
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+			}
+			id: "61D6950C480FAAD6"
+			rewards: [
+				{
+					id: "2FFA4D64F0CC48F6"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "0701AED269BB4DAE"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "45A28A6F7FBB3F22"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/obsidilithe"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "bosses_of_mass_destruction:obsidilith"
+					id: "62A3006FA63D8EEF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9", "61D6950C480FAAD6"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "argo:cle_acte5"
+			}
+			id: "7E9EDA7532DCAA7A"
+			rewards: [
+				{
+					id: "1DCDEF05C47948DF"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "67BD2E298E8C94C3"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:tir 1"
+					elevate_perms: true
+					id: "2B8DE50E004E809A"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "4A246E3D2E495053"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "052061C224452188"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "41A9B4F5ED0EB660"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					elevate_perms: true
+					id: "0FAD90A5640CB940"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					elevate_perms: true
+					id: "1B135D6AAC7A8824"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:elevage 1"
+					elevate_perms: true
+					id: "0516A9DF75D28B04"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					elevate_perms: true
+					id: "1BD3A0AC0B0862F2"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:cuisine 1"
+					elevate_perms: true
+					id: "5686FCEF4BF18CA9"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "3C8E491976045719"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "083F5826495FC011"
+					item: {
+						count: 1
+						id: "argo:cle_acte5"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "236197ADB87188A3"
+			rewards: [
+				{
+					id: "620F9976AD8D3B4B"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/enter_end_gateway"
+					criterion: ""
+					id: "421D91C81C6552BB"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["01E6113B4DE380C9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:purpur_block"
+			}
+			id: "717FF8BE7C4F792C"
+			rewards: [
+				{
+					id: "17BAD401CAE86443"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "13492CB96DECB0E6"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7A274A796DEE9D86"
+					structure: "minecraft:end_city"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["717FF8BE7C4F792C"]
+			icon: {
+				id: "minecraft:end_crystal"
+			}
+			id: "4CAA6FF6BE939DE2"
+			rewards: [
+				{
+					id: "6DE68BC95F53A790"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:end_city/crystal_crusher"
+					criterion: ""
+					id: "7A4F9025CFD6AEA5"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4CAA6FF6BE939DE2"]
+			id: "6D15CE5C9A1FDC48"
+			optional: true
+			rewards: [
+				{
+					id: "186040E6D39FCB19"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:end_city/conqueror"
+					criterion: ""
+					id: "332EAEB5D9B79B82"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 6.75d
+		}
+		{
+			dependencies: ["717FF8BE7C4F792C"]
+			id: "0D0085F88D1C3620"
+			rewards: [
+				{
+					id: "48C30529842019DB"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "7364F6B80633778F"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "78D97F5FDC0CBBEA"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["717FF8BE7C4F792C"]
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "162F3A5F3C302183"
+			optional: true
+			rewards: [
+				{
+					id: "6568A85D567232F3"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:end/levitate"
+					criterion: ""
+					id: "0DD562668A71DBAF"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["717FF8BE7C4F792C"]
+			id: "16D9EAF413874EF1"
+			rewards: [
+				{
+					id: "09C5752B651B295F"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:elevage 1"
+					elevate_perms: true
+					id: "5FC7908D984DECA5"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "166C6C804E49BD4E"
+					item: {
+						count: 1
+						id: "minecraft:shulker_shell"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			id: "2D233D1F4D278853"
+			rewards: [
+				{
+					id: "40DF860B3B952BB3"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "741762016CAD3568"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "5B964D8710676958"
+					structure: "stellarity:village"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:oak_boat"
+			}
+			id: "42588FD80EB1310A"
+			rewards: [
+				{
+					id: "5126B5F745BDB64C"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "54E5617B9DEC140C"
+					structure: "stellarity:shipwreck/normal"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
+			id: "0C684D8F444B3E8E"
+			rewards: [
+				{
+					id: "5E817B2993A1B66A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "62A2AFC76603A7AD"
+					structure: "stellarity:fishing_hut"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			id: "04D781AD63105B9E"
+			optional: true
+			rewards: [
+				{
+					id: "5B9BB89460AFB09A"
+					type: "xp"
+					xp: 600
+				}
+				{
+					command: "/puffish_skills points add {p} argo:cuisine 1"
+					elevate_perms: true
+					id: "39215B396381F90C"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:void_fishing/void_reels"
+					criterion: ""
+					id: "057DE47AB396520B"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["04D781AD63105B9E"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "4F7BA5D334243F4F"
+			optional: true
+			rewards: [
+				{
+					id: "02E09ECB83322429"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:void_fishing/the_void_provides"
+					criterion: ""
+					id: "43C9A61E44FDB689"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["04D781AD63105B9E"]
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "71214D2349341960"
+			optional: true
+			rewards: [
+				{
+					id: "2A7AD2DA935AAA65"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:void_fishing/topped_off"
+					criterion: ""
+					id: "3DE1E79DC9DC988F"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_rod"
+			}
+			id: "32E8344C8EA83208"
+			rewards: [
+				{
+					id: "1B9E6B3807F7C780"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "7BA618848DEA4483"
+					structure: "wabi_sabi_structures:ender_claw"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:chorus_flower"
+			}
+			id: "047A6E68BAD0B740"
+			rewards: [
+				{
+					id: "47D9C98FC7FCF294"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "10F55348C9E3DB9F"
+					structure: "wabi_sabi_structures:chorus_orchard"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "6A717BF8156F5CEC"
+			optional: true
+			rewards: [
+				{
+					id: "3C106424A224FDDA"
+					type: "xp"
+					xp: 7000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "58D6CC8CEE2FF79D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "69534802F094F02F"
+					structure: "repurposed_structures:ancient_city_end"
+					type: "structure"
+				}
+				{
+					id: "57E5D5B74B1D1B62"
+					structure: "repurposed_structures:pyramid_end"
+					type: "structure"
+				}
+				{
+					id: "31E8DC9AD514F8F0"
+					structure: "repurposed_structures:stronghold_end"
+					type: "structure"
+				}
+				{
+					id: "0A622E4702B60577"
+					structure: "repurposed_structures:mineshaft_end"
+					type: "structure"
+				}
+				{
+					id: "72EB209AE80B6389"
+					structure: "repurposed_structures:outpost_end"
+					type: "structure"
+				}
+				{
+					id: "11EFBC5DA3ED2ACE"
+					structure: "repurposed_structures:ruined_portal_end"
+					type: "structure"
+				}
+				{
+					id: "5F6A74C9D5BEB7E5"
+					structure: "repurposed_structures:shipwreck_end"
+					type: "structure"
+				}
+				{
+					id: "1A7F1A460FCA0785"
+					structure: "explorify:end_shipwreck"
+					type: "structure"
+				}
+				{
+					id: "43260192558B9A71"
+					structure: "stellarity:campsite"
+					type: "structure"
+				}
+				{
+					id: "58023DDA12F846E3"
+					structure: "stellarity:desert_ruin"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			id: "3C99A9FFB1FC8EE3"
+			rewards: [
+				{
+					id: "553B7BB4168BD605"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "51EF26C56461E9DF"
+					structure: "stellarity:chapel_of_light"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:amethyst_cluster"
+			}
+			id: "0F94498EB34BFA69"
+			rewards: [
+				{
+					id: "4FE798A0A98B5652"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:exploration/enter_hallow"
+					criterion: ""
+					id: "31AF89B9A27D08A6"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0F94498EB34BFA69"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "7FB3889A9FDEDF27"
+			rewards: [
+				{
+					id: "3689F0C87D8DC616"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:exploration/shimmer/transmute_item"
+					criterion: ""
+					id: "2B5F7D0A54706A21"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7FB3889A9FDEDF27"]
+			icon: {
+				id: "minecraft:golden_apple"
+			}
+			id: "48640275A6FCC0E6"
+			optional: true
+			rewards: [
+				{
+					id: "121A5BC4CBCA3FA9"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:exploration/shimmer/ambrosia"
+					criterion: ""
+					id: "22A487EAD0855B68"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["0F94498EB34BFA69"]
+			icon: {
+				id: "minecraft:sweet_berries"
+			}
+			id: "27EFFFB7C759079A"
+			rewards: [
+				{
+					id: "4D7474AAD13206B4"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:exploration/duskberry/discover"
+					criterion: ""
+					id: "261DCEB8724AD109"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3C99A9FFB1FC8EE3"]
+			id: "3AEAB0B641671829"
+			optional: true
+			rewards: [
+				{
+					id: "2242C05FAAF5BA27"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:tir 1"
+					elevate_perms: true
+					id: "0298773054A70A12"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:eol/summon_empress"
+					criterion: ""
+					id: "46E05FFF4CEE1845"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["3AEAB0B641671829"]
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "2DA910B435C699F7"
+			optional: true
+			rewards: [
+				{
+					id: "7C38DED7EEA3C973"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "160A2B3076CB83ED"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:eol/fae_flayer"
+					criterion: ""
+					id: "59A44CA98D81F014"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			id: "3E8D2233026038DF"
+			rewards: [
+				{
+					id: "2D554662EB52240E"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "611738A880E35C1D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:aota/an_introduction_to_dark_magic"
+					criterion: ""
+					id: "6EF2F6DE5D4930D6"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["5998ADC7398F0E05"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cauldron"
+			}
+			id: "2330C29502C11B22"
+			rewards: [
+				{
+					id: "6D54A7B73A29D3F4"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:cauldron/dilute_breath"
+					criterion: ""
+					id: "35F07E1ECA7EB588"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["3E8D2233026038DF"]
+			id: "32B75BBDABFF1039"
+			optional: true
+			rewards: [
+				{
+					id: "1C59E077E13C568C"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:dragons_den/obtain_dragonblade"
+					criterion: ""
+					id: "17CEEFC59C5ADAAC"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["19880487DB83AA85"]
+			hide_dependency_lines: true
+			id: "00513AC6E628E3E0"
+			rewards: [
+				{
+					id: "205BB5637B7536DC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					elevate_perms: true
+					id: "04D069B8BD2BEE7B"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "6808BA006A4EE99A"
+					item: {
+						count: 1
+						id: "minecraft:chorus_fruit"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["00513AC6E628E3E0"]
+			icon: {
+				id: "minecraft:chorus_flower"
+			}
+			id: "77E5A15271014D7E"
+			optional: true
+			rewards: [
+				{
+					id: "47423D0EB252DDF1"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					elevate_perms: true
+					id: "19B511758B19660F"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "stellarity:husbandry/otherwordly_botanist"
+					criterion: ""
+					id: "47AE22FDD4C5FBF4"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["16D9EAF413874EF1"]
+			hide_dependency_lines: true
+			id: "4D7D4D067893B3F8"
+			rewards: [
+				{
+					id: "6EE660C1A8C564FC"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					elevate_perms: true
+					id: "041C65BFF94057E0"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "06B7C88732614530"
+					item: {
+						count: 1
+						id: "mysticalagradditions:insanium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["16D9EAF413874EF1"]
+			hide_dependency_lines: true
+			id: "0EB4FBB823626971"
+			rewards: [
+				{
+					id: "5BBF3CF3A107E411"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "4E90EFCBE816E454"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "433A564BC75AE155"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["5998ADC7398F0E05"]
+			hide_dependency_lines: true
+			id: "051C17F24E6C67D7"
+			optional: true
+			rewards: [
+				{
+					id: "0F961A3349F6AAD7"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "705FBA2030F5D79C"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["5998ADC7398F0E05"]
+			hide_dependency_lines: true
+			id: "5158025F74D339FE"
+			optional: true
+			rewards: [
+				{
+					id: "5B5140256131EFA7"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "5E70B65F6758E3C2"
+					item: {
+						count: 1
+						id: "powah:capacitor_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 25.5d
+		}
+	]
+}

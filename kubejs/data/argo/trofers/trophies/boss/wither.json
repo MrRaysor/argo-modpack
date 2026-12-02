@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.wither",
+    "color": "#6E6E6E"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte2",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "minecraft:nether_star",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#1C1C1C",
+    "accent": "#6E6E6E"
+  }
+}

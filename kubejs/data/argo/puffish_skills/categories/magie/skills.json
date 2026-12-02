@@ -1,0 +1,138 @@
+{
+	"reserve": {
+		"x": 0,
+		"y": 0,
+		"definition": "reserve",
+		"root": true
+	},
+	"souffle": {
+		"x": -20,
+		"y": 36,
+		"definition": "souffle"
+	},
+	"arcane": {
+		"x": 20,
+		"y": 36,
+		"definition": "arcane"
+	},
+	"garde_arcanique": {
+		"x": 0,
+		"y": 72,
+		"definition": "garde_arcanique"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"reserve_profonde": {
+		"x": 0,
+		"y": 174,
+		"definition": "reserve_profonde"
+	},
+	"flux": {
+		"x": -20,
+		"y": 210,
+		"definition": "flux"
+	},
+	"resistance_arcanique": {
+		"x": 20,
+		"y": 210,
+		"definition": "resistance_arcanique"
+	},
+	"puissance": {
+		"x": 0,
+		"y": 246,
+		"definition": "puissance"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 312,
+		"definition": "palier_3"
+	},
+	"reserve_vaste": {
+		"x": 0,
+		"y": 348,
+		"definition": "reserve_vaste"
+	},
+	"courant": {
+		"x": -20,
+		"y": 384,
+		"definition": "courant"
+	},
+	"arcane_vive": {
+		"x": 20,
+		"y": 384,
+		"definition": "arcane_vive"
+	},
+	"voile": {
+		"x": 0,
+		"y": 420,
+		"definition": "voile"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 486,
+		"definition": "palier_4"
+	},
+	"source_profonde": {
+		"x": 0,
+		"y": 522,
+		"definition": "source_profonde"
+	},
+	"maree": {
+		"x": 0,
+		"y": 558,
+		"definition": "maree"
+	},
+	"puissance_vive": {
+		"x": 0,
+		"y": 594,
+		"definition": "puissance_vive"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 660,
+		"definition": "palier_5"
+	},
+	"ocean_de_mana": {
+		"x": 0,
+		"y": 696,
+		"definition": "ocean_de_mana"
+	},
+	"arcane_pure": {
+		"x": 0,
+		"y": 732,
+		"definition": "arcane_pure"
+	},
+	"rempart_arcanique": {
+		"x": 0,
+		"y": 768,
+		"definition": "rempart_arcanique"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 834,
+		"definition": "palier_6"
+	},
+	"puits_d_etoiles": {
+		"x": 0,
+		"y": 870,
+		"definition": "puits_d_etoiles"
+	},
+	"torrent": {
+		"x": -20,
+		"y": 906,
+		"definition": "torrent"
+	},
+	"arcane_absolue": {
+		"x": 20,
+		"y": 906,
+		"definition": "arcane_absolue"
+	},
+	"archimage": {
+		"x": 0,
+		"y": 942,
+		"definition": "archimage"
+	}
+}

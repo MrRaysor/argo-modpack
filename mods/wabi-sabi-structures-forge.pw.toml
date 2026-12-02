@@ -1,0 +1,13 @@
+name = "Wabi-Sabi Structures (Forge)"
+filename = "Wabi-Sabi Structures 3.0.1-1.21 Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5904c03708e36a296e62b0137bd44900c62c8d9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5720475
+project-id = 686097

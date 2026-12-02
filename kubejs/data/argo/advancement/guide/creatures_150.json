@@ -1,0 +1,23 @@
+{
+  "parent": "argo:guide/creatures_100",
+  "display": {
+    "icon": {
+      "id": "minecraft:strider_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.argo.guide.creatures_150.title"
+    },
+    "description": {
+      "translate": "advancements.argo.guide.creatures_150.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "accorde": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

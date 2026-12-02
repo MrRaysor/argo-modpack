@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.obsidilithe",
+    "color": "#5B3E8C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte5",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "bosses_of_mass_destruction:obsidian_heart",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#120E1C",
+    "accent": "#5B3E8C"
+  }
+}

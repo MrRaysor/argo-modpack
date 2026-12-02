@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.super_mogler",
+    "color": "#C46A3C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte6",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "ad_astra:zombified_mogler"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#4A3B33",
+    "accent": "#C46A3C"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.lady_luna",
+    "color": "#7FB2FF"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:lady_luna"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#7FB2FF"
+  }
+}

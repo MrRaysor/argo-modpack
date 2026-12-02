@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.karos",
+    "color": "#F2C14E"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.vethea",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:karos"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2E1A47",
+    "accent": "#F2C14E"
+  }
+}

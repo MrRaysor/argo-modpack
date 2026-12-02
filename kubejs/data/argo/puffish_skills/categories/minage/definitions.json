@@ -1,0 +1,398 @@
+{
+	"pioche_agile_1": {
+		"title": "Pioche agile",
+		"description": "Minage : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"long_bras": {
+		"title": "Long bras",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds": {
+		"title": "Mineur des fonds",
+		"description": "Minage sous l'eau : +50 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.5,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pioche_agile_2": {
+		"title": "Pioche agile",
+		"description": "Minage : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pioche_rapide": {
+		"title": "Pioche rapide",
+		"description": "Minage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"filon": {
+		"title": "Filon",
+		"description": "Fortune : +1 niveau une fois sur deux.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_2": {
+		"title": "Long bras",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pioche_vive": {
+		"title": "Pioche vive",
+		"description": "Vitesse de minage : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"mineur_des_abysses": {
+		"title": "Mineur des abysses",
+		"description": "Sous l'eau : plus de pénalité de minage.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"veine": {
+		"title": "Veine",
+		"description": "Fortune : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pioche_ardente": {
+		"title": "Pioche ardente",
+		"description": "Vitesse de minage : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"long_bras_3": {
+		"title": "Bras de mineur",
+		"description": "+0,5 bloc de portée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pioche_runique": {
+		"title": "Pioche runique",
+		"description": "Vitesse de minage : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pioche_affutee": {
+		"title": "Pioche affûtée",
+		"description": "Vitesse de minage : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:grindstone"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"pioche_stellaire": {
+		"title": "Pioche stellaire",
+		"description": "Vitesse de minage : +10 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_star"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coeur_de_la_terre": {
+		"title": "Cœur de la terre",
+		"description": "Fortune : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_block"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	}
+}

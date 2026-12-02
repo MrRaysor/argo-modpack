@@ -1,0 +1,23 @@
+{
+  "parent": "argo:guide/creatures_10",
+  "display": {
+    "icon": {
+      "id": "minecraft:fox_spawn_egg"
+    },
+    "title": {
+      "translate": "advancements.argo.guide.creatures_25.title"
+    },
+    "description": {
+      "translate": "advancements.argo.guide.creatures_25.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "accorde": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

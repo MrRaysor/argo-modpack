@@ -1,0 +1,524 @@
+{
+	"reserve": {
+		"title": "Réserve",
+		"description": "Mana maximale : +25.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "ars_nouveau:source_gem"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"souffle": {
+		"title": "Souffle",
+		"description": "Régénération de mana : +1 par seconde (base 5).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "ars_nouveau:source_gem_block"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane": {
+		"title": "Arcane",
+		"description": "Magie : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_arcanique": {
+		"title": "Garde arcanique",
+		"description": "Magie : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_lazuli"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"reserve_profonde": {
+		"title": "Réserve profonde",
+		"description": "Mana maximale : +50.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "ars_nouveau:source_gem_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 50,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flux": {
+		"title": "Flux",
+		"description": "Régénération de mana : +1 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"resistance_arcanique": {
+		"title": "Résistance arcanique",
+		"description": "Magie : 5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puissance": {
+		"title": "Puissance",
+		"description": "Sorts : +1 dégât.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"reserve_vaste": {
+		"title": "Réserve vaste",
+		"description": "+50 de mana.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 50,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"courant": {
+		"title": "Courant",
+		"description": "+1 de mana regagné par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane_vive": {
+		"title": "Arcane vive",
+		"description": "Dégâts magiques : +6 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile": {
+		"title": "Voile",
+		"description": "Dégâts magiques subis : 5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"source_profonde": {
+		"title": "Source profonde",
+		"description": "+50 de mana.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sculk_catalyst"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 50,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maree": {
+		"title": "Marée",
+		"description": "+1 de mana regagné par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:heart_of_the_sea"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"puissance_vive": {
+		"title": "Puissance vive",
+		"description": "Sorts : +1 de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"ocean_de_mana": {
+		"title": "Océan de mana",
+		"description": "+75 de mana.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:conduit"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 75,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane_pure": {
+		"title": "Arcane pure",
+		"description": "Dégâts magiques : +6 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:end_rod"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"rempart_arcanique": {
+		"title": "Rempart arcanique",
+		"description": "Dégâts magiques subis : 5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shulker_shell"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"puits_d_etoiles": {
+		"title": "Puits d'étoiles",
+		"description": "+100 de mana.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_star"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 100,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"torrent": {
+		"title": "Torrent",
+		"description": "+2 de mana regagnés par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane_absolue": {
+		"title": "Arcane absolue",
+		"description": "Dégâts magiques : +7 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dragon_breath"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"archimage": {
+		"title": "Archimage",
+		"description": "Sorts : +1 de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanted_book"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	}
+}

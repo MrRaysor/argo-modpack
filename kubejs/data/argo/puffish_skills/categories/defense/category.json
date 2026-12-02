@@ -1,0 +1,13 @@
+{
+	"title": "Défense",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:shield"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/adventure.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en encaissant les coups des créatures."
+}

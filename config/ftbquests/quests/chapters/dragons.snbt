@@ -1,0 +1,1389 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "dragons"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "iceandfire:dragon_skull_fire"
+	}
+	id: "771B4CA58D7530AD"
+	order_index: 16
+	quest_links: [
+		{
+			id: "4FD41DB502BA19FA"
+			linked_quest: "2A440E953C5ADFF2"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			id: "6428623B6D16FD93"
+			linked_quest: "0F45BC62CFE07CAA"
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			id: "17A62C33F7B8A58B"
+			linked_quest: "260E5D32A4418513"
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			id: "23FD85F85BBC254B"
+			linked_quest: "4D59D720ABC2C40E"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			id: "0881EAE5DD589F22"
+			linked_quest: "7702A7150EAFD568"
+			x: 8.0d
+			y: 12.0d
+		}
+		{
+			id: "687D96F95672DCAB"
+			linked_quest: "6F11D2B69D84CCEC"
+			x: 8.0d
+			y: 19.5d
+		}
+		{
+			id: "3DE0B46F73FB075F"
+			linked_quest: "37EF373CACD731A5"
+			x: 2.0d
+			y: 31.5d
+		}
+		{
+			id: "5C1B3392CA05B8E2"
+			linked_quest: "5AA606AA41D96DE9"
+			x: 0.0d
+			y: 26.25d
+		}
+		{
+			id: "1AE78FCE64B126C2"
+			linked_quest: "0CA261969D04501F"
+			x: 2.0d
+			y: 30.0d
+		}
+		{
+			id: "54A27B9CA2059BCF"
+			linked_quest: "14DC2E4F2FFBB511"
+			x: 8.0d
+			y: 29.25d
+		}
+		{
+			id: "0A1004ED97D3D760"
+			linked_quest: "24A62D0898B74DCB"
+			x: 10.0d
+			y: 34.5d
+		}
+		{
+			id: "1A77BD036E0DC35B"
+			linked_quest: "205A71608C3FA21D"
+			x: 8.0d
+			y: 30.75d
+		}
+		{
+			id: "09F93783B0529B6F"
+			linked_quest: "19C21769DE0BA6EF"
+			x: 10.0d
+			y: 36.0d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "iceandfire:manuscript"
+			}
+			id: "7EF4F13CDB27F15D"
+			rewards: [
+				{
+					id: "10B9E69AFB849E16"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6D52050B55D4542B"
+					item: {
+						count: 1
+						id: "iceandfire:manuscript"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A440E953C5ADFF2"]
+			icon: {
+				id: "iceandfire:lectern"
+			}
+			id: "454EBCB0FC380500"
+			rewards: [
+				{
+					id: "6496ABD2672B2749"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/lectern"
+					criterion: ""
+					id: "1E2570229BF0EE4A"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:blindfold"
+			}
+			id: "79CE6F90A3845A52"
+			rewards: [
+				{
+					id: "74A3A07D8AF21077"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6AA25E6FF10CDE72"
+					item: {
+						count: 1
+						id: "iceandfire:blindfold"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4D59D720ABC2C40E"]
+			icon: {
+				id: "iceandfire:hydra_heart"
+			}
+			id: "17FBDCB8958351AA"
+			optional: true
+			rewards: [
+				{
+					id: "74849D96CD482F84"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "5490FA28A830EF9F"
+					item: {
+						count: 1
+						id: "iceandfire:hydra_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:troll_tusk"
+			}
+			id: "0240BD05CE203EC4"
+			rewards: [
+				{
+					id: "08212DECBBB438AC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "01A42E27320F859C"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_troll"
+					criterion: ""
+					id: "0F409F60BDD49216"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:cockatrice_skull"
+			}
+			id: "0A85831ACF32C340"
+			optional: true
+			rewards: [
+				{
+					id: "692029A54AD881E4"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "3726A90F397F6882"
+					item: {
+						count: 1
+						id: "iceandfire:stymphalian_skull"
+					}
+					type: "item"
+				}
+				{
+					id: "2BC3A0B5052FACFD"
+					item: {
+						count: 1
+						id: "iceandfire:cockatrice_skull"
+					}
+					type: "item"
+				}
+				{
+					id: "3A921EA9ED766E2C"
+					item: {
+						count: 1
+						id: "iceandfire:amphithere_skull"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:deathworm_chitin_yellow"
+			}
+			id: "4EB8413DC045739C"
+			rewards: [
+				{
+					id: "0A6D0C8D3DB9EA60"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_deathworm"
+					criterion: ""
+					id: "747AA7FAD1AF2DF1"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4EB8413DC045739C"]
+			icon: {
+				id: "iceandfire:deathworm_egg"
+			}
+			id: "70EF1783FC2C805E"
+			rewards: [
+				{
+					id: "77856A9B3054BAE7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/deathworm_egg"
+					criterion: ""
+					id: "12B56AD2B256D172"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4EB8413DC045739C"]
+			icon: {
+				id: "iceandfire:deathworm_egg_giant"
+			}
+			id: "49CA16D09AE47EA0"
+			optional: true
+			rewards: [
+				{
+					id: "7926CE2C01DC0E24"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "526471A6E77B30AC"
+					item: {
+						count: 1
+						id: "iceandfire:deathworm_egg_giant"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:rotten_egg"
+			}
+			id: "21E86BDFBB237BAB"
+			rewards: [
+				{
+					id: "2FC1820FF305E115"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/rotten_egg"
+					criterion: ""
+					id: "5B68CC3AF9EF0ADC"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:cockatrice_eye"
+			}
+			id: "106C1924E913C5F4"
+			rewards: [
+				{
+					id: "183E73A8A545C793"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/tame_cockatrice"
+					criterion: ""
+					id: "0BFD5966EEEA1A82"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:cockatrice_scepter"
+			}
+			id: "3E261F981638981A"
+			rewards: [
+				{
+					id: "21988F9FE0C28858"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "7646711B5409122A"
+					item: {
+						count: 1
+						id: "iceandfire:cockatrice_scepter"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:stymphalian_bird_feather"
+			}
+			id: "173EEBBE4A785BDE"
+			rewards: [
+				{
+					id: "51672F9EDB75613E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_stymphalian_bird"
+					criterion: ""
+					id: "4B76748D44DE1385"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["173EEBBE4A785BDE"]
+			icon: {
+				id: "iceandfire:stymphalian_arrow"
+			}
+			id: "660B7ED4EE949F5C"
+			rewards: [
+				{
+					id: "29BDB29DEB9ECF8A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/stymphalian_arrow"
+					criterion: ""
+					id: "288D05917F184A39"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:siren_tear"
+			}
+			id: "2722EFBAB80DB484"
+			rewards: [
+				{
+					id: "210488A1F1AE8637"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_siren"
+					criterion: ""
+					id: "340E1BDD2DB743AE"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:earplugs"
+			}
+			id: "2E99DC0BDC341DC4"
+			rewards: [
+				{
+					id: "33907F564D6E8A85"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "560845AB44E2AECF"
+					item: {
+						count: 1
+						id: "iceandfire:earplugs"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:shiny_scales"
+			}
+			id: "075124B39F9E02A7"
+			rewards: [
+				{
+					id: "2B152BEB3C8B982B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "68C790D24A462DC9"
+					item: {
+						count: 1
+						id: "iceandfire:shiny_scales"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:hippocampus_fin"
+			}
+			id: "4E5BF81CC1ECF228"
+			rewards: [
+				{
+					id: "33B78E797E356994"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/tame_hippocampus"
+					criterion: ""
+					id: "0C83B29018E05375"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["2722EFBAB80DB484", "136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:siren_flute"
+			}
+			id: "0ADD55E740A66969"
+			rewards: [
+				{
+					id: "66E6A84EECF26586"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "1E9DA1ACBE7B6D3C"
+					item: {
+						count: 1
+						id: "iceandfire:siren_flute"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["7702A7150EAFD568", "136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:tide_trident"
+			}
+			id: "4AD5A547602BD810"
+			rewards: [
+				{
+					id: "587904F9CA64DCCD"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/use_tide_trident"
+					criterion: ""
+					id: "45940596EC5B515C"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			icon: {
+				id: "iceandfire:pixie_dust"
+			}
+			id: "071B85A650D0EBE4"
+			rewards: [
+				{
+					id: "13B7146780456951"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "3FF85352A0E8448F"
+					structure: "iceandfire:pixie_village"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 15.75d
+		}
+		{
+			dependencies: ["071B85A650D0EBE4"]
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "776E0370EAF1A2C2"
+			rewards: [
+				{
+					id: "4EE823D0896071F2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/tame_pixie"
+					criterion: ""
+					id: "39C5DCFA663D722D"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["071B85A650D0EBE4"]
+			icon: {
+				id: "iceandfire:pixie_jar_empty"
+			}
+			id: "4FB305CC0875CB01"
+			rewards: [
+				{
+					id: "611F872E3D1D7FD9"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/jar_pixie"
+					criterion: ""
+					id: "3BC5D9FB1374458B"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["071B85A650D0EBE4"]
+			icon: {
+				id: "iceandfire:ambrosia"
+			}
+			id: "126B12A7C860D50B"
+			rewards: [
+				{
+					id: "1AD2D0C98FB2B841"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "52461E9DEACCACB8"
+					item: {
+						count: 1
+						id: "iceandfire:ambrosia"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["071B85A650D0EBE4", "59B31C2D59053182"]
+			icon: {
+				id: "iceandfire:pixie_wand"
+			}
+			id: "39037D7985C303E1"
+			rewards: [
+				{
+					id: "3E609350DF6B13F1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/pixie_wand"
+					criterion: ""
+					id: "1B1C2C268B87B70D"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 18.0d
+		}
+		{
+			icon: {
+				id: "iceandfire:graveyard_soil"
+			}
+			id: "12DCCAB19AAB0D3F"
+			rewards: [
+				{
+					id: "5A0AAEAD4C2B9358"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "0165F1F6B5719B1C"
+					structure: "iceandfire:graveyard"
+					type: "structure"
+				}
+			]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["12DCCAB19AAB0D3F"]
+			icon: {
+				id: "iceandfire:ectoplasm"
+			}
+			id: "014C9BB2EB2E6868"
+			rewards: [
+				{
+					id: "4AB95FCC1A410290"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/kill_ghost"
+					criterion: ""
+					id: "594F2D6C1A49B2CA"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["014C9BB2EB2E6868"]
+			icon: {
+				id: "iceandfire:ghost_ingot"
+			}
+			id: "051CBF4F4A678A45"
+			rewards: [
+				{
+					id: "46070996B11D25E6"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "33A39FB604E2A8D3"
+					item: {
+						count: 1
+						id: "iceandfire:ghost_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["051CBF4F4A678A45", "136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:ghost_sword"
+			}
+			id: "76F284C4B48DAEB6"
+			rewards: [
+				{
+					id: "476BBF8681F70AC4"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "43EEF77181B6F3AC"
+					item: {
+						count: 1
+						id: "iceandfire:ghost_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["6F11D2B69D84CCEC"]
+			icon: {
+				id: "iceandfire:dread_shard"
+			}
+			id: "29895B19BCF6BDDD"
+			rewards: [
+				{
+					id: "3CB8D9A8F1FCA6BD"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "46E852A84458B3B7"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "iceandfire:dread_lich"
+					id: "523E2B144CA08091"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["6F11D2B69D84CCEC"]
+			icon: {
+				id: "iceandfire:dread_sword"
+			}
+			id: "3A0EA057D052D193"
+			rewards: [
+				{
+					id: "55DE5FC06AC9C054"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					entity: "iceandfire:dread_thrall"
+					id: "4FAF8CD655AA5196"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:dread_ghoul"
+					id: "4B82003ABB32FF11"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:dread_beast"
+					id: "02549CAADD920167"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:dread_scuttler"
+					id: "25EDF0F983DB9A84"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 10.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["29895B19BCF6BDDD"]
+			icon: {
+				id: "iceandfire:dread_key"
+			}
+			id: "17B70CBE685A0480"
+			rewards: [
+				{
+					id: "70AB8BA033C6113E"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "60628D37B002282C"
+					item: {
+						count: 1
+						id: "iceandfire:dread_key"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "0B853BBA1E1A7CF2"
+			rewards: [
+				{
+					id: "04FE30AF4A0A547B"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "6B698CB2A09D5239"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7BC20484438B1602"
+					structure: "#iceandfire:dragon_cave"
+					type: "structure"
+				}
+			]
+			x: 2.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			icon: {
+				id: "iceandfire:dragonbone_pickaxe"
+			}
+			id: "237D6DEDEB39443B"
+			rewards: [
+				{
+					id: "59B7C661BA83866E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonbone_tool"
+					criterion: ""
+					id: "3A9873882087DB00"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["237D6DEDEB39443B"]
+			icon: {
+				id: "iceandfire:dragonbone_sword_fire"
+			}
+			id: "35C2E262DDBA5605"
+			rewards: [
+				{
+					id: "25C1113CB81B7F90"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragonbone_flaming_sword"
+					criterion: ""
+					id: "51AD2D0A7C109AE9"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 24.75d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			icon: {
+				id: "iceandfire:dragonbone_bow"
+			}
+			id: "6388D3644AB6D54D"
+			rewards: [
+				{
+					id: "6FA4BFA94C11887E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "4AB8FD2EBD94DF8B"
+					item: {
+						count: 1
+						id: "iceandfire:dragonbone_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			icon: {
+				id: "iceandfire:dragon_seeker"
+			}
+			id: "0D8EBB5ECFBC9A6F"
+			rewards: [
+				{
+					id: "3CB44261E680BBC3"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "59B36A7E1A67D249"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_seeker"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			icon: {
+				id: "iceandfire:dragon_skull_lightning"
+			}
+			id: "39C305D8F27181FC"
+			optional: true
+			rewards: [
+				{
+					id: "030B115F0EF67374"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					entity: "iceandfire:ice_dragon"
+					id: "2819F106F26B57EB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:fire_dragon"
+					id: "41B719A84FE584F9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:lightning_dragon"
+					id: "17876C97AFA196A7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			icon: {
+				id: "iceandfire:dragonforge_fire_brick"
+			}
+			id: "628C219B8AB72639"
+			rewards: [
+				{
+					id: "0152B2D3E66A5F12"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_forge_brick"
+					criterion: ""
+					id: "7AE4A78CE47D81C9"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["628C219B8AB72639"]
+			icon: {
+				id: "iceandfire:dragonforge_fire_core_disabled"
+			}
+			id: "10777B9CA24AD7D9"
+			rewards: [
+				{
+					id: "06C8008A97ECC428"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_forge_core"
+					criterion: ""
+					id: "372C66625CB8A116"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 26.25d
+		}
+		{
+			dependencies: ["0CA261969D04501F"]
+			icon: {
+				id: "iceandfire:dragonsteel_lightning_ingot"
+			}
+			id: "4C1FBDCC97A92915"
+			optional: true
+			rewards: [
+				{
+					id: "78610CEE1DF29022"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "1A2032C402E5F964"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "57B5990E882664D3"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_ice_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "431D97FBCBB0F2E6"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_lightning_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 27.75d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			icon: {
+				id: "iceandfire:dragon_meal"
+			}
+			id: "3AD78EEE0A3CE78B"
+			rewards: [
+				{
+					id: "49D24489B2E8D11F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_meal"
+					criterion: ""
+					id: "291457B48063315E"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			icon: {
+				id: "iceandfire:dragon_stick"
+			}
+			id: "26523CAC25964B54"
+			rewards: [
+				{
+					id: "3195BE89A7A26635"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_staff"
+					criterion: ""
+					id: "63E19B17CB03567C"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			icon: {
+				id: "iceandfire:dragon_flute"
+			}
+			id: "1260AA978457DB88"
+			rewards: [
+				{
+					id: "0A96AC43D15CAB44"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/dragon_flute"
+					criterion: ""
+					id: "0F52DC3EE19E0A75"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:fire_lily"
+			}
+			id: "6E3EBF436377770C"
+			rewards: [
+				{
+					id: "0C6EEBC50A6EC3CE"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "031E9BF3D8B85120"
+					item: {
+						count: 1
+						id: "iceandfire:fire_lily"
+					}
+					type: "item"
+				}
+				{
+					id: "24DCCA6DF29F33B1"
+					item: {
+						count: 1
+						id: "iceandfire:frost_lily"
+					}
+					type: "item"
+				}
+				{
+					id: "4EC502507035079F"
+					item: {
+						count: 1
+						id: "iceandfire:lightning_lily"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["5AA606AA41D96DE9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "iceandfire:chain"
+			}
+			id: "4031188BD24CDFAD"
+			rewards: [
+				{
+					id: "05685C2ACFAFBCE6"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0A2B0D5FF118694F"
+					item: {
+						count: 1
+						id: "iceandfire:chain"
+					}
+					type: "item"
+				}
+				{
+					id: "5C58730587C1A757"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_bone_wall"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["205A71608C3FA21D"]
+			icon: {
+				id: "iceandfire:iron_hippogryph_armor"
+			}
+			id: "340B8BA42A87B1D3"
+			rewards: [
+				{
+					id: "36B293656C4CDDD5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6AA7FDCEFD98AC5C"
+					item: {
+						count: 1
+						id: "iceandfire:iron_hippogryph_armor"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:amphithere_feather"
+			}
+			id: "1A981041C992A6C8"
+			rewards: [
+				{
+					id: "47B0589F412F2452"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					elevate_perms: true
+					id: "75CBCEBB874D9462"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "iceandfire:iceandfire/tame_amphithere"
+					criterion: ""
+					id: "702ABE147BB18617"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 33.0d
+		}
+	]
+}

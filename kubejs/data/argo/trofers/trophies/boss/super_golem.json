@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.super_golem",
+    "color": "#E0F2FF"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte6",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:iron_golem"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#A9C8E0",
+    "accent": "#E0F2FF"
+  }
+}

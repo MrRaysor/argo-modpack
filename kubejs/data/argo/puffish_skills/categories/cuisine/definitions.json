@@ -1,0 +1,392 @@
+{
+	"estomac": {
+		"title": "Estomac solide",
+		"description": "La faim baisse 5 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gourmet": {
+		"title": "Gourmet",
+		"description": "Soins reçus : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee": {
+		"title": "Bouchée rapide",
+		"description": "On mange 10 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"repos": {
+		"title": "Repos",
+		"description": "Régénération naturelle : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"estomac_de_fer": {
+		"title": "Estomac de fer",
+		"description": "La faim baisse encore 8 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fin_gourmet": {
+		"title": "Fin gourmet",
+		"description": "Soins reçus : +8 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gourmand": {
+		"title": "Gourmand",
+		"description": "On mange encore 15 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"repos_profond": {
+		"title": "Repos profond",
+		"description": "Régénération naturelle : +8 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"portion": {
+		"title": "Portion",
+		"description": "Cuisson au four ou au fumoir, à la main : 15 % de chances d'une portion de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion"
+				}
+			}
+		]
+	},
+	"estomac_solide": {
+		"title": "Estomac solide",
+		"description": "La faim baisse moins vite (+7 %).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"repas_commun": {
+		"title": "Repas en commun",
+		"description": "Un coéquipier qui mange à moins de 8 blocs de vous gagne un quart de la nourriture en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_repas_commun"
+				}
+			}
+		]
+	},
+	"chef_soigneur": {
+		"title": "Chef soigneur",
+		"description": "Soins reçus : +7 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.07,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"gloutonnerie": {
+		"title": "Gloutonnerie",
+		"description": "On mange 15 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sieste": {
+		"title": "Sieste",
+		"description": "Régénération naturelle : +8 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"festin": {
+		"title": "Festin",
+		"description": "La faim baisse moins vite (+10 %).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:suspicious_stew"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"portion_2": {
+		"title": "Grande portion",
+		"description": "Cuisson : +10 % de chances d'une portion de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_2"
+				}
+			}
+		]
+	}
+}

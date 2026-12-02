@@ -1,0 +1,1675 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "acte6"
+	group: "3C8E26B719BE2D22"
+	icon: {
+		id: "ad_astra:tier_1_rocket"
+	}
+	id: "372C4374E8762BFE"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7E9EDA7532DCAA7A"]
+			icon: {
+				id: "argo:cle_acte5"
+			}
+			id: "1387325A67479842"
+			rewards: [
+				{
+					id: "0589AFF9DD3A0F3C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "7F5D1ECF440A1CA2"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			id: "2EE32A59930A5E4E"
+			rewards: [
+				{
+					id: "3D150EAFA912AB7B"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "1B217816B3BEF4EF"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "39613B034A66274F"
+					item: {
+						count: 1
+						id: "ad_astra:tier_1_rocket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			id: "0A81BB8082144D57"
+			rewards: [
+				{
+					id: "01DBE425B3F1408C"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "3C9C7A7D2B70BE71"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7B8113D787057423"
+					item: {
+						count: 1
+						id: "ad_astra:space_suit"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:fuel_bucket"
+			}
+			id: "5F7D8E1709F3A211"
+			rewards: [
+				{
+					id: "098CF98D69903C16"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					count: 6
+					id: "7D739BC27EC325DE"
+					item: {
+						count: 1
+						id: "ad_astra:fuel_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:oxygen_loader"
+			}
+			id: "3DEA33A4CD28AE89"
+			rewards: [
+				{
+					id: "2BB822BCA92EE09A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "4699761989F486D1"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_loader"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2EE32A59930A5E4E"]
+			icon: {
+				id: "ad_astra:earth_globe"
+			}
+			id: "2813DC3B5FDFAB85"
+			optional: true
+			rewards: [
+				{
+					id: "264D7AFD7CD5CCA3"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:earth_orbit"
+					id: "017F443C5901B2B7"
+					type: "dimension"
+				}
+			]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["5D768F3D7CD74F32", "05D83D5DA3958B1C", "7B609211A961D88E", "1FEA286FDB913377", "5C20255DC6B4523A"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ad_astra:earth_globe"
+			}
+			id: "7BAC05BB581F3AAA"
+			rewards: [
+				{
+					id: "0850C71F0AFD3D99"
+					type: "xp"
+					xp: 15000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "7F2932FA0C00C3B8"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:tir 1"
+					elevate_perms: true
+					id: "245E47F4EEC07EA5"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "341CCE5F831F49C4"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "23268FAA7CD5B2AC"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "11AC1DC52AC688B3"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					elevate_perms: true
+					id: "211880B4EBD221E6"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					elevate_perms: true
+					id: "60155BD0103105DF"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:elevage 1"
+					elevate_perms: true
+					id: "6E2064BBEBAF37BE"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					elevate_perms: true
+					id: "58D6953E4B3A4424"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:cuisine 1"
+					elevate_perms: true
+					id: "5B3235EF35CF0530"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "70619D58E743D34A"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "16C83B127ED89400"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2EE32A59930A5E4E", "0A81BB8082144D57"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "388FAA704CB0FB44"
+			rewards: [
+				{
+					id: "713E0BFE7A150263"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "38AE7293048F500D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:moon"
+					id: "0A975366615F7C8D"
+					type: "dimension"
+				}
+			]
+			x: 10.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			id: "7170400293F70864"
+			rewards: [
+				{
+					id: "076ED35B2B291677"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					elevate_perms: true
+					id: "66E3F7549FBF25F2"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7CBE6AE7DD6EE040"
+					item: {
+						count: 1
+						id: "ad_astra:desh_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			id: "2895191C4FE543BB"
+			optional: true
+			rewards: [
+				{
+					id: "0BFD59682974FE42"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "64F714576731647C"
+					structure: "ad_astra:lunarian_village"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			icon: {
+				id: "ad_astra:moon_stone_bricks"
+			}
+			id: "7EEF2FB7D7BE9423"
+			rewards: [
+				{
+					id: "46C6CF37619C2DDE"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					id: "7A65AA26B61F4BF6"
+					structure: "ad_astra_more_structures:moon_tower_dungeon"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7EEF2FB7D7BE9423"]
+			id: "5D768F3D7CD74F32"
+			rewards: [
+				{
+					id: "6A575C466E6047E3"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "1D54A92BEB7F46C6"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "122A44CF5687E0A8"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/super_lunarian"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					custom_name: "Super Lunarian"
+					entity: "ad_astra:corrupted_lunarian"
+					id: "375488D98733E7D1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 14.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			icon: {
+				id: "ad_astra:moon_globe"
+			}
+			id: "3FD8ED1A837E9363"
+			optional: true
+			rewards: [
+				{
+					id: "0BD4A3FB5DFDD704"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					id: "019250E1713D2FA5"
+					item: {
+						count: 1
+						id: "ad_astra:moon_globe"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			icon: {
+				id: "ad_astra:cheese"
+			}
+			id: "11AD939C97BFA41E"
+			optional: true
+			rewards: [
+				{
+					id: "61C5C201139779BC"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:cuisine 1"
+					elevate_perms: true
+					id: "65AB3DA0AF859C4F"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "21911DD41D8CA513"
+					item: {
+						count: 1
+						id: "ad_astra:cheese"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			icon: {
+				id: "ad_astra:steel_plate"
+			}
+			id: "6F1A0E26A82DEA11"
+			optional: true
+			rewards: [
+				{
+					id: "45A0F94B2D1C29DE"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					id: "5B60E3A65838E7E2"
+					structure: "ad_astra_more_structures:abandoned_base"
+					type: "structure"
+				}
+			]
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7170400293F70864"]
+			icon: {
+				id: "ad_astra:tier_1_rover"
+			}
+			id: "0462C27B3B353302"
+			optional: true
+			rewards: [
+				{
+					id: "3CBF2E40D40C74CF"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "5BE351AE16AF48D7"
+					item: {
+						count: 1
+						id: "ad_astra:tier_1_rover"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 2.25d
+		}
+		{
+			dependencies: ["7170400293F70864"]
+			icon: {
+				id: "ad_astra:oxygen_distributor"
+			}
+			id: "2FF604DC820DC9B5"
+			rewards: [
+				{
+					id: "27A5B25A01C63F77"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					elevate_perms: true
+					id: "468542B29E632CE4"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0085DFFB7E201D47"
+					item: {
+						count: 1
+						id: "ad_astra:oxygen_distributor"
+					}
+					type: "item"
+				}
+				{
+					id: "3A624CD8C12D52AD"
+					item: {
+						count: 1
+						id: "ad_astra:water_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7170400293F70864"]
+			hide_dependency_lines: true
+			id: "34C581DAFCA76159"
+			rewards: [
+				{
+					id: "3996F365A2ADDAB5"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "1FC5093EBA734C01"
+					item: {
+						count: 1
+						id: "ad_astra:tier_2_rocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["34C581DAFCA76159"]
+			icon: {
+				id: "ad_astra:mars_globe"
+			}
+			id: "5574D301E61E67A9"
+			rewards: [
+				{
+					id: "306E6AA32A4FA989"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "0DC917D025903BC9"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:mars"
+					id: "3C88288EA698FF1D"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5574D301E61E67A9"]
+			id: "2A9899FBCAF482AF"
+			rewards: [
+				{
+					id: "2F219054A9C69DAB"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					elevate_perms: true
+					id: "19457E60CCCA874D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "01A599F5F383B493"
+					item: {
+						count: 1
+						id: "ad_astra:ostrum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["5574D301E61E67A9"]
+			icon: {
+				id: "ad_astra:mars_stone_bricks"
+			}
+			id: "5519E9EF5AFCBD65"
+			rewards: [
+				{
+					id: "5883236114F585B1"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "6D71FDDE15E41B0C"
+					structure: "ad_astra_more_structures:mars_tower_dungeon"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5519E9EF5AFCBD65"]
+			id: "05D83D5DA3958B1C"
+			rewards: [
+				{
+					id: "7C9A3E3DDFD8EACC"
+					type: "xp"
+					xp: 6000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:tir 1"
+					elevate_perms: true
+					id: "3804841744EDE69F"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "3126BD2C7C249876"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/super_raptor"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					custom_name: "Super Raptor"
+					entity: "ad_astra:martian_raptor"
+					id: "5B8E67437CDCA982"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 9.75d
+		}
+		{
+			dependencies: ["5574D301E61E67A9"]
+			icon: {
+				id: "ad_astra:mars_pillar"
+			}
+			id: "12EB56BA7251BA36"
+			optional: true
+			rewards: [
+				{
+					id: "21D8FBCF1440C368"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "3E66EE8A79A2972A"
+					structure: "ad_astra:mars_temple"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["2A9899FBCAF482AF"]
+			icon: {
+				id: "ad_astra:cryo_freezer"
+			}
+			id: "7871D5CDE2BEC78E"
+			optional: true
+			rewards: [
+				{
+					id: "7BC16D0A7E7E346A"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					id: "79C90C1AD67036A2"
+					item: {
+						count: 1
+						id: "ad_astra:cryo_freezer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["2A9899FBCAF482AF"]
+			hide_dependency_lines: true
+			id: "42B13702F1B53ACC"
+			rewards: [
+				{
+					id: "0A2ADAF998A0AB5F"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					id: "57497BB4D157F815"
+					item: {
+						count: 1
+						id: "ad_astra:tier_3_rocket"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2A9899FBCAF482AF"]
+			hide_dependency_lines: true
+			id: "56376F26A10B43D7"
+			rewards: [
+				{
+					id: "58159E5B9C7F4757"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "0E36FCC3D9567928"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7A08E4C8D2D47BCA"
+					item: {
+						count: 1
+						id: "ad_astra:netherite_space_suit"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["42B13702F1B53ACC", "56376F26A10B43D7"]
+			icon: {
+				id: "ad_astra:venus_globe"
+			}
+			id: "46ABE0B6558B8EC8"
+			rewards: [
+				{
+					id: "217C8C37D9D449B9"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "4379731EC38248C2"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:venus"
+					id: "7F24C0837A9BD31B"
+					type: "dimension"
+				}
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["46ABE0B6558B8EC8"]
+			id: "711922C1577F86A0"
+			rewards: [
+				{
+					id: "0B47E9D35B9DD88F"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					elevate_perms: true
+					id: "5E1B1D45E3854826"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "12AAB4E64DAD048E"
+					item: {
+						count: 1
+						id: "ad_astra:calorite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["46ABE0B6558B8EC8"]
+			icon: {
+				id: "ad_astra:aeronos_mushroom"
+			}
+			id: "47AC44B67F0456BE"
+			rewards: [
+				{
+					id: "36EE5003E981B386"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					id: "326E20A76466FF79"
+					structure: "ad_astra_more_structures:venus_tree_dungeon"
+					type: "structure"
+				}
+			]
+			x: 14.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["47AC44B67F0456BE"]
+			id: "7B609211A961D88E"
+			rewards: [
+				{
+					id: "42BBD794AE1E9148"
+					type: "xp"
+					xp: 7000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "7B46B47B502BB92B"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "1CFFBE2A03B8CDEF"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/super_evoker"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					custom_name: "Super Evoker"
+					entity: "minecraft:evoker"
+					id: "0EEC6B005E5589BE"
+					type: "kill"
+					value: 2L
+				}
+			]
+			x: 16.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["46ABE0B6558B8EC8"]
+			icon: {
+				id: "ad_astra:venus_stone_bricks"
+			}
+			id: "08C8E6E39CD792D1"
+			optional: true
+			rewards: [
+				{
+					id: "39D2F4FDCE38B8F1"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "71E489976BB53DE0"
+					structure: "ad_astra:pygro_village"
+					type: "structure"
+				}
+			]
+			x: 14.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["42B13702F1B53ACC", "56376F26A10B43D7"]
+			icon: {
+				id: "ad_astra:mercury_globe"
+			}
+			id: "26385C800511039D"
+			rewards: [
+				{
+					id: "30819CCC73D80FA8"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "0382E3D0C8981B5D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:mercury"
+					id: "5360FBB9B38760C5"
+					type: "dimension"
+				}
+			]
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["26385C800511039D"]
+			icon: {
+				id: "ad_astra:mercury_stone_bricks"
+			}
+			id: "3F84F1E0F543B76B"
+			rewards: [
+				{
+					id: "42500101C1F2F0DD"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					id: "3035B70B1D6A0C85"
+					structure: "ad_astra_more_structures:mercury_arena_dungeon"
+					type: "structure"
+				}
+			]
+			x: 14.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3F84F1E0F543B76B"]
+			id: "1FEA286FDB913377"
+			rewards: [
+				{
+					id: "139C9E89848B8803"
+					type: "xp"
+					xp: 7000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					elevate_perms: true
+					id: "647BE396A703D80B"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6F0FBC76925644EA"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/super_mogler"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					custom_name: "Super Mogler"
+					entity: "ad_astra:zombified_mogler"
+					id: "1562FF06C272A7C9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 16.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["711922C1577F86A0"]
+			hide_dependency_lines: true
+			id: "3DFA0BDF616E4F3D"
+			rewards: [
+				{
+					id: "6A08C1CB71785FA3"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					id: "6A49EBDB68CE62AD"
+					item: {
+						count: 1
+						id: "ad_astra:tier_4_rocket"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3DFA0BDF616E4F3D"]
+			icon: {
+				id: "ad_astra:glacio_globe"
+			}
+			id: "62D9BCB7B811DDE0"
+			rewards: [
+				{
+					id: "2CC34600AA0E02B3"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					elevate_perms: true
+					id: "05441C5522CDF90B"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "ad_astra:glacio"
+					id: "2CF3AC192CB26F6E"
+					type: "dimension"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["62D9BCB7B811DDE0"]
+			icon: {
+				id: "ad_astra:glacio_stone_bricks"
+			}
+			id: "79FB89FA9DB92365"
+			rewards: [
+				{
+					id: "16CC5AEB6FCA3761"
+					type: "xp"
+					xp: 4500
+				}
+			]
+			tasks: [
+				{
+					id: "44456F00293DEE77"
+					structure: "ad_astra_more_structures:glacio_tower_dungeon"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["79FB89FA9DB92365"]
+			id: "5C20255DC6B4523A"
+			rewards: [
+				{
+					id: "0644D13F458E05AB"
+					type: "xp"
+					xp: 8000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "5FE2FDFEB44D3E22"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "4C6E6B048DE84677"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/super_golem"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					custom_name: "Super Golem"
+					entity: "minecraft:iron_golem"
+					id: "13D80059B33F8A9B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["711922C1577F86A0"]
+			hide_dependency_lines: true
+			id: "73FC9FD71D17D284"
+			optional: true
+			rewards: [
+				{
+					id: "20BB32B2AEBA2987"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			tasks: [
+				{
+					id: "7213848D4DDBF756"
+					item: {
+						count: 1
+						id: "ad_astra:jet_suit"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["388FAA704CB0FB44"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ad_astra:space_painting"
+			}
+			id: "37099F01BA642E87"
+			optional: true
+			rewards: [
+				{
+					id: "150963750D429928"
+					type: "xp"
+					xp: 10000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "0F6D88FA6597B6AC"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "ad_astra:corrupted_lunarian"
+					id: "45005E115BA6A7E0"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:star_crawler"
+					id: "6AA8968A009C249C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:martian_raptor"
+					id: "2EE435A65D2D6EEF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:mogler"
+					id: "3C328551331C7A44"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:sulfur_creeper"
+					id: "55458143A4645BD1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:zombified_pygro"
+					id: "618507C609A5428E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "ad_astra:glacian_ram"
+					id: "664256E55E5E845A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:nightmare_bed"
+			}
+			id: "750CC4576F76C9B0"
+			optional: true
+			rewards: [
+				{
+					id: "12A9C6E947CBBBF6"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "3C16A417B3E3EC37"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "divinerpg:vethea"
+					id: "3B8F1D34B1197844"
+					type: "dimension"
+				}
+			]
+			x: 10.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			icon: {
+				id: "divinerpg:dream_cake"
+			}
+			id: "2E1BD58C6A160340"
+			optional: true
+			rewards: [
+				{
+					id: "152DBA53F28FB558"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					advancement: "divinerpg:vethea/for_the_man_who_has_everything"
+					criterion: ""
+					id: "5EA122C770BF5DF9"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			icon: {
+				id: "divinerpg:amthirmis_lump"
+			}
+			id: "3C231B50646888F4"
+			optional: true
+			rewards: [
+				{
+					id: "7C57F2EEF667213C"
+					type: "xp"
+					xp: 4500
+				}
+			]
+			tasks: [
+				{
+					advancement: "divinerpg:vethea/crypt_raider"
+					criterion: ""
+					id: "4DB56BC066D78AAC"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			icon: {
+				id: "divinerpg:cermile_lump"
+			}
+			id: "05E1C2E187D57386"
+			optional: true
+			rewards: [
+				{
+					id: "143D0926BA197E4F"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			tasks: [
+				{
+					advancement: "divinerpg:vethea/temple_of_doom"
+					criterion: ""
+					id: "56FA67369180F12B"
+					type: "advancement"
+				}
+			]
+			x: 12.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			icon: {
+				id: "divinerpg:band_of_lheiva_hunting"
+			}
+			id: "3F402E377799B39A"
+			optional: true
+			rewards: [
+				{
+					id: "72795BC0F0259147"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:lheiva"
+					id: "7DBFA2099B4C998B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 12.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "4B62905D9C1FBF0D"
+			optional: true
+			rewards: [
+				{
+					id: "1DF6D62BC4F30824"
+					type: "xp"
+					xp: 20000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					elevate_perms: true
+					id: "0D0ABD756BD3B887"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:karos"
+					id: "6615641224BA9982"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:quadro"
+					id: "6DDD45CF4C9E653A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:raglok"
+					id: "4EE942942755064F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:wreck"
+					id: "424AB6718E13C314"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:lady_luna"
+					id: "65C33918844AE0A8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "divinerpg:hive_queen"
+					id: "65F1587A20278F64"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "7C18E7CC491722BF"
+			optional: true
+			rewards: [
+				{
+					id: "079F0EB2AC62B089"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/karos"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:karos"
+					id: "5CFB57002BC57849"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "0852B1F0B45A94EC"
+			optional: true
+			rewards: [
+				{
+					id: "4C06CB83630ED1E5"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/quadro"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:quadro"
+					id: "22D2AA76996A5DB7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "2744C4E4CF0D22CC"
+			optional: true
+			rewards: [
+				{
+					id: "53C38F6ADC831CD3"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/raglok"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:raglok"
+					id: "12C52DFFDA50B582"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "75334D9BC286639F"
+			optional: true
+			rewards: [
+				{
+					id: "4E6FA4094474D3EB"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/wreck"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:wreck"
+					id: "6E5932A2F1070D3E"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "612A9A40D8B5C079"
+			optional: true
+			rewards: [
+				{
+					id: "204B061B380884B7"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/lady_luna"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:lady_luna"
+					id: "29BD3D309039FDF2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["750CC4576F76C9B0"]
+			hide_dependency_lines: true
+			id: "3BE664730A7C7645"
+			optional: true
+			rewards: [
+				{
+					id: "64BC61B18E17AC54"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/reine_ruche"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "divinerpg:hive_queen"
+					id: "4CB532172DC996C9"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 28.5d
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.ver_des_sables",
+    "color": "#8A5A2B"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "block_factorys_bosses:sandworm"
+  },
+  "display": {
+    "scale": 0.08
+  },
+  "colors": {
+    "base": "#C2A36B",
+    "accent": "#8A5A2B"
+  }
+}

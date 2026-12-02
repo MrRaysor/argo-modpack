@@ -1,0 +1,93 @@
+{
+	"main_verte": {
+		"x": 0,
+		"y": 0,
+		"definition": "main_verte",
+		"root": true
+	},
+	"semeur": {
+		"x": -20,
+		"y": 36,
+		"definition": "semeur"
+	},
+	"fertile": {
+		"x": 20,
+		"y": 36,
+		"definition": "fertile"
+	},
+	"abondance": {
+		"x": 0,
+		"y": 72,
+		"definition": "abondance"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"abondance_2": {
+		"x": 0,
+		"y": 174,
+		"definition": "abondance_2"
+	},
+	"fertile_2": {
+		"x": 0,
+		"y": 210,
+		"definition": "fertile_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 276,
+		"definition": "palier_3"
+	},
+	"rosee": {
+		"x": 0,
+		"y": 312,
+		"definition": "rosee"
+	},
+	"fertile_3": {
+		"x": 0,
+		"y": 348,
+		"definition": "fertile_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 414,
+		"definition": "palier_4"
+	},
+	"abondance_3": {
+		"x": 0,
+		"y": 450,
+		"definition": "abondance_3"
+	},
+	"fertile_4": {
+		"x": 0,
+		"y": 486,
+		"definition": "fertile_4"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 552,
+		"definition": "palier_5"
+	},
+	"rosee_2": {
+		"x": 0,
+		"y": 588,
+		"definition": "rosee_2"
+	},
+	"abondance_4": {
+		"x": 0,
+		"y": 624,
+		"definition": "abondance_4"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 690,
+		"definition": "palier_6"
+	},
+	"abondance_5": {
+		"x": 0,
+		"y": 726,
+		"definition": "abondance_5"
+	}
+}

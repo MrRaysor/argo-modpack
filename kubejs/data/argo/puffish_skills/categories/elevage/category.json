@@ -1,0 +1,13 @@
+{
+	"title": "Élevage",
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:lead"
+		}
+	},
+	"background": "textures/gui/advancements/backgrounds/husbandry.png",
+	"unlocked_by_default": true,
+	"starting_points": 0,
+	"description": "Se gagne en faisant naître des animaux."
+}

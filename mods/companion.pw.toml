@@ -1,0 +1,13 @@
+name = "Companion 🐕 (Neo/Forge)"
+filename = "Companion-1.21.1-NeoForge-6.3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "621021777cc24bcd34ba9bfee0b15ec3eb45f3c9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9734287
+project-id = 559989

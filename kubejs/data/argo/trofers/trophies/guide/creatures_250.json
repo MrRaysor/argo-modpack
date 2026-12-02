@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_250",
+    "color": "#B48EFF"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "250"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:basilisk"
+  },
+  "display": {
+    "scale": 0.15
+  },
+  "colors": {
+    "base": "#2A2A3A",
+    "accent": "#B48EFF"
+  }
+}

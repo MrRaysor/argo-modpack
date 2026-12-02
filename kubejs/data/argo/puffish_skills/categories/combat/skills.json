@@ -1,0 +1,148 @@
+{
+	"frappe": {
+		"x": 0,
+		"y": 0,
+		"definition": "frappe",
+		"root": true
+	},
+	"lame": {
+		"x": -20,
+		"y": 36,
+		"definition": "lame"
+	},
+	"fendoir": {
+		"x": 20,
+		"y": 36,
+		"definition": "fendoir"
+	},
+	"balayage": {
+		"x": 0,
+		"y": 72,
+		"definition": "balayage"
+	},
+	"soif": {
+		"x": 0,
+		"y": 108,
+		"definition": "soif"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 174,
+		"definition": "palier_2"
+	},
+	"coup_puissant": {
+		"x": 0,
+		"y": 210,
+		"definition": "coup_puissant"
+	},
+	"lame_affutee": {
+		"x": -20,
+		"y": 246,
+		"definition": "lame_affutee"
+	},
+	"hache_lourde": {
+		"x": 20,
+		"y": 246,
+		"definition": "hache_lourde"
+	},
+	"vampire": {
+		"x": 0,
+		"y": 282,
+		"definition": "vampire"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 348,
+		"definition": "palier_3"
+	},
+	"estoc": {
+		"x": 0,
+		"y": 384,
+		"definition": "estoc"
+	},
+	"lame_runique": {
+		"x": -20,
+		"y": 420,
+		"definition": "lame_runique"
+	},
+	"hache_runique": {
+		"x": 20,
+		"y": 420,
+		"definition": "hache_runique"
+	},
+	"saignee": {
+		"x": 0,
+		"y": 456,
+		"definition": "saignee"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 522,
+		"definition": "palier_4"
+	},
+	"force_brute": {
+		"x": 0,
+		"y": 558,
+		"definition": "force_brute"
+	},
+	"tranchant": {
+		"x": -20,
+		"y": 594,
+		"definition": "tranchant"
+	},
+	"fendeur": {
+		"x": 20,
+		"y": 594,
+		"definition": "fendeur"
+	},
+	"recul": {
+		"x": 0,
+		"y": 630,
+		"definition": "recul"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 696,
+		"definition": "palier_5"
+	},
+	"maitrise": {
+		"x": 0,
+		"y": 732,
+		"definition": "maitrise"
+	},
+	"tourbillon": {
+		"x": 0,
+		"y": 768,
+		"definition": "tourbillon"
+	},
+	"soif_ardente": {
+		"x": 0,
+		"y": 804,
+		"definition": "soif_ardente"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 870,
+		"definition": "palier_6"
+	},
+	"legende": {
+		"x": 0,
+		"y": 906,
+		"definition": "legende"
+	},
+	"lame_legendaire": {
+		"x": -20,
+		"y": 942,
+		"definition": "lame_legendaire"
+	},
+	"hache_legendaire": {
+		"x": 20,
+		"y": 942,
+		"definition": "hache_legendaire"
+	},
+	"vampire_ancien": {
+		"x": 0,
+		"y": 978,
+		"definition": "vampire_ancien"
+	}
+}

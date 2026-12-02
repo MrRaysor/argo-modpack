@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.super_raptor",
+    "color": "#E07A4F"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte6",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "ad_astra:martian_raptor"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#8C3B1E",
+    "accent": "#E07A4F"
+  }
+}

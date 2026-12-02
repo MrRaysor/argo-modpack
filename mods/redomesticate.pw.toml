@@ -1,0 +1,13 @@
+name = "Redomesticate"
+filename = "redomesticate-2.2.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "769e1c39cd006974591373cbb7866f437baf9b52"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9765009
+project-id = 1541881

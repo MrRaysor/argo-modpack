@@ -1,0 +1,103 @@
+{
+	"bras_articule": {
+		"x": 0,
+		"y": 0,
+		"definition": "bras_articule",
+		"root": true
+	},
+	"batisseur": {
+		"x": -20,
+		"y": 36,
+		"definition": "batisseur"
+	},
+	"maitre_oeuvre": {
+		"x": 20,
+		"y": 36,
+		"definition": "maitre_oeuvre"
+	},
+	"marchepied": {
+		"x": 0,
+		"y": 72,
+		"definition": "marchepied"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"grue": {
+		"x": 0,
+		"y": 174,
+		"definition": "grue"
+	},
+	"charpentier": {
+		"x": -20,
+		"y": 210,
+		"definition": "charpentier"
+	},
+	"demolisseur": {
+		"x": 20,
+		"y": 210,
+		"definition": "demolisseur"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 276,
+		"definition": "palier_3"
+	},
+	"echafaudeur": {
+		"x": 0,
+		"y": 312,
+		"definition": "echafaudeur"
+	},
+	"charpentier_2": {
+		"x": 0,
+		"y": 348,
+		"definition": "charpentier_2"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 414,
+		"definition": "palier_4"
+	},
+	"pas_de_loup": {
+		"x": 0,
+		"y": 450,
+		"definition": "pas_de_loup"
+	},
+	"demolisseur_2": {
+		"x": 0,
+		"y": 486,
+		"definition": "demolisseur_2"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 552,
+		"definition": "palier_5"
+	},
+	"bras_long": {
+		"x": 0,
+		"y": 588,
+		"definition": "bras_long"
+	},
+	"couvreur": {
+		"x": 0,
+		"y": 624,
+		"definition": "couvreur"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 690,
+		"definition": "palier_6"
+	},
+	"architecte": {
+		"x": 0,
+		"y": 726,
+		"definition": "architecte"
+	},
+	"maitre_batisseur": {
+		"x": 0,
+		"y": 762,
+		"definition": "maitre_batisseur"
+	}
+}

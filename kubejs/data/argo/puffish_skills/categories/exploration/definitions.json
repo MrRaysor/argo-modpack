@@ -1,0 +1,503 @@
+{
+	"foulee": {
+		"title": "Foulée",
+		"description": "Course : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"poumons": {
+		"title": "Poumons",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"reception": {
+		"title": "Réception",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bond": {
+		"title": "Bond",
+		"description": "Saut un peu plus haut (pas de quoi franchir une clôture).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"course": {
+		"title": "Course",
+		"description": "Course : +5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_boots"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pas_de_velours": {
+		"title": "Pas de velours",
+		"description": "Les créatures vous repèrent 15 % moins loin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"plongee": {
+		"title": "Plongée",
+		"description": "Sous l'eau : souffle plus long encore.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:heart_of_the_sea"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"atterrissage": {
+		"title": "Atterrissage",
+		"description": "Chute : 2 blocs de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_3": {
+		"title": "Palier III : les royaumes de glace et de lumière",
+		"description": "S'ouvre avec la clé de l'acte II.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"marche_sure": {
+		"title": "Marche sûre",
+		"description": "Sable des âmes, miel, neige poudreuse : moitié moins ralenti.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"course_longue": {
+		"title": "Course longue",
+		"description": "Course : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"apnee": {
+		"title": "Apnée",
+		"description": "Souffle sous l'eau plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:turtle_scute"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"chute_amortie": {
+		"title": "Chute amortie",
+		"description": "+2 blocs de chute sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_4": {
+		"title": "Palier IV : les royaumes profonds",
+		"description": "S'ouvre avec la clé de l'acte III.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"nageur": {
+		"title": "Nageur",
+		"description": "Nage plus rapide (un tiers d'Agilité aquatique).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.33,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ombre": {
+		"title": "Ombre",
+		"description": "Discrétion : +10 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:black_wool"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"course_rapide": {
+		"title": "Course rapide",
+		"description": "Course : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_5": {
+		"title": "Palier V : l'End",
+		"description": "S'ouvre avec la clé de l'acte IV.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"plongeur": {
+		"title": "Plongeur",
+		"description": "Souffle sous l'eau bien plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nautilus_shell"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"chat": {
+		"title": "Pattes de chat",
+		"description": "+3 blocs de chute sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 3,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vent": {
+		"title": "Vent",
+		"description": "Course : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"palier_6": {
+		"title": "Palier VI : les étoiles",
+		"description": "S'ouvre avec la clé de l'acte V.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"dauphin": {
+		"title": "Dauphin",
+		"description": "Nage plus rapide (un tiers d'Agilité aquatique).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:heart_of_the_sea"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.33,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"fantome": {
+		"title": "Fantôme",
+		"description": "Discrétion : +15 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sculk_sensor"
+			}
+		},
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voyageur": {
+		"title": "Grand voyageur",
+		"description": "Course : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:elytra"
+			}
+		},
+		"cost": 8,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	}
+}

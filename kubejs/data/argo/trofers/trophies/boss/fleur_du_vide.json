@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.fleur_du_vide",
+    "color": "#A05CD6"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "bosses_of_mass_destruction:void_blossom"
+  },
+  "display": {
+    "scale": 0.08
+  },
+  "colors": {
+    "base": "#2A1E3A",
+    "accent": "#A05CD6"
+  }
+}

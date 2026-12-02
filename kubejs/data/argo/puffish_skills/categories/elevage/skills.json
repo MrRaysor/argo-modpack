@@ -1,0 +1,98 @@
+{
+	"jumeaux": {
+		"x": 0,
+		"y": 0,
+		"definition": "jumeaux",
+		"root": true
+	},
+	"croissance": {
+		"x": -20,
+		"y": 36,
+		"definition": "croissance"
+	},
+	"boucher": {
+		"x": 20,
+		"y": 36,
+		"definition": "boucher"
+	},
+	"troupeau": {
+		"x": 0,
+		"y": 72,
+		"definition": "troupeau"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"troupeau_2": {
+		"x": 0,
+		"y": 174,
+		"definition": "troupeau_2"
+	},
+	"croissance_2": {
+		"x": -20,
+		"y": 210,
+		"definition": "croissance_2"
+	},
+	"boucher_2": {
+		"x": 20,
+		"y": 210,
+		"definition": "boucher_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 276,
+		"definition": "palier_3"
+	},
+	"tondeur": {
+		"x": 0,
+		"y": 312,
+		"definition": "tondeur"
+	},
+	"troupeau_3": {
+		"x": 0,
+		"y": 348,
+		"definition": "troupeau_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 414,
+		"definition": "palier_4"
+	},
+	"croissance_3": {
+		"x": 0,
+		"y": 450,
+		"definition": "croissance_3"
+	},
+	"boucher_3": {
+		"x": 0,
+		"y": 486,
+		"definition": "boucher_3"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 552,
+		"definition": "palier_5"
+	},
+	"troupeau_4": {
+		"x": 0,
+		"y": 588,
+		"definition": "troupeau_4"
+	},
+	"boucher_4": {
+		"x": 0,
+		"y": 624,
+		"definition": "boucher_4"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 690,
+		"definition": "palier_6"
+	},
+	"tondeur_2": {
+		"x": 0,
+		"y": 726,
+		"definition": "tondeur_2"
+	}
+}

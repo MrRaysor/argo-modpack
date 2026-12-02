@@ -1,0 +1,30 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_10",
+    "color": "#B87333"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "10"
+      ],
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "minecraft:spyglass",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#6E4B2A",
+    "accent": "#B87333"
+  }
+}

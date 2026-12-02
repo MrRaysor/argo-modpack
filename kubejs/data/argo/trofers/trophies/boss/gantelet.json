@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.gantelet",
+    "color": "#FF7A1A"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte2",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "bosses_of_mass_destruction:gauntlet"
+  },
+  "display": {
+    "scale": 0.1
+  },
+  "colors": {
+    "base": "#2B2B2B",
+    "accent": "#FF7A1A"
+  }
+}

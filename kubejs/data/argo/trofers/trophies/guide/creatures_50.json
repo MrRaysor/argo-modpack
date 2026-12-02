@@ -1,0 +1,25 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_50",
+    "color": "#F2C94C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "50"
+      ],
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:sniffer"
+  },
+  "display": {
+    "scale": 0.175
+  },
+  "colors": {
+    "base": "#4F4F4F",
+    "accent": "#F2C94C"
+  }
+}

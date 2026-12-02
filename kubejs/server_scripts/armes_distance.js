@@ -1,0 +1,200 @@
+// Armes à distance ramenées au plafond de dégâts par seconde de leur acte (consigne de l'utilisateur du 2026-11-30 :
+// même critère qu'au corps à corps ; effets spéciaux gardés tant que les chunks revendiqués sont protégés). Étude,
+// mesures et modèle : docs/etudes/armes_distance.md, scripts/armes_distance.py (qui relit les tables ci-dessous).
+// 1. Cadence : une flèche spéciale (DivineRPG, Ice and Fire) se bande au rythme d'un arc ordinaire, pleine charge en
+//    20 ticks, quel que soit l'arc ; les arcs rapides de DivineRPG (ombre, glaçon, Wildwood, Skythern, halite,
+//    crépuscule) et ceux de Mystical Agriculture gardent leur cadence avec les autres flèches. La charge annoncée par
+//    l'arc (ArrowLooseEvent) est ramenée au nombre réel de ticks bandés.
+// 2. Dégâts : multipliés à l'impact pour les flèches fortes et la flamme du lance-flammes de Mekanism, tirées par un
+//    joueur ou sans tireur (distributeur) ; l'explosion d'une flèche (feu d'âme) compte aussi, sa source directe étant
+//    la flèche. Les flèches des créatures restent intactes.
+// 3. Recharge : Golden Fury, un tir par 12 ticks au lieu de 4 (champ « cooldown » de l'arme de DivineRPG).
+// 4. Protection : les explosions ne cassent rien dans les chunks revendiqués (FTB Chunks, réglages de l'équipe :
+//    def_allow_explosions false, protect_unknown_explosions true). Les projectiles qui posent du feu ou changent un
+//    bloc sans passer par une explosion (flamme du lance-flammes, étincelles d'Eden, petites boules de feu) sont
+//    arrêtés à l'impact (ProjectileImpactEvent) dans un chunk revendiqué ou à 4 blocs d'un tel chunk : ni feu ni fonte
+//    de blocs (FTB Chunks n'empêche que la propagation du feu, pas la combustion d'un bloc voisin). Les balles de blaze
+//    de Reliquary ne passent pas par cet événement : suivies à chaque tick, elles s'éteignent à l'approche d'un tel
+//    chunk.
+const ARGO_DIST_SPECIALES = ['divinerpg:', 'iceandfire:']
+// Entité du projectile : facteur appliqué à ses dégâts (plafonds de docs/etudes/armes_distance.md). Wildwood et os de
+// dragon : 0,65 → 0,6 le 2026-11-30 (plafond de l'acte III ramené de 44 à 37 avec la dague en glaçon ; arc de tempête de
+// neige + ces flèches : 41 → 38 par seconde).
+const ARGO_DIST_FACTEURS = {
+  'divinerpg:fury_arrow': 0.6,
+  'divinerpg:wildwood_arrow': 0.6,
+  'divinerpg:ever_arrow': 0.45,
+  'divinerpg:soulfire_arrow': 0.85,
+  'iceandfire:dragon_arrow': 0.6,
+  'iceandfire:hydra_arrow': 0.6,
+  'iceandfire:stymphalian_arrow': 0.8,
+  'iceandfire:sea_serpent_arrow': 0.85,
+  'mekanism:flame': 0.8
+}
+// Arme de DivineRPG : ticks de recharge entre deux tirs
+const ARGO_DIST_RECHARGES = {
+  'divinerpg:golden_fury': 12
+}
+// Projectile : impacts arrêtés dans un chunk revendiqué (« bloc » : seulement contre un bloc)
+const ARGO_DIST_FEU = { 'mekanism:flame': 'bloc', 'minecraft:small_fireball': 'bloc', 'divinerpg:eden_sparkles': 'tout' }
+// Projectiles sans ProjectileImpactEvent, retirés dès qu'ils approchent d'un chunk revendiqué
+const ARGO_DIST_SUIVIS = { 'reliquary:blaze_shot': true }
+
+const ArgoDistArcDrpg = Java.loadClass('divinerpg.items.ranged.ItemBow')
+const ArgoDistArcMa = Java.loadClass('com.blakebr0.cucumber.item.tool.BaseBowItem')
+const ArgoDistReg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+const ArgoDistId = Java.loadClass('net.minecraft.resources.ResourceLocation')
+const ArgoDistChunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
+const ArgoDistPosChunk = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
+const ArgoDistBloc = Java.loadClass('net.minecraft.core.BlockPos')
+
+// Une exception dans un gestionnaire d'événement natif ferait tomber le serveur : rattrapée, écrite une fois
+const argoDistErreurs = {}
+const argoDistErreur = (ou, err) => {
+  if (argoDistErreurs[ou]) return
+  argoDistErreurs[ou] = true
+  console.error('armes_distance : ' + ou + ' : ' + err)
+}
+
+const argoDistSpeciale = id => ARGO_DIST_SPECIALES.some(e => id.indexOf(e) === 0)
+
+// Munition que l'arc va tirer : celle du joueur, ou la flèche infinie de l'arc de DivineRPG (même règle que son code)
+const argoDistMunition = (joueur, arc, objet) => {
+  let munition = joueur.getProjectile(arc)
+  let id = munition.isEmpty() ? '' : String(munition.id)
+  let infinie = objet instanceof ArgoDistArcDrpg ? objet.infinityArrow : null
+  if (infinie) {
+    let idInfinie = String(ArgoDistReg.ITEM.getKey(infinie.get()))
+    if (id === '' || id === idInfinie) return idInfinie
+  }
+  return id
+}
+
+// Ticks réellement bandés : DivineRPG annonce ticks × 72 000 / durée de l'arc, Mystical Agriculture ticks × tension
+const argoDistTicks = (arc, objet, charge) => {
+  if (objet instanceof ArgoDistArcDrpg) {
+    let duree = objet.useDuration
+    return duree < 72000 ? Math.ceil(charge * duree / 72000 - 1e-6) : -1
+  }
+  if (objet instanceof ArgoDistArcMa) {
+    let tension = objet.getDrawSpeedMulti(arc)
+    return tension > 1 ? Math.ceil(charge / tension - 1e-6) : -1
+  }
+  return -1
+}
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.player.ArrowLooseEvent'), event => {
+  try {
+    if (event.getLevel().isClientSide()) return
+    let arc = event.getBow()
+    let objet = arc.getItem()
+    let charge = event.getCharge()
+    let ticks = argoDistTicks(arc, objet, charge)
+    if (ticks < 0 || ticks >= charge) return
+    if (!argoDistSpeciale(argoDistMunition(event.getEntity(), arc, objet))) return
+    event.setCharge(ticks)
+  } catch (err) {
+    argoDistErreur('charge', err)
+  }
+})
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
+  try {
+    let source = event.getSource()
+    let direct = source.immediate
+    if (!direct) return
+    let facteur = ARGO_DIST_FACTEURS[String(direct.type)]
+    if (!facteur) return
+    let auteur = source.actual
+    if (auteur && !auteur.isPlayer()) return
+    event.setAmount(event.getAmount() * facteur)
+  } catch (err) {
+    argoDistErreur('dégâts', err)
+  }
+})
+
+// Chunk revendiqué au point d'impact ou à 4 blocs (le feu se pose sur le bloc voisin)
+const argoDistRevendique = (niveau, x, y, z) => {
+  let api = ArgoDistChunks.api()
+  if (!api.isManagerLoaded()) return false
+  let gestion = api.getManager()
+  let revendique = false
+  ;[[0, 0], [4, 4], [4, -4], [-4, 4], [-4, -4]].forEach(d => {
+    if (!revendique && gestion.getChunk(new ArgoDistPosChunk(niveau, ArgoDistBloc.containing(x + d[0], y, z + d[1])))) {
+      revendique = true
+    }
+  })
+  return revendique
+}
+
+// En cas d'erreur sur un projectile de la liste, l'impact est arrêté (prudence : les bases d'abord)
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.ProjectileImpactEvent'), event => {
+  let projectile = null
+  let genre = null
+  let arreter = false
+  try {
+    projectile = event.getProjectile()
+    genre = ARGO_DIST_FEU[String(projectile.type)]
+    if (!genre) return
+    let impact = event.getRayTraceResult()
+    if (genre === 'bloc' && String(impact.getType()) !== 'BLOCK') return
+    let lieu = impact.getLocation()
+    arreter = argoDistRevendique(projectile.level, lieu.x(), lieu.y(), lieu.z())
+  } catch (err) {
+    arreter = !!genre
+    argoDistErreur('impact', err)
+  }
+  if (!arreter) return
+  event.setCanceled(true)
+  try {
+    projectile.discard()
+  } catch (err) {
+    argoDistErreur('impact', err)
+  }
+})
+
+// Balles suivies dès leur entrée dans un monde (toutes les entités passent ici : le type est lu d'abord)
+const argoDistSuivis = {}
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {
+  try {
+    if (event.getLevel().isClientSide()) return
+    let e = event.getEntity()
+    if (ARGO_DIST_SUIVIS[String(e.type)]) argoDistSuivis[String(e.uuid)] = e
+  } catch (err) {
+    argoDistErreur('suivi', err)
+  }
+})
+
+// Position actuelle et deux ticks plus loin : une balle ne peut pas sauter la marge de 4 blocs
+ServerEvents.tick(event => {
+  Object.keys(argoDistSuivis).forEach(k => {
+    let e = argoDistSuivis[k]
+    try {
+      if (e.isRemoved()) {
+        delete argoDistSuivis[k]
+        return
+      }
+      let vx = 2 * e.getMotionX()
+      let niveau = e.level
+      if (argoDistRevendique(niveau, e.getX(), e.getY(), e.getZ()) ||
+          argoDistRevendique(niveau, e.getX() + vx, e.getY() + 2 * e.getMotionY(), e.getZ() + 2 * e.getMotionZ())) {
+        delete argoDistSuivis[k]
+        e.discard()
+      }
+    } catch (err) {
+      delete argoDistSuivis[k]
+      argoDistErreur('balles', err)
+    }
+  })
+})
+
+Object.keys(ARGO_DIST_RECHARGES).forEach(id => {
+  let objet = null
+  try {
+    objet = ArgoDistReg.ITEM.get(ArgoDistId.parse(id))
+    if (typeof objet.cooldown !== 'number') throw new Error('pas de champ cooldown')
+    objet.cooldown = ARGO_DIST_RECHARGES[id]
+  } catch (err) {
+    console.error('armes_distance : recharge de ' + id + ' : ' + err)
+  }
+})

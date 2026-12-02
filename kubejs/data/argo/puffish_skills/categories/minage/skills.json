@@ -1,0 +1,108 @@
+{
+	"pioche_agile_1": {
+		"x": 0,
+		"y": 0,
+		"definition": "pioche_agile_1",
+		"root": true
+	},
+	"long_bras": {
+		"x": -20,
+		"y": 36,
+		"definition": "long_bras"
+	},
+	"mineur_des_fonds": {
+		"x": 20,
+		"y": 36,
+		"definition": "mineur_des_fonds"
+	},
+	"pioche_agile_2": {
+		"x": 0,
+		"y": 72,
+		"definition": "pioche_agile_2"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 138,
+		"definition": "palier_2"
+	},
+	"pioche_rapide": {
+		"x": 0,
+		"y": 174,
+		"definition": "pioche_rapide"
+	},
+	"filon": {
+		"x": -20,
+		"y": 210,
+		"definition": "filon"
+	},
+	"long_bras_2": {
+		"x": 20,
+		"y": 210,
+		"definition": "long_bras_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 276,
+		"definition": "palier_3"
+	},
+	"pioche_vive": {
+		"x": 0,
+		"y": 312,
+		"definition": "pioche_vive"
+	},
+	"mineur_des_abysses": {
+		"x": -20,
+		"y": 348,
+		"definition": "mineur_des_abysses"
+	},
+	"veine": {
+		"x": 20,
+		"y": 348,
+		"definition": "veine"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 414,
+		"definition": "palier_4"
+	},
+	"pioche_ardente": {
+		"x": 0,
+		"y": 450,
+		"definition": "pioche_ardente"
+	},
+	"long_bras_3": {
+		"x": 0,
+		"y": 486,
+		"definition": "long_bras_3"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 552,
+		"definition": "palier_5"
+	},
+	"pioche_runique": {
+		"x": 0,
+		"y": 588,
+		"definition": "pioche_runique"
+	},
+	"pioche_affutee": {
+		"x": 0,
+		"y": 624,
+		"definition": "pioche_affutee"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 690,
+		"definition": "palier_6"
+	},
+	"pioche_stellaire": {
+		"x": 0,
+		"y": 726,
+		"definition": "pioche_stellaire"
+	},
+	"coeur_de_la_terre": {
+		"x": 0,
+		"y": 762,
+		"definition": "coeur_de_la_terre"
+	}
+}
