@@ -929,6 +929,10 @@ file = "kubejs/server_scripts/enclume.js"
 hash = "71d207bd1a5b1130ba65566766481f785e2efa941392d7703a22f3f5a7656e11"
 
 [[files]]
+file = "kubejs/server_scripts/equipe.js"
+hash = "cc9e1288c8ca8604316ad36b59cc70f56c1efb463057838baee3d078f2f5d467"
+
+[[files]]
 file = "kubejs/server_scripts/gardiens.js"
 hash = "2fb60fb9a452b502ab14bbd6081ebda1a9d474d635f3ded55e3fdcf1be512147"
 
