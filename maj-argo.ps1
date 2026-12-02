@@ -9,6 +9,7 @@ $Instance = ""
 if ($args.Count -gt 0) { $Instance = [string]$args[0] }
 $ErrorActionPreference = "Stop"
 $Pack = "https://raw.githubusercontent.com/MrRaysor/argo-modpack/main/pack.toml"
+if ($env:ARGO_PACK) { $Pack = $env:ARGO_PACK }  # essais : une version precise du depot
 $Bootstrap = "https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar"
 $CurseForge = Join-Path $env:USERPROFILE "curseforge\minecraft"
 
