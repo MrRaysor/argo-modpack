@@ -1,0 +1,1366 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mahou"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "mahoutsukai:guidebook"
+	}
+	id: "128228ADB7161EBF"
+	order_index: 21
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mahoutsukai:guidebook"
+			}
+			id: "4F962143AE3858F5"
+			rewards: [
+				{
+					id: "4FDD941E400802BD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "397130DA4090DF23"
+					item: {
+						count: 1
+						id: "mahoutsukai:guidebook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mahoutsukai:dagger"
+			}
+			id: "4E8A7757302158D4"
+			rewards: [
+				{
+					id: "643388BB578EAE94"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:root"
+					criterion: ""
+					id: "476794EFCDAF9ED5"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "5E6B7C5EBF60BCEC"
+			rewards: [
+				{
+					id: "2C0AD299157D05F3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "08D50F6D073B71E3"
+					item: {
+						count: 1
+						id: "mahoutsukai:dagger"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "7DBDB3BF4A9FBAED"
+			rewards: [
+				{
+					id: "3A2521C783598616"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "084210426961404E"
+					item: {
+						count: 1
+						id: "mahoutsukai:hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7DBDB3BF4A9FBAED"]
+			icon: {
+				id: "mahoutsukai:powdered_diamond"
+			}
+			id: "60CA7058265FD671"
+			rewards: [
+				{
+					id: "581B685B781B7508"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "33E41482F3E336C4"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "7E57AF338AD98614"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_gold"
+					}
+					type: "item"
+				}
+				{
+					id: "5A49135EF575DDBE"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "29F7F30545918220"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_emerald"
+					}
+					type: "item"
+				}
+				{
+					id: "4386D30A6759BDB1"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_ender"
+					}
+					type: "item"
+				}
+				{
+					id: "5B922B17C14F84CF"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_quartz"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "47D52CFB11C8CC58"
+			rewards: [
+				{
+					id: "4615375F0E6E65C6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7988F2551F0C61C3"
+					item: {
+						count: 1
+						id: "mahoutsukai:mortar_and_pestle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5E6B7C5EBF60BCEC"]
+			id: "1405FA3138D089CC"
+			rewards: [
+				{
+					id: "102DE38F21045160"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0D1A61A8125C615C"
+					item: {
+						count: 1
+						id: "mahoutsukai:spell_cloth"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1405FA3138D089CC", "60CA7058265FD671"]
+			id: "736E4B0CEF1B7CD7"
+			rewards: [
+				{
+					id: "3EB7AE1DA8E9E29C"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "7A9E3ED55EBFFC4E"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3F728897539D7D6F"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_projection"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.25d
+		}
+		{
+			id: "0668646122C75C3B"
+			rewards: [
+				{
+					id: "4C9F25BAB724593D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "30BAC07F3E5A3B95"
+					item: {
+						count: 1
+						id: "mahoutsukai:attuned_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["60CA7058265FD671"]
+			id: "2550E1A4D355E5FD"
+			rewards: [
+				{
+					id: "1DC38B7446A4CA85"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "010E488A52C00E11"
+					item: {
+						count: 1
+						id: "mahoutsukai:mana_circuit_magitech"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1405FA3138D089CC", "60CA7058265FD671"]
+			id: "139CE375F57C7273"
+			rewards: [
+				{
+					id: "2D2D43DE31F3B949"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "034CE6D84650DAA9"
+					item: {
+						count: 1
+						id: "mahoutsukai:mystic_code"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "mahoutsukai:scroll_boundary_tangible"
+			}
+			id: "1D52EF7FFC5EA204"
+			rewards: [
+				{
+					id: "6D91604BD1A1F0DF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "53B886056692E19A"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_alarm_barrier"
+					type: "observation"
+				}
+				{
+					id: "43A5F367E0909CD9"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_tangible_barrier"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mahoutsukai:scroll_ascension"
+			}
+			id: "095BEA346FF246CD"
+			rewards: [
+				{
+					id: "2DB35655E716482A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1AF2C591F9DEDA30"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_ascension"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			id: "6E1E7DAE8A957DBF"
+			rewards: [
+				{
+					id: "6DD0E61DE1C9D920"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "050A4A6CC307E3A2"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_summon_familiar"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "mahoutsukai:powdered_emerald"
+			}
+			id: "4802A77E167414CC"
+			rewards: [
+				{
+					id: "7015663B28994753"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "729C0DE7311CCA3D"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_contract"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "6C7FCFAAD78D1F42"
+			rewards: [
+				{
+					id: "5F2B003261B3DC05"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "3B3F8F70CFDE3309"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_chronal_exchange"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			id: "6F0A2652C2D48184"
+			rewards: [
+				{
+					id: "3267B61E15AA2EAD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "262DB0877C4AD403"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_geas"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			id: "696556A5234F45A0"
+			rewards: [
+				{
+					id: "4274C4ACF54F6727"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "0FBF7CE684C7016A"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_projectile_displacement"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			id: "2FE908C5F5ADFA28"
+			rewards: [
+				{
+					id: "660AC73A7DF9F0D1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "5FC08126F2AA052D"
+					item: {
+						count: 1
+						id: "mahoutsukai:powdered_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["2FE908C5F5ADFA28"]
+			id: "6044E133491B1137"
+			rewards: [
+				{
+					id: "44D2F50CCEB21736"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "1E60363516FB509D"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_fay_sight"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["6044E133491B1137"]
+			id: "321F6CE96CE7D07A"
+			rewards: [
+				{
+					id: "0BF5E1964C982820"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0081241CABAB3940"
+					item: {
+						count: 1
+						id: "mahoutsukai:fae_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["321F6CE96CE7D07A"]
+			id: "7B962F95848EEC87"
+			rewards: [
+				{
+					id: "1091FCC8C10C38D2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "317B4B0705633E1B"
+					item: {
+						count: 1
+						id: "mahoutsukai:mana_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["321F6CE96CE7D07A"]
+			id: "7ADAAC49D04162C8"
+			rewards: [
+				{
+					id: "07C0C7532A17122B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "2B17953288A0C25C"
+					item: {
+						count: 1
+						id: "mahoutsukai:mystic_code_first_sorcery"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2FE908C5F5ADFA28"]
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "510498A8F42592FB"
+			rewards: [
+				{
+					id: "568D7317B351585D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "38BD30577C16B445"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_scrying"
+					type: "observation"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["510498A8F42592FB"]
+			icon: {
+				id: "mahoutsukai:kodoku"
+			}
+			id: "6FD287D29A59BAB9"
+			optional: true
+			rewards: [
+				{
+					id: "571F09059E8DE9BE"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:kodoku"
+					criterion: ""
+					id: "432906F9AF8D120B"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			id: "5CDBD01399826509"
+			rewards: [
+				{
+					id: "1218D137F6758B53"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "44C58F3C66DF6129"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_strengthening"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CDBD01399826509"]
+			id: "3D66C8CDFBA68ABC"
+			rewards: [
+				{
+					id: "10A9B46D9A4F436F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "36B867ACBB2034CB"
+					item: {
+						count: 1
+						id: "mahoutsukai:staff_emrys"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["5CDBD01399826509"]
+			id: "56B7C5EFE1C73F87"
+			optional: true
+			rewards: [
+				{
+					id: "6C53BE808068E936"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					id: "31DE77E41893114C"
+					item: {
+						count: 1
+						id: "mahoutsukai:nobu"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["5CDBD01399826509"]
+			id: "358390A1A1507147"
+			optional: true
+			rewards: [
+				{
+					id: "15702C73D1A90543"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "43AD314BA60F8B9E"
+					item: {
+						count: 1
+						id: "mahoutsukai:william"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "mahoutsukai:powdered_gold"
+			}
+			id: "6518A663C5950CB4"
+			rewards: [
+				{
+					id: "594A571B92121410"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "1722B01D6F53BBDD"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_alchemical_exchange"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "mahoutsukai:powdered_ender"
+			}
+			id: "184A6678C20A3A17"
+			rewards: [
+				{
+					id: "5F08B2A2BC224010"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "199E449E7C47F6C2"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_equivalent_displacement"
+					type: "observation"
+				}
+			]
+			x: 10.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "minecraft:water_bucket"
+			}
+			id: "7DB49E02A44017F3"
+			rewards: [
+				{
+					id: "5D00F0A67205F8D9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "2DE323ED48E7D2A8"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mahoutsukai:mahoujin_power_consolidation"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["7DB49E02A44017F3"]
+			id: "1D50938311E525B3"
+			rewards: [
+				{
+					id: "3E42DCDC9DCACB06"
+					type: "xp"
+					xp: 600
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "2FBDB6A8A4DFDBB1"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3B824B36900BBE82"
+					item: {
+						count: 1
+						id: "mahoutsukai:caliburn"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 18.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "1E9676D58A8AD64C"
+			rewards: [
+				{
+					id: "5718B8335DBCD4BF"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "45DB3E2118D43AB7"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_borrowed_authority"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "3D10C7D84A29DA24"
+			rewards: [
+				{
+					id: "46FF130D4D061BB9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "08532D3E67D652B9"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_rho_aias"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "6E8F812F79827466"
+			rewards: [
+				{
+					id: "13336EF3C6808C1A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "29CBACBFE1B67ADB"
+					item: {
+						count: 1
+						id: "mahoutsukai:spatial_disorientation_staff"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["6E8F812F79827466"]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "35D927A4F4EF17C2"
+			optional: true
+			rewards: [
+				{
+					id: "19269973741A7475"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:flying_pigs"
+					criterion: ""
+					id: "7D4D5D0DCE57ECE6"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 20.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "2F0B1CDE736E4C6B"
+			rewards: [
+				{
+					id: "09E61E16FB925C0D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "3AA2D540775EF64D"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_mystic_eyes"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "789ECEEB363CDC07"
+			rewards: [
+				{
+					id: "303DE23168A80820"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "30FD42126E1AAECE"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_black_flame"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			id: "49226CCABEAE37CE"
+			rewards: [
+				{
+					id: "03A8872109A44809"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "46C5CBA6B98F219C"
+					item: {
+						count: 1
+						id: "mahoutsukai:theripper"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			id: "254D944DCDD906E3"
+			rewards: [
+				{
+					id: "2C89CD5F387ABA0B"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "7F7871FB2A0BE470"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_damage_exchange"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			id: "4BE9BCE5E620E220"
+			rewards: [
+				{
+					id: "5626AFFA102AAC0E"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "1BABEAE4DCC400D3"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_immunity_exchange"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			id: "5816009FE93C7E09"
+			rewards: [
+				{
+					id: "77DBC8AB184D2263"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "5F086313FE35397C"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_death_collection"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "mahoutsukai:scroll_gandr"
+			}
+			id: "15A04E3507A9528D"
+			rewards: [
+				{
+					id: "71D11C5D9E66D619"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "20D3D7C336153A1D"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:gandr"
+					criterion: ""
+					id: "24CC68BED01FBD5B"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 22.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			id: "4AA3C0EE92ED2A8E"
+			rewards: [
+				{
+					id: "49B8031F3E330049"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "7913913AB8D5D025"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_retribution"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "mahoutsukai:scroll_selective_displacement"
+			}
+			id: "3DF32194365C337A"
+			optional: true
+			rewards: [
+				{
+					id: "31AE7F320A702BD0"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:boogie_woogie"
+					criterion: ""
+					id: "24898474A81929F3"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 25.5d
+		}
+		{
+			dependencies: ["254D944DCDD906E3", "4BE9BCE5E620E220", "5816009FE93C7E09"]
+			id: "35C7283E57913BD0"
+			optional: true
+			rewards: [
+				{
+					id: "292DAB2FBABFDAF9"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					id: "0167927C3AF9764D"
+					item: {
+						count: 1
+						id: "mahoutsukai:replica"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 21.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			id: "76A09CE9BA849E14"
+			rewards: [
+				{
+					id: "057AF22EAF6AE716"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "2486CFD2ADDF6214"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_reality_marble"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 27.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "mahoutsukai:treasury_projection_gauntlet"
+			}
+			id: "4216184151D0209E"
+			rewards: [
+				{
+					id: "32C47E74DB0F23F8"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "382C3E468FCD81EA"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:treasury_projection"
+					criterion: ""
+					id: "2AA885EB2F65D225"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "mahoutsukai:mystic_staff"
+			}
+			id: "09BCAB6600489552"
+			rewards: [
+				{
+					id: "4BE8A104AE48A0E2"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:bakuretsu"
+					criterion: ""
+					id: "2298A95BDDA5DCE4"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "mahoutsukai:scroll_cup_of_heaven"
+			}
+			id: "25A12E8D6B50349D"
+			rewards: [
+				{
+					id: "1C96255684E3A2A1"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "mahoutsukai:lesser_grail"
+					criterion: ""
+					id: "4877E46D3F687D1F"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 31.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			id: "154ECDCAD9F95ACB"
+			rewards: [
+				{
+					id: "6CF7C670545865D1"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "432D3532E33EC148"
+					item: {
+						count: 1
+						id: "mahoutsukai:rule_breaker"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 33.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			id: "30F6C5FA6D17A309"
+			rewards: [
+				{
+					id: "2F01F705DEEE2A46"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "3A2FB00197F7F6CD"
+					item: {
+						count: 1
+						id: "mahoutsukai:clarent"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 34.5d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			id: "3191670BE8AFBD37"
+			rewards: [
+				{
+					id: "3C62C7541D6588F2"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					elevate_perms: true
+					id: "4F37CABA694F6D90"
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "46EF0C03C46441EC"
+					item: {
+						count: 1
+						id: "mahoutsukai:scroll_fallen_down"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 36.0d
+		}
+	]
+}

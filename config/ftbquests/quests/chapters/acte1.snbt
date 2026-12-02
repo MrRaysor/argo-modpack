@@ -1552,7 +1552,7 @@
 				}
 			]
 			x: 0.0d
-			y: 33.0d
+			y: 33.75d
 		}
 		{
 			dependencies: ["2271A94F900FF6A5"]
@@ -1592,7 +1592,7 @@
 				}
 			]
 			x: 2.0d
-			y: 33.0d
+			y: 33.75d
 		}
 		{
 			dependencies: ["683AB5580C9D8D21"]
@@ -1613,7 +1613,7 @@
 				}
 			]
 			x: 0.0d
-			y: 31.5d
+			y: 32.25d
 		}
 		{
 			dependencies: ["2E8DA6187AA73A02"]
@@ -1642,7 +1642,7 @@
 				}
 			]
 			x: 2.0d
-			y: 31.5d
+			y: 32.25d
 		}
 		{
 			dependencies: ["712AD02C1EF352D0"]
@@ -1688,7 +1688,7 @@
 				}
 			]
 			x: 0.0d
-			y: 34.5d
+			y: 35.25d
 		}
 		{
 			dependencies: ["015612D1A412DE46"]
@@ -1728,7 +1728,7 @@
 				}
 			]
 			x: 2.0d
-			y: 34.5d
+			y: 35.25d
 		}
 		{
 			dependencies: ["46FEA843062938CF"]
@@ -1753,7 +1753,38 @@
 				}
 			]
 			x: 4.0d
-			y: 34.5d
+			y: 36.0d
+		}
+		{
+			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "2FAC692513C70172"
+			rewards: [
+				{
+					id: "3F6B18C1DDFD84A2"
+					item: {
+						count: 1
+						id: "explorerscompass:explorerscompass"
+					}
+					type: "item"
+				}
+				{
+					id: "0382990E2333CE78"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "335E3CD65333C21B"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 33.0d
 		}
 		{
 			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF"]
@@ -1870,7 +1901,7 @@
 				}
 			]
 			x: 4.0d
-			y: 33.0d
+			y: 34.5d
 		}
 	]
 }

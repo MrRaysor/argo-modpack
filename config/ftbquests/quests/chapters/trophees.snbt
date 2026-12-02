@@ -118,6 +118,14 @@
 					type: "xp"
 					xp: 200
 				}
+				{
+					id: "51A8EBC7B66936F3"
+					item: {
+						count: 1
+						id: "naturescompass:naturescompass"
+					}
+					type: "item"
+				}
 			]
 			tasks: [
 				{

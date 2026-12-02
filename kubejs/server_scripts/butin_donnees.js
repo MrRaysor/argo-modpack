@@ -723,6 +723,7 @@ const ARGO_DIMENSIONS_ACTE = {
   "divinerpg:skythern": 4,
   "divinerpg:vethea": 6,
   "divinerpg:wildwood": 3,
+  "mahoutsukai:reality_marble": 1,
   "minecraft:overworld": 1,
   "minecraft:the_end": 5,
   "minecraft:the_nether": 2,

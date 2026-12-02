@@ -37,6 +37,10 @@ file = "config/divinerpg/client.toml"
 hash = "6ee66d7710595fba7196ec15d473890842f7417792742b8c49fe72bf58d84bdc"
 
 [[files]]
+file = "config/explorerscompass-common.toml"
+hash = "4b4acbc476dbb84236c6fbf10122f8f710ed25c9e3a7016a73a2da659d186ce7"
+
+[[files]]
 file = "config/ftbchunks-world.snbt"
 hash = "a240baf374181efc156629cdc479937222ef484b78fae1e6db15407acd4bcea3"
 
@@ -50,7 +54,7 @@ hash = "bb05c295a9d5e9f22594eee2644ee13c289605c341daf99f3c7ee1b4ac3f7b7c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte1.snbt"
-hash = "cd6bb5dbda90575357fc6b3f4d2b1950e435a58230c0bb746730555cbb6e2094"
+hash = "0f9bf12fd0443b30c11bdd5d94445128f7f25cb8bbd7c05c84906e7c47d26423"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte2.snbt"
@@ -101,6 +105,10 @@ file = "config/ftbquests/quests/chapters/energie.snbt"
 hash = "c433b9a6ed0057818085ac83bc9940b7de449e6fe510721886f6079ace21560b"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/mahou.snbt"
+hash = "01e4b75035afccb6b7382b319c48a98eacb490f1c3f9a3bc5b7365ee28813086"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
 hash = "548dbab2b7da336a381ef5b1d7cfc5553c0184d53f613e91559bec1bdce5225e"
 
@@ -126,7 +134,7 @@ hash = "df0d0f7c557551145df2d1cfdb1269c33395e445916ab4e456580aa8a777b489"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trophees.snbt"
-hash = "062b6a93a1404ef4acc0775bbd6d6bce56f263d07b0aeaca8faeca0dfbb9ee1e"
+hash = "25a37c9aca7f1a1e4b35e28b9ece3fb929452220096461cc2c3387a57c1aac7e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -134,11 +142,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f8bbcd9e711971ed97c32211745f954892b883dc55524754c151f9e0d2ff1260"
+hash = "d7f231df3a2b46269a872f96e9e3dd9fdc361f1dd909a6f509b129617e737698"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "f8bbcd9e711971ed97c32211745f954892b883dc55524754c151f9e0d2ff1260"
+hash = "d7f231df3a2b46269a872f96e9e3dd9fdc361f1dd909a6f509b129617e737698"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -173,12 +181,24 @@ file = "config/lunar-common.toml"
 hash = "2e0444cda914d1668a4326b9b9d03c6cff5147d24536c8200d94ebc5ab9524e5"
 
 [[files]]
+file = "config/mahoutsukai-client.toml"
+hash = "2dd34c125ccec7f672a68a618c48943b7f6ac2aee623fcd209801b7001d2b7d5"
+
+[[files]]
+file = "config/mahoutsukai-server.toml"
+hash = "d475c9ffb5b0a93af9a126bfabc2882df03a2ba8dfb091625d2c115258124600"
+
+[[files]]
 file = "config/minecolonies-server.toml"
 hash = "2d76889830dc95849b9c70e48eb0108300db92e5305852cd2dc7f5d4aa0e83a9"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
 hash = "36ac765541a97cc5f84eaace95dbad9cb3b8eaf5908faacaa252ed5c0402d59f"
+
+[[files]]
+file = "config/naturescompass-common.toml"
+hash = "21a04de4a01dec9f00d7d6bb0149fb438139bda6a374edeb831f5e14d4a97cc9"
 
 [[files]]
 file = "config/pylons-server.toml"
@@ -869,12 +889,16 @@ file = "kubejs/server_scripts/boss_joueurs.js"
 hash = "6b39206e48508c4abfaf8b8c6c0ff3f43a290c10a2fb3a1f06b5d52fb49a4236"
 
 [[files]]
+file = "kubejs/server_scripts/boussoles.js"
+hash = "4e5045d2da3ccd25254fa05393cac8373d26a3d16ac27cf9db9d0a3a7ff6e2af"
+
+[[files]]
 file = "kubejs/server_scripts/butin.js"
 hash = "15ba8541740c080e1891cafbcfae1a8315c5228aa8d609b74edbfa557f9c793c"
 
 [[files]]
 file = "kubejs/server_scripts/butin_donnees.js"
-hash = "25352d7e3fdb42b7b9e181d78e79f8329b2874d3dc5b8a436d2f08836ea62a86"
+hash = "8135783dcd3b770fee6ceb7a6bdb195fc6b0defa7bcc93c067a21677939ef89b"
 
 [[files]]
 file = "kubejs/server_scripts/cles.js"
@@ -921,6 +945,10 @@ file = "kubejs/server_scripts/iceandfire.js"
 hash = "5f349ee295a7f94721242f529542cc59300332ae4ba7c9257ade5eb0d10d2fe7"
 
 [[files]]
+file = "kubejs/server_scripts/mahou.js"
+hash = "da01a9fa676aac45a81d060c3525a068a043fb7d756b6b3fd802974df898ff07"
+
+[[files]]
 file = "kubejs/server_scripts/mekanism_sans_qio.js"
 hash = "c39bb1d038cf08a0e059312d94a98484c8a5049115e80995724d795bc614585b"
 
@@ -946,7 +974,11 @@ hash = "31f17b0ae56fd54a804fab3e430a8d3781035f08b8524ad6e132ad279f89b827"
 
 [[files]]
 file = "kubejs/server_scripts/recolte_donnees.js"
-hash = "ec6361bf3acff61a5c46f87a7c1ba20d47fda3d0acb4925485846539d68c12d1"
+hash = "f3f3707f256e75490b6dd21e07fa449af5229c843a5984765f35198eeb984a09"
+
+[[files]]
+file = "kubejs/server_scripts/sommeil.js"
+hash = "627ced8a44df0f0bb9a1408b6f0f6bc1a9243cea0cab15a6a71ecdc7280deec9"
 
 [[files]]
 file = "kubejs/server_scripts/structures.js"
@@ -1227,6 +1259,11 @@ hash = "5b4cf86b180698a378f64acb7a95cdb1c119b8486a8b9f280232b48cb4e5f294"
 metafile = true
 
 [[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
+metafile = true
+
+[[files]]
 file = "mods/explorify.pw.toml"
 hash = "ce332988cf7bf001e5589d3c42e5f59ba096fad100bff7036b06adae898286a2"
 metafile = true
@@ -1502,6 +1539,11 @@ hash = "ac98e546876eac4589d1f4abd72a77ea9c15a95f1b139be7d8eec963c94ed6a2"
 metafile = true
 
 [[files]]
+file = "mods/mahou-tsukai.pw.toml"
+hash = "1425b35c6f55435c7d0036283c283fd7b9969f248ad314622baa4da1a2267147"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-ad-astra-ores.pw.toml"
 hash = "5602c989e226cfc87804146dd918a7b5f3f40846f6ed113767d1f369944b36d1"
 metafile = true
@@ -1769,11 +1811,6 @@ metafile = true
 [[files]]
 file = "mods/storage-drawers.pw.toml"
 hash = "9f0cd1d096b591cb49077fbe4f95a1e24a93354cd9b4d77e74c49af2d29381cf"
-metafile = true
-
-[[files]]
-file = "mods/structure-compass.pw.toml"
-hash = "c13a3e1416f98724ea057b54958899848298723b4f0d181e410b3f0d93419935"
 metafile = true
 
 [[files]]
