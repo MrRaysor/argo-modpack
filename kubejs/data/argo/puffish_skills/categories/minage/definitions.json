@@ -1,7 +1,7 @@
 {
-	"pioche_agile_1": {
+	"pioche_agile": {
 		"title": "Pioche agile",
-		"description": "Minage : +5 % de vitesse.",
+		"description": "Minage : +3 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -14,8 +14,50 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cadence": {
+		"title": "Cadence",
+		"description": "Minage : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair": {
+		"title": "Flair",
+		"description": "Fortune : +1 niveau une fois sur cinq.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.2,
+					"operation": "addition"
 				}
 			}
 		]
@@ -26,7 +68,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:ladder"
+				"item": "minecraft:stick"
 			}
 		},
 		"cost": 1,
@@ -41,6 +83,48 @@
 			}
 		]
 	},
+	"pioche_vive": {
+		"title": "Pioche vive",
+		"description": "Minage : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"filon": {
+		"title": "Filon",
+		"description": "Fortune : +1 niveau une fois sur cinq.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
 	"mineur_des_fonds": {
 		"title": "Mineur des fonds",
 		"description": "Minage sous l'eau : +50 %.",
@@ -50,7 +134,7 @@
 				"item": "minecraft:prismarine_shard"
 			}
 		},
-		"cost": 1,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -62,23 +146,136 @@
 			}
 		]
 	},
-	"pioche_agile_2": {
-		"title": "Pioche agile",
-		"description": "Minage : +5 % de vitesse.",
+	"percussion": {
+		"title": "Percussion",
+		"description": "Minage : +3 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:stone_pickaxe"
+				"item": "minecraft:diamond_pickaxe"
 			}
 		},
-		"cost": 1,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"prospecteur": {
+		"title": "Prospecteur",
+		"description": "Expérience gagnée (orbes) : +10 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"sang_froid": {
+		"title": "Sang-froid",
+		"description": "Brûlure : 15 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur": {
+		"title": "Foreur",
+		"description": "Minage : +6 % de vitesse. Ferme la voie de la veine riche.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"veine_riche": {
+		"title": "Veine riche",
+		"description": "Fortune : +1 niveau deux fois sur cinq. Ferme la voie du foreur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taupe": {
+		"title": "Taupe",
+		"description": "Portée sur les blocs : +0,5 ; outils : un peu plus rapides (+1, comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_ore"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
 				}
 			}
 		]
@@ -95,13 +292,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pioche_rapide": {
-		"title": "Pioche rapide",
-		"description": "Minage : +10 % de vitesse.",
+	"pioche_agile_2": {
+		"title": "Pioche agile de braise",
+		"description": "Minage : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_pickaxe"
+				"item": "minecraft:stone_pickaxe"
 			}
 		},
 		"cost": 2,
@@ -110,19 +307,229 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.1,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"filon": {
-		"title": "Filon",
-		"description": "Fortune : +1 niveau une fois sur deux.",
+	"cadence_2": {
+		"title": "Cadence de braise",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair_2": {
+		"title": "Flair de braise",
+		"description": "Fortune : +1 niveau 5 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_2": {
+		"title": "Long bras de braise",
+		"description": "Portée sur les blocs : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"pioche_vive_2": {
+		"title": "Pioche vive de braise",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"filon_2": {
+		"title": "Filon de braise",
+		"description": "Fortune : +1 niveau 5 % du temps.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds_2": {
+		"title": "Mineur des fonds de braise",
+		"description": "Minage sous l'eau : +15 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"percussion_2": {
+		"title": "Percussion de braise",
+		"description": "Minage : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"prospecteur_2": {
+		"title": "Prospecteur de braise",
+		"description": "Expérience gagnée (orbes) : +3 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"sang_froid_2": {
+		"title": "Sang-froid de braise",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur_2": {
+		"title": "Foreur de braise",
+		"description": "Minage : +2 % de vitesse. Ferme « Veine riche » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"veine_riche_2": {
+		"title": "Veine riche de braise",
+		"description": "Fortune : +1 niveau 5 % du temps. Ferme « Foreur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
 			}
 		},
 		"cost": 3,
@@ -131,28 +538,28 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:fortune",
-					"value": 0.5,
+					"value": 0.05,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"long_bras_2": {
-		"title": "Long bras",
-		"description": "Portée sur les blocs : +0,5 bloc.",
+	"taupe_2": {
+		"title": "Taupe de braise",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité).",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:ladder"
+				"item": "minecraft:diamond_ore"
 			}
 		},
-		"cost": 2,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
 					"operation": "addition"
 				}
 			}
@@ -170,13 +577,160 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pioche_vive": {
-		"title": "Pioche vive",
-		"description": "Vitesse de minage : +5 %.",
+	"pioche_agile_3": {
+		"title": "Pioche agile de givre",
+		"description": "Minage : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cadence_3": {
+		"title": "Cadence de givre",
+		"description": "Minage : +1,5 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair_3": {
+		"title": "Flair de givre",
+		"description": "Fortune : +1 niveau 5 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_3": {
+		"title": "Long bras de givre",
+		"description": "Portée sur les blocs : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"pioche_vive_3": {
+		"title": "Pioche vive de givre",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"filon_3": {
+		"title": "Filon de givre",
+		"description": "Fortune : +1 niveau 5 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds_3": {
+		"title": "Mineur des fonds de givre",
+		"description": "Minage sous l'eau : +15 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"percussion_3": {
+		"title": "Percussion de givre",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
 			}
 		},
 		"cost": 3,
@@ -185,19 +739,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.015,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"mineur_des_abysses": {
-		"title": "Mineur des abysses",
-		"description": "Sous l'eau : plus de pénalité de minage.",
+	"prospecteur_3": {
+		"title": "Prospecteur de givre",
+		"description": "Expérience gagnée (orbes) : +3 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:prismarine"
+				"item": "minecraft:experience_bottle"
 			}
 		},
 		"cost": 3,
@@ -205,29 +759,92 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.submerged_mining_speed",
-					"value": 0.5,
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.03,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"veine": {
-		"title": "Veine",
-		"description": "Fortune : +0,5.",
+	"sang_froid_3": {
+		"title": "Sang-froid de givre",
+		"description": "Brûlure : 4 % moins longue.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:raw_gold"
+				"item": "minecraft:magma_block"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur_3": {
+		"title": "Foreur de givre",
+		"description": "Minage : +2 % de vitesse. Ferme « Veine riche » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"veine_riche_3": {
+		"title": "Veine riche de givre",
+		"description": "Fortune : +1 niveau 5 % du temps. Ferme « Foreur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:fortune",
-					"value": 0.5,
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taupe_3": {
+		"title": "Taupe de givre",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_ore"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
 					"operation": "addition"
 				}
 			}
@@ -245,13 +862,223 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pioche_ardente": {
-		"title": "Pioche ardente",
-		"description": "Vitesse de minage : +5 %.",
+	"pioche_agile_4": {
+		"title": "Pioche agile crépusculaire",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cadence_4": {
+		"title": "Cadence crépusculaire",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair_4": {
+		"title": "Flair crépusculaire",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_4": {
+		"title": "Long bras crépusculaire",
+		"description": "Portée sur les blocs : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"pioche_vive_4": {
+		"title": "Pioche vive crépusculaire",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"filon_4": {
+		"title": "Filon crépusculaire",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds_4": {
+		"title": "Mineur des fonds crépusculaire",
+		"description": "Minage sous l'eau : +15 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"percussion_4": {
+		"title": "Percussion crépusculaire",
+		"description": "Minage : +1,5 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"prospecteur_4": {
+		"title": "Prospecteur crépusculaire",
+		"description": "Expérience gagnée (orbes) : +4 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"sang_froid_4": {
+		"title": "Sang-froid crépusculaire",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur_4": {
+		"title": "Foreur crépusculaire",
+		"description": "Minage : +3 % de vitesse. Ferme « Veine riche » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
 			}
 		},
 		"cost": 4,
@@ -260,19 +1087,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"long_bras_3": {
-		"title": "Bras de mineur",
-		"description": "+0,5 bloc de portée.",
+	"veine_riche_4": {
+		"title": "Veine riche crépusculaire",
+		"description": "Fortune : +1 niveau 10 % du temps. Ferme « Foreur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:ladder"
+				"item": "minecraft:emerald"
 			}
 		},
 		"cost": 4,
@@ -280,8 +1107,29 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taupe_4": {
+		"title": "Taupe crépusculaire",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_ore"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
 					"operation": "addition"
 				}
 			}
@@ -299,44 +1147,275 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pioche_runique": {
-		"title": "Pioche runique",
-		"description": "Vitesse de minage : +5 %.",
+	"pioche_agile_5": {
+		"title": "Pioche agile du Néant",
+		"description": "Minage : +1,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cadence_5": {
+		"title": "Cadence du Néant",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair_5": {
+		"title": "Flair du Néant",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_5": {
+		"title": "Long bras du Néant",
+		"description": "Portée sur les blocs : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"pioche_vive_5": {
+		"title": "Pioche vive du Néant",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"filon_5": {
+		"title": "Filon du Néant",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds_5": {
+		"title": "Mineur des fonds du Néant",
+		"description": "Minage sous l'eau : +15 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"percussion_5": {
+		"title": "Percussion du Néant",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"prospecteur_5": {
+		"title": "Prospecteur du Néant",
+		"description": "Expérience gagnée (orbes) : +4 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"sang_froid_5": {
+		"title": "Sang-froid du Néant",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur_5": {
+		"title": "Foreur du Néant",
+		"description": "Minage : +3 % de vitesse. Ferme « Veine riche » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:netherite_pickaxe"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"pioche_affutee": {
-		"title": "Pioche affûtée",
-		"description": "Vitesse de minage : +5 %.",
+	"veine_riche_5": {
+		"title": "Veine riche du Néant",
+		"description": "Fortune : +1 niveau 10 % du temps. Ferme « Foreur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:grindstone"
+				"item": "minecraft:emerald"
 			}
 		},
-		"cost": 6,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
-					"operation": "multiply_base"
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taupe_5": {
+		"title": "Taupe du Néant",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_ore"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
 				}
 			}
 		]
@@ -353,43 +1432,274 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pioche_stellaire": {
-		"title": "Pioche stellaire",
-		"description": "Vitesse de minage : +10 %.",
+	"pioche_agile_6": {
+		"title": "Pioche agile stellaire",
+		"description": "Minage : +2 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:nether_star"
+				"item": "minecraft:stone_pickaxe"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.1,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"coeur_de_la_terre": {
-		"title": "Cœur de la terre",
-		"description": "Fortune : +0,5.",
+	"cadence_6": {
+		"title": "Cadence stellaire",
+		"description": "Minage : +2,5 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:diamond_block"
+				"item": "minecraft:iron_pickaxe"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"flair_6": {
+		"title": "Flair stellaire",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:fortune",
-					"value": 0.5,
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"long_bras_6": {
+		"title": "Long bras stellaire",
+		"description": "Portée sur les blocs : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"pioche_vive_6": {
+		"title": "Pioche vive stellaire",
+		"description": "Minage : +2,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.025,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"filon_6": {
+		"title": "Filon stellaire",
+		"description": "Fortune : +1 niveau 10 % du temps.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"mineur_des_fonds_6": {
+		"title": "Mineur des fonds stellaire",
+		"description": "Minage sous l'eau : +20 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"percussion_6": {
+		"title": "Percussion stellaire",
+		"description": "Minage : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"prospecteur_6": {
+		"title": "Prospecteur stellaire",
+		"description": "Expérience gagnée (orbes) : +5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"sang_froid_6": {
+		"title": "Sang-froid stellaire",
+		"description": "Brûlure : 6 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"foreur_6": {
+		"title": "Foreur stellaire",
+		"description": "Minage : +4 % de vitesse. Ferme « Veine riche » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"veine_riche_6": {
+		"title": "Veine riche stellaire",
+		"description": "Fortune : +1 niveau 10 % du temps. Ferme « Foreur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taupe_6": {
+		"title": "Taupe stellaire",
+		"description": "Outils : +2 de vitesse (comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_ore"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 2,
 					"operation": "addition"
 				}
 			}

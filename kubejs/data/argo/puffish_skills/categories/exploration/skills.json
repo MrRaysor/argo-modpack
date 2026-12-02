@@ -5,129 +5,414 @@
 		"definition": "foulee",
 		"root": true
 	},
+	"marcheur": {
+		"x": -40,
+		"y": 36,
+		"definition": "marcheur"
+	},
+	"reception": {
+		"x": 0,
+		"y": 36,
+		"definition": "reception"
+	},
 	"poumons": {
-		"x": -20,
+		"x": 40,
 		"y": 36,
 		"definition": "poumons"
 	},
-	"reception": {
-		"x": 20,
-		"y": 36,
-		"definition": "reception"
+	"foulee_longue": {
+		"x": -40,
+		"y": 72,
+		"definition": "foulee_longue"
 	},
 	"bond": {
 		"x": 0,
 		"y": 72,
 		"definition": "bond"
 	},
+	"nageur": {
+		"x": 40,
+		"y": 72,
+		"definition": "nageur"
+	},
+	"tout_terrain": {
+		"x": -40,
+		"y": 108,
+		"definition": "tout_terrain"
+	},
+	"roulade": {
+		"x": 0,
+		"y": 108,
+		"definition": "roulade"
+	},
+	"discret": {
+		"x": 40,
+		"y": 108,
+		"definition": "discret"
+	},
+	"eclaireur": {
+		"x": -40,
+		"y": 144,
+		"definition": "eclaireur"
+	},
+	"grimpeur": {
+		"x": 0,
+		"y": 144,
+		"definition": "grimpeur"
+	},
+	"survivant": {
+		"x": 40,
+		"y": 144,
+		"definition": "survivant"
+	},
 	"palier_2": {
 		"x": 0,
-		"y": 138,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"course": {
-		"x": 0,
-		"y": 174,
-		"definition": "course"
-	},
-	"pas_de_velours": {
-		"x": -20,
-		"y": 210,
-		"definition": "pas_de_velours"
-	},
-	"plongee": {
-		"x": 20,
-		"y": 210,
-		"definition": "plongee"
-	},
-	"atterrissage": {
+	"foulee_2": {
 		"x": 0,
 		"y": 246,
-		"definition": "atterrissage"
+		"definition": "foulee_2"
+	},
+	"marcheur_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "marcheur_2"
+	},
+	"reception_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "reception_2"
+	},
+	"poumons_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "poumons_2"
+	},
+	"foulee_longue_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "foulee_longue_2"
+	},
+	"endurance_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "endurance_2"
+	},
+	"nageur_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "nageur_2"
+	},
+	"tout_terrain_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "tout_terrain_2"
+	},
+	"roulade_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "roulade_2"
+	},
+	"discret_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "discret_2"
+	},
+	"eclaireur_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "eclaireur_2"
+	},
+	"grimpeur_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "grimpeur_2"
+	},
+	"survivant_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "survivant_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 312,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"marche_sure": {
+	"foulee_3": {
 		"x": 0,
-		"y": 348,
-		"definition": "marche_sure"
+		"y": 492,
+		"definition": "foulee_3"
 	},
-	"course_longue": {
-		"x": -20,
-		"y": 384,
-		"definition": "course_longue"
+	"marcheur_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "marcheur_3"
 	},
-	"apnee": {
-		"x": 20,
-		"y": 384,
-		"definition": "apnee"
-	},
-	"chute_amortie": {
+	"reception_3": {
 		"x": 0,
-		"y": 420,
-		"definition": "chute_amortie"
+		"y": 528,
+		"definition": "reception_3"
+	},
+	"poumons_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "poumons_3"
+	},
+	"foulee_longue_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "foulee_longue_3"
+	},
+	"endurance_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "endurance_3"
+	},
+	"nageur_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "nageur_3"
+	},
+	"tout_terrain_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "tout_terrain_3"
+	},
+	"roulade_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "roulade_3"
+	},
+	"discret_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "discret_3"
+	},
+	"eclaireur_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "eclaireur_3"
+	},
+	"grimpeur_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "grimpeur_3"
+	},
+	"survivant_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "survivant_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 486,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"nageur": {
+	"foulee_4": {
 		"x": 0,
-		"y": 522,
-		"definition": "nageur"
+		"y": 738,
+		"definition": "foulee_4"
 	},
-	"ombre": {
-		"x": -20,
-		"y": 558,
-		"definition": "ombre"
+	"marcheur_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "marcheur_4"
 	},
-	"course_rapide": {
-		"x": 20,
-		"y": 558,
-		"definition": "course_rapide"
+	"reception_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "reception_4"
+	},
+	"poumons_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "poumons_4"
+	},
+	"foulee_longue_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "foulee_longue_4"
+	},
+	"endurance_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "endurance_4"
+	},
+	"nageur_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "nageur_4"
+	},
+	"tout_terrain_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "tout_terrain_4"
+	},
+	"roulade_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "roulade_4"
+	},
+	"discret_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "discret_4"
+	},
+	"eclaireur_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "eclaireur_4"
+	},
+	"grimpeur_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "grimpeur_4"
+	},
+	"survivant_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "survivant_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 624,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"plongeur": {
+	"foulee_5": {
 		"x": 0,
-		"y": 660,
-		"definition": "plongeur"
+		"y": 984,
+		"definition": "foulee_5"
 	},
-	"chat": {
-		"x": 0,
-		"y": 696,
-		"definition": "chat"
+	"marcheur_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "marcheur_5"
 	},
-	"vent": {
+	"reception_5": {
 		"x": 0,
-		"y": 732,
-		"definition": "vent"
+		"y": 1020,
+		"definition": "reception_5"
+	},
+	"poumons_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "poumons_5"
+	},
+	"foulee_longue_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "foulee_longue_5"
+	},
+	"endurance_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "endurance_5"
+	},
+	"nageur_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "nageur_5"
+	},
+	"tout_terrain_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "tout_terrain_5"
+	},
+	"roulade_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "roulade_5"
+	},
+	"discret_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "discret_5"
+	},
+	"eclaireur_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "eclaireur_5"
+	},
+	"grimpeur_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "grimpeur_5"
+	},
+	"survivant_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "survivant_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 798,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"dauphin": {
+	"foulee_6": {
 		"x": 0,
-		"y": 834,
-		"definition": "dauphin"
+		"y": 1230,
+		"definition": "foulee_6"
 	},
-	"fantome": {
-		"x": 0,
-		"y": 870,
-		"definition": "fantome"
+	"marcheur_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "marcheur_6"
 	},
-	"voyageur": {
+	"reception_6": {
 		"x": 0,
-		"y": 906,
-		"definition": "voyageur"
+		"y": 1266,
+		"definition": "reception_6"
+	},
+	"poumons_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "poumons_6"
+	},
+	"foulee_longue_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "foulee_longue_6"
+	},
+	"endurance_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "endurance_6"
+	},
+	"nageur_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "nageur_6"
+	},
+	"tout_terrain_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "tout_terrain_6"
+	},
+	"roulade_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "roulade_6"
+	},
+	"discret_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "discret_6"
+	},
+	"eclaireur_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "eclaireur_6"
+	},
+	"grimpeur_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "grimpeur_6"
+	},
+	"survivant_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "survivant_6"
 	}
 }

@@ -1,0 +1,1229 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "coeur": "argo:block/oeuvre_coeur",
+  "etoile": "argo:block/oeuvre_etoile",
+  "meandre": "argo:block/oeuvre_meandre",
+  "nuit": "argo:block/oeuvre_nuit",
+  "nuit_bord": "argo:block/oeuvre_nuit_bord",
+  "nuit_cannelee": "argo:block/oeuvre_nuit_cannelee",
+  "or": "argo:block/oeuvre_or",
+  "particle": "argo:block/oeuvre_or"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    2,
+    16
+   ],
+   "name": "degre",
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    },
+    "south": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    },
+    "east": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    },
+    "west": {
+     "uv": [
+      0,
+      14,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    },
+    "down": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#nuit"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    2,
+    0
+   ],
+   "to": [
+    16,
+    2.5,
+    16
+   ],
+   "name": "filet",
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      13.5,
+      16,
+      14.0
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      0,
+      13.5,
+      16,
+      14.0
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      0,
+      13.5,
+      16,
+      14.0
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      0,
+      13.5,
+      16,
+      14.0
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    2.5,
+    1
+   ],
+   "to": [
+    15,
+    4,
+    15
+   ],
+   "name": "plinthe",
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      12,
+      15,
+      13.5
+     ],
+     "texture": "#nuit"
+    },
+    "south": {
+     "uv": [
+      1,
+      12,
+      15,
+      13.5
+     ],
+     "texture": "#nuit"
+    },
+    "east": {
+     "uv": [
+      1,
+      12,
+      15,
+      13.5
+     ],
+     "texture": "#nuit"
+    },
+    "west": {
+     "uv": [
+      1,
+      12,
+      15,
+      13.5
+     ],
+     "texture": "#nuit"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#nuit"
+    }
+   }
+  },
+  {
+   "from": [
+    1.5,
+    4,
+    1.5
+   ],
+   "to": [
+    14.5,
+    8,
+    14.5
+   ],
+   "name": "frise",
+   "faces": {
+    "north": {
+     "uv": [
+      1.5,
+      3.5,
+      14.5,
+      11.5
+     ],
+     "texture": "#meandre"
+    },
+    "south": {
+     "uv": [
+      1.5,
+      3.5,
+      14.5,
+      11.5
+     ],
+     "texture": "#meandre"
+    },
+    "east": {
+     "uv": [
+      1.5,
+      3.5,
+      14.5,
+      11.5
+     ],
+     "texture": "#meandre"
+    },
+    "west": {
+     "uv": [
+      1.5,
+      3.5,
+      14.5,
+      11.5
+     ],
+     "texture": "#meandre"
+    }
+   }
+  },
+  {
+   "from": [
+    1,
+    8,
+    1
+   ],
+   "to": [
+    15,
+    9,
+    15
+   ],
+   "name": "corniche",
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      7,
+      15,
+      8
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      1,
+      7,
+      15,
+      8
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      1,
+      7,
+      15,
+      8
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      1,
+      7,
+      15,
+      8
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#or"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    9,
+    4
+   ],
+   "to": [
+    11,
+    13,
+    12
+   ],
+   "name": "fut_a",
+   "faces": {
+    "north": {
+     "uv": [
+      5,
+      3,
+      11,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "south": {
+     "uv": [
+      5,
+      3,
+      11,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "east": {
+     "uv": [
+      4,
+      3,
+      12,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "west": {
+     "uv": [
+      4,
+      3,
+      12,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    9,
+    5
+   ],
+   "to": [
+    12,
+    13,
+    11
+   ],
+   "name": "fut_b",
+   "faces": {
+    "north": {
+     "uv": [
+      4,
+      3,
+      12,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "south": {
+     "uv": [
+      4,
+      3,
+      12,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "east": {
+     "uv": [
+      5,
+      3,
+      11,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    },
+    "west": {
+     "uv": [
+      5,
+      3,
+      11,
+      7
+     ],
+     "texture": "#nuit_cannelee"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    13,
+    3
+   ],
+   "to": [
+    13,
+    14,
+    13
+   ],
+   "name": "chapiteau",
+   "faces": {
+    "north": {
+     "uv": [
+      3,
+      2,
+      13,
+      3
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      3,
+      2,
+      13,
+      3
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      3,
+      2,
+      13,
+      3
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      3,
+      2,
+      13,
+      3
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#or"
+    },
+    "down": {
+     "uv": [
+      3,
+      3,
+      13,
+      13
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    14,
+    2
+   ],
+   "to": [
+    14,
+    15.5,
+    14
+   ],
+   "name": "abaque",
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      5.5,
+      13,
+      7
+     ],
+     "texture": "#nuit_bord"
+    },
+    "south": {
+     "uv": [
+      1,
+      5.5,
+      13,
+      7
+     ],
+     "texture": "#nuit_bord"
+    },
+    "east": {
+     "uv": [
+      1,
+      5.5,
+      13,
+      7
+     ],
+     "texture": "#nuit_bord"
+    },
+    "west": {
+     "uv": [
+      1,
+      5.5,
+      13,
+      7
+     ],
+     "texture": "#nuit_bord"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#nuit"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#nuit"
+    }
+   }
+  },
+  {
+   "from": [
+    6,
+    15.5,
+    6
+   ],
+   "to": [
+    10,
+    16,
+    10
+   ],
+   "name": "coupelle",
+   "faces": {
+    "north": {
+     "uv": [
+      6,
+      0,
+      10,
+      0.5
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      6,
+      0,
+      10,
+      0.5
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      6,
+      0,
+      10,
+      0.5
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      6,
+      0,
+      10,
+      0.5
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      6,
+      6,
+      10,
+      10
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    15.75,
+    7
+   ],
+   "to": [
+    9,
+    16.75,
+    9
+   ],
+   "name": "coeur",
+   "faces": {
+    "north": {
+     "uv": [
+      7,
+      15.0,
+      9,
+      16.0
+     ],
+     "texture": "#coeur"
+    },
+    "south": {
+     "uv": [
+      7,
+      15.0,
+      9,
+      16.0
+     ],
+     "texture": "#coeur"
+    },
+    "east": {
+     "uv": [
+      7,
+      15.0,
+      9,
+      16.0
+     ],
+     "texture": "#coeur"
+    },
+    "west": {
+     "uv": [
+      7,
+      15.0,
+      9,
+      16.0
+     ],
+     "texture": "#coeur"
+    },
+    "up": {
+     "uv": [
+      7,
+      7,
+      9,
+      9
+     ],
+     "texture": "#coeur"
+    },
+    "down": {
+     "uv": [
+      7,
+      7,
+      9,
+      9
+     ],
+     "texture": "#coeur"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    2.0,
+    15.5,
+    2.0
+   ],
+   "to": [
+    3.5,
+    16.75,
+    3.5
+   ],
+   "name": "acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      2.0,
+      2.0,
+      3.5,
+      3.5
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    2.4,
+    16.75,
+    2.4
+   ],
+   "to": [
+    3.1,
+    17.45,
+    3.1
+   ],
+   "name": "etoile_acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      2.4,
+      2.4,
+      3.1,
+      3.1
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      2.4,
+      12.9,
+      3.1,
+      13.6
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    2.0,
+    15.5,
+    12.5
+   ],
+   "to": [
+    3.5,
+    16.75,
+    14.0
+   ],
+   "name": "acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      2.0,
+      12.5,
+      3.5,
+      14.0
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    2.4,
+    16.75,
+    12.9
+   ],
+   "to": [
+    3.1,
+    17.45,
+    13.6
+   ],
+   "name": "etoile_acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      2.4,
+      12.9,
+      3.1,
+      13.6
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      2.4,
+      2.4,
+      3.1,
+      3.1
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    12.5,
+    15.5,
+    2.0
+   ],
+   "to": [
+    14.0,
+    16.75,
+    3.5
+   ],
+   "name": "acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      12.5,
+      2.0,
+      14.0,
+      3.5
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    12.9,
+    16.75,
+    2.4
+   ],
+   "to": [
+    13.6,
+    17.45,
+    3.1
+   ],
+   "name": "etoile_acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      12.9,
+      2.4,
+      13.6,
+      3.1
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      12.9,
+      12.9,
+      13.6,
+      13.6
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    12.5,
+    15.5,
+    12.5
+   ],
+   "to": [
+    14.0,
+    16.75,
+    14.0
+   ],
+   "name": "acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "south": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "east": {
+     "uv": [
+      2.0,
+      14.75,
+      3.5,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "west": {
+     "uv": [
+      12.5,
+      14.75,
+      14.0,
+      16.0
+     ],
+     "texture": "#or"
+    },
+    "up": {
+     "uv": [
+      12.5,
+      12.5,
+      14.0,
+      14.0
+     ],
+     "texture": "#or"
+    }
+   }
+  },
+  {
+   "from": [
+    12.9,
+    16.75,
+    12.9
+   ],
+   "to": [
+    13.6,
+    17.45,
+    13.6
+   ],
+   "name": "etoile_acrotere",
+   "faces": {
+    "north": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      2.4,
+      14.55,
+      3.1,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      12.9,
+      14.55,
+      13.6,
+      15.25
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      12.9,
+      12.9,
+      13.6,
+      13.6
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      12.9,
+      2.4,
+      13.6,
+      3.1
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  }
+ ]
+}

@@ -10,108 +10,332 @@
 				"fendoir"
 			],
 			[
+				"frappe",
+				"oeil_guerrier"
+			],
+			[
 				"lame",
 				"balayage"
 			],
 			[
-				"balayage",
+				"fendoir",
+				"brise_armure"
+			],
+			[
+				"oeil_guerrier",
 				"soif"
 			],
 			[
-				"fendoir",
-				"soif"
+				"balayage",
+				"taille"
+			],
+			[
+				"brise_armure",
+				"entaille"
+			],
+			[
+				"soif",
+				"coup_net"
+			],
+			[
+				"taille",
+				"maitre_lame"
+			],
+			[
+				"entaille",
+				"maitre_hache"
+			],
+			[
+				"coup_net",
+				"rage"
 			],
 			[
 				"palier_2",
-				"coup_puissant"
+				"frappe_2"
 			],
 			[
-				"coup_puissant",
-				"lame_affutee"
+				"frappe_2",
+				"lame_2"
 			],
 			[
-				"coup_puissant",
-				"hache_lourde"
+				"frappe_2",
+				"fendoir_2"
 			],
 			[
-				"lame_affutee",
-				"vampire"
+				"frappe_2",
+				"oeil_guerrier_2"
 			],
 			[
-				"hache_lourde",
-				"vampire"
+				"lame_2",
+				"balayage_2"
+			],
+			[
+				"fendoir_2",
+				"brise_armure_2"
+			],
+			[
+				"oeil_guerrier_2",
+				"soif_2"
+			],
+			[
+				"balayage_2",
+				"vivacite_2"
+			],
+			[
+				"brise_armure_2",
+				"brutalite_2"
+			],
+			[
+				"soif_2",
+				"coup_net_2"
+			],
+			[
+				"vivacite_2",
+				"maitrise_lame_2"
+			],
+			[
+				"brutalite_2",
+				"maitrise_hache_2"
+			],
+			[
+				"coup_net_2",
+				"rage_2"
 			],
 			[
 				"palier_3",
-				"estoc"
+				"frappe_3"
 			],
 			[
-				"estoc",
-				"lame_runique"
+				"frappe_3",
+				"lame_3"
 			],
 			[
-				"estoc",
-				"hache_runique"
+				"frappe_3",
+				"fendoir_3"
 			],
 			[
-				"lame_runique",
-				"saignee"
+				"frappe_3",
+				"oeil_guerrier_3"
 			],
 			[
-				"hache_runique",
-				"saignee"
+				"lame_3",
+				"balayage_3"
+			],
+			[
+				"fendoir_3",
+				"brise_armure_3"
+			],
+			[
+				"oeil_guerrier_3",
+				"soif_3"
+			],
+			[
+				"balayage_3",
+				"vivacite_3"
+			],
+			[
+				"brise_armure_3",
+				"brutalite_3"
+			],
+			[
+				"soif_3",
+				"coup_net_3"
+			],
+			[
+				"vivacite_3",
+				"maitrise_lame_3"
+			],
+			[
+				"brutalite_3",
+				"maitrise_hache_3"
+			],
+			[
+				"coup_net_3",
+				"rage_3"
 			],
 			[
 				"palier_4",
-				"force_brute"
+				"frappe_4"
 			],
 			[
-				"force_brute",
-				"tranchant"
+				"frappe_4",
+				"lame_4"
 			],
 			[
-				"force_brute",
-				"fendeur"
+				"frappe_4",
+				"fendoir_4"
 			],
 			[
-				"tranchant",
-				"recul"
+				"frappe_4",
+				"oeil_guerrier_4"
 			],
 			[
-				"fendeur",
-				"recul"
+				"lame_4",
+				"balayage_4"
+			],
+			[
+				"fendoir_4",
+				"brise_armure_4"
+			],
+			[
+				"oeil_guerrier_4",
+				"soif_4"
+			],
+			[
+				"balayage_4",
+				"vivacite_4"
+			],
+			[
+				"brise_armure_4",
+				"brutalite_4"
+			],
+			[
+				"soif_4",
+				"coup_net_4"
+			],
+			[
+				"vivacite_4",
+				"maitrise_lame_4"
+			],
+			[
+				"brutalite_4",
+				"maitrise_hache_4"
+			],
+			[
+				"coup_net_4",
+				"rage_4"
 			],
 			[
 				"palier_5",
-				"maitrise"
+				"frappe_5"
 			],
 			[
-				"maitrise",
-				"tourbillon"
+				"frappe_5",
+				"lame_5"
 			],
 			[
-				"tourbillon",
-				"soif_ardente"
+				"frappe_5",
+				"fendoir_5"
+			],
+			[
+				"frappe_5",
+				"oeil_guerrier_5"
+			],
+			[
+				"lame_5",
+				"balayage_5"
+			],
+			[
+				"fendoir_5",
+				"brise_armure_5"
+			],
+			[
+				"oeil_guerrier_5",
+				"soif_5"
+			],
+			[
+				"balayage_5",
+				"vivacite_5"
+			],
+			[
+				"brise_armure_5",
+				"brutalite_5"
+			],
+			[
+				"soif_5",
+				"coup_net_5"
+			],
+			[
+				"vivacite_5",
+				"maitrise_lame_5"
+			],
+			[
+				"brutalite_5",
+				"maitrise_hache_5"
+			],
+			[
+				"coup_net_5",
+				"rage_5"
 			],
 			[
 				"palier_6",
-				"legende"
+				"frappe_6"
 			],
 			[
-				"legende",
-				"lame_legendaire"
+				"frappe_6",
+				"lame_6"
 			],
 			[
-				"legende",
-				"hache_legendaire"
+				"frappe_6",
+				"fendoir_6"
 			],
 			[
-				"lame_legendaire",
-				"vampire_ancien"
+				"frappe_6",
+				"oeil_guerrier_6"
 			],
 			[
-				"hache_legendaire",
-				"vampire_ancien"
+				"lame_6",
+				"balayage_6"
+			],
+			[
+				"fendoir_6",
+				"brise_armure_6"
+			],
+			[
+				"oeil_guerrier_6",
+				"soif_6"
+			],
+			[
+				"balayage_6",
+				"vivacite_6"
+			],
+			[
+				"brise_armure_6",
+				"brutalite_6"
+			],
+			[
+				"soif_6",
+				"coup_net_6"
+			],
+			[
+				"vivacite_6",
+				"maitrise_lame_6"
+			],
+			[
+				"brutalite_6",
+				"maitrise_hache_6"
+			],
+			[
+				"coup_net_6",
+				"rage_6"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"maitre_hache",
+				"maitre_lame"
+			],
+			[
+				"maitrise_hache_2",
+				"maitrise_lame_2"
+			],
+			[
+				"maitrise_hache_3",
+				"maitrise_lame_3"
+			],
+			[
+				"maitrise_hache_4",
+				"maitrise_lame_4"
+			],
+			[
+				"maitrise_hache_5",
+				"maitrise_lame_5"
+			],
+			[
+				"maitrise_hache_6",
+				"maitrise_lame_6"
 			]
 		]
 	}

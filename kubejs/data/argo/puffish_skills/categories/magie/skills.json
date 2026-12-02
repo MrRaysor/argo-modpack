@@ -6,133 +6,413 @@
 		"root": true
 	},
 	"souffle": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "souffle"
 	},
 	"arcane": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "arcane"
 	},
 	"garde_arcanique": {
-		"x": 0,
-		"y": 72,
+		"x": 40,
+		"y": 36,
 		"definition": "garde_arcanique"
 	},
-	"palier_2": {
+	"puits": {
+		"x": -40,
+		"y": 72,
+		"definition": "puits"
+	},
+	"focalisation": {
 		"x": 0,
-		"y": 138,
-		"definition": "palier_2"
+		"y": 72,
+		"definition": "focalisation"
 	},
-	"reserve_profonde": {
+	"sceau": {
+		"x": 40,
+		"y": 72,
+		"definition": "sceau"
+	},
+	"source": {
+		"x": -40,
+		"y": 108,
+		"definition": "source"
+	},
+	"incantation": {
 		"x": 0,
-		"y": 174,
-		"definition": "reserve_profonde"
+		"y": 108,
+		"definition": "incantation"
 	},
-	"flux": {
-		"x": -20,
-		"y": 210,
-		"definition": "flux"
+	"voile_protecteur": {
+		"x": 40,
+		"y": 108,
+		"definition": "voile_protecteur"
 	},
-	"resistance_arcanique": {
-		"x": 20,
-		"y": 210,
-		"definition": "resistance_arcanique"
-	},
-	"puissance": {
-		"x": 0,
-		"y": 246,
-		"definition": "puissance"
-	},
-	"palier_3": {
-		"x": 0,
-		"y": 312,
-		"definition": "palier_3"
-	},
-	"reserve_vaste": {
-		"x": 0,
-		"y": 348,
-		"definition": "reserve_vaste"
-	},
-	"courant": {
-		"x": -20,
-		"y": 384,
-		"definition": "courant"
-	},
-	"arcane_vive": {
-		"x": 20,
-		"y": 384,
-		"definition": "arcane_vive"
-	},
-	"voile": {
-		"x": 0,
-		"y": 420,
-		"definition": "voile"
-	},
-	"palier_4": {
-		"x": 0,
-		"y": 486,
-		"definition": "palier_4"
-	},
-	"source_profonde": {
-		"x": 0,
-		"y": 522,
-		"definition": "source_profonde"
-	},
-	"maree": {
-		"x": 0,
-		"y": 558,
-		"definition": "maree"
-	},
-	"puissance_vive": {
-		"x": 0,
-		"y": 594,
-		"definition": "puissance_vive"
-	},
-	"palier_5": {
-		"x": 0,
-		"y": 660,
-		"definition": "palier_5"
-	},
-	"ocean_de_mana": {
-		"x": 0,
-		"y": 696,
-		"definition": "ocean_de_mana"
-	},
-	"arcane_pure": {
-		"x": 0,
-		"y": 732,
-		"definition": "arcane_pure"
-	},
-	"rempart_arcanique": {
-		"x": 0,
-		"y": 768,
-		"definition": "rempart_arcanique"
-	},
-	"palier_6": {
-		"x": 0,
-		"y": 834,
-		"definition": "palier_6"
-	},
-	"puits_d_etoiles": {
-		"x": 0,
-		"y": 870,
-		"definition": "puits_d_etoiles"
-	},
-	"torrent": {
-		"x": -20,
-		"y": 906,
-		"definition": "torrent"
-	},
-	"arcane_absolue": {
-		"x": 20,
-		"y": 906,
-		"definition": "arcane_absolue"
+	"vaste_reserve": {
+		"x": -40,
+		"y": 144,
+		"definition": "vaste_reserve"
 	},
 	"archimage": {
 		"x": 0,
-		"y": 942,
+		"y": 144,
 		"definition": "archimage"
+	},
+	"bouclier_runique": {
+		"x": 40,
+		"y": 144,
+		"definition": "bouclier_runique"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 210,
+		"definition": "palier_2"
+	},
+	"reserve_2": {
+		"x": 0,
+		"y": 246,
+		"definition": "reserve_2"
+	},
+	"souffle_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "souffle_2"
+	},
+	"arcane_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "arcane_2"
+	},
+	"garde_arcanique_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "garde_arcanique_2"
+	},
+	"puits_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "puits_2"
+	},
+	"focalisation_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "focalisation_2"
+	},
+	"sceau_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "sceau_2"
+	},
+	"source_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "source_2"
+	},
+	"incantation_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "incantation_2"
+	},
+	"voile_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "voile_2"
+	},
+	"maitrise_reserve_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "maitrise_reserve_2"
+	},
+	"maitrise_arcanes_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "maitrise_arcanes_2"
+	},
+	"bouclier_runique_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "bouclier_runique_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 456,
+		"definition": "palier_3"
+	},
+	"reserve_3": {
+		"x": 0,
+		"y": 492,
+		"definition": "reserve_3"
+	},
+	"souffle_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "souffle_3"
+	},
+	"arcane_3": {
+		"x": 0,
+		"y": 528,
+		"definition": "arcane_3"
+	},
+	"garde_arcanique_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "garde_arcanique_3"
+	},
+	"puits_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "puits_3"
+	},
+	"focalisation_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "focalisation_3"
+	},
+	"sceau_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "sceau_3"
+	},
+	"source_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "source_3"
+	},
+	"incantation_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "incantation_3"
+	},
+	"voile_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "voile_3"
+	},
+	"maitrise_reserve_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "maitrise_reserve_3"
+	},
+	"maitrise_arcanes_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "maitrise_arcanes_3"
+	},
+	"bouclier_runique_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "bouclier_runique_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 702,
+		"definition": "palier_4"
+	},
+	"reserve_4": {
+		"x": 0,
+		"y": 738,
+		"definition": "reserve_4"
+	},
+	"souffle_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "souffle_4"
+	},
+	"arcane_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "arcane_4"
+	},
+	"garde_arcanique_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "garde_arcanique_4"
+	},
+	"puits_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "puits_4"
+	},
+	"focalisation_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "focalisation_4"
+	},
+	"sceau_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "sceau_4"
+	},
+	"source_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "source_4"
+	},
+	"incantation_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "incantation_4"
+	},
+	"voile_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "voile_4"
+	},
+	"maitrise_reserve_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "maitrise_reserve_4"
+	},
+	"maitrise_arcanes_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "maitrise_arcanes_4"
+	},
+	"bouclier_runique_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "bouclier_runique_4"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 948,
+		"definition": "palier_5"
+	},
+	"reserve_5": {
+		"x": 0,
+		"y": 984,
+		"definition": "reserve_5"
+	},
+	"souffle_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "souffle_5"
+	},
+	"arcane_5": {
+		"x": 0,
+		"y": 1020,
+		"definition": "arcane_5"
+	},
+	"garde_arcanique_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "garde_arcanique_5"
+	},
+	"puits_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "puits_5"
+	},
+	"focalisation_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "focalisation_5"
+	},
+	"sceau_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "sceau_5"
+	},
+	"source_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "source_5"
+	},
+	"incantation_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "incantation_5"
+	},
+	"voile_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "voile_5"
+	},
+	"maitrise_reserve_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "maitrise_reserve_5"
+	},
+	"maitrise_arcanes_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "maitrise_arcanes_5"
+	},
+	"bouclier_runique_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "bouclier_runique_5"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 1194,
+		"definition": "palier_6"
+	},
+	"reserve_6": {
+		"x": 0,
+		"y": 1230,
+		"definition": "reserve_6"
+	},
+	"souffle_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "souffle_6"
+	},
+	"arcane_6": {
+		"x": 0,
+		"y": 1266,
+		"definition": "arcane_6"
+	},
+	"garde_arcanique_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "garde_arcanique_6"
+	},
+	"puits_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "puits_6"
+	},
+	"focalisation_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "focalisation_6"
+	},
+	"sceau_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "sceau_6"
+	},
+	"source_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "source_6"
+	},
+	"incantation_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "incantation_6"
+	},
+	"voile_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "voile_6"
+	},
+	"maitrise_reserve_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "maitrise_reserve_6"
+	},
+	"maitrise_arcanes_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "maitrise_arcanes_6"
+	},
+	"bouclier_runique_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "bouclier_runique_6"
 	}
 }

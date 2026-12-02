@@ -10,48 +10,332 @@
 				"fertile"
 			],
 			[
+				"main_verte",
+				"bras_jardinier"
+			],
+			[
 				"semeur",
 				"abondance"
 			],
 			[
 				"fertile",
-				"abondance"
+				"terreau"
+			],
+			[
+				"bras_jardinier",
+				"plein_air"
+			],
+			[
+				"abondance",
+				"moisson"
+			],
+			[
+				"terreau",
+				"engrais"
+			],
+			[
+				"plein_air",
+				"pas_agile"
+			],
+			[
+				"moisson",
+				"grenier"
+			],
+			[
+				"engrais",
+				"serre"
+			],
+			[
+				"pas_agile",
+				"fermier_robuste"
 			],
 			[
 				"palier_2",
-				"abondance_2"
+				"main_verte_2"
 			],
 			[
-				"abondance_2",
+				"main_verte_2",
+				"recolte_2"
+			],
+			[
+				"main_verte_2",
 				"fertile_2"
 			],
 			[
-				"palier_3",
-				"rosee"
+				"main_verte_2",
+				"plein_air_2"
 			],
 			[
-				"rosee",
-				"fertile_3"
+				"recolte_2",
+				"moisson_2"
 			],
 			[
-				"palier_4",
-				"abondance_3"
+				"fertile_2",
+				"terreau_2"
 			],
 			[
-				"abondance_3",
-				"fertile_4"
+				"plein_air_2",
+				"soins_du_jardinier_2"
 			],
 			[
-				"palier_5",
+				"moisson_2",
+				"glanage_2"
+			],
+			[
+				"terreau_2",
+				"engrais_2"
+			],
+			[
+				"soins_du_jardinier_2",
+				"pas_agile_2"
+			],
+			[
+				"glanage_2",
+				"grenier_2"
+			],
+			[
+				"engrais_2",
+				"serre_2"
+			],
+			[
+				"pas_agile_2",
 				"rosee_2"
 			],
 			[
-				"rosee_2",
-				"abondance_4"
+				"palier_3",
+				"main_verte_3"
+			],
+			[
+				"main_verte_3",
+				"recolte_3"
+			],
+			[
+				"main_verte_3",
+				"fertile_3"
+			],
+			[
+				"main_verte_3",
+				"plein_air_3"
+			],
+			[
+				"recolte_3",
+				"moisson_3"
+			],
+			[
+				"fertile_3",
+				"terreau_3"
+			],
+			[
+				"plein_air_3",
+				"soins_du_jardinier_3"
+			],
+			[
+				"moisson_3",
+				"glanage_3"
+			],
+			[
+				"terreau_3",
+				"engrais_3"
+			],
+			[
+				"soins_du_jardinier_3",
+				"pas_agile_3"
+			],
+			[
+				"glanage_3",
+				"grenier_3"
+			],
+			[
+				"engrais_3",
+				"serre_3"
+			],
+			[
+				"pas_agile_3",
+				"rosee_3"
+			],
+			[
+				"palier_4",
+				"main_verte_4"
+			],
+			[
+				"main_verte_4",
+				"recolte_4"
+			],
+			[
+				"main_verte_4",
+				"fertile_4"
+			],
+			[
+				"main_verte_4",
+				"plein_air_4"
+			],
+			[
+				"recolte_4",
+				"moisson_4"
+			],
+			[
+				"fertile_4",
+				"terreau_4"
+			],
+			[
+				"plein_air_4",
+				"soins_du_jardinier_4"
+			],
+			[
+				"moisson_4",
+				"glanage_4"
+			],
+			[
+				"terreau_4",
+				"engrais_4"
+			],
+			[
+				"soins_du_jardinier_4",
+				"pas_agile_4"
+			],
+			[
+				"glanage_4",
+				"grenier_4"
+			],
+			[
+				"engrais_4",
+				"serre_4"
+			],
+			[
+				"pas_agile_4",
+				"rosee_4"
+			],
+			[
+				"palier_5",
+				"main_verte_5"
+			],
+			[
+				"main_verte_5",
+				"recolte_5"
+			],
+			[
+				"main_verte_5",
+				"fertile_5"
+			],
+			[
+				"main_verte_5",
+				"plein_air_5"
+			],
+			[
+				"recolte_5",
+				"moisson_5"
+			],
+			[
+				"fertile_5",
+				"terreau_5"
+			],
+			[
+				"plein_air_5",
+				"soins_du_jardinier_5"
+			],
+			[
+				"moisson_5",
+				"glanage_5"
+			],
+			[
+				"terreau_5",
+				"engrais_5"
+			],
+			[
+				"soins_du_jardinier_5",
+				"pas_agile_5"
+			],
+			[
+				"glanage_5",
+				"grenier_5"
+			],
+			[
+				"engrais_5",
+				"serre_5"
+			],
+			[
+				"pas_agile_5",
+				"rosee_5"
 			],
 			[
 				"palier_6",
-				"abondance_5"
+				"main_verte_6"
+			],
+			[
+				"main_verte_6",
+				"recolte_6"
+			],
+			[
+				"main_verte_6",
+				"fertile_6"
+			],
+			[
+				"main_verte_6",
+				"plein_air_6"
+			],
+			[
+				"recolte_6",
+				"moisson_6"
+			],
+			[
+				"fertile_6",
+				"terreau_6"
+			],
+			[
+				"plein_air_6",
+				"soins_du_jardinier_6"
+			],
+			[
+				"moisson_6",
+				"glanage_6"
+			],
+			[
+				"terreau_6",
+				"engrais_6"
+			],
+			[
+				"soins_du_jardinier_6",
+				"pas_agile_6"
+			],
+			[
+				"glanage_6",
+				"grenier_6"
+			],
+			[
+				"engrais_6",
+				"serre_6"
+			],
+			[
+				"pas_agile_6",
+				"rosee_6"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"grenier",
+				"serre"
+			],
+			[
+				"grenier_2",
+				"serre_2"
+			],
+			[
+				"grenier_3",
+				"serre_3"
+			],
+			[
+				"grenier_4",
+				"serre_4"
+			],
+			[
+				"grenier_5",
+				"serre_5"
+			],
+			[
+				"grenier_6",
+				"serre_6"
 			]
 		]
 	}

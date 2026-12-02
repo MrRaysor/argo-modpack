@@ -67,5 +67,7 @@
   "argo.hordes.debut.acte5": "Le Néant déborde : une horde de l'End arrive !",
   "argo.hordes.debut.acte6": "Venues des étoiles, des créatures déferlent : une horde arrive !",
   "argo.hordes.fin": "L'aube se lève : la horde se retire.",
-  "item.argo.plaque_eternium": "Plaque d'éternium"
+  "item.argo.plaque_eternium": "Plaque d'éternium",
+  "block.argo.oeuvre_trophee": "L'Œuvre",
+  "item.argo.oeuvre_piece": "Pièce de l'Œuvre"
 }

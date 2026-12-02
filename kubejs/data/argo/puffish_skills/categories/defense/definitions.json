@@ -1,11 +1,11 @@
 {
 	"cuir": {
-		"title": "Cuir épais",
+		"title": "Cuir",
 		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:leather"
+				"item": "minecraft:leather_chestplate"
 			}
 		},
 		"cost": 1,
@@ -22,11 +22,11 @@
 	},
 	"encaisser": {
 		"title": "Encaisser",
-		"description": "Tous dégâts : 3 % en moins.",
+		"description": "Tous dégâts : 2 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_chestplate"
+				"item": "minecraft:iron_ingot"
 			}
 		},
 		"cost": 1,
@@ -35,7 +35,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:resistance",
-					"value": 0.03,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
@@ -43,7 +43,7 @@
 	},
 	"parade": {
 		"title": "Parade",
-		"description": "Corps à corps : 4 % de dégâts subis en moins.",
+		"description": "Corps à corps : 3 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,19 +56,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_resistance",
-					"value": 0.04,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"couvert": {
-		"title": "À couvert",
-		"description": "Distance : 4 % de dégâts subis en moins.",
+	"pas_leger": {
+		"title": "Pas léger",
+		"description": "Chute : 10 % de dégâts en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_helmet"
+				"item": "minecraft:feather"
 			}
 		},
 		"cost": 1,
@@ -76,20 +76,20 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:ranged_resistance",
-					"value": 0.04,
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.1,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"roc": {
-		"title": "Roc",
-		"description": "+1 cœur.",
+	"peau_dure": {
+		"title": "Peau dure",
+		"description": "Armure : +1.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_apple"
+				"item": "minecraft:iron_chestplate"
 			}
 		},
 		"cost": 2,
@@ -97,9 +97,201 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert": {
+		"title": "Couvert",
+		"description": "Distance : 3 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"esquive": {
+		"title": "Esquive",
+		"description": "1 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci": {
+		"title": "Endurci",
+		"description": "Tous dégâts : 2 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique": {
+		"title": "Stoïque",
+		"description": "Recul subi : 10 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"reflexes": {
+		"title": "Réflexes",
+		"description": "1 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sugar"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bastion": {
+		"title": "Bastion",
+		"description": "Robustesse d'armure +1, recul subi 10 % en moins. Ferme la voie de l'esquive.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roc": {
+		"title": "Roc",
+		"description": "+1 cœur ; recul des explosions 20 % moindre.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:deepslate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "minecraft:generic.max_health",
 					"value": 2,
 					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable": {
+		"title": "Insaisissable",
+		"description": "2 % de chances d'esquiver un coup ; marche +2 %. Ferme la voie du bastion.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -116,51 +308,9 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"carapace": {
-		"title": "Carapace",
-		"description": "Tous dégâts : 4 % en moins.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:turtle_helmet"
-			}
-		},
-		"cost": 2,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:resistance",
-					"value": 0.04,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"garde": {
-		"title": "Garde",
-		"description": "Corps à corps : 5 % de dégâts subis en moins.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:iron_chestplate"
-			}
-		},
-		"cost": 2,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:melee_resistance",
-					"value": 0.05,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"esquive": {
-		"title": "Esquive",
-		"description": "Distance : 5 % de dégâts subis en moins.",
+	"cuir_2": {
+		"title": "Cuir de braise",
+		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -172,20 +322,238 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:ranged_resistance",
-					"value": 0.05,
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"encaisser_2": {
+		"title": "Encaisser de braise",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"coeur_vaillant": {
-		"title": "Cœur vaillant",
-		"description": "+2 cœurs.",
+	"parade_2": {
+		"title": "Parade de braise",
+		"description": "Corps à corps : 1,5 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:enchanted_golden_apple"
+				"item": "minecraft:shield"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pas_leger_2": {
+		"title": "Pas léger de braise",
+		"description": "Chute : 4 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_dure_2": {
+		"title": "Peau dure de braise",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert_2": {
+		"title": "Couvert de braise",
+		"description": "Distance : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"esquive_2": {
+		"title": "Esquive de braise",
+		"description": "0,5 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci_2": {
+		"title": "Endurci de braise",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique_2": {
+		"title": "Stoïque de braise",
+		"description": "Recul subi : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ignifuge_2": {
+		"title": "Ignifugé de braise",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion_2": {
+		"title": "Bastion de braise",
+		"description": "Robustesse d'armure : +1 ; recul subi : 5 % en moins. Ferme « Insaisissable » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roc_2": {
+		"title": "Roc de braise",
+		"description": "+1 point de vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:deepslate"
 			}
 		},
 		"cost": 3,
@@ -194,8 +562,37 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.max_health",
-					"value": 4,
+					"value": 1,
 					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable_2": {
+		"title": "Insaisissable de braise",
+		"description": "0,5 % de chances d'esquiver un coup ; marche : +1 %. Ferme « Bastion » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -212,16 +609,16 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"cuirasse": {
-		"title": "Cuirasse",
+	"cuir_3": {
+		"title": "Cuir de givre",
 		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_chestplate"
+				"item": "minecraft:leather_chestplate"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -233,64 +630,269 @@
 			}
 		]
 	},
-	"parade_ferme": {
-		"title": "Parade ferme",
-		"description": "Corps à corps : 5 % de dégâts subis en moins.",
+	"encaisser_3": {
+		"title": "Encaisser de givre",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"parade_3": {
+		"title": "Parade de givre",
+		"description": "Corps à corps : 1,5 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:shield"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_resistance",
-					"value": 0.05,
+					"value": 0.015,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"abri": {
-		"title": "Abri",
-		"description": "Distance : 5 % de dégâts subis en moins.",
+	"pas_leger_3": {
+		"title": "Pas léger de givre",
+		"description": "Chute : 4 % de dégâts en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_helmet"
+				"item": "minecraft:feather"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_dure_3": {
+		"title": "Peau dure de givre",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert_3": {
+		"title": "Couvert de givre",
+		"description": "Distance : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_resistance",
-					"value": 0.05,
+					"value": 0.015,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"endurance": {
-		"title": "Endurance",
-		"description": "Tous dégâts : 3 % en moins.",
+	"esquive_3": {
+		"title": "Esquive de givre",
+		"description": "0,5 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci_3": {
+		"title": "Endurci de givre",
+		"description": "Tous dégâts : 1 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:iron_block"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:resistance",
-					"value": 0.03,
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique_3": {
+		"title": "Stoïque de givre",
+		"description": "Recul subi : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ignifuge_3": {
+		"title": "Ignifugé de givre",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion_3": {
+		"title": "Bastion de givre",
+		"description": "Robustesse d'armure : +1 ; recul subi : 5 % en moins. Ferme « Insaisissable » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roc_3": {
+		"title": "Roc de givre",
+		"description": "+1 point de vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:deepslate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable_3": {
+		"title": "Insaisissable de givre",
+		"description": "0,5 % de chances d'esquiver un coup ; marche : +1 %. Ferme « Bastion » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
@@ -308,30 +910,219 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"coeur_de_pierre": {
-		"title": "Cœur de pierre",
-		"description": "+2 cœurs.",
+	"cuir_4": {
+		"title": "Cuir crépusculaire",
+		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_apple"
+				"item": "minecraft:leather_chestplate"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.max_health",
-					"value": 4,
+					"value": 2,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"inebranlable": {
-		"title": "Inébranlable",
-		"description": "Tous dégâts : 3 % en moins.",
+	"encaisser_4": {
+		"title": "Encaisser crépusculaire",
+		"description": "Tous dégâts : 1,5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"parade_4": {
+		"title": "Parade crépusculaire",
+		"description": "Corps à corps : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pas_leger_4": {
+		"title": "Pas léger crépusculaire",
+		"description": "Chute : 5 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_dure_4": {
+		"title": "Peau dure crépusculaire",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert_4": {
+		"title": "Couvert crépusculaire",
+		"description": "Distance : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"esquive_4": {
+		"title": "Esquive crépusculaire",
+		"description": "1 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci_4": {
+		"title": "Endurci crépusculaire",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique_4": {
+		"title": "Stoïque crépusculaire",
+		"description": "Recul subi : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ignifuge_4": {
+		"title": "Ignifugé crépusculaire",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion_4": {
+		"title": "Bastion crépusculaire",
+		"description": "Robustesse d'armure : +1 ; recul subi : 5 % en moins. Ferme « Insaisissable » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -343,28 +1134,73 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:resistance",
-					"value": 0.03,
-					"operation": "multiply_base"
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"dernier_rempart": {
-		"title": "Dernier rempart",
-		"description": "Sous 30 % de vie, Résistance II et 4 cœurs d'absorption pendant 6 s (une fois toutes les 90 s).",
+	"roc_4": {
+		"title": "Roc crépusculaire",
+		"description": "Sous 30 % de vie, Résistance II et 4 cœurs d'absorption pendant 6 s (une fois toutes les 90 s) ; +2 points de vie.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:totem_of_undying"
+				"item": "minecraft:deepslate"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
 					"tag": "argo_rempart"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable_4": {
+		"title": "Insaisissable crépusculaire",
+		"description": "1 % de chances d'esquiver un coup ; marche : +1 %. Ferme « Bastion » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -381,85 +1217,290 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"forteresse": {
-		"title": "Forteresse",
-		"description": "+2 cœurs.",
+	"cuir_5": {
+		"title": "Cuir du Néant",
+		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:enchanted_golden_apple"
+				"item": "minecraft:leather_chestplate"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.max_health",
-					"value": 4,
+					"value": 2,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"garde_d_acier": {
-		"title": "Garde d'acier",
-		"description": "Corps à corps : 5 % de dégâts subis en moins.",
+	"encaisser_5": {
+		"title": "Encaisser du Néant",
+		"description": "Tous dégâts : 1,5 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_chestplate"
+				"item": "minecraft:iron_ingot"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"parade_5": {
+		"title": "Parade du Néant",
+		"description": "Corps à corps : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_resistance",
-					"value": 0.05,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"bouclier_vivant_def": {
-		"title": "Pare-traits",
-		"description": "Distance : 5 % de dégâts subis en moins.",
+	"pas_leger_5": {
+		"title": "Pas léger du Néant",
+		"description": "Chute : 5 % de dégâts en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_helmet"
+				"item": "minecraft:feather"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_dure_5": {
+		"title": "Peau dure du Néant",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert_5": {
+		"title": "Couvert du Néant",
+		"description": "Distance : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_resistance",
-					"value": 0.05,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"peau_ignifugee": {
-		"title": "Peau ignifugée",
-		"description": "On brûle un quart de temps en moins.",
+	"esquive_5": {
+		"title": "Esquive du Néant",
+		"description": "1 % de chances d'esquiver un coup.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:magma_cream"
+				"item": "minecraft:rabbit_foot"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci_5": {
+		"title": "Endurci du Néant",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique_5": {
+		"title": "Stoïque du Néant",
+		"description": "Recul subi : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ignifuge_5": {
+		"title": "Ignifugé du Néant",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.burning_time",
-					"value": -0.25,
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion_5": {
+		"title": "Bastion du Néant",
+		"description": "Robustesse d'armure : +1 ; recul subi : 5 % en moins. Ferme « Insaisissable » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roc_5": {
+		"title": "Roc du Néant",
+		"description": "+2 point de vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:deepslate"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable_5": {
+		"title": "Insaisissable du Néant",
+		"description": "1 % de chances d'esquiver un coup ; marche : +1 %. Ferme « Bastion » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
@@ -477,72 +1518,290 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"titan": {
-		"title": "Titan",
-		"description": "+2 cœurs.",
+	"cuir_6": {
+		"title": "Cuir stellaire",
+		"description": "+1 cœur.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:beacon"
+				"item": "minecraft:leather_chestplate"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.max_health",
-					"value": 4,
+					"value": 2,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"egide": {
-		"title": "Égide",
-		"description": "Tous dégâts : 4 % en moins.",
+	"encaisser_6": {
+		"title": "Encaisser stellaire",
+		"description": "Tous dégâts : 2 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_block"
+				"item": "minecraft:iron_ingot"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:resistance",
-					"value": 0.04,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"bastion": {
-		"title": "Bastion",
-		"description": "Corps à corps et distance : 5 % de dégâts subis en moins.",
+	"parade_6": {
+		"title": "Parade stellaire",
+		"description": "Corps à corps : 2,5 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:crying_obsidian"
+				"item": "minecraft:shield"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_resistance",
-					"value": 0.05,
+					"value": 0.025,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pas_leger_6": {
+		"title": "Pas léger stellaire",
+		"description": "Chute : 6 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"peau_dure_6": {
+		"title": "Peau dure stellaire",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_chestplate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"couvert_6": {
+		"title": "Couvert stellaire",
+		"description": "Distance : 2,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_fence"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"esquive_6": {
+		"title": "Esquive stellaire",
+		"description": "1 % de chances d'esquiver un coup.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"endurci_6": {
+		"title": "Endurci stellaire",
+		"description": "Tous dégâts : 1 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"stoique_6": {
+		"title": "Stoïque stellaire",
+		"description": "Recul subi : 4 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ignifuge_6": {
+		"title": "Ignifugé stellaire",
+		"description": "Brûlure : 6 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bastion_6": {
+		"title": "Bastion stellaire",
+		"description": "Robustesse d'armure : +1 ; recul subi : 5 % en moins. Ferme « Insaisissable » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor_toughness",
+					"value": 1,
+					"operation": "addition"
 				}
 			},
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:ranged_resistance",
+					"attribute": "minecraft:generic.knockback_resistance",
 					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roc_6": {
+		"title": "Roc stellaire",
+		"description": "+2 point de vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:deepslate"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"insaisissable_6": {
+		"title": "Insaisissable stellaire",
+		"description": "1 % de chances d'esquiver un coup ; marche : +1 %. Ferme « Bastion » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:dodge_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}

@@ -1,108 +1,418 @@
 {
-	"pioche_agile_1": {
+	"pioche_agile": {
 		"x": 0,
 		"y": 0,
-		"definition": "pioche_agile_1",
+		"definition": "pioche_agile",
 		"root": true
 	},
+	"cadence": {
+		"x": -40,
+		"y": 36,
+		"definition": "cadence"
+	},
+	"flair": {
+		"x": 0,
+		"y": 36,
+		"definition": "flair"
+	},
 	"long_bras": {
-		"x": -20,
+		"x": 40,
 		"y": 36,
 		"definition": "long_bras"
 	},
-	"mineur_des_fonds": {
-		"x": 20,
-		"y": 36,
-		"definition": "mineur_des_fonds"
+	"pioche_vive": {
+		"x": -40,
+		"y": 72,
+		"definition": "pioche_vive"
 	},
-	"pioche_agile_2": {
+	"filon": {
 		"x": 0,
 		"y": 72,
-		"definition": "pioche_agile_2"
+		"definition": "filon"
+	},
+	"mineur_des_fonds": {
+		"x": 40,
+		"y": 72,
+		"definition": "mineur_des_fonds"
+	},
+	"percussion": {
+		"x": -40,
+		"y": 108,
+		"definition": "percussion"
+	},
+	"prospecteur": {
+		"x": 0,
+		"y": 108,
+		"definition": "prospecteur"
+	},
+	"sang_froid": {
+		"x": 40,
+		"y": 108,
+		"definition": "sang_froid"
+	},
+	"foreur": {
+		"x": -40,
+		"y": 144,
+		"definition": "foreur"
+	},
+	"veine_riche": {
+		"x": 0,
+		"y": 144,
+		"definition": "veine_riche"
+	},
+	"taupe": {
+		"x": 40,
+		"y": 144,
+		"definition": "taupe"
 	},
 	"palier_2": {
 		"x": 0,
-		"y": 138,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"pioche_rapide": {
+	"pioche_agile_2": {
 		"x": 0,
-		"y": 174,
-		"definition": "pioche_rapide"
+		"y": 246,
+		"definition": "pioche_agile_2"
 	},
-	"filon": {
-		"x": -20,
-		"y": 210,
-		"definition": "filon"
+	"cadence_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "cadence_2"
+	},
+	"flair_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "flair_2"
 	},
 	"long_bras_2": {
-		"x": 20,
-		"y": 210,
+		"x": 40,
+		"y": 282,
 		"definition": "long_bras_2"
+	},
+	"pioche_vive_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "pioche_vive_2"
+	},
+	"filon_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "filon_2"
+	},
+	"mineur_des_fonds_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "mineur_des_fonds_2"
+	},
+	"percussion_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "percussion_2"
+	},
+	"prospecteur_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "prospecteur_2"
+	},
+	"sang_froid_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "sang_froid_2"
+	},
+	"foreur_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "foreur_2"
+	},
+	"veine_riche_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "veine_riche_2"
+	},
+	"taupe_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "taupe_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 276,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"pioche_vive": {
+	"pioche_agile_3": {
 		"x": 0,
-		"y": 312,
-		"definition": "pioche_vive"
+		"y": 492,
+		"definition": "pioche_agile_3"
 	},
-	"mineur_des_abysses": {
-		"x": -20,
-		"y": 348,
-		"definition": "mineur_des_abysses"
+	"cadence_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "cadence_3"
 	},
-	"veine": {
-		"x": 20,
-		"y": 348,
-		"definition": "veine"
+	"flair_3": {
+		"x": 0,
+		"y": 528,
+		"definition": "flair_3"
+	},
+	"long_bras_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "long_bras_3"
+	},
+	"pioche_vive_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "pioche_vive_3"
+	},
+	"filon_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "filon_3"
+	},
+	"mineur_des_fonds_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "mineur_des_fonds_3"
+	},
+	"percussion_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "percussion_3"
+	},
+	"prospecteur_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "prospecteur_3"
+	},
+	"sang_froid_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "sang_froid_3"
+	},
+	"foreur_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "foreur_3"
+	},
+	"veine_riche_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "veine_riche_3"
+	},
+	"taupe_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "taupe_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 414,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"pioche_ardente": {
+	"pioche_agile_4": {
 		"x": 0,
-		"y": 450,
-		"definition": "pioche_ardente"
+		"y": 738,
+		"definition": "pioche_agile_4"
 	},
-	"long_bras_3": {
+	"cadence_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "cadence_4"
+	},
+	"flair_4": {
 		"x": 0,
-		"y": 486,
-		"definition": "long_bras_3"
+		"y": 774,
+		"definition": "flair_4"
+	},
+	"long_bras_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "long_bras_4"
+	},
+	"pioche_vive_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "pioche_vive_4"
+	},
+	"filon_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "filon_4"
+	},
+	"mineur_des_fonds_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "mineur_des_fonds_4"
+	},
+	"percussion_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "percussion_4"
+	},
+	"prospecteur_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "prospecteur_4"
+	},
+	"sang_froid_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "sang_froid_4"
+	},
+	"foreur_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "foreur_4"
+	},
+	"veine_riche_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "veine_riche_4"
+	},
+	"taupe_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "taupe_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 552,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"pioche_runique": {
+	"pioche_agile_5": {
 		"x": 0,
-		"y": 588,
-		"definition": "pioche_runique"
+		"y": 984,
+		"definition": "pioche_agile_5"
 	},
-	"pioche_affutee": {
+	"cadence_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "cadence_5"
+	},
+	"flair_5": {
 		"x": 0,
-		"y": 624,
-		"definition": "pioche_affutee"
+		"y": 1020,
+		"definition": "flair_5"
+	},
+	"long_bras_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "long_bras_5"
+	},
+	"pioche_vive_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "pioche_vive_5"
+	},
+	"filon_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "filon_5"
+	},
+	"mineur_des_fonds_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "mineur_des_fonds_5"
+	},
+	"percussion_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "percussion_5"
+	},
+	"prospecteur_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "prospecteur_5"
+	},
+	"sang_froid_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "sang_froid_5"
+	},
+	"foreur_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "foreur_5"
+	},
+	"veine_riche_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "veine_riche_5"
+	},
+	"taupe_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "taupe_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 690,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"pioche_stellaire": {
+	"pioche_agile_6": {
 		"x": 0,
-		"y": 726,
-		"definition": "pioche_stellaire"
+		"y": 1230,
+		"definition": "pioche_agile_6"
 	},
-	"coeur_de_la_terre": {
+	"cadence_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "cadence_6"
+	},
+	"flair_6": {
 		"x": 0,
-		"y": 762,
-		"definition": "coeur_de_la_terre"
+		"y": 1266,
+		"definition": "flair_6"
+	},
+	"long_bras_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "long_bras_6"
+	},
+	"pioche_vive_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "pioche_vive_6"
+	},
+	"filon_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "filon_6"
+	},
+	"mineur_des_fonds_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "mineur_des_fonds_6"
+	},
+	"percussion_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "percussion_6"
+	},
+	"prospecteur_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "prospecteur_6"
+	},
+	"sang_froid_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "sang_froid_6"
+	},
+	"foreur_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "foreur_6"
+	},
+	"veine_riche_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "veine_riche_6"
+	},
+	"taupe_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "taupe_6"
 	}
 }

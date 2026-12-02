@@ -1,0 +1,1181 @@
+{
+ "textures": {
+  "anneau": "argo:block/oeuvre_anneau",
+  "etoile": "argo:block/oeuvre_etoile",
+  "particle": "argo:block/oeuvre_or"
+ },
+ "elements": [
+  {
+   "from": [
+    20.5,
+    2.1902,
+    7.0
+   ],
+   "to": [
+    21.5,
+    13.8098,
+    9.0
+   ],
+   "name": "segment_0",
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      2.19,
+      11.5,
+      13.81
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      4.5,
+      2.19,
+      5.5,
+      13.81
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    20.1,
+    12.4848,
+    7.1
+   ],
+   "to": [
+    21.9,
+    14.2848,
+    8.9
+   ],
+   "name": "clou_0",
+   "faces": {
+    "north": {
+     "uv": [
+      10.1,
+      1.715,
+      11.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      4.1,
+      1.715,
+      5.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      1.715,
+      8.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      1.715,
+      8.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      4.1,
+      7.1,
+      5.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      4.1,
+      7.1,
+      5.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    11.3826,
+    16.6924,
+    7.0
+   ],
+   "to": [
+    23.0022,
+    17.6924,
+    9.0
+   ],
+   "name": "segment_1",
+   "rotation": {
+    "angle": -45,
+    "axis": "z",
+    "origin": [
+     17.1924,
+     17.1924,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      4.38,
+      14.308,
+      16.0,
+      15.308
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      4.38,
+      14.308,
+      16.0,
+      15.308
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    12.4848,
+    20.1,
+    7.1
+   ],
+   "to": [
+    14.2848,
+    21.9,
+    8.9
+   ],
+   "name": "clou_1",
+   "faces": {
+    "north": {
+     "uv": [
+      1.715,
+      10.1,
+      3.515,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      12.485,
+      10.1,
+      14.285,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      10.1,
+      8.9,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      10.1,
+      8.9,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      12.485,
+      7.1,
+      14.285,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      12.485,
+      7.1,
+      14.285,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    2.1902,
+    20.5,
+    7.0
+   ],
+   "to": [
+    13.8098,
+    21.5,
+    9.0
+   ],
+   "name": "segment_2",
+   "faces": {
+    "north": {
+     "uv": [
+      2.19,
+      10.5,
+      13.81,
+      11.5
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      2.19,
+      10.5,
+      13.81,
+      11.5
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    1.7152,
+    20.1,
+    7.1
+   ],
+   "to": [
+    3.5152,
+    21.9,
+    8.9
+   ],
+   "name": "clou_2",
+   "faces": {
+    "north": {
+     "uv": [
+      12.485,
+      10.1,
+      14.285,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      1.715,
+      10.1,
+      3.515,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      10.1,
+      8.9,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      10.1,
+      8.9,
+      11.9
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      1.715,
+      7.1,
+      3.515,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      1.715,
+      7.1,
+      3.515,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    -7.0022,
+    16.6924,
+    7.0
+   ],
+   "to": [
+    4.6174,
+    17.6924,
+    9.0
+   ],
+   "name": "segment_3",
+   "rotation": {
+    "angle": 45,
+    "axis": "z",
+    "origin": [
+     -1.1924,
+     17.1924,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      4.38,
+      14.308,
+      16.0,
+      15.308
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      4.38,
+      14.308,
+      16.0,
+      15.308
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    -5.9,
+    12.4848,
+    7.1
+   ],
+   "to": [
+    -4.1,
+    14.2848,
+    8.9
+   ],
+   "name": "clou_3",
+   "faces": {
+    "north": {
+     "uv": [
+      4.1,
+      1.715,
+      5.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      10.1,
+      1.715,
+      11.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      1.715,
+      8.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      1.715,
+      8.9,
+      3.515
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      10.1,
+      7.1,
+      11.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      10.1,
+      7.1,
+      11.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    -5.5,
+    2.1902,
+    7.0
+   ],
+   "to": [
+    -4.5,
+    13.8098,
+    9.0
+   ],
+   "name": "segment_4",
+   "faces": {
+    "north": {
+     "uv": [
+      4.5,
+      2.19,
+      5.5,
+      13.81
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      2.19,
+      11.5,
+      13.81
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    -5.9,
+    1.7152,
+    7.1
+   ],
+   "to": [
+    -4.1,
+    3.5152,
+    8.9
+   ],
+   "name": "clou_4",
+   "faces": {
+    "north": {
+     "uv": [
+      4.1,
+      12.485,
+      5.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      10.1,
+      12.485,
+      11.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      12.485,
+      8.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      12.485,
+      8.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      10.1,
+      7.1,
+      11.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      10.1,
+      7.1,
+      11.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    -7.0022,
+    -1.6924,
+    7.0
+   ],
+   "to": [
+    4.6174,
+    -0.6924,
+    9.0
+   ],
+   "name": "segment_5",
+   "rotation": {
+    "angle": -45,
+    "axis": "z",
+    "origin": [
+     -1.1924,
+     -1.1924,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      4.38,
+      0.692,
+      16.0,
+      1.692
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      4.38,
+      0.692,
+      16.0,
+      1.692
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    1.7152,
+    -5.9,
+    7.1
+   ],
+   "to": [
+    3.5152,
+    -4.1,
+    8.9
+   ],
+   "name": "clou_5",
+   "faces": {
+    "north": {
+     "uv": [
+      12.485,
+      4.1,
+      14.285,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      1.715,
+      4.1,
+      3.515,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      4.1,
+      8.9,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      4.1,
+      8.9,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      1.715,
+      7.1,
+      3.515,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      1.715,
+      7.1,
+      3.515,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    2.1902,
+    -5.5,
+    7.0
+   ],
+   "to": [
+    13.8098,
+    -4.5,
+    9.0
+   ],
+   "name": "segment_6",
+   "faces": {
+    "north": {
+     "uv": [
+      2.19,
+      4.5,
+      13.81,
+      5.5
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      2.19,
+      4.5,
+      13.81,
+      5.5
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    12.4848,
+    -5.9,
+    7.1
+   ],
+   "to": [
+    14.2848,
+    -4.1,
+    8.9
+   ],
+   "name": "clou_6",
+   "faces": {
+    "north": {
+     "uv": [
+      1.715,
+      4.1,
+      3.515,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      12.485,
+      4.1,
+      14.285,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      4.1,
+      8.9,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      4.1,
+      8.9,
+      5.9
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      12.485,
+      7.1,
+      14.285,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      12.485,
+      7.1,
+      14.285,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  },
+  {
+   "from": [
+    11.3826,
+    -1.6924,
+    7.0
+   ],
+   "to": [
+    23.0022,
+    -0.6924,
+    9.0
+   ],
+   "name": "segment_7",
+   "rotation": {
+    "angle": 45,
+    "axis": "z",
+    "origin": [
+     17.1924,
+     -1.1924,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      4.38,
+      0.692,
+      16.0,
+      1.692
+     ],
+     "texture": "#anneau"
+    },
+    "south": {
+     "uv": [
+      4.38,
+      0.692,
+      16.0,
+      1.692
+     ],
+     "texture": "#anneau"
+    },
+    "east": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "west": {
+     "uv": [
+      0,
+      5,
+      2.0,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "up": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    },
+    "down": {
+     "uv": [
+      0,
+      5,
+      11.62,
+      11
+     ],
+     "texture": "#anneau"
+    }
+   }
+  },
+  {
+   "from": [
+    20.1,
+    1.7152,
+    7.1
+   ],
+   "to": [
+    21.9,
+    3.5152,
+    8.9
+   ],
+   "name": "clou_7",
+   "faces": {
+    "north": {
+     "uv": [
+      10.1,
+      12.485,
+      11.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "south": {
+     "uv": [
+      4.1,
+      12.485,
+      5.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "east": {
+     "uv": [
+      7.1,
+      12.485,
+      8.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "west": {
+     "uv": [
+      7.1,
+      12.485,
+      8.9,
+      14.285
+     ],
+     "texture": "#etoile"
+    },
+    "up": {
+     "uv": [
+      4.1,
+      7.1,
+      5.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    },
+    "down": {
+     "uv": [
+      4.1,
+      7.1,
+      5.9,
+      8.9
+     ],
+     "texture": "#etoile"
+    }
+   },
+   "neoforge_data": {
+    "block_light": 15,
+    "sky_light": 15
+   }
+  }
+ ]
+}

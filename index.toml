@@ -142,11 +142,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fd1ae9c61ad7c64bf35fdbf15f1f23bb854b13b277afe974852c24f311395d8c"
+hash = "92fa5b5dc9406085ce0a8c7159637c1ab61546ccf185766559f71a1e3e0a83e8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "fd1ae9c61ad7c64bf35fdbf15f1f23bb854b13b277afe974852c24f311395d8c"
+hash = "92fa5b5dc9406085ce0a8c7159637c1ab61546ccf185766559f71a1e3e0a83e8"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -190,7 +190,11 @@ hash = "d475c9ffb5b0a93af9a126bfabc2882df03a2ba8dfb091625d2c115258124600"
 
 [[files]]
 file = "config/minecolonies-server.toml"
-hash = "2d76889830dc95849b9c70e48eb0108300db92e5305852cd2dc7f5d4aa0e83a9"
+hash = "d4df05d32155578f707588ea04a2f6efba4b086bb90b316db00cb5d081503cc6"
+
+[[files]]
+file = "config/minecolonies_tweaks-server.toml"
+hash = "a29ed4399f3e375f653c9fbc1469448786a7e50628a19bb58c4ddeac616204cd"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -246,11 +250,91 @@ hash = "40451ee889c6796ea870097dc73f6bec4be1a67955eaab2a7a34f6ad45cdf6e7"
 
 [[files]]
 file = "kubejs/assets/argo/lang/en_us.json"
-hash = "6c9f1a2235815129f104af044ec1674bcf555f30ea3ac9feb41ced9426d88e5b"
+hash = "12240dcaed3057523e367f78535b8470c966ebdd55e5b98c55d5ee9c81990e65"
 
 [[files]]
 file = "kubejs/assets/argo/lang/fr_fr.json"
-hash = "862cedbeba4aad2c77f16e88b91a7eaf1d7c1e54e7aab2f6a311e9801cfa6ed4"
+hash = "55144ad4041dfae285bfda3f2a4689b8dab35d972c860cb2beff95ec289556e2"
+
+[[files]]
+file = "kubejs/assets/argo/models/block/oeuvre_socle.json"
+hash = "04ee483dfb186dff27416a9171c7d4a0b2e0fb85d1a350108c37476edf2f7c30"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_anneau_1.json"
+hash = "5005488bd35c939d82ddf6616abd36a721323c6c378190e399d12d60769b984e"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_anneau_2.json"
+hash = "5d208837a803d282d27f97caa154c079971100b5eb6aa9cbb1fb7059926257ce"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_anneau_3.json"
+hash = "e0f123b8e184ce9003d57b2211fbbbf2c095ce88f6837bbd0ec2688a338d8e6d"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_couronne.json"
+hash = "874c21d728b6d4811d29c85eba92180404689e7d36ba9092b5ab7e1fe9687583"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_nef.json"
+hash = "c8e1be6f32ef9d69ee971085ff8dd8202f69f2cc7aa51f83bf19d5b52d3bbe26"
+
+[[files]]
+file = "kubejs/assets/argo/models/item/oeuvre_vitrine.json"
+hash = "6dbad519cdc60bcfc5ef756b1691db72516e39b5b14e5ac7cf7a1ac82cd34241"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_anneau.png"
+hash = "5959478b130b7f02c9edbe770d73210bed357a65427ede7f4135eb4c9a3f079c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_bande.png"
+hash = "f22106e9fb9e17f9643a4693ba1002ed34a272bec617808a80a1b132a7e89706"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_boucliers.png"
+hash = "f70736fdc6ef0d48a6fffbc235789abc3f6e91d7374cf686600be5c92632c7d7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_coeur.png"
+hash = "dc8658a318abf05e15580c2794b4fccc9471aec66648d4d4cc21d7a53528bf59"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_coque.png"
+hash = "607716f646af1d4827cb259fe67a1d621eb72f17cf8f87cf9843192315142a97"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_eclat.png"
+hash = "3e7456f3b6178f294da3ed27275eb23667db6d4ab730412db6d4b0e78ca3642e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_etoile.png"
+hash = "eaa50bf2dccb3c29d56bd04749f44ed530dcf8ececc87d222d801f1199ecaeee"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_meandre.png"
+hash = "f7a73dc68e4ecacba2cc5473a27532480539dbffdb6eed958465c1811877ad12"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_nuit.png"
+hash = "29cd9099811b63e60290470334a6965d3cb188f4cd0bb768ec2736733d9a1dad"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_nuit_bord.png"
+hash = "695bcd8cc6aaa54016bc0a60f32829d5815df9820b98f1f3d724a642e3890fd9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_nuit_cannelee.png"
+hash = "e292b8da19313b87ec04b7961e9c21e26d8d18cf1384e28976daf8ac382f9c41"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_or.png"
+hash = "600ddd03a927702ae990f555b7a8c5da5a82db48787bd88c687693f9a2863618"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_voile.png"
+hash = "ca205906f47422a75f43b18f6bb3aa7ba5ab80474ec847087fb3de2f076c0766"
 
 [[files]]
 file = "kubejs/assets/argo/textures/item/cle_acte1.png"
@@ -335,6 +419,10 @@ hash = "99f50f5d7039cab66bcdf0315b005fdfdf55f5b492b62c013a5d5727ccf2e7ae"
 [[files]]
 file = "kubejs/client_scripts/masquer_qio.js"
 hash = "6f1fe1837d5ee5b00d89c67da3a45120bd4e71c50bae8f0b8968ade1cd0c0b6a"
+
+[[files]]
+file = "kubejs/client_scripts/oeuvre.js"
+hash = "eda990a2b3792f6d34fa9dc59a45389120ba609ed22e56e032592add534fd39f"
 
 [[files]]
 file = "kubejs/client_scripts/stellarity_jei.js"
@@ -434,19 +522,19 @@ hash = "0db214ad5afd2a5516df92012e0bad12cac61ddb0ad147f4c2e64ecce64b8c5b"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/agriculture/connections.json"
-hash = "d2d0d65da08cc9944bac26fec9955e4307246f3e55284f6715929e1e4aff229c"
+hash = "746096dabf0e513e83b418e17035347cd0d0b85d75cb8b53c7e11e1a7aea57d0"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/agriculture/definitions.json"
-hash = "51fba08ce1f12619d3181d2e736864bc42b6bbcab1c375233b790e07717682dc"
+hash = "b475acb260688f1c1d0bc92a36acd5adabfe9e7aa3251abf1502f6b69c78b487"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/agriculture/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/agriculture/skills.json"
-hash = "27f85513cc1769b7ea6dcc3ed9781ed0629fa3675f3d8a4bdf65f885880ebbc7"
+hash = "cce063499d7ce4a6cec6e60a2057fa19bb3642eae18388dc657e539708ce1483"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/combat/category.json"
@@ -454,19 +542,19 @@ hash = "76d3a8c29b317bbe27db1f4b2e9fc8808882973bc4dabf19f9f976e4121be50e"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/combat/connections.json"
-hash = "5fe6fdf49bab2979b0f8474c7a1b56108a1e02cf1b8c1fa5cd44bf272cdfbcf3"
+hash = "6c7e763711e20ed6695d672f708dc27d3a7886280e9855cc0def07df510420fc"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/combat/definitions.json"
-hash = "8cfcf6e6433705689cfa928f8fdc5c42f620bad9f6acfab368a2421282f603d0"
+hash = "721e2ff42ebcb1917f7936a4135ccaa70557c20cb7a87e33b1368760feebca47"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/combat/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/combat/skills.json"
-hash = "963d42bcb1931083ca4f8c7b4adcdd22e887c3dfda6cece641a996c267c4f6f9"
+hash = "6dd8d511d0843875255c43e8440348e07a9e1b78047a01646720cae33172642e"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/cuisine/category.json"
@@ -474,19 +562,19 @@ hash = "f228fd51de1e229ff6209101b56f2e01c4f7fc5048fcc430e30da6513298e881"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/cuisine/connections.json"
-hash = "453fe379ed7d5f9bf84c91a1370c8966e3cb4da989d1191ca51e659837ffdc6c"
+hash = "0306fe471fd57cd309744c31bf70c2ab1f5235c690348c195c4628a3d2f5c573"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/cuisine/definitions.json"
-hash = "586c63820a2817e0ddb282288e25946a317cf377903bb87ac3222af7aafc172b"
+hash = "d5e486f89d137b02dc25993ccf4be855a6c16be8367d1c94e8192e278627890a"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/cuisine/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/cuisine/skills.json"
-hash = "3adb6ad409f73b63c78a739040e691a176f652bcaff6ff00cec7ce7a50cb9aa1"
+hash = "ac8b89bd927839bb6a2358406cc276e3cf2fbacd607ca530ba36798a8b0cf107"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/defense/category.json"
@@ -494,19 +582,19 @@ hash = "8f93d77b4ebb727087fad5d2e8172f038537a9ccf2cfc074b40577db2dfd2192"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/defense/connections.json"
-hash = "db3670cbeaa3939d8ce88864900322be395b2e8cf49d17e71f80823b232d5968"
+hash = "bfe1410fe3805abdcaec2c1656d9d6daafd939cad205468696ee5eba02aaff5d"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/defense/definitions.json"
-hash = "4b7f26c041da197754da03b5c813fb17f07475df4110d3cf004944920453b789"
+hash = "0f903f4f6016ae3b55612bbdd0150c1ae615ffe40ebe9da8d1618397627415a9"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/defense/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/defense/skills.json"
-hash = "6a6ed0af1d3a909258456acd24060e22cf5dae4af5df521a482e595b978881ba"
+hash = "a25626fdad81d7fe82dc56fd28ab0775a6368e8b384d036aadf0bbafa449cc7f"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/dressage/category.json"
@@ -514,19 +602,19 @@ hash = "04abc666ece3401a15cfaca3fdbc2e62c224921799695794a63d1cd5c1d154f0"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/dressage/connections.json"
-hash = "6aa82b6b84791f842071351994bfcb55b3b2be3d059c9ef9ed477ac35b5b00e8"
+hash = "83b951ad88a85e2251bbf65b1ff48a264a1d3dab167129a924726119f9020022"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/dressage/definitions.json"
-hash = "bf018d0c0c29d82246f7bcbd1cc94185c9cdcf837afbf54d163e54d5b24facf2"
+hash = "ac99480086ff8c4a30d18004488aacce9cf6679c0e1b79e1d171f1e2451b8b2e"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/dressage/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/dressage/skills.json"
-hash = "ca39de2afaf95f831b502b80e1b72f9751da0b1b80dfa5229176bc2a412cea1b"
+hash = "ef3c3d523d24c4b065dab6b71d94ac5ba75679842245cc47961fc9bcca49a568"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/elevage/category.json"
@@ -534,19 +622,19 @@ hash = "69b4af35a3cf3bc42e4ce10ee06d28d38628887abd9052d22211074898282101"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/elevage/connections.json"
-hash = "e52c0f93867d2773fb66e1cfd280b38973d39bceddce635692d5b72df9e36429"
+hash = "b8e7fef369045c7bdd572faf040f6ac9d72aaf9dca87275d5d06d32fe98affbf"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/elevage/definitions.json"
-hash = "b30a1a621514faf8ef175678ddbb333154c97d8866eac8a38da139338595e367"
+hash = "d8e92aac4d0f1a41b9453df16a10abc58ba3abe114eeab9e94cff74c73867e0d"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/elevage/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/elevage/skills.json"
-hash = "2a47a2e31759f11b5a503daff94f166b52365b656fd792ebce53300e17a88242"
+hash = "b0e4473fa74a00533b677979e07d4abc78ab527ecd7875d79972aef73a69c46f"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/exploration/category.json"
@@ -554,19 +642,19 @@ hash = "b8fdf54d52ac0533c29c7f1409be106ba098986f46059910479099fd93a0ef80"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/exploration/connections.json"
-hash = "bfc73fe34906e0007637c52cd63a4c81cf8051a7eeb52d37f3edd60f9d564a2f"
+hash = "715da61feb065f2bbd0d8ee4144dfe875d17e7e46e3ae82a274b4e0ae4fb819f"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/exploration/definitions.json"
-hash = "08ea2d17e9468829b2096290605d025237c1f3a6c845c3423ec21b202041f6e8"
+hash = "c63ce88f7a7196fdd50964ac6a14f356db515a687f5d15cf36ee09d1e1209285"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/exploration/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/exploration/skills.json"
-hash = "9bd850561c410523c43375e61d54c7104bd164cda86ff07e67e0697cbe6143c7"
+hash = "7b969b351972d80adeb5a19ff302cf07d61469b87bd04eb2aaa79e991cc31ce2"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/ingenierie/category.json"
@@ -574,19 +662,19 @@ hash = "eba99ff02441418bc9e24905880688814c04286eadc12c9a86877d3d340dbfa1"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/ingenierie/connections.json"
-hash = "06eee2216add5f660a68aee213340708500c81209f714b793bb326a0d7709719"
+hash = "bfe556f4035cc6dad44b89ff559db5167b1332fe738ef9c70dd74ce5d5d73d59"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/ingenierie/definitions.json"
-hash = "f27a98903cefc4092f657e84d9783671383327a360c51cd9e671674ccc1af011"
+hash = "387eace72c56910802ce75bd56c35f856370aca6dc3d66a0a718596f4961b650"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/ingenierie/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/ingenierie/skills.json"
-hash = "361adb63b22c659e1c7da1849213551bee000ef18a27ce254d39e4802eebb189"
+hash = "d5511d969ec63d580a2f1bda3391c594df25b0ee191b4fa16097bf1d67736608"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/magie/category.json"
@@ -594,19 +682,19 @@ hash = "562af74efeb7a3846e6322b9d9f8a34249bcaa1c70e4d35dc43f2ab77c785f6d"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/magie/connections.json"
-hash = "7c77cd963fadd1e5385bc96407775d456b86602378b95ec336cdc862299e2584"
+hash = "a288ea674ee5998b918ba57ac6cd7b7726bbee32df1349f1c0de918ab8baf9b0"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/magie/definitions.json"
-hash = "2575a08b6ba2460dd930bf0fc2c678faff7c883253ce57fb712bc8b651c271c7"
+hash = "0dded35fe28652f92f811041753c5a745c0c18051b39541df47053ca973816fe"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/magie/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/magie/skills.json"
-hash = "48326be9c08ead426c3d8a422e78e980887ab3adf6985288f5d9f35b5169bbdb"
+hash = "30e803311d4d13989c2702a3ded75872476e5ee2bceda71d83083952663d3f98"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/minage/category.json"
@@ -614,19 +702,19 @@ hash = "fcadf001dd3bec1c05669a39860b191f1d543ab7385631b45f93f8911de6bf7f"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/minage/connections.json"
-hash = "2eb5763a5867103cec64414bc42538988e178b72e5ff1f97324d82fa49533c2f"
+hash = "c791b2e8fafd2fd59e0317630b844391798d08573d7ef97b599efae3217fa2bb"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/minage/definitions.json"
-hash = "171b1e7186d1365e4b9491cfacf43290a7329b92ce2daccafafdc7a1a5aaef38"
+hash = "0f2b748afaaf9b88d6d1e3f8d6c69e9acb8cc2701353d0083923b558d953835f"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/minage/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/minage/skills.json"
-hash = "3643f7eb07fda3a064e1c9afdb09ca73af9f917492b76cae80c619ad6e51f2db"
+hash = "139ae589c1a02f8a62f2c23fd73ef42f5ef2c488d3cb5060129d229610191f51"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/tir/category.json"
@@ -634,19 +722,19 @@ hash = "22ca3337be4907381e96ab0f40e5387468ab9108a09ff65e78adff64e1a47305"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/tir/connections.json"
-hash = "fc29699896cbda5c70ae4f41c53862dff82376b80c5f25bff3d66a5e26f7707f"
+hash = "fd6288a3a404b10d8966fed810fbb29ce811e3f6812683e6a73889579537d662"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/tir/definitions.json"
-hash = "61f8fd3744ef10bca714efe2e506be8b5de914b41580d0c62b87969bc46f10bb"
+hash = "4354e3719f865baab302b1c757328054483c48553147e94260ad26573d64cf59"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/tir/experience.json"
-hash = "0bdd70e628c6fb257cbedf36ca52d62c1bc46d807be59764641c4b9ef91b6100"
+hash = "c47603886a0fa08a7ea1b37543a5ea72147cd24d7162824fb53d646d0f52c432"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/tir/skills.json"
-hash = "e020bc89e9c47e06661cda8703eca9687d29578f07f08c8782c8874e37bb2b3f"
+hash = "5aa0219ecf6980fa285cb0574e17f30b788b39c9c9e2e870a19cada40313e511"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/config.json"
@@ -813,8 +901,28 @@ file = "kubejs/data/create/modulargolems_config/materials/zinc.json"
 hash = "79a3b5de4ca776546fa1485f7c3f7c6ccde0aefe242768d70b2af2c59b783cc4"
 
 [[files]]
+file = "kubejs/data/cyclic/advancement/automation/launch_hidden.json"
+hash = "da6b6ad5eafc39a12fad938718bca09d6542dd5b7e28c9211b08f71b745396a0"
+
+[[files]]
+file = "kubejs/data/cyclic/advancement/enchanting/disenchanter_hidden.json"
+hash = "4c027b92e702cce4602dcf37a0c17e6c7d113f5974f4d14d81c70a8ce707ef40"
+
+[[files]]
+file = "kubejs/data/domesticationinnovation/loot_table/chests/petshop_chest.json"
+hash = "ecc782edebc11d65bbd7855893ac6a8459771e3a29c93757db6ea96909bebbca"
+
+[[files]]
+file = "kubejs/data/dungeons_arise/advancement/wda_root.json"
+hash = "769ec4ea9e197da9fa78284ff14f7f7caf9138070a5a6e96acdb405f60d45676"
+
+[[files]]
 file = "kubejs/data/hostilenetworks/data_models/wither.json"
 hash = "b0f6bb1e998fd23664434780c8d5dd9dceca35277e3559e400d582ff9801fc48"
+
+[[files]]
+file = "kubejs/data/iceandfire/advancement/iceandfire/root.json"
+hash = "ecbb511ecdf518dc8c28cb149c2c35019873a87f11f013dd1cb45fff15eb48b7"
 
 [[files]]
 file = "kubejs/data/iceandfire/modulargolems_config/materials/fire_dragonsteel.json"
@@ -873,8 +981,24 @@ file = "kubejs/data/l2hostility/l2hostility_config/entity/bosses.json"
 hash = "2481748dc9e368e79f1063e00c05d2fb1bfac11ea2243c26399429daec66832c"
 
 [[files]]
+file = "kubejs/data/minecolonies/colony/diseases/influenza.json"
+hash = "cb7c4fc8a2f1f24d7e29a2caba1fbe77d3eb4390d7128465eaaccc8ff07ae09a"
+
+[[files]]
+file = "kubejs/data/minecolonies/colony/diseases/measles.json"
+hash = "360f180520f6793d61d63d03c81b0edc5cf330a5f92836faedf40861dbb60bfd"
+
+[[files]]
+file = "kubejs/data/minecolonies/colony/diseases/smallpox.json"
+hash = "cbe0ca444db9895e420936213ee7286f13d61f821c5c595ff1a246c0eeafaddf"
+
+[[files]]
 file = "kubejs/data/modulargolems/modulargolems_config/materials/vanilla.json"
 hash = "4e651618c3a98b18c9bfb8b4f03c24d80ef27bd5fd912399dd222a7168b07d51"
+
+[[files]]
+file = "kubejs/data/modulargolems/tags/entity_type/friendly.json"
+hash = "62d64cef08520347fd9fd1e63883db88ac85c915f1c63e0db825568849825163"
 
 [[files]]
 file = "kubejs/data/stellarity/advancement/events/items/food/fish/consume_crystal_heartfish.json"
@@ -938,7 +1062,7 @@ hash = "93606d9eacd9958b390f9693546a5e809632a9deb1b74eb2ddf1464ee4de39b7"
 
 [[files]]
 file = "kubejs/server_scripts/competences.js"
-hash = "313c73a7e44ccac4e5700db17a6cc68a8cb3cccaf2946b2655b39ac0af534724"
+hash = "6a2464bb45c5f0ac518cdf3be16ebfc9ea6c6735a569e8453eeb57c420b04580"
 
 [[files]]
 file = "kubejs/server_scripts/coupes.js"
@@ -950,7 +1074,7 @@ hash = "21db73d5559f784f6459badc723847a7400d847067053e9d4cb87ecb61965cce"
 
 [[files]]
 file = "kubejs/server_scripts/dimensions.js"
-hash = "cae68529f2adb3f66694ba2c36a9da94b6d27f1837cfb096f91620cdaf39b64d"
+hash = "63b36bf859b815bf63a032b02a31e48d6134bf6dc28c63147ee55410d99629cc"
 
 [[files]]
 file = "kubejs/server_scripts/echanges.js"
@@ -973,8 +1097,16 @@ file = "kubejs/server_scripts/golems_plafond.js"
 hash = "51b839c8f8e4b699c5335c284171ccd506255b9e9b4ca8d1f724717192eedb86"
 
 [[files]]
+file = "kubejs/server_scripts/golems_portes.js"
+hash = "d4cfed0053762f72c3242ac1fedd65f8ff17fc36af6d1dda71c2674db1eead4b"
+
+[[files]]
 file = "kubejs/server_scripts/hordes.js"
 hash = "727cc2cff4f0218b1833468c4d5b07a7aba403ffcd77608fdc5844f7bc52a61b"
+
+[[files]]
+file = "kubejs/server_scripts/hordes_acte1.js"
+hash = "2e2ffa6f9ed66707c977df676e04442e8e2f1df7503e9b54bd6f48556ea3b405"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
@@ -994,7 +1126,7 @@ hash = "92e79028c5b2e488d893329e58f98fb5e93d213e85fba96c2d65bd9f03a42334"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"
-hash = "218833ec66a4c7087f6fab24c3572b5805835279848c3621eae88a9aa9a157ab"
+hash = "51445bdcdbfb556f4f2115dee87fe20e2562d648769c2cad941c8c31a9ad3796"
 
 [[files]]
 file = "kubejs/server_scripts/protection.js"
@@ -1019,6 +1151,10 @@ hash = "627ced8a44df0f0bb9a1408b6f0f6bc1a9243cea0cab15a6a71ecdc7280deec9"
 [[files]]
 file = "kubejs/server_scripts/structures.js"
 hash = "c87486ac61be260df86a9085118b5bc9fdb91ee3d50df4e385c351f9012d7f29"
+
+[[files]]
+file = "kubejs/server_scripts/succes_repares.js"
+hash = "9242643be721c9dc724290425a44f1cfbfb262ef1aab2080000ecf24f2c7699a"
 
 [[files]]
 file = "kubejs/server_scripts/tombstone_allege.js"
@@ -1054,7 +1190,7 @@ hash = "9241987db0332c39d9b9ac0e9a2713001796224bf5c9e753cbf48de1b032289f"
 
 [[files]]
 file = "kubejs/startup_scripts/oeuvre.js"
-hash = "80db1b05d03ddebf1eedb2e6ec81749e59aba59ec5401bd935e72388d234e2ee"
+hash = "03702210a6ee64edc7db4a1f2ad30780612562b5317294423269ec1f2d73f847"
 
 [[files]]
 file = "kubejs/startup_scripts/sceaux.js"
@@ -1612,6 +1748,16 @@ metafile = true
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "5d445e2ad3f047becc67fec1e8f3bf6fe22ade3a443ec301590d54d0f3b91f3a"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies-compatibility.pw.toml"
+hash = "d1bb05e1b7296a44555ffd83de772f3c5be4ea1b2738fbc41aecd402301fe762"
+metafile = true
+
+[[files]]
+file = "mods/minecolonies-tweaks.pw.toml"
+hash = "0dcb35138e2ae623cc9c49116bd1250eeb3e8fd2614b8ca03839fbfcceb05eb2"
 metafile = true
 
 [[files]]

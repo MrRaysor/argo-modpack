@@ -1,7 +1,7 @@
 {
 	"estomac": {
-		"title": "Estomac solide",
-		"description": "La faim baisse 5 % moins vite.",
+		"title": "Estomac",
+		"description": "La faim baisse 3 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -14,7 +14,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stamina",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
@@ -22,11 +22,11 @@
 	},
 	"gourmet": {
 		"title": "Gourmet",
-		"description": "Soins reçus : +5 %.",
+		"description": "Soins reçus : +3 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_carrot"
+				"item": "minecraft:apple"
 			}
 		},
 		"cost": 1,
@@ -35,15 +35,15 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:healing",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
 	"bouchee": {
-		"title": "Bouchée rapide",
-		"description": "On mange 10 % plus vite.",
+		"title": "Bouchée",
+		"description": "On mange 8 % plus vite.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,19 +56,99 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:consuming_speed",
-					"value": 0.1,
+					"value": 0.08,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis": {
+		"title": "Commis",
+		"description": "Cuisson (four, fumoir) : 5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_i"
+				}
+			}
+		]
+	},
+	"fin_palais": {
+		"title": "Fin palais",
+		"description": "Soins reçus : +3 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"estomac_solide": {
+		"title": "Estomac solide",
+		"description": "La faim baisse 3 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:baked_potato"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marmiton": {
+		"title": "Marmiton",
+		"description": "Portion en plus : 4 % de chances de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_ib"
 				}
 			}
 		]
 	},
 	"repos": {
 		"title": "Repos",
-		"description": "Régénération naturelle : +5 %.",
+		"description": "Régénération naturelle : +4 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:cake"
+				"item": "minecraft:red_bed"
 			}
 		},
 		"cost": 2,
@@ -77,8 +157,117 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie": {
+		"title": "Gloutonnerie",
+		"description": "On mange 8 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier": {
+		"title": "Cuisinier",
+		"description": "Portion en plus : 4 % de chances de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_ic"
+				}
+			}
+		]
+	},
+	"bon_vivant": {
+		"title": "Bon vivant",
+		"description": "Soins reçus +5 %, régénération naturelle +4 %. Ferme la voie de l'ascète.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
 					"value": 0.05,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete": {
+		"title": "Ascète",
+		"description": "La faim baisse 6 % moins vite. Ferme la voie du bon vivant.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef": {
+		"title": "Chef",
+		"description": "Portion en plus : 6 % de chances de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_id"
 				}
 			}
 		]
@@ -95,13 +284,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"estomac_de_fer": {
-		"title": "Estomac de fer",
-		"description": "La faim baisse encore 8 % moins vite.",
+	"estomac_2": {
+		"title": "Estomac de braise",
+		"description": "La faim baisse 1 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:cooked_beef"
+				"item": "minecraft:bread"
 			}
 		},
 		"cost": 2,
@@ -110,19 +299,80 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stamina",
-					"value": 0.08,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"fin_gourmet": {
-		"title": "Fin gourmet",
-		"description": "Soins reçus : +8 %.",
+	"gourmet_2": {
+		"title": "Gourmet de braise",
+		"description": "Soins reçus : +1 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_apple"
+				"item": "minecraft:apple"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee_2": {
+		"title": "Bouchée de braise",
+		"description": "On mange 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis_2": {
+		"title": "Commis de braise",
+		"description": "Cuisson : +0,5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_2c1"
+				}
+			}
+		]
+	},
+	"fin_palais_2": {
+		"title": "Fin palais de braise",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
 			}
 		},
 		"cost": 2,
@@ -131,19 +381,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:healing",
-					"value": 0.08,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"gourmand": {
-		"title": "Gourmand",
-		"description": "On mange encore 15 % plus vite.",
+	"estomac_solide_2": {
+		"title": "Estomac solide de braise",
+		"description": "La faim baisse 1 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:pumpkin_pie"
+				"item": "minecraft:baked_potato"
 			}
 		},
 		"cost": 2,
@@ -151,16 +401,35 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:consuming_speed",
-					"value": 0.15,
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"repos_profond": {
-		"title": "Repos profond",
-		"description": "Régénération naturelle : +8 %.",
+	"marmiton_2": {
+		"title": "Marmiton de braise",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_2c2"
+				}
+			}
+		]
+	},
+	"repos_2": {
+		"title": "Repos de braise",
+		"description": "Régénération naturelle : +1,5 %.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -173,8 +442,117 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:natural_regeneration",
-					"value": 0.08,
+					"value": 0.015,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie_2": {
+		"title": "Gloutonnerie de braise",
+		"description": "On mange 2 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier_2": {
+		"title": "Cuisinier de braise",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_2c3"
+				}
+			}
+		]
+	},
+	"bon_vivant_2": {
+		"title": "Bon vivant de braise",
+		"description": "Soins reçus : +1 % ; régénération naturelle : +1 %. Ferme « Ascète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete_2": {
+		"title": "Ascète de braise",
+		"description": "La faim baisse 1,5 % moins vite. Ferme « Bon vivant » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_2": {
+		"title": "Chef de braise",
+		"description": "Portion en plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_2c4"
 				}
 			}
 		]
@@ -191,13 +569,198 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"portion": {
-		"title": "Portion",
-		"description": "Cuisson au four ou au fumoir, à la main : 15 % de chances d'une portion de plus.",
+	"estomac_3": {
+		"title": "Estomac de givre",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gourmet_3": {
+		"title": "Gourmet de givre",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee_3": {
+		"title": "Bouchée de givre",
+		"description": "On mange 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis_3": {
+		"title": "Commis de givre",
+		"description": "Cuisson : +0,5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_3c1"
+				}
+			}
+		]
+	},
+	"fin_palais_3": {
+		"title": "Fin palais de givre",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"estomac_solide_3": {
+		"title": "Estomac solide de givre",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:baked_potato"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marmiton_3": {
+		"title": "Marmiton de givre",
+		"description": "Portion en plus : +0,5 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_3c2"
+				}
+			}
+		]
+	},
+	"repos_3": {
+		"title": "Repos de givre",
+		"description": "Régénération naturelle : +1,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie_3": {
+		"title": "Gloutonnerie de givre",
+		"description": "On mange 2 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier_3": {
+		"title": "Cuisinier de givre",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
 			}
 		},
 		"cost": 3,
@@ -205,18 +768,47 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_portion"
+					"tag": "argo_portion_3c3"
 				}
 			}
 		]
 	},
-	"estomac_solide": {
-		"title": "Estomac solide",
-		"description": "La faim baisse moins vite (+7 %).",
+	"bon_vivant_3": {
+		"title": "Bon vivant de givre",
+		"description": "Soins reçus : +1 % ; régénération naturelle : +1 %. Ferme « Ascète » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:bread"
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete_3": {
+		"title": "Ascète de givre",
+		"description": "La faim baisse 1,5 % moins vite. Ferme « Bon vivant » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
 			}
 		},
 		"cost": 3,
@@ -225,8 +817,27 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stamina",
-					"value": 0.07,
+					"value": 0.015,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_3": {
+		"title": "Chef de givre",
+		"description": "Portion en plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_3c4"
 				}
 			}
 		]
@@ -243,8 +854,262 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"repas_commun": {
-		"title": "Repas en commun",
+	"estomac_4": {
+		"title": "Estomac crépusculaire",
+		"description": "La faim baisse 1,5 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gourmet_4": {
+		"title": "Gourmet crépusculaire",
+		"description": "Soins reçus : +1,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee_4": {
+		"title": "Bouchée crépusculaire",
+		"description": "On mange 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis_4": {
+		"title": "Commis crépusculaire",
+		"description": "Cuisson : +0,5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_4c1"
+				}
+			}
+		]
+	},
+	"fin_palais_4": {
+		"title": "Fin palais crépusculaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"estomac_solide_4": {
+		"title": "Estomac solide crépusculaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:baked_potato"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marmiton_4": {
+		"title": "Marmiton crépusculaire",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_4c2"
+				}
+			}
+		]
+	},
+	"repos_4": {
+		"title": "Repos crépusculaire",
+		"description": "Régénération naturelle : +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie_4": {
+		"title": "Gloutonnerie crépusculaire",
+		"description": "On mange 2 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier_4": {
+		"title": "Cuisinier crépusculaire",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_4c3"
+				}
+			}
+		]
+	},
+	"bon_vivant_4": {
+		"title": "Bon vivant crépusculaire",
+		"description": "Soins reçus : +1 % ; régénération naturelle : +1 %. Ferme « Ascète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete_4": {
+		"title": "Ascète crépusculaire",
+		"description": "La faim baisse 2 % moins vite. Ferme « Bon vivant » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_4": {
+		"title": "Chef crépusculaire",
 		"description": "Un coéquipier qui mange à moins de 8 blocs de vous gagne un quart de la nourriture en plus.",
 		"icon": {
 			"type": "item",
@@ -262,27 +1127,6 @@
 			}
 		]
 	},
-	"chef_soigneur": {
-		"title": "Chef soigneur",
-		"description": "Soins reçus : +7 %.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:golden_carrot"
-			}
-		},
-		"cost": 4,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:healing",
-					"value": 0.07,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
 	"palier_5": {
 		"title": "Palier V : l'End",
 		"description": "S'ouvre avec la clé de l'acte IV.",
@@ -295,44 +1139,275 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"gloutonnerie": {
-		"title": "Gloutonnerie",
-		"description": "On mange 15 % plus vite.",
+	"estomac_5": {
+		"title": "Estomac du Néant",
+		"description": "La faim baisse 1,5 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:pumpkin_pie"
+				"item": "minecraft:bread"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:consuming_speed",
-					"value": 0.15,
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.015,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"sieste": {
-		"title": "Sieste",
-		"description": "Régénération naturelle : +8 %.",
+	"gourmet_5": {
+		"title": "Gourmet du Néant",
+		"description": "Soins reçus : +1,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee_5": {
+		"title": "Bouchée du Néant",
+		"description": "On mange 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis_5": {
+		"title": "Commis du Néant",
+		"description": "Cuisson : +0,5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_5c1"
+				}
+			}
+		]
+	},
+	"fin_palais_5": {
+		"title": "Fin palais du Néant",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"estomac_solide_5": {
+		"title": "Estomac solide du Néant",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:baked_potato"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marmiton_5": {
+		"title": "Marmiton du Néant",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_5c2"
+				}
+			}
+		]
+	},
+	"repos_5": {
+		"title": "Repos du Néant",
+		"description": "Régénération naturelle : +2 %.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:red_bed"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:natural_regeneration",
-					"value": 0.08,
+					"value": 0.02,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie_5": {
+		"title": "Gloutonnerie du Néant",
+		"description": "On mange 2 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier_5": {
+		"title": "Cuisinier du Néant",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_5c3"
+				}
+			}
+		]
+	},
+	"bon_vivant_5": {
+		"title": "Bon vivant du Néant",
+		"description": "Soins reçus : +1 % ; régénération naturelle : +1 %. Ferme « Ascète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete_5": {
+		"title": "Ascète du Néant",
+		"description": "La faim baisse 2 % moins vite. Ferme « Bon vivant » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_5": {
+		"title": "Chef du Néant",
+		"description": "Portion en plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_5c4"
 				}
 			}
 		]
@@ -349,42 +1424,275 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"festin": {
-		"title": "Festin",
-		"description": "La faim baisse moins vite (+10 %).",
+	"estomac_6": {
+		"title": "Estomac stellaire",
+		"description": "La faim baisse 2 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:suspicious_stew"
+				"item": "minecraft:bread"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stamina",
-					"value": 0.1,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"portion_2": {
-		"title": "Grande portion",
-		"description": "Cuisson : +10 % de chances d'une portion de plus.",
+	"gourmet_6": {
+		"title": "Gourmet stellaire",
+		"description": "Soins reçus : +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:apple"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouchee_6": {
+		"title": "Bouchée stellaire",
+		"description": "On mange 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"commis_6": {
+		"title": "Commis stellaire",
+		"description": "Cuisson : +0,5 % de chances d'une portion en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_6c1"
+				}
+			}
+		]
+	},
+	"fin_palais_6": {
+		"title": "Fin palais stellaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"estomac_solide_6": {
+		"title": "Estomac solide stellaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:baked_potato"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marmiton_6": {
+		"title": "Marmiton stellaire",
+		"description": "Portion en plus : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smoker"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_6c2"
+				}
+			}
+		]
+	},
+	"repos_6": {
+		"title": "Repos stellaire",
+		"description": "Régénération naturelle : +2,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"gloutonnerie_6": {
+		"title": "Gloutonnerie stellaire",
+		"description": "On mange 2 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin_pie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cuisinier_6": {
+		"title": "Cuisinier stellaire",
+		"description": "Portion en plus : +0,5 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:campfire"
 			}
 		},
-		"cost": 8,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_portion_2"
+					"tag": "argo_portion_6c3"
+				}
+			}
+		]
+	},
+	"bon_vivant_6": {
+		"title": "Bon vivant stellaire",
+		"description": "Soins reçus : +1 % ; régénération naturelle : +1 %. Ferme « Ascète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_apple"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ascete_6": {
+		"title": "Ascète stellaire",
+		"description": "La faim baisse 2,5 % moins vite. Ferme « Bon vivant » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dried_kelp"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_6": {
+		"title": "Chef stellaire",
+		"description": "Portion en plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cake"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_portion_6c4"
 				}
 			}
 		]

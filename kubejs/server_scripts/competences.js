@@ -21,9 +21,30 @@ let argoCompSoie = null  // Holder du toucher de soie, résolu au premier usage 
 
 // --- Outils communs ---
 const argoCompJoueurValide = j => !!j && j instanceof ArgoCompJoueur && !j.isCreative() && !j.isSpectator()
+// Plafond de niveau par acte (refonte du 2026-12-02, docs/etudes/competences.md) : 25 niveaux par acte ouvert comptent
+// pleinement ; au-delà, l'expérience ne vient plus qu'une fois sur dix, pour qu'on n'amasse pas d'avance des points
+// que le palier suivant, encore fermé, ne permet pas de dépenser
+const ArgoCompSkills = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
+const ARGO_COMP_NIVEAUX_PAR_ACTE = 25
+const argoCompActe = joueur => {
+  let n = 1
+  for (let k = 2; k <= 6; k++) if (joueur.stages.has('argo_acte' + k)) n = k
+  return n
+}
+const argoCompNiveau = (joueur, arbre) => {
+  try {
+    let c = ArgoCompSkills.getCategory(ArgoCompId.parse('argo:' + arbre))
+    if (!c.isPresent()) return 0
+    let e = c.get().getExperience()
+    return e.isPresent() ? e.get().getLevel(joueur) : 0
+  } catch (err) {
+    return 0
+  }
+}
 const argoCompAjouter = (serveur, joueur, arbre, xp) => {
-  if (xp >= 1) serveur.runCommandSilent('puffish_skills experience add ' + joueur.username + ' argo:' + arbre + ' '
-    + Math.round(xp))
+  if (xp < 1) return
+  if (argoCompNiveau(joueur, arbre) >= ARGO_COMP_NIVEAUX_PAR_ACTE * argoCompActe(joueur) && Math.random() >= 0.1) return
+  serveur.runCommandSilent('puffish_skills experience add ' + joueur.username + ' argo:' + arbre + ' ' + Math.round(xp))
 }
 // Fenêtre glissante : vrai si xp tient sous max sur les dernières `secondes` pour cette clé (mémoire du serveur)
 const argoCompFenetres = {}
@@ -140,7 +161,9 @@ BlockEvents.broken(event => {
       .getHolderOrThrow(ArgoCompCle.create(ArgoCompRegistres.ENCHANTMENT, ArgoCompId.parse('minecraft:silk_touch')))
   }
   if (outil.getEnchantmentLevel(argoCompSoie) > 0) return
-  argoCompAjouter(event.server, joueur, 'minage', 2)
+  // 1 par minerai, 80 par 10 min : FTB Ultimine casse un filon entier d'un coup (692 en 40 min au serveur de l'hôte)
+  if (!argoCompPermis(joueur.username + '|minage', 1, 80, 600)) return
+  argoCompAjouter(event.server, joueur, 'minage', 1)
 })
 
 // --- Élevage : naissances obtenues par le joueur ---
@@ -250,6 +273,16 @@ const argoCompOublier = (serveur, joueur) => {
   argoCompPaliers(serveur, joueur)
   console.info('compétences : arbres de ' + joueur.username + ' remis à zéro (parchemin d\'oubli)')
 }
+// Refonte des arbres (2026-12-02) : une fois par joueur, à sa connexion, arbres remis à zéro et points rendus
+// (recomptés sur la nouvelle courbe) ; message pour qu'il sache pourquoi
+PlayerEvents.loggedIn(event => {
+  let joueur = event.player
+  if (joueur.persistentData.getBoolean('argo_competences_v2')) return
+  joueur.persistentData.putBoolean('argo_competences_v2', true)
+  argoCompOublier(event.server, joueur)
+  joueur.tell(Text.gold('Les arbres de compétences ont été refaits : plus grands, plus chers, avec des choix. '
+    + 'Vos compétences sont remises à zéro et vos points vous sont rendus, recomptés.'))
+})
 ItemEvents.rightClicked('argo:parchemin_oubli', event => {
   if (!argoCompJoueurValide(event.player)) return
   argoCompOublier(event.server, event.player)
@@ -268,13 +301,39 @@ const ArgoCompLootConstr = Java.loadClass('net.minecraft.world.level.storage.loo
 const ArgoCompVec = Java.loadClass('net.minecraft.world.phys.Vec3')
 const argoCompA = (j, etiquette) => !!j && j.tags.contains(etiquette)
 // Chances cumulées des capacités à plusieurs niveaux (une étiquette par compétence, paliers I à VI)
+// Palier I refait le 2026-12-02 (étiquettes sans chiffre et en _b, _c, _d, _i...) ; paliers II à VI : les autres
 const ARGO_COMP_CHANCES = {
-  abondance: { argo_main_verte: 0.1, argo_abondance: 0.1, argo_abondance_2: 0.05, argo_abondance_3: 0.05,
-    argo_abondance_4: 0.05, argo_abondance_5: 0.05 },
-  fertile: { argo_fertile: 0.25, argo_fertile_2: 0.25, argo_fertile_3: 0.25, argo_fertile_4: 0.25 },
-  jumeaux: { argo_jumeaux: 0.1, argo_troupeau: 0.1, argo_troupeau_2: 0.1, argo_troupeau_3: 0.1, argo_troupeau_4: 0.1 },
-  boucher: { argo_boucher: 0.1, argo_boucher_2: 0.1, argo_boucher_3: 0.1, argo_boucher_4: 0.1 },
-  portion: { argo_portion: 0.15, argo_portion_2: 0.1 }
+  abondance: { argo_main_verte: 0.05, argo_abondance: 0.05, argo_abondance_b: 0.04, argo_abondance_c: 0.06,
+    argo_abondance_2r: 0.01, argo_abondance_2a1: 0.005, argo_abondance_2a2: 0.005, argo_abondance_2a4: 0.01,
+    argo_abondance_3r: 0.01, argo_abondance_3a1: 0.005, argo_abondance_3a2: 0.005, argo_abondance_3a4: 0.01,
+    argo_abondance_4r: 0.01, argo_abondance_4a1: 0.005, argo_abondance_4a2: 0.005, argo_abondance_4a4: 0.01,
+    argo_abondance_5r: 0.01, argo_abondance_5a1: 0.005, argo_abondance_5a2: 0.005, argo_abondance_5a4: 0.01,
+    argo_abondance_6r: 0.01, argo_abondance_6a1: 0.005, argo_abondance_6a2: 0.005, argo_abondance_6a4: 0.01 },
+  fertile: { argo_fertile: 0.15, argo_fertile_b: 0.1, argo_fertile_c: 0.1, argo_fertile_d: 0.15,
+    argo_fertile_2b1: 0.04, argo_fertile_2b2: 0.03, argo_fertile_2b3: 0.02, argo_fertile_2b4: 0.01,
+    argo_fertile_3b1: 0.04, argo_fertile_3b2: 0.03, argo_fertile_3b3: 0.02, argo_fertile_3b4: 0.01,
+    argo_fertile_4b1: 0.04, argo_fertile_4b2: 0.03, argo_fertile_4b3: 0.02, argo_fertile_4b4: 0.01,
+    argo_fertile_5b1: 0.04, argo_fertile_5b2: 0.03, argo_fertile_5b3: 0.02, argo_fertile_5b4: 0.01,
+    argo_fertile_6b1: 0.04, argo_fertile_6b2: 0.03, argo_fertile_6b3: 0.02, argo_fertile_6b4: 0.01 },
+  jumeaux: { argo_jumeaux: 0.06, argo_troupeau: 0.06, argo_troupeau_b: 0.05, argo_troupeau_c: 0.08,
+    argo_jumeaux_2r: 0.01, argo_jumeaux_2a2: 0.01, argo_jumeaux_2a3: 0.01, argo_jumeaux_2a4: 0.01,
+    argo_jumeaux_3r: 0.01, argo_jumeaux_3a1: 0.01, argo_jumeaux_3a2: 0.01, argo_jumeaux_3a3: 0.01,
+    argo_jumeaux_3a4: 0.01, argo_jumeaux_4r: 0.01, argo_jumeaux_4a2: 0.015, argo_jumeaux_4a3: 0.01,
+    argo_jumeaux_4a4: 0.015, argo_jumeaux_5r: 0.01, argo_jumeaux_5a1: 0.01, argo_jumeaux_5a2: 0.015,
+    argo_jumeaux_5a3: 0.01, argo_jumeaux_5a4: 0.015, argo_jumeaux_6r: 0.01, argo_jumeaux_6a1: 0.01,
+    argo_jumeaux_6a2: 0.02, argo_jumeaux_6a3: 0.01, argo_jumeaux_6a4: 0.02 },
+  boucher: { argo_boucher: 0.06, argo_boucher_b: 0.05, argo_boucher_c: 0.05, argo_boucher_d: 0.08,
+    argo_boucher_2b1: 0.01, argo_boucher_2b2: 0.01, argo_boucher_2b3: 0.01, argo_boucher_2b4: 0.01,
+    argo_boucher_3b1: 0.01, argo_boucher_3b2: 0.01, argo_boucher_3b3: 0.01, argo_boucher_3b4: 0.01,
+    argo_boucher_4b1: 0.01, argo_boucher_4b2: 0.01, argo_boucher_4b3: 0.01, argo_boucher_4b4: 0.015,
+    argo_boucher_5b1: 0.01, argo_boucher_5b2: 0.01, argo_boucher_5b3: 0.01, argo_boucher_5b4: 0.015,
+    argo_boucher_6b1: 0.01, argo_boucher_6b2: 0.01, argo_boucher_6b3: 0.01, argo_boucher_6b4: 0.02 },
+  portion: { argo_portion_i: 0.05, argo_portion_ib: 0.04, argo_portion_ic: 0.04, argo_portion_id: 0.06,
+    argo_portion_2c1: 0.005, argo_portion_2c2: 0.005, argo_portion_2c3: 0.005, argo_portion_2c4: 0.01,
+    argo_portion_3c1: 0.005, argo_portion_3c2: 0.005, argo_portion_3c3: 0.005, argo_portion_3c4: 0.01,
+    argo_portion_4c1: 0.005, argo_portion_4c2: 0.005, argo_portion_4c3: 0.005, argo_portion_5c1: 0.005,
+    argo_portion_5c2: 0.005, argo_portion_5c3: 0.005, argo_portion_5c4: 0.01, argo_portion_6c1: 0.005,
+    argo_portion_6c2: 0.005, argo_portion_6c3: 0.005, argo_portion_6c4: 0.01 }
 }
 const argoCompChance = (j, nom) => {
   let t = ARGO_COMP_CHANCES[nom]

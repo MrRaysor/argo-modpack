@@ -6,88 +6,413 @@
 		"root": true
 	},
 	"semeur": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "semeur"
 	},
 	"fertile": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "fertile"
 	},
+	"bras_jardinier": {
+		"x": 40,
+		"y": 36,
+		"definition": "bras_jardinier"
+	},
 	"abondance": {
-		"x": 0,
+		"x": -40,
 		"y": 72,
 		"definition": "abondance"
 	},
+	"terreau": {
+		"x": 0,
+		"y": 72,
+		"definition": "terreau"
+	},
+	"plein_air": {
+		"x": 40,
+		"y": 72,
+		"definition": "plein_air"
+	},
+	"moisson": {
+		"x": -40,
+		"y": 108,
+		"definition": "moisson"
+	},
+	"engrais": {
+		"x": 0,
+		"y": 108,
+		"definition": "engrais"
+	},
+	"pas_agile": {
+		"x": 40,
+		"y": 108,
+		"definition": "pas_agile"
+	},
+	"grenier": {
+		"x": -40,
+		"y": 144,
+		"definition": "grenier"
+	},
+	"serre": {
+		"x": 0,
+		"y": 144,
+		"definition": "serre"
+	},
+	"fermier_robuste": {
+		"x": 40,
+		"y": 144,
+		"definition": "fermier_robuste"
+	},
 	"palier_2": {
 		"x": 0,
-		"y": 138,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"abondance_2": {
+	"main_verte_2": {
 		"x": 0,
-		"y": 174,
-		"definition": "abondance_2"
+		"y": 246,
+		"definition": "main_verte_2"
+	},
+	"recolte_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "recolte_2"
 	},
 	"fertile_2": {
 		"x": 0,
-		"y": 210,
+		"y": 282,
 		"definition": "fertile_2"
+	},
+	"plein_air_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "plein_air_2"
+	},
+	"moisson_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "moisson_2"
+	},
+	"terreau_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "terreau_2"
+	},
+	"soins_du_jardinier_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "soins_du_jardinier_2"
+	},
+	"glanage_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "glanage_2"
+	},
+	"engrais_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "engrais_2"
+	},
+	"pas_agile_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "pas_agile_2"
+	},
+	"grenier_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "grenier_2"
+	},
+	"serre_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "serre_2"
+	},
+	"rosee_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "rosee_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 276,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"rosee": {
+	"main_verte_3": {
 		"x": 0,
-		"y": 312,
-		"definition": "rosee"
+		"y": 492,
+		"definition": "main_verte_3"
+	},
+	"recolte_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "recolte_3"
 	},
 	"fertile_3": {
 		"x": 0,
-		"y": 348,
+		"y": 528,
 		"definition": "fertile_3"
+	},
+	"plein_air_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "plein_air_3"
+	},
+	"moisson_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "moisson_3"
+	},
+	"terreau_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "terreau_3"
+	},
+	"soins_du_jardinier_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "soins_du_jardinier_3"
+	},
+	"glanage_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "glanage_3"
+	},
+	"engrais_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "engrais_3"
+	},
+	"pas_agile_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "pas_agile_3"
+	},
+	"grenier_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "grenier_3"
+	},
+	"serre_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "serre_3"
+	},
+	"rosee_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "rosee_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 414,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"abondance_3": {
+	"main_verte_4": {
 		"x": 0,
-		"y": 450,
-		"definition": "abondance_3"
+		"y": 738,
+		"definition": "main_verte_4"
+	},
+	"recolte_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "recolte_4"
 	},
 	"fertile_4": {
 		"x": 0,
-		"y": 486,
+		"y": 774,
 		"definition": "fertile_4"
+	},
+	"plein_air_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "plein_air_4"
+	},
+	"moisson_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "moisson_4"
+	},
+	"terreau_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "terreau_4"
+	},
+	"soins_du_jardinier_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "soins_du_jardinier_4"
+	},
+	"glanage_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "glanage_4"
+	},
+	"engrais_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "engrais_4"
+	},
+	"pas_agile_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "pas_agile_4"
+	},
+	"grenier_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "grenier_4"
+	},
+	"serre_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "serre_4"
+	},
+	"rosee_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "rosee_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 552,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"rosee_2": {
+	"main_verte_5": {
 		"x": 0,
-		"y": 588,
-		"definition": "rosee_2"
+		"y": 984,
+		"definition": "main_verte_5"
 	},
-	"abondance_4": {
+	"recolte_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "recolte_5"
+	},
+	"fertile_5": {
 		"x": 0,
-		"y": 624,
-		"definition": "abondance_4"
+		"y": 1020,
+		"definition": "fertile_5"
+	},
+	"plein_air_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "plein_air_5"
+	},
+	"moisson_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "moisson_5"
+	},
+	"terreau_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "terreau_5"
+	},
+	"soins_du_jardinier_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "soins_du_jardinier_5"
+	},
+	"glanage_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "glanage_5"
+	},
+	"engrais_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "engrais_5"
+	},
+	"pas_agile_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "pas_agile_5"
+	},
+	"grenier_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "grenier_5"
+	},
+	"serre_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "serre_5"
+	},
+	"rosee_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "rosee_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 690,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"abondance_5": {
+	"main_verte_6": {
 		"x": 0,
-		"y": 726,
-		"definition": "abondance_5"
+		"y": 1230,
+		"definition": "main_verte_6"
+	},
+	"recolte_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "recolte_6"
+	},
+	"fertile_6": {
+		"x": 0,
+		"y": 1266,
+		"definition": "fertile_6"
+	},
+	"plein_air_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "plein_air_6"
+	},
+	"moisson_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "moisson_6"
+	},
+	"terreau_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "terreau_6"
+	},
+	"soins_du_jardinier_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "soins_du_jardinier_6"
+	},
+	"glanage_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "glanage_6"
+	},
+	"engrais_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "engrais_6"
+	},
+	"pas_agile_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "pas_agile_6"
+	},
+	"grenier_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "grenier_6"
+	},
+	"serre_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "serre_6"
+	},
+	"rosee_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "rosee_6"
 	}
 }

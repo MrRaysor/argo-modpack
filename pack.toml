@@ -1,12 +1,12 @@
 name = "Argo"
 author = "Argo"
-version = "0.2.4"
+version = "0.2.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d64c1dcccf9b37bd3819a44531af1477e02492dc64464a7a66bf02161a431e57"
+hash = "fd596de9397235b3b2fee7017b1c8b61e44168590fb5729fbb99e224f2436353"
 
 [versions]
 minecraft = "1.21.1"

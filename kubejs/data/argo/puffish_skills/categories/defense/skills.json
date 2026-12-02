@@ -6,138 +6,413 @@
 		"root": true
 	},
 	"encaisser": {
-		"x": 0,
+		"x": -40,
 		"y": 36,
 		"definition": "encaisser"
 	},
 	"parade": {
-		"x": -20,
-		"y": 72,
+		"x": 0,
+		"y": 36,
 		"definition": "parade"
 	},
+	"pas_leger": {
+		"x": 40,
+		"y": 36,
+		"definition": "pas_leger"
+	},
+	"peau_dure": {
+		"x": -40,
+		"y": 72,
+		"definition": "peau_dure"
+	},
 	"couvert": {
-		"x": 20,
+		"x": 0,
 		"y": 72,
 		"definition": "couvert"
 	},
-	"roc": {
+	"esquive": {
+		"x": 40,
+		"y": 72,
+		"definition": "esquive"
+	},
+	"endurci": {
+		"x": -40,
+		"y": 108,
+		"definition": "endurci"
+	},
+	"stoique": {
 		"x": 0,
 		"y": 108,
+		"definition": "stoique"
+	},
+	"reflexes": {
+		"x": 40,
+		"y": 108,
+		"definition": "reflexes"
+	},
+	"bastion": {
+		"x": -40,
+		"y": 144,
+		"definition": "bastion"
+	},
+	"roc": {
+		"x": 0,
+		"y": 144,
 		"definition": "roc"
+	},
+	"insaisissable": {
+		"x": 40,
+		"y": 144,
+		"definition": "insaisissable"
 	},
 	"palier_2": {
 		"x": 0,
-		"y": 174,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"carapace": {
+	"cuir_2": {
 		"x": 0,
-		"y": 210,
-		"definition": "carapace"
-	},
-	"garde": {
-		"x": -20,
 		"y": 246,
-		"definition": "garde"
+		"definition": "cuir_2"
 	},
-	"esquive": {
-		"x": 20,
-		"y": 246,
-		"definition": "esquive"
+	"encaisser_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "encaisser_2"
 	},
-	"coeur_vaillant": {
+	"parade_2": {
 		"x": 0,
 		"y": 282,
-		"definition": "coeur_vaillant"
+		"definition": "parade_2"
+	},
+	"pas_leger_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "pas_leger_2"
+	},
+	"peau_dure_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "peau_dure_2"
+	},
+	"couvert_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "couvert_2"
+	},
+	"esquive_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "esquive_2"
+	},
+	"endurci_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "endurci_2"
+	},
+	"stoique_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "stoique_2"
+	},
+	"ignifuge_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "ignifuge_2"
+	},
+	"bastion_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "bastion_2"
+	},
+	"roc_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "roc_2"
+	},
+	"insaisissable_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "insaisissable_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 348,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"cuirasse": {
+	"cuir_3": {
 		"x": 0,
-		"y": 384,
-		"definition": "cuirasse"
+		"y": 492,
+		"definition": "cuir_3"
 	},
-	"parade_ferme": {
-		"x": -20,
-		"y": 420,
-		"definition": "parade_ferme"
+	"encaisser_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "encaisser_3"
 	},
-	"abri": {
-		"x": 20,
-		"y": 420,
-		"definition": "abri"
-	},
-	"endurance": {
+	"parade_3": {
 		"x": 0,
-		"y": 456,
-		"definition": "endurance"
+		"y": 528,
+		"definition": "parade_3"
+	},
+	"pas_leger_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "pas_leger_3"
+	},
+	"peau_dure_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "peau_dure_3"
+	},
+	"couvert_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "couvert_3"
+	},
+	"esquive_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "esquive_3"
+	},
+	"endurci_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "endurci_3"
+	},
+	"stoique_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "stoique_3"
+	},
+	"ignifuge_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "ignifuge_3"
+	},
+	"bastion_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "bastion_3"
+	},
+	"roc_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "roc_3"
+	},
+	"insaisissable_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "insaisissable_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 522,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"coeur_de_pierre": {
+	"cuir_4": {
 		"x": 0,
-		"y": 558,
-		"definition": "coeur_de_pierre"
+		"y": 738,
+		"definition": "cuir_4"
 	},
-	"inebranlable": {
-		"x": 0,
-		"y": 594,
-		"definition": "inebranlable"
+	"encaisser_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "encaisser_4"
 	},
-	"dernier_rempart": {
+	"parade_4": {
 		"x": 0,
-		"y": 630,
-		"definition": "dernier_rempart"
+		"y": 774,
+		"definition": "parade_4"
+	},
+	"pas_leger_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "pas_leger_4"
+	},
+	"peau_dure_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "peau_dure_4"
+	},
+	"couvert_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "couvert_4"
+	},
+	"esquive_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "esquive_4"
+	},
+	"endurci_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "endurci_4"
+	},
+	"stoique_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "stoique_4"
+	},
+	"ignifuge_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "ignifuge_4"
+	},
+	"bastion_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "bastion_4"
+	},
+	"roc_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "roc_4"
+	},
+	"insaisissable_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "insaisissable_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 696,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"forteresse": {
+	"cuir_5": {
 		"x": 0,
-		"y": 732,
-		"definition": "forteresse"
+		"y": 984,
+		"definition": "cuir_5"
 	},
-	"garde_d_acier": {
-		"x": -20,
-		"y": 768,
-		"definition": "garde_d_acier"
+	"encaisser_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "encaisser_5"
 	},
-	"bouclier_vivant_def": {
-		"x": 20,
-		"y": 768,
-		"definition": "bouclier_vivant_def"
-	},
-	"peau_ignifugee": {
+	"parade_5": {
 		"x": 0,
-		"y": 804,
-		"definition": "peau_ignifugee"
+		"y": 1020,
+		"definition": "parade_5"
+	},
+	"pas_leger_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "pas_leger_5"
+	},
+	"peau_dure_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "peau_dure_5"
+	},
+	"couvert_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "couvert_5"
+	},
+	"esquive_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "esquive_5"
+	},
+	"endurci_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "endurci_5"
+	},
+	"stoique_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "stoique_5"
+	},
+	"ignifuge_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "ignifuge_5"
+	},
+	"bastion_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "bastion_5"
+	},
+	"roc_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "roc_5"
+	},
+	"insaisissable_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "insaisissable_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 870,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"titan": {
+	"cuir_6": {
 		"x": 0,
-		"y": 906,
-		"definition": "titan"
+		"y": 1230,
+		"definition": "cuir_6"
 	},
-	"egide": {
-		"x": 0,
-		"y": 942,
-		"definition": "egide"
+	"encaisser_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "encaisser_6"
 	},
-	"bastion": {
+	"parade_6": {
 		"x": 0,
-		"y": 978,
-		"definition": "bastion"
+		"y": 1266,
+		"definition": "parade_6"
+	},
+	"pas_leger_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "pas_leger_6"
+	},
+	"peau_dure_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "peau_dure_6"
+	},
+	"couvert_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "couvert_6"
+	},
+	"esquive_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "esquive_6"
+	},
+	"endurci_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "endurci_6"
+	},
+	"stoique_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "stoique_6"
+	},
+	"ignifuge_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "ignifuge_6"
+	},
+	"bastion_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "bastion_6"
+	},
+	"roc_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "roc_6"
+	},
+	"insaisissable_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "insaisissable_6"
 	}
 }

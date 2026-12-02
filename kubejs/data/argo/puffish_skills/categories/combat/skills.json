@@ -6,143 +6,413 @@
 		"root": true
 	},
 	"lame": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "lame"
 	},
 	"fendoir": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "fendoir"
 	},
+	"oeil_guerrier": {
+		"x": 40,
+		"y": 36,
+		"definition": "oeil_guerrier"
+	},
 	"balayage": {
-		"x": 0,
+		"x": -40,
 		"y": 72,
 		"definition": "balayage"
 	},
+	"brise_armure": {
+		"x": 0,
+		"y": 72,
+		"definition": "brise_armure"
+	},
 	"soif": {
+		"x": 40,
+		"y": 72,
+		"definition": "soif"
+	},
+	"taille": {
+		"x": -40,
+		"y": 108,
+		"definition": "taille"
+	},
+	"entaille": {
 		"x": 0,
 		"y": 108,
-		"definition": "soif"
+		"definition": "entaille"
+	},
+	"coup_net": {
+		"x": 40,
+		"y": 108,
+		"definition": "coup_net"
+	},
+	"maitre_lame": {
+		"x": -40,
+		"y": 144,
+		"definition": "maitre_lame"
+	},
+	"maitre_hache": {
+		"x": 0,
+		"y": 144,
+		"definition": "maitre_hache"
+	},
+	"rage": {
+		"x": 40,
+		"y": 144,
+		"definition": "rage"
 	},
 	"palier_2": {
 		"x": 0,
-		"y": 174,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"coup_puissant": {
+	"frappe_2": {
 		"x": 0,
-		"y": 210,
-		"definition": "coup_puissant"
-	},
-	"lame_affutee": {
-		"x": -20,
 		"y": 246,
-		"definition": "lame_affutee"
+		"definition": "frappe_2"
 	},
-	"hache_lourde": {
-		"x": 20,
-		"y": 246,
-		"definition": "hache_lourde"
+	"lame_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "lame_2"
 	},
-	"vampire": {
+	"fendoir_2": {
 		"x": 0,
 		"y": 282,
-		"definition": "vampire"
+		"definition": "fendoir_2"
+	},
+	"oeil_guerrier_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "oeil_guerrier_2"
+	},
+	"balayage_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "balayage_2"
+	},
+	"brise_armure_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "brise_armure_2"
+	},
+	"soif_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "soif_2"
+	},
+	"vivacite_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "vivacite_2"
+	},
+	"brutalite_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "brutalite_2"
+	},
+	"coup_net_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "coup_net_2"
+	},
+	"maitrise_lame_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "maitrise_lame_2"
+	},
+	"maitrise_hache_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "maitrise_hache_2"
+	},
+	"rage_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "rage_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 348,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"estoc": {
+	"frappe_3": {
 		"x": 0,
-		"y": 384,
-		"definition": "estoc"
+		"y": 492,
+		"definition": "frappe_3"
 	},
-	"lame_runique": {
-		"x": -20,
-		"y": 420,
-		"definition": "lame_runique"
+	"lame_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "lame_3"
 	},
-	"hache_runique": {
-		"x": 20,
-		"y": 420,
-		"definition": "hache_runique"
-	},
-	"saignee": {
+	"fendoir_3": {
 		"x": 0,
-		"y": 456,
-		"definition": "saignee"
+		"y": 528,
+		"definition": "fendoir_3"
+	},
+	"oeil_guerrier_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "oeil_guerrier_3"
+	},
+	"balayage_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "balayage_3"
+	},
+	"brise_armure_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "brise_armure_3"
+	},
+	"soif_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "soif_3"
+	},
+	"vivacite_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "vivacite_3"
+	},
+	"brutalite_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "brutalite_3"
+	},
+	"coup_net_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "coup_net_3"
+	},
+	"maitrise_lame_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "maitrise_lame_3"
+	},
+	"maitrise_hache_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "maitrise_hache_3"
+	},
+	"rage_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "rage_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 522,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"force_brute": {
+	"frappe_4": {
 		"x": 0,
-		"y": 558,
-		"definition": "force_brute"
+		"y": 738,
+		"definition": "frappe_4"
 	},
-	"tranchant": {
-		"x": -20,
-		"y": 594,
-		"definition": "tranchant"
+	"lame_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "lame_4"
 	},
-	"fendeur": {
-		"x": 20,
-		"y": 594,
-		"definition": "fendeur"
-	},
-	"recul": {
+	"fendoir_4": {
 		"x": 0,
-		"y": 630,
-		"definition": "recul"
+		"y": 774,
+		"definition": "fendoir_4"
+	},
+	"oeil_guerrier_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "oeil_guerrier_4"
+	},
+	"balayage_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "balayage_4"
+	},
+	"brise_armure_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "brise_armure_4"
+	},
+	"soif_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "soif_4"
+	},
+	"vivacite_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "vivacite_4"
+	},
+	"brutalite_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "brutalite_4"
+	},
+	"coup_net_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "coup_net_4"
+	},
+	"maitrise_lame_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "maitrise_lame_4"
+	},
+	"maitrise_hache_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "maitrise_hache_4"
+	},
+	"rage_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "rage_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 696,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"maitrise": {
+	"frappe_5": {
 		"x": 0,
-		"y": 732,
-		"definition": "maitrise"
+		"y": 984,
+		"definition": "frappe_5"
 	},
-	"tourbillon": {
-		"x": 0,
-		"y": 768,
-		"definition": "tourbillon"
+	"lame_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "lame_5"
 	},
-	"soif_ardente": {
+	"fendoir_5": {
 		"x": 0,
-		"y": 804,
-		"definition": "soif_ardente"
+		"y": 1020,
+		"definition": "fendoir_5"
+	},
+	"oeil_guerrier_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "oeil_guerrier_5"
+	},
+	"balayage_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "balayage_5"
+	},
+	"brise_armure_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "brise_armure_5"
+	},
+	"soif_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "soif_5"
+	},
+	"vivacite_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "vivacite_5"
+	},
+	"brutalite_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "brutalite_5"
+	},
+	"coup_net_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "coup_net_5"
+	},
+	"maitrise_lame_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "maitrise_lame_5"
+	},
+	"maitrise_hache_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "maitrise_hache_5"
+	},
+	"rage_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "rage_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 870,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"legende": {
+	"frappe_6": {
 		"x": 0,
-		"y": 906,
-		"definition": "legende"
+		"y": 1230,
+		"definition": "frappe_6"
 	},
-	"lame_legendaire": {
-		"x": -20,
-		"y": 942,
-		"definition": "lame_legendaire"
+	"lame_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "lame_6"
 	},
-	"hache_legendaire": {
-		"x": 20,
-		"y": 942,
-		"definition": "hache_legendaire"
-	},
-	"vampire_ancien": {
+	"fendoir_6": {
 		"x": 0,
-		"y": 978,
-		"definition": "vampire_ancien"
+		"y": 1266,
+		"definition": "fendoir_6"
+	},
+	"oeil_guerrier_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "oeil_guerrier_6"
+	},
+	"balayage_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "balayage_6"
+	},
+	"brise_armure_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "brise_armure_6"
+	},
+	"soif_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "soif_6"
+	},
+	"vivacite_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "vivacite_6"
+	},
+	"brutalite_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "brutalite_6"
+	},
+	"coup_net_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "coup_net_6"
+	},
+	"maitrise_lame_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "maitrise_lame_6"
+	},
+	"maitrise_hache_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "maitrise_hache_6"
+	},
+	"rage_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "rage_6"
 	}
 }

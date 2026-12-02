@@ -1,11 +1,11 @@
 {
 	"main_verte": {
 		"title": "Main verte",
-		"description": "Culture mûre : 10 % de chances d'une récolte doublée.",
+		"description": "Culture mûre : 5 % de chances d'une récolte doublée.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:wheat_seeds"
+				"item": "minecraft:wheat"
 			}
 		},
 		"cost": 1,
@@ -24,7 +24,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:beetroot_seeds"
+				"item": "minecraft:wheat_seeds"
 			}
 		},
 		"cost": 1,
@@ -39,7 +39,7 @@
 	},
 	"fertile": {
 		"title": "Fertile",
-		"description": "Poudre d'os : 25 % de chances d'un effet doublé.",
+		"description": "Poudre d'os : 15 % de chances d'un effet doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,9 +56,30 @@
 			}
 		]
 	},
+	"bras_jardinier": {
+		"title": "Bras du jardinier",
+		"description": "Portée sur les blocs : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_hoe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
 	"abondance": {
 		"title": "Abondance",
-		"description": "Culture mûre : 10 % de chances de plus d'une récolte doublée.",
+		"description": "Culture mûre : 5 % de chances de plus d'une récolte doublée.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -75,6 +96,172 @@
 			}
 		]
 	},
+	"terreau": {
+		"title": "Terreau",
+		"description": "Poudre d'os : 10 % de chances de plus d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_b"
+				}
+			}
+		]
+	},
+	"plein_air": {
+		"title": "Plein air",
+		"description": "La faim baisse 3 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson": {
+		"title": "Moisson",
+		"description": "Culture mûre : 4 % de chances de plus d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_b"
+				}
+			}
+		]
+	},
+	"engrais": {
+		"title": "Engrais",
+		"description": "Poudre d'os : 10 % de chances de plus d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_c"
+				}
+			}
+		]
+	},
+	"pas_agile": {
+		"title": "Pas agile",
+		"description": "Marche : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier": {
+		"title": "Grenier",
+		"description": "Culture mûre : 6 % de chances de plus d'une récolte doublée. Ferme la voie de la serre.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_c"
+				}
+			}
+		]
+	},
+	"serre": {
+		"title": "Serre",
+		"description": "Poudre d'os : 15 % de chances de plus d'un effet doublé. Ferme la voie du grenier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_d"
+				}
+			}
+		]
+	},
+	"fermier_robuste": {
+		"title": "Fermier robuste",
+		"description": "La faim baisse 3 % moins vite ; marche +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_hoe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
 	"palier_2": {
 		"title": "Palier II : le Nether",
 		"description": "S'ouvre avec la clé de l'acte I.",
@@ -87,13 +274,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"abondance_2": {
-		"title": "Récolte abondante",
-		"description": "Culture mûre : 5 % de chances de plus d'une récolte doublée.",
+	"main_verte_2": {
+		"title": "Main verte de braise",
+		"description": "Culture mûre : +1 % de chances d'une récolte doublée.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_carrot"
+				"item": "minecraft:wheat"
 			}
 		},
 		"cost": 2,
@@ -101,26 +288,245 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_abondance_2"
+					"tag": "argo_abondance_2r"
+				}
+			}
+		]
+	},
+	"recolte_2": {
+		"title": "Récolte de braise",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_2a1"
 				}
 			}
 		]
 	},
 	"fertile_2": {
-		"title": "Engrais",
-		"description": "Poudre d'os : 25 % de chances de plus d'un effet doublé.",
+		"title": "Fertile de braise",
+		"description": "Poudre d'os : +4 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_2b1"
+				}
+			}
+		]
+	},
+	"plein_air_2": {
+		"title": "Plein air de braise",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson_2": {
+		"title": "Moisson de braise",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_2a2"
+				}
+			}
+		]
+	},
+	"terreau_2": {
+		"title": "Terreau de braise",
+		"description": "Poudre d'os : +3 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_2b2"
+				}
+			}
+		]
+	},
+	"soins_du_jardinier_2": {
+		"title": "Soins du jardinier de braise",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"glanage_2": {
+		"title": "Glanage de braise",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"engrais_2": {
+		"title": "Engrais de braise",
+		"description": "Poudre d'os : +2 % de chances d'un effet doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:bone_block"
 			}
 		},
-		"cost": 2,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_fertile_2"
+					"tag": "argo_fertile_2b3"
+				}
+			}
+		]
+	},
+	"pas_agile_2": {
+		"title": "Pas agile de braise",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier_2": {
+		"title": "Grenier de braise",
+		"description": "Récolte doublée : +1 % de chances. Ferme « Serre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_2a4"
+				}
+			}
+		]
+	},
+	"serre_2": {
+		"title": "Serre de braise",
+		"description": "Poudre d'os : +1 % de chances d'un effet doublé. Ferme « Grenier » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_2b4"
+				}
+			}
+		]
+	},
+	"rosee_2": {
+		"title": "Rosée de braise",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lily_pad"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -137,9 +543,146 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"rosee": {
-		"title": "Rosée",
-		"description": "Les cultures à moins de 3 blocs de vous poussent environ deux fois plus vite.",
+	"main_verte_3": {
+		"title": "Main verte de givre",
+		"description": "Culture mûre : +1 % de chances d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_3r"
+				}
+			}
+		]
+	},
+	"recolte_3": {
+		"title": "Récolte de givre",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_3a1"
+				}
+			}
+		]
+	},
+	"fertile_3": {
+		"title": "Fertile de givre",
+		"description": "Poudre d'os : +4 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_3b1"
+				}
+			}
+		]
+	},
+	"plein_air_3": {
+		"title": "Plein air de givre",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson_3": {
+		"title": "Moisson de givre",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_3a2"
+				}
+			}
+		]
+	},
+	"terreau_3": {
+		"title": "Terreau de givre",
+		"description": "Poudre d'os : +3 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_3b2"
+				}
+			}
+		]
+	},
+	"soins_du_jardinier_3": {
+		"title": "Soins du jardinier de givre",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"glanage_3": {
+		"title": "Glanage de givre",
+		"description": "La faim baisse 1 % moins vite.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -149,20 +692,22 @@
 		"cost": 3,
 		"rewards": [
 			{
-				"type": "puffish_skills:tag",
+				"type": "puffish_skills:attribute",
 				"data": {
-					"tag": "argo_rosee"
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"fertile_3": {
-		"title": "Terre généreuse",
-		"description": "Poudre d'os : +25 % de chances d'un second effet.",
+	"engrais_3": {
+		"title": "Engrais de givre",
+		"description": "Poudre d'os : +2 % de chances d'un effet doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:bone_meal"
+				"item": "minecraft:bone_block"
 			}
 		},
 		"cost": 3,
@@ -170,7 +715,85 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_fertile_3"
+					"tag": "argo_fertile_3b3"
+				}
+			}
+		]
+	},
+	"pas_agile_3": {
+		"title": "Pas agile de givre",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier_3": {
+		"title": "Grenier de givre",
+		"description": "Récolte doublée : +1 % de chances. Ferme « Serre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_3a4"
+				}
+			}
+		]
+	},
+	"serre_3": {
+		"title": "Serre de givre",
+		"description": "Poudre d'os : +1 % de chances d'un effet doublé. Ferme « Grenier » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_3b4"
+				}
+			}
+		]
+	},
+	"rosee_3": {
+		"title": "Rosée de givre",
+		"description": "Les cultures à moins de 3 blocs de vous poussent environ deux fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lily_pad"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_rosee"
 				}
 			}
 		]
@@ -187,32 +810,211 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"abondance_3": {
-		"title": "Moisson riche",
-		"description": "Récolte doublée : +5 % de chances.",
+	"main_verte_4": {
+		"title": "Main verte crépusculaire",
+		"description": "Culture mûre : +1 % de chances d'une récolte doublée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_4r"
+				}
+			}
+		]
+	},
+	"recolte_4": {
+		"title": "Récolte crépusculaire",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_4a1"
+				}
+			}
+		]
+	},
+	"fertile_4": {
+		"title": "Fertile crépusculaire",
+		"description": "Poudre d'os : +4 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_4b1"
+				}
+			}
+		]
+	},
+	"plein_air_4": {
+		"title": "Plein air crépusculaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson_4": {
+		"title": "Moisson crépusculaire",
+		"description": "Récolte doublée : +0,5 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:hay_block"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_abondance_3"
+					"tag": "argo_abondance_4a2"
 				}
 			}
 		]
 	},
-	"fertile_4": {
-		"title": "Terre féconde",
-		"description": "Poudre d'os : +25 % de chances d'un second effet.",
+	"terreau_4": {
+		"title": "Terreau crépusculaire",
+		"description": "Poudre d'os : +3 % de chances d'un effet doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:composter"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_4b2"
+				}
+			}
+		]
+	},
+	"soins_du_jardinier_4": {
+		"title": "Soins du jardinier crépusculaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"glanage_4": {
+		"title": "Glanage crépusculaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"engrais_4": {
+		"title": "Engrais crépusculaire",
+		"description": "Poudre d'os : +2 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_4b3"
+				}
+			}
+		]
+	},
+	"pas_agile_4": {
+		"title": "Pas agile crépusculaire",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier_4": {
+		"title": "Grenier crépusculaire",
+		"description": "Récolte doublée : +1 % de chances. Ferme « Serre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
 			}
 		},
 		"cost": 4,
@@ -220,7 +1022,47 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_fertile_4"
+					"tag": "argo_abondance_4a4"
+				}
+			}
+		]
+	},
+	"serre_4": {
+		"title": "Serre crépusculaire",
+		"description": "Poudre d'os : +1 % de chances d'un effet doublé. Ferme « Grenier » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_4b4"
+				}
+			}
+		]
+	},
+	"rosee_4": {
+		"title": "Rosée crépusculaire",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lily_pad"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -237,40 +1079,257 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"rosee_2": {
-		"title": "Rosée abondante",
-		"description": "La rosée s'étend à 5 blocs et agit plus souvent.",
+	"main_verte_5": {
+		"title": "Main verte du Néant",
+		"description": "Culture mûre : +1 % de chances d'une récolte doublée.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:water_bucket"
+				"item": "minecraft:wheat"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_rosee_2"
+					"tag": "argo_abondance_5r"
 				}
 			}
 		]
 	},
-	"abondance_4": {
-		"title": "Greniers pleins",
-		"description": "Récolte doublée : +5 % de chances.",
+	"recolte_5": {
+		"title": "Récolte du Néant",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_5a1"
+				}
+			}
+		]
+	},
+	"fertile_5": {
+		"title": "Fertile du Néant",
+		"description": "Poudre d'os : +4 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_5b1"
+				}
+			}
+		]
+	},
+	"plein_air_5": {
+		"title": "Plein air du Néant",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson_5": {
+		"title": "Moisson du Néant",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_5a2"
+				}
+			}
+		]
+	},
+	"terreau_5": {
+		"title": "Terreau du Néant",
+		"description": "Poudre d'os : +3 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_5b2"
+				}
+			}
+		]
+	},
+	"soins_du_jardinier_5": {
+		"title": "Soins du jardinier du Néant",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"glanage_5": {
+		"title": "Glanage du Néant",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"engrais_5": {
+		"title": "Engrais du Néant",
+		"description": "Poudre d'os : +2 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_5b3"
+				}
+			}
+		]
+	},
+	"pas_agile_5": {
+		"title": "Pas agile du Néant",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier_5": {
+		"title": "Grenier du Néant",
+		"description": "Récolte doublée : +1 % de chances. Ferme « Serre » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:barrel"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_abondance_4"
+					"tag": "argo_abondance_5a4"
+				}
+			}
+		]
+	},
+	"serre_5": {
+		"title": "Serre du Néant",
+		"description": "Poudre d'os : +1 % de chances d'un effet doublé. Ferme « Grenier » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_5b4"
+				}
+			}
+		]
+	},
+	"rosee_5": {
+		"title": "Rosée du Néant",
+		"description": "La rosée s'étend à 5 blocs et agit plus souvent.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lily_pad"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_rosee_2"
 				}
 			}
 		]
@@ -287,21 +1346,259 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"abondance_5": {
-		"title": "Corne d'abondance",
-		"description": "Récolte doublée : +5 % de chances.",
+	"main_verte_6": {
+		"title": "Main verte stellaire",
+		"description": "Culture mûre : +1 % de chances d'une récolte doublée.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_carrot"
+				"item": "minecraft:wheat"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_abondance_5"
+					"tag": "argo_abondance_6r"
+				}
+			}
+		]
+	},
+	"recolte_6": {
+		"title": "Récolte stellaire",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_6a1"
+				}
+			}
+		]
+	},
+	"fertile_6": {
+		"title": "Fertile stellaire",
+		"description": "Poudre d'os : +4 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_6b1"
+				}
+			}
+		]
+	},
+	"plein_air_6": {
+		"title": "Plein air stellaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"moisson_6": {
+		"title": "Moisson stellaire",
+		"description": "Récolte doublée : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_6a2"
+				}
+			}
+		]
+	},
+	"terreau_6": {
+		"title": "Terreau stellaire",
+		"description": "Poudre d'os : +3 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:composter"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_6b2"
+				}
+			}
+		]
+	},
+	"soins_du_jardinier_6": {
+		"title": "Soins du jardinier stellaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"glanage_6": {
+		"title": "Glanage stellaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"engrais_6": {
+		"title": "Engrais stellaire",
+		"description": "Poudre d'os : +2 % de chances d'un effet doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_6b3"
+				}
+			}
+		]
+	},
+	"pas_agile_6": {
+		"title": "Pas agile stellaire",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pumpkin"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grenier_6": {
+		"title": "Grenier stellaire",
+		"description": "Récolte doublée : +1 % de chances. Ferme « Serre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_abondance_6a4"
+				}
+			}
+		]
+	},
+	"serre_6": {
+		"title": "Serre stellaire",
+		"description": "Poudre d'os : +1 % de chances d'un effet doublé. Ferme « Grenier » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_fertile_6b4"
+				}
+			}
+		]
+	},
+	"rosee_6": {
+		"title": "Rosée stellaire",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lily_pad"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]

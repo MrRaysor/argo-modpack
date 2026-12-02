@@ -10,52 +10,332 @@
 				"boucher"
 			],
 			[
+				"jumeaux",
+				"berger"
+			],
+			[
 				"croissance",
 				"troupeau"
 			],
 			[
 				"boucher",
-				"troupeau"
+				"saigneur"
+			],
+			[
+				"berger",
+				"vacher"
+			],
+			[
+				"troupeau",
+				"pepiniere"
+			],
+			[
+				"saigneur",
+				"charcutier"
+			],
+			[
+				"vacher",
+				"soigneur"
+			],
+			[
+				"pepiniere",
+				"eleveur"
+			],
+			[
+				"charcutier",
+				"maitre_boucher"
+			],
+			[
+				"soigneur",
+				"gardien_troupeau"
 			],
 			[
 				"palier_2",
-				"troupeau_2"
+				"jumeaux_2"
 			],
 			[
-				"troupeau_2",
+				"jumeaux_2",
 				"croissance_2"
 			],
 			[
-				"troupeau_2",
+				"jumeaux_2",
 				"boucher_2"
 			],
 			[
+				"jumeaux_2",
+				"vacher_2"
+			],
+			[
+				"croissance_2",
+				"troupeau_2"
+			],
+			[
+				"boucher_2",
+				"saigneur_2"
+			],
+			[
+				"vacher_2",
+				"soigneur_2"
+			],
+			[
+				"troupeau_2",
+				"pepiniere_2"
+			],
+			[
+				"saigneur_2",
+				"charcutier_2"
+			],
+			[
+				"soigneur_2",
+				"bon_air_2"
+			],
+			[
+				"pepiniere_2",
+				"eleveur_2"
+			],
+			[
+				"charcutier_2",
+				"maitre_boucher_2"
+			],
+			[
+				"bon_air_2",
+				"tondeur_2"
+			],
+			[
 				"palier_3",
-				"tondeur"
+				"jumeaux_3"
 			],
 			[
-				"tondeur",
-				"troupeau_3"
-			],
-			[
-				"palier_4",
+				"jumeaux_3",
 				"croissance_3"
 			],
 			[
-				"croissance_3",
+				"jumeaux_3",
 				"boucher_3"
 			],
 			[
-				"palier_5",
-				"troupeau_4"
+				"jumeaux_3",
+				"vacher_3"
 			],
 			[
-				"troupeau_4",
+				"croissance_3",
+				"troupeau_3"
+			],
+			[
+				"boucher_3",
+				"saigneur_3"
+			],
+			[
+				"vacher_3",
+				"soigneur_3"
+			],
+			[
+				"troupeau_3",
+				"pepiniere_3"
+			],
+			[
+				"saigneur_3",
+				"charcutier_3"
+			],
+			[
+				"soigneur_3",
+				"bon_air_3"
+			],
+			[
+				"pepiniere_3",
+				"eleveur_3"
+			],
+			[
+				"charcutier_3",
+				"maitre_boucher_3"
+			],
+			[
+				"bon_air_3",
+				"tondeur_3"
+			],
+			[
+				"palier_4",
+				"jumeaux_4"
+			],
+			[
+				"jumeaux_4",
+				"croissance_4"
+			],
+			[
+				"jumeaux_4",
 				"boucher_4"
 			],
 			[
+				"jumeaux_4",
+				"vacher_4"
+			],
+			[
+				"croissance_4",
+				"troupeau_4"
+			],
+			[
+				"boucher_4",
+				"saigneur_4"
+			],
+			[
+				"vacher_4",
+				"soigneur_4"
+			],
+			[
+				"troupeau_4",
+				"pepiniere_4"
+			],
+			[
+				"saigneur_4",
+				"charcutier_4"
+			],
+			[
+				"soigneur_4",
+				"bon_air_4"
+			],
+			[
+				"pepiniere_4",
+				"eleveur_4"
+			],
+			[
+				"charcutier_4",
+				"maitre_boucher_4"
+			],
+			[
+				"bon_air_4",
+				"tondeur_4"
+			],
+			[
+				"palier_5",
+				"jumeaux_5"
+			],
+			[
+				"jumeaux_5",
+				"croissance_5"
+			],
+			[
+				"jumeaux_5",
+				"boucher_5"
+			],
+			[
+				"jumeaux_5",
+				"vacher_5"
+			],
+			[
+				"croissance_5",
+				"troupeau_5"
+			],
+			[
+				"boucher_5",
+				"saigneur_5"
+			],
+			[
+				"vacher_5",
+				"soigneur_5"
+			],
+			[
+				"troupeau_5",
+				"pepiniere_5"
+			],
+			[
+				"saigneur_5",
+				"charcutier_5"
+			],
+			[
+				"soigneur_5",
+				"bon_air_5"
+			],
+			[
+				"pepiniere_5",
+				"eleveur_5"
+			],
+			[
+				"charcutier_5",
+				"maitre_boucher_5"
+			],
+			[
+				"bon_air_5",
+				"tondeur_5"
+			],
+			[
 				"palier_6",
-				"tondeur_2"
+				"jumeaux_6"
+			],
+			[
+				"jumeaux_6",
+				"croissance_6"
+			],
+			[
+				"jumeaux_6",
+				"boucher_6"
+			],
+			[
+				"jumeaux_6",
+				"vacher_6"
+			],
+			[
+				"croissance_6",
+				"troupeau_6"
+			],
+			[
+				"boucher_6",
+				"saigneur_6"
+			],
+			[
+				"vacher_6",
+				"soigneur_6"
+			],
+			[
+				"troupeau_6",
+				"pepiniere_6"
+			],
+			[
+				"saigneur_6",
+				"charcutier_6"
+			],
+			[
+				"soigneur_6",
+				"bon_air_6"
+			],
+			[
+				"pepiniere_6",
+				"eleveur_6"
+			],
+			[
+				"charcutier_6",
+				"maitre_boucher_6"
+			],
+			[
+				"bon_air_6",
+				"tondeur_6"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"eleveur",
+				"maitre_boucher"
+			],
+			[
+				"eleveur_2",
+				"maitre_boucher_2"
+			],
+			[
+				"eleveur_3",
+				"maitre_boucher_3"
+			],
+			[
+				"eleveur_4",
+				"maitre_boucher_4"
+			],
+			[
+				"eleveur_5",
+				"maitre_boucher_5"
+			],
+			[
+				"eleveur_6",
+				"maitre_boucher_6"
 			]
 		]
 	}

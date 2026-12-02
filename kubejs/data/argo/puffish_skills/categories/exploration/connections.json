@@ -3,95 +3,339 @@
 		"bidirectional": [
 			[
 				"foulee",
-				"poumons"
+				"marcheur"
 			],
 			[
 				"foulee",
 				"reception"
 			],
 			[
-				"poumons",
-				"bond"
+				"foulee",
+				"poumons"
+			],
+			[
+				"marcheur",
+				"foulee_longue"
 			],
 			[
 				"reception",
 				"bond"
 			],
 			[
-				"palier_2",
-				"course"
-			],
-			[
-				"course",
-				"pas_de_velours"
-			],
-			[
-				"course",
-				"plongee"
-			],
-			[
-				"pas_de_velours",
-				"atterrissage"
-			],
-			[
-				"plongee",
-				"atterrissage"
-			],
-			[
-				"palier_3",
-				"marche_sure"
-			],
-			[
-				"marche_sure",
-				"course_longue"
-			],
-			[
-				"marche_sure",
-				"apnee"
-			],
-			[
-				"course_longue",
-				"chute_amortie"
-			],
-			[
-				"apnee",
-				"chute_amortie"
-			],
-			[
-				"palier_4",
+				"poumons",
 				"nageur"
 			],
 			[
-				"nageur",
-				"ombre"
+				"foulee_longue",
+				"tout_terrain"
+			],
+			[
+				"bond",
+				"roulade"
 			],
 			[
 				"nageur",
-				"course_rapide"
+				"discret"
+			],
+			[
+				"tout_terrain",
+				"eclaireur"
+			],
+			[
+				"roulade",
+				"grimpeur"
+			],
+			[
+				"discret",
+				"survivant"
+			],
+			[
+				"palier_2",
+				"foulee_2"
+			],
+			[
+				"foulee_2",
+				"marcheur_2"
+			],
+			[
+				"foulee_2",
+				"reception_2"
+			],
+			[
+				"foulee_2",
+				"poumons_2"
+			],
+			[
+				"marcheur_2",
+				"foulee_longue_2"
+			],
+			[
+				"reception_2",
+				"endurance_2"
+			],
+			[
+				"poumons_2",
+				"nageur_2"
+			],
+			[
+				"foulee_longue_2",
+				"tout_terrain_2"
+			],
+			[
+				"endurance_2",
+				"roulade_2"
+			],
+			[
+				"nageur_2",
+				"discret_2"
+			],
+			[
+				"tout_terrain_2",
+				"eclaireur_2"
+			],
+			[
+				"roulade_2",
+				"grimpeur_2"
+			],
+			[
+				"discret_2",
+				"survivant_2"
+			],
+			[
+				"palier_3",
+				"foulee_3"
+			],
+			[
+				"foulee_3",
+				"marcheur_3"
+			],
+			[
+				"foulee_3",
+				"reception_3"
+			],
+			[
+				"foulee_3",
+				"poumons_3"
+			],
+			[
+				"marcheur_3",
+				"foulee_longue_3"
+			],
+			[
+				"reception_3",
+				"endurance_3"
+			],
+			[
+				"poumons_3",
+				"nageur_3"
+			],
+			[
+				"foulee_longue_3",
+				"tout_terrain_3"
+			],
+			[
+				"endurance_3",
+				"roulade_3"
+			],
+			[
+				"nageur_3",
+				"discret_3"
+			],
+			[
+				"tout_terrain_3",
+				"eclaireur_3"
+			],
+			[
+				"roulade_3",
+				"grimpeur_3"
+			],
+			[
+				"discret_3",
+				"survivant_3"
+			],
+			[
+				"palier_4",
+				"foulee_4"
+			],
+			[
+				"foulee_4",
+				"marcheur_4"
+			],
+			[
+				"foulee_4",
+				"reception_4"
+			],
+			[
+				"foulee_4",
+				"poumons_4"
+			],
+			[
+				"marcheur_4",
+				"foulee_longue_4"
+			],
+			[
+				"reception_4",
+				"endurance_4"
+			],
+			[
+				"poumons_4",
+				"nageur_4"
+			],
+			[
+				"foulee_longue_4",
+				"tout_terrain_4"
+			],
+			[
+				"endurance_4",
+				"roulade_4"
+			],
+			[
+				"nageur_4",
+				"discret_4"
+			],
+			[
+				"tout_terrain_4",
+				"eclaireur_4"
+			],
+			[
+				"roulade_4",
+				"grimpeur_4"
+			],
+			[
+				"discret_4",
+				"survivant_4"
 			],
 			[
 				"palier_5",
-				"plongeur"
+				"foulee_5"
 			],
 			[
-				"plongeur",
-				"chat"
+				"foulee_5",
+				"marcheur_5"
 			],
 			[
-				"chat",
-				"vent"
+				"foulee_5",
+				"reception_5"
+			],
+			[
+				"foulee_5",
+				"poumons_5"
+			],
+			[
+				"marcheur_5",
+				"foulee_longue_5"
+			],
+			[
+				"reception_5",
+				"endurance_5"
+			],
+			[
+				"poumons_5",
+				"nageur_5"
+			],
+			[
+				"foulee_longue_5",
+				"tout_terrain_5"
+			],
+			[
+				"endurance_5",
+				"roulade_5"
+			],
+			[
+				"nageur_5",
+				"discret_5"
+			],
+			[
+				"tout_terrain_5",
+				"eclaireur_5"
+			],
+			[
+				"roulade_5",
+				"grimpeur_5"
+			],
+			[
+				"discret_5",
+				"survivant_5"
 			],
 			[
 				"palier_6",
-				"dauphin"
+				"foulee_6"
 			],
 			[
-				"dauphin",
-				"fantome"
+				"foulee_6",
+				"marcheur_6"
 			],
 			[
-				"fantome",
-				"voyageur"
+				"foulee_6",
+				"reception_6"
+			],
+			[
+				"foulee_6",
+				"poumons_6"
+			],
+			[
+				"marcheur_6",
+				"foulee_longue_6"
+			],
+			[
+				"reception_6",
+				"endurance_6"
+			],
+			[
+				"poumons_6",
+				"nageur_6"
+			],
+			[
+				"foulee_longue_6",
+				"tout_terrain_6"
+			],
+			[
+				"endurance_6",
+				"roulade_6"
+			],
+			[
+				"nageur_6",
+				"discret_6"
+			],
+			[
+				"tout_terrain_6",
+				"eclaireur_6"
+			],
+			[
+				"roulade_6",
+				"grimpeur_6"
+			],
+			[
+				"discret_6",
+				"survivant_6"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"eclaireur",
+				"grimpeur"
+			],
+			[
+				"eclaireur_2",
+				"grimpeur_2"
+			],
+			[
+				"eclaireur_3",
+				"grimpeur_3"
+			],
+			[
+				"eclaireur_4",
+				"grimpeur_4"
+			],
+			[
+				"eclaireur_5",
+				"grimpeur_5"
+			],
+			[
+				"eclaireur_6",
+				"grimpeur_6"
 			]
 		]
 	}

@@ -5,104 +5,414 @@
 		"definition": "lien",
 		"root": true
 	},
+	"meute": {
+		"x": -40,
+		"y": 36,
+		"definition": "meute"
+	},
 	"garde_du_corps": {
-		"x": -20,
+		"x": 0,
 		"y": 36,
 		"definition": "garde_du_corps"
 	},
 	"cavalier": {
-		"x": 20,
+		"x": 40,
 		"y": 36,
 		"definition": "cavalier"
 	},
-	"meute": {
+	"crocs": {
+		"x": -40,
+		"y": 72,
+		"definition": "crocs"
+	},
+	"caparacon": {
 		"x": 0,
 		"y": 72,
-		"definition": "meute"
+		"definition": "caparacon"
 	},
-	"palier_2": {
+	"eperons": {
+		"x": 40,
+		"y": 72,
+		"definition": "eperons"
+	},
+	"chasse_en_meute": {
+		"x": -40,
+		"y": 108,
+		"definition": "chasse_en_meute"
+	},
+	"fidelite": {
 		"x": 0,
-		"y": 138,
-		"definition": "palier_2"
+		"y": 108,
+		"definition": "fidelite"
 	},
-	"lien_fort": {
-		"x": 0,
-		"y": 174,
-		"definition": "lien_fort"
+	"soins_de_campagne": {
+		"x": 40,
+		"y": 108,
+		"definition": "soins_de_campagne"
 	},
-	"bouclier_vivant": {
-		"x": -20,
-		"y": 210,
-		"definition": "bouclier_vivant"
-	},
-	"galop": {
-		"x": 20,
-		"y": 210,
-		"definition": "galop"
-	},
-	"alpha": {
-		"x": 0,
-		"y": 246,
-		"definition": "alpha"
-	},
-	"palier_3": {
-		"x": 0,
-		"y": 312,
-		"definition": "palier_3"
-	},
-	"soin_meute": {
-		"x": 0,
-		"y": 348,
-		"definition": "soin_meute"
-	},
-	"lien_runique": {
-		"x": 0,
-		"y": 384,
-		"definition": "lien_runique"
-	},
-	"palier_4": {
-		"x": 0,
-		"y": 450,
-		"definition": "palier_4"
+	"chef_de_meute": {
+		"x": -40,
+		"y": 144,
+		"definition": "chef_de_meute"
 	},
 	"protecteur": {
 		"x": 0,
-		"y": 486,
+		"y": 144,
 		"definition": "protecteur"
 	},
-	"galop_vif": {
+	"ecuyer": {
+		"x": 40,
+		"y": 144,
+		"definition": "ecuyer"
+	},
+	"palier_2": {
 		"x": 0,
-		"y": 522,
-		"definition": "galop_vif"
+		"y": 210,
+		"definition": "palier_2"
+	},
+	"lien_2": {
+		"x": 0,
+		"y": 246,
+		"definition": "lien_2"
+	},
+	"meute_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "meute_2"
+	},
+	"garde_du_corps_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "garde_du_corps_2"
+	},
+	"cavalier_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "cavalier_2"
+	},
+	"crocs_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "crocs_2"
+	},
+	"caparacon_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "caparacon_2"
+	},
+	"eperons_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "eperons_2"
+	},
+	"chasse_en_meute_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "chasse_en_meute_2"
+	},
+	"fidelite_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "fidelite_2"
+	},
+	"soins_de_campagne_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "soins_de_campagne_2"
+	},
+	"chef_de_meute_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "chef_de_meute_2"
+	},
+	"protecteur_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "protecteur_2"
+	},
+	"ecuyer_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "ecuyer_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 456,
+		"definition": "palier_3"
+	},
+	"lien_3": {
+		"x": 0,
+		"y": 492,
+		"definition": "lien_3"
+	},
+	"meute_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "meute_3"
+	},
+	"garde_du_corps_3": {
+		"x": 0,
+		"y": 528,
+		"definition": "garde_du_corps_3"
+	},
+	"cavalier_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "cavalier_3"
+	},
+	"crocs_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "crocs_3"
+	},
+	"caparacon_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "caparacon_3"
+	},
+	"eperons_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "eperons_3"
+	},
+	"chasse_en_meute_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "chasse_en_meute_3"
+	},
+	"fidelite_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "fidelite_3"
+	},
+	"soins_de_campagne_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "soins_de_campagne_3"
+	},
+	"chef_de_meute_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "chef_de_meute_3"
+	},
+	"protecteur_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "protecteur_3"
+	},
+	"ecuyer_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "ecuyer_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 702,
+		"definition": "palier_4"
+	},
+	"lien_4": {
+		"x": 0,
+		"y": 738,
+		"definition": "lien_4"
+	},
+	"meute_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "meute_4"
+	},
+	"garde_du_corps_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "garde_du_corps_4"
+	},
+	"cavalier_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "cavalier_4"
+	},
+	"crocs_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "crocs_4"
+	},
+	"caparacon_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "caparacon_4"
+	},
+	"eperons_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "eperons_4"
+	},
+	"chasse_en_meute_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "chasse_en_meute_4"
+	},
+	"fidelite_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "fidelite_4"
+	},
+	"soins_de_campagne_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "soins_de_campagne_4"
+	},
+	"chef_de_meute_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "chef_de_meute_4"
+	},
+	"protecteur_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "protecteur_4"
+	},
+	"ecuyer_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "ecuyer_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 588,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"fidele": {
+	"lien_5": {
 		"x": 0,
-		"y": 624,
-		"definition": "fidele"
+		"y": 984,
+		"definition": "lien_5"
 	},
-	"lien_eternel": {
+	"meute_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "meute_5"
+	},
+	"garde_du_corps_5": {
 		"x": 0,
-		"y": 660,
-		"definition": "lien_eternel"
+		"y": 1020,
+		"definition": "garde_du_corps_5"
+	},
+	"cavalier_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "cavalier_5"
+	},
+	"crocs_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "crocs_5"
+	},
+	"caparacon_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "caparacon_5"
+	},
+	"eperons_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "eperons_5"
+	},
+	"chasse_en_meute_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "chasse_en_meute_5"
+	},
+	"fidelite_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "fidelite_5"
+	},
+	"soins_de_campagne_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "soins_de_campagne_5"
+	},
+	"chef_de_meute_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "chef_de_meute_5"
+	},
+	"protecteur_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "protecteur_5"
+	},
+	"ecuyer_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "ecuyer_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 726,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"chef_de_meute": {
+	"lien_6": {
 		"x": 0,
-		"y": 762,
-		"definition": "chef_de_meute"
+		"y": 1230,
+		"definition": "lien_6"
 	},
-	"rempart_vivant": {
+	"meute_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "meute_6"
+	},
+	"garde_du_corps_6": {
 		"x": 0,
-		"y": 798,
-		"definition": "rempart_vivant"
+		"y": 1266,
+		"definition": "garde_du_corps_6"
+	},
+	"cavalier_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "cavalier_6"
+	},
+	"crocs_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "crocs_6"
+	},
+	"caparacon_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "caparacon_6"
+	},
+	"eperons_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "eperons_6"
+	},
+	"chasse_en_meute_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "chasse_en_meute_6"
+	},
+	"fidelite_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "fidelite_6"
+	},
+	"soins_de_campagne_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "soins_de_campagne_6"
+	},
+	"chef_de_meute_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "chef_de_meute_6"
+	},
+	"protecteur_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "protecteur_6"
+	},
+	"ecuyer_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "ecuyer_6"
 	}
 }

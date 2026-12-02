@@ -1,7 +1,7 @@
 {
 	"oeil": {
-		"title": "Œil juste",
-		"description": "Distance : +4 % de dégâts.",
+		"title": "Œil",
+		"description": "Distance : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -14,15 +14,15 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.04,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
 	"arc": {
-		"title": "Arc tendu",
-		"description": "Arcs : flèches 5 % plus rapides, donc plus fortes.",
+		"title": "Arc",
+		"description": "Arcs : flèches 4 % plus rapides, donc plus fortes.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -35,7 +35,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.05,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
@@ -43,7 +43,7 @@
 	},
 	"carreau": {
 		"title": "Carreau",
-		"description": "Arbalètes : carreaux 5 % plus rapides, donc plus forts.",
+		"description": "Arbalètes : carreaux 4 % plus rapides, donc plus forts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,15 +56,141 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.05,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"tireur": {
-		"title": "Tireur d'élite",
-		"description": "Distance : +6 % de dégâts.",
+	"visee": {
+		"title": "Visée",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison": {
+		"title": "Bandaison",
+		"description": "Arcs : bandés 5 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vireton": {
+		"title": "Vireton",
+		"description": "Arbalètes : carreaux 4 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"souffle_retenu": {
+		"title": "Souffle retenu",
+		"description": "Distance : +3 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long": {
+		"title": "Arc long",
+		"description": "Arcs : flèches 4 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brise_maille": {
+		"title": "Brise-maille",
+		"description": "Vos coups ignorent 4 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_helmet"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flecheur": {
+		"title": "Flécheur",
+		"description": "Flèches : +5 % de vitesse en vol.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -76,9 +202,96 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:ranged_damage",
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"archer": {
+		"title": "Archer",
+		"description": "Arcs : bandés 10 % plus vite, flèches +4 % de dégâts. Ferme la voie de l'arbalète.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arbaletrier": {
+		"title": "Arbalétrier",
+		"description": "Arbalètes : carreaux 6 % plus rapides, projectiles +4 % de dégâts. Ferme la voie de l'arc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
 					"value": 0.06,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"chasseur": {
+		"title": "Chasseur",
+		"description": "Distance : +4 % de dégâts ; coups critiques +10 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "addition"
 				}
 			}
 		]
@@ -95,13 +308,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"fleche_lourde": {
-		"title": "Flèche lourde",
-		"description": "Distance : +6 % de dégâts.",
+	"oeil_2": {
+		"title": "Œil de braise",
+		"description": "Distance : +2 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:tipped_arrow"
+				"item": "minecraft:arrow"
 			}
 		},
 		"cost": 2,
@@ -110,19 +323,82 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.06,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arc_long": {
-		"title": "Arc long",
-		"description": "Arcs : flèches 5 % plus rapides, donc plus fortes.",
+	"arc_2": {
+		"title": "Arc de braise",
+		"description": "Arcs : flèches 1 % plus rapides, donc plus fortes.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:bow"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"carreau_2": {
+		"title": "Carreau de braise",
+		"description": "Arbalètes : carreaux 1 % plus rapides, donc plus forts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"visee_2": {
+		"title": "Visée de braise",
+		"description": "Coups critiques : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison_2": {
+		"title": "Bandaison de braise",
+		"description": "Arcs : bandés 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
 			}
 		},
 		"cost": 2,
@@ -130,20 +406,20 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.05,
-					"operation": "multiply_base"
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.03,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"arbalete_lourde": {
-		"title": "Arbalète lourde",
-		"description": "Arbalètes : carreaux 5 % plus rapides, donc plus forts.",
+	"vireton_2": {
+		"title": "Vireton de braise",
+		"description": "Arbalètes : carreaux 1 % plus rapides.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:crossbow"
+				"item": "minecraft:iron_nugget"
 			}
 		},
 		"cost": 2,
@@ -152,19 +428,40 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.05,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"oeil_de_faucon": {
-		"title": "Œil de faucon",
-		"description": "Distance : +8 % de dégâts.",
+	"souffle_retenu_2": {
+		"title": "Souffle retenu de braise",
+		"description": "Distance : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spyglass"
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long_2": {
+		"title": "Arc long de braise",
+		"description": "Arcs : flèches 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
 			}
 		},
 		"cost": 3,
@@ -172,8 +469,137 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brise_maille_2": {
+		"title": "Brise-maille de braise",
+		"description": "Vos coups ignorent 1,5 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_helmet"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flecheur_2": {
+		"title": "Flécheur de braise",
+		"description": "Flèches : +3 % de vitesse en vol.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spectral_arrow"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arc_2": {
+		"title": "Maîtrise de l'arc de braise",
+		"description": "Flèches : +1 % de dégâts ; arcs : bandés 3 % plus vite. Ferme « Maîtrise de l'arbalète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arbalete_2": {
+		"title": "Maîtrise de l'arbalète de braise",
+		"description": "Projectiles : +1 % de dégâts ; carreaux 1 % plus rapides. Ferme « Maîtrise de l'arc » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasseur_2": {
+		"title": "Chasseur de braise",
+		"description": "Coups critiques : +3 % de dégâts ; distance : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.08,
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -191,34 +617,160 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"visee": {
-		"title": "Visée",
-		"description": "Distance : +4 % de dégâts.",
+	"oeil_3": {
+		"title": "Œil de givre",
+		"description": "Distance : +2,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:arrow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_3": {
+		"title": "Arc de givre",
+		"description": "Arcs : flèches 1 % plus rapides, donc plus fortes.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"carreau_3": {
+		"title": "Carreau de givre",
+		"description": "Arbalètes : carreaux 1 % plus rapides, donc plus forts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"visee_3": {
+		"title": "Visée de givre",
+		"description": "Coups critiques : +0,5 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:spyglass"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.04,
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison_3": {
+		"title": "Bandaison de givre",
+		"description": "Arcs : bandés 3 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vireton_3": {
+		"title": "Vireton de givre",
+		"description": "Arbalètes : carreaux 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arc_composite": {
-		"title": "Arc composite",
-		"description": "Flèches d'arc : +4 % de vitesse (donc de dégâts).",
+	"souffle_retenu_3": {
+		"title": "Souffle retenu de givre",
+		"description": "Distance : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:bow"
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long_3": {
+		"title": "Arc long de givre",
+		"description": "Arcs : flèches 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
 			}
 		},
 		"cost": 3,
@@ -227,19 +779,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.04,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arbalete_composite": {
-		"title": "Arbalète composite",
-		"description": "Carreaux : +4 % de vitesse (donc de dégâts).",
+	"brise_maille_3": {
+		"title": "Brise-maille de givre",
+		"description": "Vos coups ignorent 1,5 % de l'armure adverse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:crossbow"
+				"item": "minecraft:chainmail_helmet"
 			}
 		},
 		"cost": 3,
@@ -247,29 +799,116 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.04,
-					"operation": "multiply_base"
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.015,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"tireur_embusque": {
-		"title": "Tireur embusqué",
-		"description": "Distance : +2 % de dégâts.",
+	"flecheur_3": {
+		"title": "Flécheur de givre",
+		"description": "Flèches : +3 % de vitesse en vol.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spectral_arrow"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arc_3": {
+		"title": "Maîtrise de l'arc de givre",
+		"description": "Flèches : +1 % de dégâts ; arcs : bandés 3 % plus vite. Ferme « Maîtrise de l'arbalète » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:target"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arbalete_3": {
+		"title": "Maîtrise de l'arbalète de givre",
+		"description": "Projectiles : +1 % de dégâts ; carreaux 1 % plus rapides. Ferme « Maîtrise de l'arc » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasseur_3": {
+		"title": "Chasseur de givre",
+		"description": "Coups critiques : +3 % de dégâts ; distance : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.02,
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -287,34 +926,223 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"tir_precis": {
-		"title": "Tir précis",
-		"description": "Distance : +3 % de dégâts.",
+	"oeil_4": {
+		"title": "Œil crépusculaire",
+		"description": "Distance : +2,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:arrow"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.03,
+					"value": 0.025,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arc_tendu": {
-		"title": "Arc tendu",
-		"description": "Flèches d'arc : +3 % de vitesse.",
+	"arc_4": {
+		"title": "Arc crépusculaire",
+		"description": "Arcs : flèches 1 % plus rapides, donc plus fortes.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"carreau_4": {
+		"title": "Carreau crépusculaire",
+		"description": "Arbalètes : carreaux 1 % plus rapides, donc plus forts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"visee_4": {
+		"title": "Visée crépusculaire",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison_4": {
+		"title": "Bandaison crépusculaire",
+		"description": "Arcs : bandés 4 % plus vite.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:string"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vireton_4": {
+		"title": "Vireton crépusculaire",
+		"description": "Arbalètes : carreaux 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"souffle_retenu_4": {
+		"title": "Souffle retenu crépusculaire",
+		"description": "Distance : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long_4": {
+		"title": "Arc long crépusculaire",
+		"description": "Arcs : flèches 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brise_maille_4": {
+		"title": "Brise-maille crépusculaire",
+		"description": "Vos coups ignorent 2 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_helmet"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flecheur_4": {
+		"title": "Flécheur crépusculaire",
+		"description": "Flèches : +4 % de vitesse en vol.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spectral_arrow"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arc_4": {
+		"title": "Maîtrise de l'arc crépusculaire",
+		"description": "Flèches : +1,5 % de dégâts ; arcs : bandés 4 % plus vite. Ferme « Maîtrise de l'arbalète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
 			}
 		},
 		"cost": 4,
@@ -322,16 +1150,24 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.03,
-					"operation": "multiply_base"
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.04,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"carreau_lourd": {
-		"title": "Carreau lourd",
-		"description": "Carreaux : +3 % de vitesse.",
+	"maitrise_arbalete_4": {
+		"title": "Maîtrise de l'arbalète crépusculaire",
+		"description": "Projectiles : +1,5 % de dégâts ; carreaux 1 % plus rapides. Ferme « Maîtrise de l'arc » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -343,8 +1179,45 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.03,
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasseur_4": {
+		"title": "Chasseur crépusculaire",
+		"description": "Coups critiques : +4 % de dégâts ; distance : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -362,16 +1235,16 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"oeil_d_aigle": {
-		"title": "Œil d'aigle",
+	"oeil_5": {
+		"title": "Œil du Néant",
 		"description": "Distance : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:ender_eye"
+				"item": "minecraft:arrow"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -383,43 +1256,277 @@
 			}
 		]
 	},
-	"arc_de_guerre": {
-		"title": "Arc de guerre",
-		"description": "Flèches d'arc : +3 % de vitesse.",
+	"arc_5": {
+		"title": "Arc du Néant",
+		"description": "Arcs : flèches 1 % plus rapides, donc plus fortes.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"carreau_5": {
+		"title": "Carreau du Néant",
+		"description": "Arbalètes : carreaux 1 % plus rapides, donc plus forts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"visee_5": {
+		"title": "Visée du Néant",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison_5": {
+		"title": "Bandaison du Néant",
+		"description": "Arcs : bandés 4 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vireton_5": {
+		"title": "Vireton du Néant",
+		"description": "Arbalètes : carreaux 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"souffle_retenu_5": {
+		"title": "Souffle retenu du Néant",
+		"description": "Distance : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long_5": {
+		"title": "Arc long du Néant",
+		"description": "Arcs : flèches 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brise_maille_5": {
+		"title": "Brise-maille du Néant",
+		"description": "Vos coups ignorent 2 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_helmet"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flecheur_5": {
+		"title": "Flécheur du Néant",
+		"description": "Flèches : +4 % de vitesse en vol.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:spectral_arrow"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.03,
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arc_5": {
+		"title": "Maîtrise de l'arc du Néant",
+		"description": "Flèches : +1,5 % de dégâts ; arcs : bandés 4 % plus vite. Ferme « Maîtrise de l'arbalète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arbalete_5": {
+		"title": "Maîtrise de l'arbalète du Néant",
+		"description": "Projectiles : +1,5 % de dégâts ; carreaux 1 % plus rapides. Ferme « Maîtrise de l'arc » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arbalete_de_siege": {
-		"title": "Arbalète de siège",
-		"description": "Carreaux : +3 % de vitesse.",
+	"chasseur_5": {
+		"title": "Chasseur du Néant",
+		"description": "Coups critiques : +4 % de dégâts ; distance : +0,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:firework_rocket"
+				"item": "minecraft:leather"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.03,
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -437,16 +1544,16 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"tireur_d_elite": {
-		"title": "Tireur d'élite",
+	"oeil_6": {
+		"title": "Œil stellaire",
 		"description": "Distance : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:tipped_arrow"
+				"item": "minecraft:arrow"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -458,64 +1565,277 @@
 			}
 		]
 	},
-	"arc_legendaire": {
-		"title": "Arc légendaire",
-		"description": "Flèches d'arc : +3 % de vitesse.",
+	"arc_6": {
+		"title": "Arc stellaire",
+		"description": "Arcs : flèches 1 % plus rapides, donc plus fortes.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:breeze_rod"
+				"item": "minecraft:bow"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:bow_projectile_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"arbalete_legendaire": {
-		"title": "Arbalète légendaire",
-		"description": "Carreaux : +3 % de vitesse.",
+	"carreau_6": {
+		"title": "Carreau stellaire",
+		"description": "Arbalètes : carreaux 1 % plus rapides, donc plus forts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:heavy_core"
+				"item": "minecraft:crossbow"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:crossbow_projectile_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"oeil_divin": {
-		"title": "Œil divin",
-		"description": "Distance : +4 % de dégâts.",
+	"visee_6": {
+		"title": "Visée stellaire",
+		"description": "Coups critiques : +1 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:end_crystal"
+				"item": "minecraft:spyglass"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"bandaison_6": {
+		"title": "Bandaison stellaire",
+		"description": "Arcs : bandés 5 % plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vireton_6": {
+		"title": "Vireton stellaire",
+		"description": "Arbalètes : carreaux 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"souffle_retenu_6": {
+		"title": "Souffle retenu stellaire",
+		"description": "Distance : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:ranged_damage",
-					"value": 0.04,
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"arc_long_6": {
+		"title": "Arc long stellaire",
+		"description": "Arcs : flèches 1 % plus rapides.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:bow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brise_maille_6": {
+		"title": "Brise-maille stellaire",
+		"description": "Vos coups ignorent 2,5 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_helmet"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.025,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"flecheur_6": {
+		"title": "Flécheur stellaire",
+		"description": "Flèches : +5 % de vitesse en vol.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spectral_arrow"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arc_6": {
+		"title": "Maîtrise de l'arc stellaire",
+		"description": "Flèches : +2 % de dégâts ; arcs : bandés 5 % plus vite. Ferme « Maîtrise de l'arbalète » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arbalete_6": {
+		"title": "Maîtrise de l'arbalète stellaire",
+		"description": "Projectiles : +2 % de dégâts ; carreaux 1 % plus rapides. Ferme « Maîtrise de l'arc » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:crossbow_projectile_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasseur_6": {
+		"title": "Chasseur stellaire",
+		"description": "Coups critiques : +5 % de dégâts ; distance : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_damage",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}

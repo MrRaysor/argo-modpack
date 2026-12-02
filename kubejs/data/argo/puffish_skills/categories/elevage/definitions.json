@@ -1,7 +1,7 @@
 {
 	"jumeaux": {
 		"title": "Jumeaux",
-		"description": "Naissance : 10 % de chances d'un petit de plus.",
+		"description": "Naissance : 6 % de chances d'un petit de plus.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -39,11 +39,11 @@
 	},
 	"boucher": {
 		"title": "Boucher",
-		"description": "Animal d'élevage tué : 10 % de chances d'un butin doublé.",
+		"description": "Animal d'élevage tué : 6 % de chances d'un butin doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:beef"
+				"item": "minecraft:porkchop"
 			}
 		},
 		"cost": 1,
@@ -56,13 +56,34 @@
 			}
 		]
 	},
-	"troupeau": {
-		"title": "Troupeau",
-		"description": "Naissance : 10 % de chances de plus d'un petit de plus.",
+	"berger": {
+		"title": "Berger",
+		"description": "Marche : +2 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:hay_block"
+				"item": "minecraft:stick"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau": {
+		"title": "Troupeau",
+		"description": "Naissance : 6 % de chances de plus d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
 			}
 		},
 		"cost": 2,
@@ -71,6 +92,172 @@
 				"type": "puffish_skills:tag",
 				"data": {
 					"tag": "argo_troupeau"
+				}
+			}
+		]
+	},
+	"saigneur": {
+		"title": "Saigneur",
+		"description": "Butin doublé : 5 % de chances de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_b"
+				}
+			}
+		]
+	},
+	"vacher": {
+		"title": "Vacher",
+		"description": "La faim baisse 3 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere": {
+		"title": "Pépinière",
+		"description": "Naissance : 5 % de chances de plus d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau_b"
+				}
+			}
+		]
+	},
+	"charcutier": {
+		"title": "Charcutier",
+		"description": "Butin doublé : 5 % de chances de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_c"
+				}
+			}
+		]
+	},
+	"soigneur": {
+		"title": "Soigneur",
+		"description": "Soins reçus : +4 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur": {
+		"title": "Éleveur",
+		"description": "Naissance : 8 % de chances de plus d'un petit de plus. Ferme la voie du maître boucher.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_troupeau_c"
+				}
+			}
+		]
+	},
+	"maitre_boucher": {
+		"title": "Maître boucher",
+		"description": "Butin doublé : 8 % de chances de plus. Ferme la voie de l'éleveur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_d"
+				}
+			}
+		]
+	},
+	"gardien_troupeau": {
+		"title": "Gardien de troupeau",
+		"description": "Soins reçus +4 % ; régénération naturelle +3 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.03,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -87,9 +274,9 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"troupeau_2": {
-		"title": "Grand troupeau",
-		"description": "Naissance : 10 % de chances de plus d'un petit de plus.",
+	"jumeaux_2": {
+		"title": "Jumeaux de braise",
+		"description": "Naissance : +1 % de chances d'un petit de plus.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -101,21 +288,21 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_troupeau_2"
+					"tag": "argo_jumeaux_2r"
 				}
 			}
 		]
 	},
 	"croissance_2": {
-		"title": "Croissance rapide",
+		"title": "Croissance de braise",
 		"description": "Les petits nés grâce à vous grandissent deux fois plus vite.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_carrot"
+				"item": "minecraft:wheat"
 			}
 		},
-		"cost": 2,
+		"cost": 1,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
@@ -126,12 +313,52 @@
 		]
 	},
 	"boucher_2": {
-		"title": "Maître boucher",
-		"description": "Animal d'élevage tué : 10 % de chances de plus d'un butin doublé.",
+		"title": "Boucher de braise",
+		"description": "Animal d'élevage tué : +1 % de chances d'un butin doublé.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:cooked_beef"
+				"item": "minecraft:porkchop"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_2b1"
+				}
+			}
+		]
+	},
+	"vacher_2": {
+		"title": "Vacher de braise",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau_2": {
+		"title": "Troupeau de braise",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
 			}
 		},
 		"cost": 2,
@@ -139,7 +366,165 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_boucher_2"
+					"tag": "argo_jumeaux_2a2"
+				}
+			}
+		]
+	},
+	"saigneur_2": {
+		"title": "Saigneur de braise",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_2b2"
+				}
+			}
+		]
+	},
+	"soigneur_2": {
+		"title": "Soigneur de braise",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere_2": {
+		"title": "Pépinière de braise",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_2a3"
+				}
+			}
+		]
+	},
+	"charcutier_2": {
+		"title": "Charcutier de braise",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_2b3"
+				}
+			}
+		]
+	},
+	"bon_air_2": {
+		"title": "Bon air de braise",
+		"description": "Régénération naturelle : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_sapling"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur_2": {
+		"title": "Éleveur de braise",
+		"description": "Petit de plus : +1 % de chances. Ferme « Maître boucher » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_2a4"
+				}
+			}
+		]
+	},
+	"maitre_boucher_2": {
+		"title": "Maître boucher de braise",
+		"description": "Butin doublé : +1 % de chances. Ferme « Éleveur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_2b4"
+				}
+			}
+		]
+	},
+	"tondeur_2": {
+		"title": "Tondeur de braise",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -156,8 +541,242 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"tondeur": {
-		"title": "Tondeur",
+	"jumeaux_3": {
+		"title": "Jumeaux de givre",
+		"description": "Naissance : +1 % de chances d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_3r"
+				}
+			}
+		]
+	},
+	"croissance_3": {
+		"title": "Croissance de givre",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_3a1"
+				}
+			}
+		]
+	},
+	"boucher_3": {
+		"title": "Boucher de givre",
+		"description": "Animal d'élevage tué : +1 % de chances d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:porkchop"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_3b1"
+				}
+			}
+		]
+	},
+	"vacher_3": {
+		"title": "Vacher de givre",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau_3": {
+		"title": "Troupeau de givre",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_3a2"
+				}
+			}
+		]
+	},
+	"saigneur_3": {
+		"title": "Saigneur de givre",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_3b2"
+				}
+			}
+		]
+	},
+	"soigneur_3": {
+		"title": "Soigneur de givre",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere_3": {
+		"title": "Pépinière de givre",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_3a3"
+				}
+			}
+		]
+	},
+	"charcutier_3": {
+		"title": "Charcutier de givre",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_3b3"
+				}
+			}
+		]
+	},
+	"bon_air_3": {
+		"title": "Bon air de givre",
+		"description": "Régénération naturelle : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_sapling"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur_3": {
+		"title": "Éleveur de givre",
+		"description": "Petit de plus : +1 % de chances. Ferme « Maître boucher » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_3a4"
+				}
+			}
+		]
+	},
+	"maitre_boucher_3": {
+		"title": "Maître boucher de givre",
+		"description": "Butin doublé : +1 % de chances. Ferme « Éleveur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_3b4"
+				}
+			}
+		]
+	},
+	"tondeur_3": {
+		"title": "Tondeur de givre",
 		"description": "Tondre un mouton donne une laine de plus.",
 		"icon": {
 			"type": "item",
@@ -175,25 +794,6 @@
 			}
 		]
 	},
-	"troupeau_3": {
-		"title": "Grand troupeau",
-		"description": "Jumeaux : +10 % de chances.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:wheat"
-			}
-		},
-		"cost": 3,
-		"rewards": [
-			{
-				"type": "puffish_skills:tag",
-				"data": {
-					"tag": "argo_troupeau_3"
-				}
-			}
-		]
-	},
 	"palier_4": {
 		"title": "Palier IV : les royaumes profonds",
 		"description": "S'ouvre avec la clé de l'acte III.",
@@ -206,16 +806,35 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"croissance_3": {
-		"title": "Croissance vive",
-		"description": "Les petits grandissent quatre fois plus vite.",
+	"jumeaux_4": {
+		"title": "Jumeaux crépusculaire",
+		"description": "Naissance : +1 % de chances d'un petit de plus.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:egg"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_4r"
+				}
+			}
+		]
+	},
+	"croissance_4": {
+		"title": "Croissance crépusculaire",
+		"description": "Les petits grandissent quatre fois plus vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
@@ -225,13 +844,171 @@
 			}
 		]
 	},
-	"boucher_3": {
-		"title": "Boucher expert",
-		"description": "Animaux abattus : +10 % de chances d'un second butin.",
+	"boucher_4": {
+		"title": "Boucher crépusculaire",
+		"description": "Animal d'élevage tué : +1 % de chances d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:porkchop"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_4b1"
+				}
+			}
+		]
+	},
+	"vacher_4": {
+		"title": "Vacher crépusculaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau_4": {
+		"title": "Troupeau crépusculaire",
+		"description": "Petit de plus : +1,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_4a2"
+				}
+			}
+		]
+	},
+	"saigneur_4": {
+		"title": "Saigneur crépusculaire",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_4b2"
+				}
+			}
+		]
+	},
+	"soigneur_4": {
+		"title": "Soigneur crépusculaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere_4": {
+		"title": "Pépinière crépusculaire",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_4a3"
+				}
+			}
+		]
+	},
+	"charcutier_4": {
+		"title": "Charcutier crépusculaire",
+		"description": "Butin doublé : +1 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_4b3"
+				}
+			}
+		]
+	},
+	"bon_air_4": {
+		"title": "Bon air crépusculaire",
+		"description": "Régénération naturelle : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_sapling"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur_4": {
+		"title": "Éleveur crépusculaire",
+		"description": "Petit de plus : +1,5 % de chances. Ferme « Maître boucher » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
 			}
 		},
 		"cost": 4,
@@ -239,7 +1016,47 @@
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_boucher_3"
+					"tag": "argo_jumeaux_4a4"
+				}
+			}
+		]
+	},
+	"maitre_boucher_4": {
+		"title": "Maître boucher crépusculaire",
+		"description": "Butin doublé : +1,5 % de chances. Ferme « Éleveur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_4b4"
+				}
+			}
+		]
+	},
+	"tondeur_4": {
+		"title": "Tondeur crépusculaire",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -256,40 +1073,257 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"troupeau_4": {
-		"title": "Troupeau immense",
-		"description": "Jumeaux : +10 % de chances.",
+	"jumeaux_5": {
+		"title": "Jumeaux du Néant",
+		"description": "Naissance : +1 % de chances d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_5r"
+				}
+			}
+		]
+	},
+	"croissance_5": {
+		"title": "Croissance du Néant",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_5a1"
+				}
+			}
+		]
+	},
+	"boucher_5": {
+		"title": "Boucher du Néant",
+		"description": "Animal d'élevage tué : +1 % de chances d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:porkchop"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_5b1"
+				}
+			}
+		]
+	},
+	"vacher_5": {
+		"title": "Vacher du Néant",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau_5": {
+		"title": "Troupeau du Néant",
+		"description": "Petit de plus : +1,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_5a2"
+				}
+			}
+		]
+	},
+	"saigneur_5": {
+		"title": "Saigneur du Néant",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_5b2"
+				}
+			}
+		]
+	},
+	"soigneur_5": {
+		"title": "Soigneur du Néant",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere_5": {
+		"title": "Pépinière du Néant",
+		"description": "Petit de plus : +1 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:golden_carrot"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_troupeau_4"
+					"tag": "argo_jumeaux_5a3"
 				}
 			}
 		]
 	},
-	"boucher_4": {
-		"title": "Maître boucher",
-		"description": "Animaux abattus : +10 % de chances d'un second butin.",
+	"charcutier_5": {
+		"title": "Charcutier du Néant",
+		"description": "Butin doublé : +1 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:rabbit_stew"
+				"item": "minecraft:cooked_beef"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
 				"data": {
-					"tag": "argo_boucher_4"
+					"tag": "argo_boucher_5b3"
+				}
+			}
+		]
+	},
+	"bon_air_5": {
+		"title": "Bon air du Néant",
+		"description": "Régénération naturelle : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_sapling"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur_5": {
+		"title": "Éleveur du Néant",
+		"description": "Petit de plus : +1,5 % de chances. Ferme « Maître boucher » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_5a4"
+				}
+			}
+		]
+	},
+	"maitre_boucher_5": {
+		"title": "Maître boucher du Néant",
+		"description": "Butin doublé : +1,5 % de chances. Ferme « Éleveur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_5b4"
+				}
+			}
+		]
+	},
+	"tondeur_5": {
+		"title": "Tondeur du Néant",
+		"description": "La faim baisse 2 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -306,16 +1340,250 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"tondeur_2": {
-		"title": "Maître tondeur",
+	"jumeaux_6": {
+		"title": "Jumeaux stellaire",
+		"description": "Naissance : +1 % de chances d'un petit de plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_6r"
+				}
+			}
+		]
+	},
+	"croissance_6": {
+		"title": "Croissance stellaire",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_6a1"
+				}
+			}
+		]
+	},
+	"boucher_6": {
+		"title": "Boucher stellaire",
+		"description": "Animal d'élevage tué : +1 % de chances d'un butin doublé.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:porkchop"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_6b1"
+				}
+			}
+		]
+	},
+	"vacher_6": {
+		"title": "Vacher stellaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:milk_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"troupeau_6": {
+		"title": "Troupeau stellaire",
+		"description": "Petit de plus : +2 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_6a2"
+				}
+			}
+		]
+	},
+	"saigneur_6": {
+		"title": "Saigneur stellaire",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_6b2"
+				}
+			}
+		]
+	},
+	"soigneur_6": {
+		"title": "Soigneur stellaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"pepiniere_6": {
+		"title": "Pépinière stellaire",
+		"description": "Petit de plus : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_6a3"
+				}
+			}
+		]
+	},
+	"charcutier_6": {
+		"title": "Charcutier stellaire",
+		"description": "Butin doublé : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_6b3"
+				}
+			}
+		]
+	},
+	"bon_air_6": {
+		"title": "Bon air stellaire",
+		"description": "Régénération naturelle : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_sapling"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eleveur_6": {
+		"title": "Éleveur stellaire",
+		"description": "Petit de plus : +2 % de chances. Ferme « Maître boucher » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_jumeaux_6a4"
+				}
+			}
+		]
+	},
+	"maitre_boucher_6": {
+		"title": "Maître boucher stellaire",
+		"description": "Butin doublé : +2 % de chances. Ferme « Éleveur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:tag",
+				"data": {
+					"tag": "argo_boucher_6b4"
+				}
+			}
+		]
+	},
+	"tondeur_6": {
+		"title": "Tondeur stellaire",
 		"description": "Tondre un mouton donne encore une laine de plus.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:white_wool"
+				"item": "minecraft:shears"
 			}
 		},
-		"cost": 6,
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",

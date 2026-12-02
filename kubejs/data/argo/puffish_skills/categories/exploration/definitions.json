@@ -1,7 +1,7 @@
 {
 	"foulee": {
 		"title": "Foulée",
-		"description": "Course : +5 % de vitesse.",
+		"description": "Course : +4 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -14,8 +14,50 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.05,
+					"value": 0.04,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marcheur": {
+		"title": "Marcheur",
+		"description": "Marche : +2 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"reception": {
+		"title": "Réception",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
 				}
 			}
 		]
@@ -41,16 +83,100 @@
 			}
 		]
 	},
-	"reception": {
-		"title": "Réception",
+	"foulee_longue": {
+		"title": "Foulée longue",
+		"description": "Course : +4 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_boots"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bond": {
+		"title": "Bond",
+		"description": "Saut un peu plus haut (pas de quoi franchir une clôture).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:slime_ball"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"nageur": {
+		"title": "Nageur",
+		"description": "Nage : +15 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain": {
+		"title": "Tout-terrain",
+		"description": "Terrains lents (sable des âmes, neige poudreuse...) : +20 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.2,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roulade": {
+		"title": "Roulade",
 		"description": "Chute : 1 bloc de plus sans dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:feather"
+				"item": "minecraft:white_wool"
 			}
 		},
-		"cost": 1,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -62,13 +188,13 @@
 			}
 		]
 	},
-	"bond": {
-		"title": "Bond",
-		"description": "Saut un peu plus haut (pas de quoi franchir une clôture).",
+	"discret": {
+		"title": "Discret",
+		"description": "Accroupi : 15 % plus rapide.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:rabbit_foot"
+				"item": "minecraft:black_wool"
 			}
 		},
 		"cost": 2,
@@ -76,8 +202,95 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.jump_strength",
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"eclaireur": {
+		"title": "Éclaireur",
+		"description": "Course +5 %, marche +2 %. Ferme la voie du grimpeur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
 					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"grimpeur": {
+		"title": "Grimpeur",
+		"description": "Saut un peu plus haut ; chute : 15 % de dégâts en moins. Ferme la voie de l'éclaireur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"survivant": {
+		"title": "Survivant",
+		"description": "Souffle plus long ; chance +0,5 (pêche, certains coffres).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.5,
 					"operation": "addition"
 				}
 			}
@@ -95,13 +308,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"course": {
-		"title": "Course",
-		"description": "Course : +5 % de vitesse.",
+	"foulee_2": {
+		"title": "Foulée de braise",
+		"description": "Course : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_boots"
+				"item": "minecraft:leather_boots"
 			}
 		},
 		"cost": 2,
@@ -110,43 +323,64 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.05,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"pas_de_velours": {
-		"title": "Pas de velours",
-		"description": "Les créatures vous repèrent 15 % moins loin.",
+	"marcheur_2": {
+		"title": "Marcheur de braise",
+		"description": "Marche : +0,5 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:white_wool"
+				"item": "minecraft:compass"
 			}
 		},
-		"cost": 2,
+		"cost": 1,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:stealth",
-					"value": 0.15,
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"plongee": {
-		"title": "Plongée",
-		"description": "Sous l'eau : souffle plus long encore.",
+	"reception_2": {
+		"title": "Réception de braise",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:heart_of_the_sea"
+				"item": "minecraft:hay_block"
 			}
 		},
-		"cost": 2,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"poumons_2": {
+		"title": "Poumons de braise",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 1,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -158,13 +392,13 @@
 			}
 		]
 	},
-	"atterrissage": {
-		"title": "Atterrissage",
-		"description": "Chute : 2 blocs de plus sans dégâts.",
+	"foulee_longue_2": {
+		"title": "Foulée longue de braise",
+		"description": "Course : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:hay_block"
+				"item": "minecraft:chainmail_boots"
 			}
 		},
 		"cost": 2,
@@ -172,8 +406,200 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance_2": {
+		"title": "Endurance de braise",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"nageur_2": {
+		"title": "Nageur de braise",
+		"description": "Nage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain_2": {
+		"title": "Tout-terrain de braise",
+		"description": "Terrains lents : +6 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roulade_2": {
+		"title": "Roulade de braise",
+		"description": "Chute : 3 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"discret_2": {
+		"title": "Discret de braise",
+		"description": "Les créatures vous repèrent 6 % moins loin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:black_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"eclaireur_2": {
+		"title": "Éclaireur de braise",
+		"description": "Course : +1 % de vitesse ; expérience gagnée (orbes) : +2 %. Ferme « Grimpeur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grimpeur_2": {
+		"title": "Grimpeur de braise",
+		"description": "Chute : 0,5 bloc de plus sans dégâts ; chute : 2 % de dégâts en moins. Ferme « Éclaireur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "minecraft:generic.safe_fall_distance",
-					"value": 2,
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"survivant_2": {
+		"title": "Survivant de braise",
+		"description": "Chance : +0,25 (pêche, certains coffres) ; accroupi : +0,02 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.02,
 					"operation": "addition"
 				}
 			}
@@ -191,9 +617,156 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"marche_sure": {
-		"title": "Marche sûre",
-		"description": "Sable des âmes, miel, neige poudreuse : moitié moins ralenti.",
+	"foulee_3": {
+		"title": "Foulée de givre",
+		"description": "Course : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marcheur_3": {
+		"title": "Marcheur de givre",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"reception_3": {
+		"title": "Réception de givre",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"poumons_3": {
+		"title": "Poumons de givre",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"foulee_longue_3": {
+		"title": "Foulée longue de givre",
+		"description": "Course : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_boots"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance_3": {
+		"title": "Endurance de givre",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"nageur_3": {
+		"title": "Nageur de givre",
+		"description": "Nage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain_3": {
+		"title": "Tout-terrain de givre",
+		"description": "Terrains lents : +6 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -206,19 +779,61 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.movement_efficiency",
-					"value": 0.5,
+					"value": 0.06,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"course_longue": {
-		"title": "Course longue",
-		"description": "Course : +3 % de vitesse.",
+	"roulade_3": {
+		"title": "Roulade de givre",
+		"description": "Chute : 3 % de dégâts en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:leather_boots"
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"discret_3": {
+		"title": "Discret de givre",
+		"description": "Les créatures vous repèrent 6 % moins loin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:black_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"eclaireur_3": {
+		"title": "Éclaireur de givre",
+		"description": "Course : +1 % de vitesse ; expérience gagnée (orbes) : +2 %. Ferme « Grimpeur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_boots"
 			}
 		},
 		"cost": 3,
@@ -227,19 +842,27 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.02,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"apnee": {
-		"title": "Apnée",
-		"description": "Souffle sous l'eau plus long.",
+	"grimpeur_3": {
+		"title": "Grimpeur de givre",
+		"description": "Chute : 0,5 bloc de plus sans dégâts ; chute : 2 % de dégâts en moins. Ferme « Éclaireur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:turtle_scute"
+				"item": "minecraft:ladder"
 			}
 		},
 		"cost": 3,
@@ -247,29 +870,45 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.oxygen_bonus",
-					"value": 1,
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
 					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"chute_amortie": {
-		"title": "Chute amortie",
-		"description": "+2 blocs de chute sans dégâts.",
+	"survivant_3": {
+		"title": "Survivant de givre",
+		"description": "Chance : +0,25 (pêche, certains coffres) ; accroupi : +0,02 de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:hay_block"
+				"item": "minecraft:fishing_rod"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.safe_fall_distance",
-					"value": 2,
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.02,
 					"operation": "addition"
 				}
 			}
@@ -287,55 +926,223 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"nageur": {
-		"title": "Nageur",
-		"description": "Nage plus rapide (un tiers d'Agilité aquatique).",
+	"foulee_4": {
+		"title": "Foulée crépusculaire",
+		"description": "Course : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:prismarine_shard"
+				"item": "minecraft:leather_boots"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.water_movement_efficiency",
-					"value": 0.33,
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marcheur_4": {
+		"title": "Marcheur crépusculaire",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"reception_4": {
+		"title": "Réception crépusculaire",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"ombre": {
-		"title": "Ombre",
-		"description": "Discrétion : +10 %.",
+	"poumons_4": {
+		"title": "Poumons crépusculaire",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"foulee_longue_4": {
+		"title": "Foulée longue crépusculaire",
+		"description": "Course : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_boots"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance_4": {
+		"title": "Endurance crépusculaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"nageur_4": {
+		"title": "Nageur crépusculaire",
+		"description": "Nage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain_4": {
+		"title": "Tout-terrain crépusculaire",
+		"description": "Terrains lents : +6 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roulade_4": {
+		"title": "Roulade crépusculaire",
+		"description": "Chute : 4 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"discret_4": {
+		"title": "Discret crépusculaire",
+		"description": "Les créatures vous repèrent 8 % moins loin.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:black_wool"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:stealth",
-					"value": 0.1,
-					"operation": "multiply_base"
+					"value": 0.08,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"course_rapide": {
-		"title": "Course rapide",
-		"description": "Course : +3 % de vitesse.",
+	"eclaireur_4": {
+		"title": "Éclaireur crépusculaire",
+		"description": "Course : +1 % de vitesse ; expérience gagnée (orbes) : +2 %. Ferme « Grimpeur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:feather"
+				"item": "minecraft:golden_boots"
 			}
 		},
 		"cost": 4,
@@ -344,8 +1151,74 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grimpeur_4": {
+		"title": "Grimpeur crépusculaire",
+		"description": "Chute : 0,5 bloc de plus sans dégâts ; chute : 2 % de dégâts en moins. Ferme « Éclaireur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"survivant_4": {
+		"title": "Survivant crépusculaire",
+		"description": "Chance : +0,25 (pêche, certains coffres) ; accroupi : +0,02 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.02,
+					"operation": "addition"
 				}
 			}
 		]
@@ -362,65 +1235,299 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"plongeur": {
-		"title": "Plongeur",
-		"description": "Souffle sous l'eau bien plus long.",
+	"foulee_5": {
+		"title": "Foulée du Néant",
+		"description": "Course : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:nautilus_shell"
+				"item": "minecraft:leather_boots"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.oxygen_bonus",
-					"value": 2,
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marcheur_5": {
+		"title": "Marcheur du Néant",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"reception_5": {
+		"title": "Réception du Néant",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"chat": {
-		"title": "Pattes de chat",
-		"description": "+3 blocs de chute sans dégâts.",
+	"poumons_5": {
+		"title": "Poumons du Néant",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"foulee_longue_5": {
+		"title": "Foulée longue du Néant",
+		"description": "Course : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance_5": {
+		"title": "Endurance du Néant",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"nageur_5": {
+		"title": "Nageur du Néant",
+		"description": "Nage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain_5": {
+		"title": "Tout-terrain du Néant",
+		"description": "Terrains lents : +6 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roulade_5": {
+		"title": "Roulade du Néant",
+		"description": "Chute : 4 % de dégâts en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:white_wool"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.safe_fall_distance",
-					"value": 3,
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"discret_5": {
+		"title": "Discret du Néant",
+		"description": "Les créatures vous repèrent 8 % moins loin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:black_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.08,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"vent": {
-		"title": "Vent",
-		"description": "Course : +3 % de vitesse.",
+	"eclaireur_5": {
+		"title": "Éclaireur du Néant",
+		"description": "Course : +1 % de vitesse ; expérience gagnée (orbes) : +2 %. Ferme « Grimpeur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:phantom_membrane"
+				"item": "minecraft:golden_boots"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grimpeur_5": {
+		"title": "Grimpeur du Néant",
+		"description": "Chute : 0,5 bloc de plus sans dégâts ; chute : 2 % de dégâts en moins. Ferme « Éclaireur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"survivant_5": {
+		"title": "Survivant du Néant",
+		"description": "Chance : +0,25 (pêche, certains coffres) ; accroupi : +0,02 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.02,
+					"operation": "addition"
 				}
 			}
 		]
@@ -437,65 +1544,299 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"dauphin": {
-		"title": "Dauphin",
-		"description": "Nage plus rapide (un tiers d'Agilité aquatique).",
+	"foulee_6": {
+		"title": "Foulée stellaire",
+		"description": "Course : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:heart_of_the_sea"
+				"item": "minecraft:leather_boots"
 			}
 		},
-		"cost": 6,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "minecraft:generic.water_movement_efficiency",
-					"value": 0.33,
-					"operation": "addition"
-				}
-			}
-		]
-	},
-	"fantome": {
-		"title": "Fantôme",
-		"description": "Discrétion : +15 %.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:sculk_sensor"
-			}
-		},
-		"cost": 6,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:stealth",
-					"value": 0.15,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"voyageur": {
-		"title": "Grand voyageur",
-		"description": "Course : +3 % de vitesse.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:elytra"
-			}
-		},
-		"cost": 8,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sprinting_speed",
-					"value": 0.03,
+					"value": 0.01,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"marcheur_6": {
+		"title": "Marcheur stellaire",
+		"description": "Marche : +0,5 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"reception_6": {
+		"title": "Réception stellaire",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"poumons_6": {
+		"title": "Poumons stellaire",
+		"description": "Sous l'eau : souffle plus long.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"foulee_longue_6": {
+		"title": "Foulée longue stellaire",
+		"description": "Course : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_boots"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"endurance_6": {
+		"title": "Endurance stellaire",
+		"description": "La faim baisse 1 % moins vite.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"nageur_6": {
+		"title": "Nageur stellaire",
+		"description": "Nage : +10 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"tout_terrain_6": {
+		"title": "Tout-terrain stellaire",
+		"description": "Terrains lents : +6 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_sand"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.06,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"roulade_6": {
+		"title": "Roulade stellaire",
+		"description": "Chute : 5 % de dégâts en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"discret_6": {
+		"title": "Discret stellaire",
+		"description": "Les créatures vous repèrent 10 % moins loin.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:black_wool"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stealth",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"eclaireur_6": {
+		"title": "Éclaireur stellaire",
+		"description": "Course : +1 % de vitesse ; expérience gagnée (orbes) : +2 %. Ferme « Grimpeur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_boots"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sprinting_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grimpeur_6": {
+		"title": "Grimpeur stellaire",
+		"description": "Chute : 0,5 bloc de plus sans dégâts ; chute : 2 % de dégâts en moins. Ferme « Éclaireur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"survivant_6": {
+		"title": "Survivant stellaire",
+		"description": "Chance : +0,5 (pêche, certains coffres) ; accroupi : +0,02 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fishing_rod"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.02,
+					"operation": "addition"
 				}
 			}
 		]

@@ -6,133 +6,413 @@
 		"root": true
 	},
 	"arc": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "arc"
 	},
 	"carreau": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "carreau"
 	},
-	"tireur": {
+	"visee": {
+		"x": 40,
+		"y": 36,
+		"definition": "visee"
+	},
+	"bandaison": {
+		"x": -40,
+		"y": 72,
+		"definition": "bandaison"
+	},
+	"vireton": {
 		"x": 0,
 		"y": 72,
-		"definition": "tireur"
+		"definition": "vireton"
+	},
+	"souffle_retenu": {
+		"x": 40,
+		"y": 72,
+		"definition": "souffle_retenu"
+	},
+	"arc_long": {
+		"x": -40,
+		"y": 108,
+		"definition": "arc_long"
+	},
+	"brise_maille": {
+		"x": 0,
+		"y": 108,
+		"definition": "brise_maille"
+	},
+	"flecheur": {
+		"x": 40,
+		"y": 108,
+		"definition": "flecheur"
+	},
+	"archer": {
+		"x": -40,
+		"y": 144,
+		"definition": "archer"
+	},
+	"arbaletrier": {
+		"x": 0,
+		"y": 144,
+		"definition": "arbaletrier"
+	},
+	"chasseur": {
+		"x": 40,
+		"y": 144,
+		"definition": "chasseur"
 	},
 	"palier_2": {
 		"x": 0,
-		"y": 138,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"fleche_lourde": {
-		"x": 0,
-		"y": 174,
-		"definition": "fleche_lourde"
-	},
-	"arc_long": {
-		"x": -20,
-		"y": 210,
-		"definition": "arc_long"
-	},
-	"arbalete_lourde": {
-		"x": 20,
-		"y": 210,
-		"definition": "arbalete_lourde"
-	},
-	"oeil_de_faucon": {
+	"oeil_2": {
 		"x": 0,
 		"y": 246,
-		"definition": "oeil_de_faucon"
+		"definition": "oeil_2"
+	},
+	"arc_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "arc_2"
+	},
+	"carreau_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "carreau_2"
+	},
+	"visee_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "visee_2"
+	},
+	"bandaison_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "bandaison_2"
+	},
+	"vireton_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "vireton_2"
+	},
+	"souffle_retenu_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "souffle_retenu_2"
+	},
+	"arc_long_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "arc_long_2"
+	},
+	"brise_maille_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "brise_maille_2"
+	},
+	"flecheur_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "flecheur_2"
+	},
+	"maitrise_arc_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "maitrise_arc_2"
+	},
+	"maitrise_arbalete_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "maitrise_arbalete_2"
+	},
+	"chasseur_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "chasseur_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 312,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"visee": {
+	"oeil_3": {
 		"x": 0,
-		"y": 348,
-		"definition": "visee"
+		"y": 492,
+		"definition": "oeil_3"
 	},
-	"arc_composite": {
-		"x": -20,
-		"y": 384,
-		"definition": "arc_composite"
+	"arc_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "arc_3"
 	},
-	"arbalete_composite": {
-		"x": 20,
-		"y": 384,
-		"definition": "arbalete_composite"
-	},
-	"tireur_embusque": {
+	"carreau_3": {
 		"x": 0,
-		"y": 420,
-		"definition": "tireur_embusque"
+		"y": 528,
+		"definition": "carreau_3"
+	},
+	"visee_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "visee_3"
+	},
+	"bandaison_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "bandaison_3"
+	},
+	"vireton_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "vireton_3"
+	},
+	"souffle_retenu_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "souffle_retenu_3"
+	},
+	"arc_long_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "arc_long_3"
+	},
+	"brise_maille_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "brise_maille_3"
+	},
+	"flecheur_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "flecheur_3"
+	},
+	"maitrise_arc_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "maitrise_arc_3"
+	},
+	"maitrise_arbalete_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "maitrise_arbalete_3"
+	},
+	"chasseur_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "chasseur_3"
 	},
 	"palier_4": {
 		"x": 0,
-		"y": 486,
+		"y": 702,
 		"definition": "palier_4"
 	},
-	"tir_precis": {
+	"oeil_4": {
 		"x": 0,
-		"y": 522,
-		"definition": "tir_precis"
+		"y": 738,
+		"definition": "oeil_4"
 	},
-	"arc_tendu": {
-		"x": -20,
-		"y": 558,
-		"definition": "arc_tendu"
+	"arc_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "arc_4"
 	},
-	"carreau_lourd": {
-		"x": 20,
-		"y": 558,
-		"definition": "carreau_lourd"
+	"carreau_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "carreau_4"
+	},
+	"visee_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "visee_4"
+	},
+	"bandaison_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "bandaison_4"
+	},
+	"vireton_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "vireton_4"
+	},
+	"souffle_retenu_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "souffle_retenu_4"
+	},
+	"arc_long_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "arc_long_4"
+	},
+	"brise_maille_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "brise_maille_4"
+	},
+	"flecheur_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "flecheur_4"
+	},
+	"maitrise_arc_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "maitrise_arc_4"
+	},
+	"maitrise_arbalete_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "maitrise_arbalete_4"
+	},
+	"chasseur_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "chasseur_4"
 	},
 	"palier_5": {
 		"x": 0,
-		"y": 624,
+		"y": 948,
 		"definition": "palier_5"
 	},
-	"oeil_d_aigle": {
+	"oeil_5": {
 		"x": 0,
-		"y": 660,
-		"definition": "oeil_d_aigle"
+		"y": 984,
+		"definition": "oeil_5"
 	},
-	"arc_de_guerre": {
-		"x": -20,
-		"y": 696,
-		"definition": "arc_de_guerre"
+	"arc_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "arc_5"
 	},
-	"arbalete_de_siege": {
-		"x": 20,
-		"y": 696,
-		"definition": "arbalete_de_siege"
+	"carreau_5": {
+		"x": 0,
+		"y": 1020,
+		"definition": "carreau_5"
+	},
+	"visee_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "visee_5"
+	},
+	"bandaison_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "bandaison_5"
+	},
+	"vireton_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "vireton_5"
+	},
+	"souffle_retenu_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "souffle_retenu_5"
+	},
+	"arc_long_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "arc_long_5"
+	},
+	"brise_maille_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "brise_maille_5"
+	},
+	"flecheur_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "flecheur_5"
+	},
+	"maitrise_arc_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "maitrise_arc_5"
+	},
+	"maitrise_arbalete_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "maitrise_arbalete_5"
+	},
+	"chasseur_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "chasseur_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 762,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"tireur_d_elite": {
+	"oeil_6": {
 		"x": 0,
-		"y": 798,
-		"definition": "tireur_d_elite"
+		"y": 1230,
+		"definition": "oeil_6"
 	},
-	"arc_legendaire": {
-		"x": -20,
-		"y": 834,
-		"definition": "arc_legendaire"
+	"arc_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "arc_6"
 	},
-	"arbalete_legendaire": {
-		"x": 20,
-		"y": 834,
-		"definition": "arbalete_legendaire"
-	},
-	"oeil_divin": {
+	"carreau_6": {
 		"x": 0,
-		"y": 870,
-		"definition": "oeil_divin"
+		"y": 1266,
+		"definition": "carreau_6"
+	},
+	"visee_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "visee_6"
+	},
+	"bandaison_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "bandaison_6"
+	},
+	"vireton_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "vireton_6"
+	},
+	"souffle_retenu_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "souffle_retenu_6"
+	},
+	"arc_long_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "arc_long_6"
+	},
+	"brise_maille_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "brise_maille_6"
+	},
+	"flecheur_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "flecheur_6"
+	},
+	"maitrise_arc_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "maitrise_arc_6"
+	},
+	"maitrise_arbalete_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "maitrise_arbalete_6"
+	},
+	"chasseur_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "chasseur_6"
 	}
 }

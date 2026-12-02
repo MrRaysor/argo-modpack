@@ -6,103 +6,413 @@
 		"root": true
 	},
 	"gourmet": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "gourmet"
 	},
 	"bouchee": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "bouchee"
 	},
-	"repos": {
-		"x": 0,
+	"commis": {
+		"x": 40,
+		"y": 36,
+		"definition": "commis"
+	},
+	"fin_palais": {
+		"x": -40,
 		"y": 72,
-		"definition": "repos"
-	},
-	"palier_2": {
-		"x": 0,
-		"y": 138,
-		"definition": "palier_2"
-	},
-	"estomac_de_fer": {
-		"x": 0,
-		"y": 174,
-		"definition": "estomac_de_fer"
-	},
-	"fin_gourmet": {
-		"x": -20,
-		"y": 210,
-		"definition": "fin_gourmet"
-	},
-	"gourmand": {
-		"x": 20,
-		"y": 210,
-		"definition": "gourmand"
-	},
-	"repos_profond": {
-		"x": 0,
-		"y": 246,
-		"definition": "repos_profond"
-	},
-	"palier_3": {
-		"x": 0,
-		"y": 312,
-		"definition": "palier_3"
-	},
-	"portion": {
-		"x": 0,
-		"y": 348,
-		"definition": "portion"
+		"definition": "fin_palais"
 	},
 	"estomac_solide": {
 		"x": 0,
-		"y": 384,
+		"y": 72,
 		"definition": "estomac_solide"
 	},
-	"palier_4": {
-		"x": 0,
-		"y": 450,
-		"definition": "palier_4"
+	"marmiton": {
+		"x": 40,
+		"y": 72,
+		"definition": "marmiton"
 	},
-	"repas_commun": {
-		"x": 0,
-		"y": 486,
-		"definition": "repas_commun"
-	},
-	"chef_soigneur": {
-		"x": 0,
-		"y": 522,
-		"definition": "chef_soigneur"
-	},
-	"palier_5": {
-		"x": 0,
-		"y": 588,
-		"definition": "palier_5"
+	"repos": {
+		"x": -40,
+		"y": 108,
+		"definition": "repos"
 	},
 	"gloutonnerie": {
 		"x": 0,
-		"y": 624,
+		"y": 108,
 		"definition": "gloutonnerie"
 	},
-	"sieste": {
+	"cuisinier": {
+		"x": 40,
+		"y": 108,
+		"definition": "cuisinier"
+	},
+	"bon_vivant": {
+		"x": -40,
+		"y": 144,
+		"definition": "bon_vivant"
+	},
+	"ascete": {
 		"x": 0,
-		"y": 660,
-		"definition": "sieste"
+		"y": 144,
+		"definition": "ascete"
+	},
+	"chef": {
+		"x": 40,
+		"y": 144,
+		"definition": "chef"
+	},
+	"palier_2": {
+		"x": 0,
+		"y": 210,
+		"definition": "palier_2"
+	},
+	"estomac_2": {
+		"x": 0,
+		"y": 246,
+		"definition": "estomac_2"
+	},
+	"gourmet_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "gourmet_2"
+	},
+	"bouchee_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "bouchee_2"
+	},
+	"commis_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "commis_2"
+	},
+	"fin_palais_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "fin_palais_2"
+	},
+	"estomac_solide_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "estomac_solide_2"
+	},
+	"marmiton_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "marmiton_2"
+	},
+	"repos_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "repos_2"
+	},
+	"gloutonnerie_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "gloutonnerie_2"
+	},
+	"cuisinier_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "cuisinier_2"
+	},
+	"bon_vivant_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "bon_vivant_2"
+	},
+	"ascete_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "ascete_2"
+	},
+	"chef_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "chef_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 456,
+		"definition": "palier_3"
+	},
+	"estomac_3": {
+		"x": 0,
+		"y": 492,
+		"definition": "estomac_3"
+	},
+	"gourmet_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "gourmet_3"
+	},
+	"bouchee_3": {
+		"x": 0,
+		"y": 528,
+		"definition": "bouchee_3"
+	},
+	"commis_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "commis_3"
+	},
+	"fin_palais_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "fin_palais_3"
+	},
+	"estomac_solide_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "estomac_solide_3"
+	},
+	"marmiton_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "marmiton_3"
+	},
+	"repos_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "repos_3"
+	},
+	"gloutonnerie_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "gloutonnerie_3"
+	},
+	"cuisinier_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "cuisinier_3"
+	},
+	"bon_vivant_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "bon_vivant_3"
+	},
+	"ascete_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "ascete_3"
+	},
+	"chef_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "chef_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 702,
+		"definition": "palier_4"
+	},
+	"estomac_4": {
+		"x": 0,
+		"y": 738,
+		"definition": "estomac_4"
+	},
+	"gourmet_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "gourmet_4"
+	},
+	"bouchee_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "bouchee_4"
+	},
+	"commis_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "commis_4"
+	},
+	"fin_palais_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "fin_palais_4"
+	},
+	"estomac_solide_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "estomac_solide_4"
+	},
+	"marmiton_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "marmiton_4"
+	},
+	"repos_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "repos_4"
+	},
+	"gloutonnerie_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "gloutonnerie_4"
+	},
+	"cuisinier_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "cuisinier_4"
+	},
+	"bon_vivant_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "bon_vivant_4"
+	},
+	"ascete_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "ascete_4"
+	},
+	"chef_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "chef_4"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 948,
+		"definition": "palier_5"
+	},
+	"estomac_5": {
+		"x": 0,
+		"y": 984,
+		"definition": "estomac_5"
+	},
+	"gourmet_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "gourmet_5"
+	},
+	"bouchee_5": {
+		"x": 0,
+		"y": 1020,
+		"definition": "bouchee_5"
+	},
+	"commis_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "commis_5"
+	},
+	"fin_palais_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "fin_palais_5"
+	},
+	"estomac_solide_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "estomac_solide_5"
+	},
+	"marmiton_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "marmiton_5"
+	},
+	"repos_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "repos_5"
+	},
+	"gloutonnerie_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "gloutonnerie_5"
+	},
+	"cuisinier_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "cuisinier_5"
+	},
+	"bon_vivant_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "bon_vivant_5"
+	},
+	"ascete_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "ascete_5"
+	},
+	"chef_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "chef_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 726,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"festin": {
+	"estomac_6": {
 		"x": 0,
-		"y": 762,
-		"definition": "festin"
+		"y": 1230,
+		"definition": "estomac_6"
 	},
-	"portion_2": {
+	"gourmet_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "gourmet_6"
+	},
+	"bouchee_6": {
 		"x": 0,
-		"y": 798,
-		"definition": "portion_2"
+		"y": 1266,
+		"definition": "bouchee_6"
+	},
+	"commis_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "commis_6"
+	},
+	"fin_palais_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "fin_palais_6"
+	},
+	"estomac_solide_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "estomac_solide_6"
+	},
+	"marmiton_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "marmiton_6"
+	},
+	"repos_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "repos_6"
+	},
+	"gloutonnerie_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "gloutonnerie_6"
+	},
+	"cuisinier_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "cuisinier_6"
+	},
+	"bon_vivant_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "bon_vivant_6"
+	},
+	"ascete_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "ascete_6"
+	},
+	"chef_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "chef_6"
 	}
 }

@@ -1,11 +1,11 @@
 {
 	"reserve": {
 		"title": "Réserve",
-		"description": "Mana maximale : +25.",
+		"description": "Mana maximale : +15.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "ars_nouveau:source_gem"
+				"item": "minecraft:lapis_lazuli"
 			}
 		},
 		"cost": 1,
@@ -14,7 +14,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 25,
+					"value": 15,
 					"operation": "addition"
 				}
 			}
@@ -26,7 +26,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "ars_nouveau:source_gem_block"
+				"item": "minecraft:glass_bottle"
 			}
 		},
 		"cost": 1,
@@ -43,7 +43,7 @@
 	},
 	"arcane": {
 		"title": "Arcane",
-		"description": "Magie : +5 % de dégâts.",
+		"description": "Magie : +4 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,7 +56,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_damage",
-					"value": 0.05,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
@@ -64,11 +64,137 @@
 	},
 	"garde_arcanique": {
 		"title": "Garde arcanique",
-		"description": "Magie : 5 % de dégâts subis en moins.",
+		"description": "Magie : 4 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:lapis_lazuli"
+				"item": "minecraft:glowstone_dust"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits": {
+		"title": "Puits",
+		"description": "Mana maximale : +15.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"focalisation": {
+		"title": "Focalisation",
+		"description": "Magie : +3 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sceau": {
+		"title": "Sceau de braise",
+		"description": "Brûlure : 15 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source": {
+		"title": "Source",
+		"description": "Régénération de mana : +1 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"incantation": {
+		"title": "Incantation",
+		"description": "Magie : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile_protecteur": {
+		"title": "Voile protecteur",
+		"description": "Magie : 3 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
 			}
 		},
 		"cost": 2,
@@ -77,7 +203,86 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_resistance",
-					"value": 0.05,
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"vaste_reserve": {
+		"title": "Vaste réserve",
+		"description": "Mana maximale : +30. Ferme la voie de l'archimage.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 30,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"archimage": {
+		"title": "Archimage",
+		"description": "Sorts : +1 de dégâts ; magie : +4 % de dégâts. Ferme la vaste réserve.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique": {
+		"title": "Bouclier runique",
+		"description": "+1 cœur ; magie : 3 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
@@ -95,13 +300,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"reserve_profonde": {
-		"title": "Réserve profonde",
-		"description": "Mana maximale : +50.",
+	"reserve_2": {
+		"title": "Réserve de braise",
+		"description": "Mana maximale : +20.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "ars_nouveau:source_gem_block"
+				"item": "minecraft:lapis_lazuli"
 			}
 		},
 		"cost": 2,
@@ -110,22 +315,22 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 50,
+					"value": 20,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"flux": {
-		"title": "Flux",
+	"souffle_2": {
+		"title": "Souffle de braise",
 		"description": "Régénération de mana : +1 par seconde.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:amethyst_block"
+				"item": "minecraft:glass_bottle"
 			}
 		},
-		"cost": 2,
+		"cost": 1,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -137,9 +342,51 @@
 			}
 		]
 	},
-	"resistance_arcanique": {
-		"title": "Résistance arcanique",
-		"description": "Magie : 5 % de dégâts subis en moins.",
+	"arcane_2": {
+		"title": "Arcane de braise",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_arcanique_2": {
+		"title": "Garde arcanique de braise",
+		"description": "Magie : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glowstone_dust"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits_2": {
+		"title": "Puits de braise",
+		"description": "Mana maximale : +15.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -151,20 +398,154 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:magic_resistance",
-					"value": 0.05,
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"focalisation_2": {
+		"title": "Focalisation de braise",
+		"description": "Magie : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"puissance": {
-		"title": "Puissance",
-		"description": "Sorts : +1 dégât.",
+	"sceau_2": {
+		"title": "Sceau de braise de braise",
+		"description": "Brûlure : 4 % moins longue.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:blaze_powder"
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source_2": {
+		"title": "Source de braise",
+		"description": "Régénération de mana : +0,25 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"incantation_2": {
+		"title": "Incantation de braise",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile_2": {
+		"title": "Voile de braise",
+		"description": "Magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitrise_reserve_2": {
+		"title": "Maîtrise de la réserve de braise",
+		"description": "Mana maximale : +10 ; régénération de mana : +0,25 par seconde. Ferme « Maîtrise des arcanes » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 10,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arcanes_2": {
+		"title": "Maîtrise des arcanes de braise",
+		"description": "Sorts : +0,5 de dégâts ; magie : +0,5 % de dégâts. Ferme « Maîtrise de la réserve » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
 			}
 		},
 		"cost": 3,
@@ -173,8 +554,45 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique_2": {
+		"title": "Bouclier runique de braise",
+		"description": "+1 point de vie ; magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
 					"value": 1,
 					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -191,34 +609,160 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"reserve_vaste": {
-		"title": "Réserve vaste",
-		"description": "+50 de mana.",
+	"reserve_3": {
+		"title": "Réserve de givre",
+		"description": "Mana maximale : +25.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_lazuli"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"souffle_3": {
+		"title": "Souffle de givre",
+		"description": "Régénération de mana : +0,5 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glass_bottle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane_3": {
+		"title": "Arcane de givre",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_arcanique_3": {
+		"title": "Garde arcanique de givre",
+		"description": "Magie : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glowstone_dust"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits_3": {
+		"title": "Puits de givre",
+		"description": "Mana maximale : +20.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:lapis_block"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 50,
+					"value": 20,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"courant": {
-		"title": "Courant",
-		"description": "+1 de mana regagné par seconde.",
+	"focalisation_3": {
+		"title": "Focalisation de givre",
+		"description": "Magie : +0,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sceau_3": {
+		"title": "Sceau de braise de givre",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source_3": {
+		"title": "Source de givre",
+		"description": "Régénération de mana : +0,25 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
 			}
 		},
 		"cost": 3,
@@ -227,19 +771,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
-					"value": 1,
+					"value": 0.25,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"arcane_vive": {
-		"title": "Arcane vive",
-		"description": "Dégâts magiques : +6 %.",
+	"incantation_3": {
+		"title": "Incantation de givre",
+		"description": "Magie : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:amethyst_shard"
+				"item": "minecraft:book"
 			}
 		},
 		"cost": 3,
@@ -248,28 +792,115 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_damage",
-					"value": 0.06,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"voile": {
-		"title": "Voile",
-		"description": "Dégâts magiques subis : 5 % en moins.",
+	"voile_3": {
+		"title": "Voile de givre",
+		"description": "Magie : 1 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:phantom_membrane"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_resistance",
-					"value": 0.05,
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitrise_reserve_3": {
+		"title": "Maîtrise de la réserve de givre",
+		"description": "Mana maximale : +10 ; régénération de mana : +0,25 par seconde. Ferme « Maîtrise des arcanes » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 10,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arcanes_3": {
+		"title": "Maîtrise des arcanes de givre",
+		"description": "Sorts : +0,5 de dégâts ; magie : +0,5 % de dégâts. Ferme « Maîtrise de la réserve » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique_3": {
+		"title": "Bouclier runique de givre",
+		"description": "+1 point de vie ; magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
@@ -287,37 +918,37 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"source_profonde": {
-		"title": "Source profonde",
-		"description": "+50 de mana.",
+	"reserve_4": {
+		"title": "Réserve crépusculaire",
+		"description": "Mana maximale : +30.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:sculk_catalyst"
+				"item": "minecraft:lapis_lazuli"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 50,
+					"value": 30,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"maree": {
-		"title": "Marée",
-		"description": "+1 de mana regagné par seconde.",
+	"souffle_4": {
+		"title": "Souffle crépusculaire",
+		"description": "Régénération de mana : +1 par seconde.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:heart_of_the_sea"
+				"item": "minecraft:glass_bottle"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -329,23 +960,257 @@
 			}
 		]
 	},
-	"puissance_vive": {
-		"title": "Puissance vive",
-		"description": "Sorts : +1 de dégâts.",
+	"arcane_4": {
+		"title": "Arcane crépusculaire",
+		"description": "Magie : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:blaze_powder"
+				"item": "minecraft:amethyst_shard"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_arcanique_4": {
+		"title": "Garde arcanique crépusculaire",
+		"description": "Magie : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glowstone_dust"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits_4": {
+		"title": "Puits crépusculaire",
+		"description": "Mana maximale : +25.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"focalisation_4": {
+		"title": "Focalisation crépusculaire",
+		"description": "Magie : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sceau_4": {
+		"title": "Sceau de braise crépusculaire",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source_4": {
+		"title": "Source crépusculaire",
+		"description": "Régénération de mana : +0,25 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"incantation_4": {
+		"title": "Incantation crépusculaire",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile_4": {
+		"title": "Voile crépusculaire",
+		"description": "Magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitrise_reserve_4": {
+		"title": "Maîtrise de la réserve crépusculaire",
+		"description": "Mana maximale : +15 ; régénération de mana : +0,25 par seconde. Ferme « Maîtrise des arcanes » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 15,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arcanes_4": {
+		"title": "Maîtrise des arcanes crépusculaire",
+		"description": "Sorts : +0,5 de dégâts ; magie : +0,5 % de dégâts. Ferme « Maîtrise de la réserve » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique_4": {
+		"title": "Bouclier runique crépusculaire",
+		"description": "+1 point de vie ; magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
 					"value": 1,
 					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -362,64 +1227,298 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"ocean_de_mana": {
-		"title": "Océan de mana",
-		"description": "+75 de mana.",
+	"reserve_5": {
+		"title": "Réserve du Néant",
+		"description": "Mana maximale : +35.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:conduit"
+				"item": "minecraft:lapis_lazuli"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 75,
+					"value": 35,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"arcane_pure": {
-		"title": "Arcane pure",
-		"description": "Dégâts magiques : +6 %.",
+	"souffle_5": {
+		"title": "Souffle du Néant",
+		"description": "Régénération de mana : +0,5 par seconde.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:end_rod"
+				"item": "minecraft:glass_bottle"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"arcane_5": {
+		"title": "Arcane du Néant",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_damage",
-					"value": 0.06,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"rempart_arcanique": {
-		"title": "Rempart arcanique",
-		"description": "Dégâts magiques subis : 5 % en moins.",
+	"garde_arcanique_5": {
+		"title": "Garde arcanique du Néant",
+		"description": "Magie : 2 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:shulker_shell"
+				"item": "minecraft:glowstone_dust"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_resistance",
-					"value": 0.05,
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits_5": {
+		"title": "Puits du Néant",
+		"description": "Mana maximale : +30.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 30,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"focalisation_5": {
+		"title": "Focalisation du Néant",
+		"description": "Magie : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sceau_5": {
+		"title": "Sceau de braise du Néant",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source_5": {
+		"title": "Source du Néant",
+		"description": "Régénération de mana : +0,25 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"incantation_5": {
+		"title": "Incantation du Néant",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile_5": {
+		"title": "Voile du Néant",
+		"description": "Magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitrise_reserve_5": {
+		"title": "Maîtrise de la réserve du Néant",
+		"description": "Mana maximale : +15 ; régénération de mana : +0,25 par seconde. Ferme « Maîtrise des arcanes » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 15,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arcanes_5": {
+		"title": "Maîtrise des arcanes du Néant",
+		"description": "Sorts : +0,5 de dégâts ; magie : +0,5 % de dégâts. Ferme « Maîtrise de la réserve » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique_5": {
+		"title": "Bouclier runique du Néant",
+		"description": "+1 point de vie ; magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
@@ -437,79 +1536,255 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"puits_d_etoiles": {
-		"title": "Puits d'étoiles",
-		"description": "+100 de mana.",
+	"reserve_6": {
+		"title": "Réserve stellaire",
+		"description": "Mana maximale : +40.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:nether_star"
+				"item": "minecraft:lapis_lazuli"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
-					"value": 100,
+					"value": 40,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"torrent": {
-		"title": "Torrent",
-		"description": "+2 de mana regagnés par seconde.",
+	"souffle_6": {
+		"title": "Souffle stellaire",
+		"description": "Régénération de mana : +1 par seconde.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:echo_shard"
+				"item": "minecraft:glass_bottle"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
-					"value": 2,
+					"value": 1,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"arcane_absolue": {
-		"title": "Arcane absolue",
-		"description": "Dégâts magiques : +7 %.",
+	"arcane_6": {
+		"title": "Arcane stellaire",
+		"description": "Magie : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:dragon_breath"
+				"item": "minecraft:amethyst_shard"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:magic_damage",
-					"value": 0.07,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"archimage": {
-		"title": "Archimage",
-		"description": "Sorts : +1 de dégâts.",
+	"garde_arcanique_6": {
+		"title": "Garde arcanique stellaire",
+		"description": "Magie : 2,5 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:enchanted_book"
+				"item": "minecraft:glowstone_dust"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"puits_6": {
+		"title": "Puits stellaire",
+		"description": "Mana maximale : +35.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 35,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"focalisation_6": {
+		"title": "Focalisation stellaire",
+		"description": "Magie : +0,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"sceau_6": {
+		"title": "Sceau de braise stellaire",
+		"description": "Brûlure : 6 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_cream"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"source_6": {
+		"title": "Source stellaire",
+		"description": "Régénération de mana : +0,25 par seconde.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"incantation_6": {
+		"title": "Incantation stellaire",
+		"description": "Magie : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"voile_6": {
+		"title": "Voile stellaire",
+		"description": "Magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"maitrise_reserve_6": {
+		"title": "Maîtrise de la réserve stellaire",
+		"description": "Mana maximale : +20 ; régénération de mana : +0,25 par seconde. Ferme « Maîtrise des arcanes » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_block"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.max_mana",
+					"value": 20,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+					"value": 0.25,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_arcanes_6": {
+		"title": "Maîtrise des arcanes stellaire",
+		"description": "Sorts : +1 de dégâts ; magie : +0,5 % de dégâts. Ferme « Maîtrise de la réserve » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -517,6 +1792,43 @@
 					"attribute": "ars_nouveau:ars_nouveau.perk.spell_damage",
 					"value": 1,
 					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_damage",
+					"value": 0.005,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"bouclier_runique_6": {
+		"title": "Bouclier runique stellaire",
+		"description": "+2 point de vie ; magie : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:magic_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]

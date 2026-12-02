@@ -1,28 +1,7 @@
 {
 	"frappe": {
-		"title": "Frappe sûre",
-		"description": "Corps à corps : +4 % de dégâts.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:wooden_sword"
-			}
-		},
-		"cost": 1,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.04,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"lame": {
-		"title": "Lame",
-		"description": "Épées : +6 % de dégâts.",
+		"title": "Frappe",
+		"description": "Corps à corps : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -34,8 +13,29 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame": {
+		"title": "Lame",
+		"description": "Épées : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_sword"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "puffish_attributes:sword_damage",
-					"value": 0.06,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
@@ -43,11 +43,11 @@
 	},
 	"fendoir": {
 		"title": "Fendoir",
-		"description": "Haches : +6 % de dégâts.",
+		"description": "Haches : +4 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:iron_axe"
+				"item": "minecraft:stone_axe"
 			}
 		},
 		"cost": 1,
@@ -56,19 +56,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_damage",
-					"value": 0.06,
+					"value": 0.04,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"balayage": {
-		"title": "Balayage",
-		"description": "Coup balayé : +15 % des dégâts.",
+	"oeil_guerrier": {
+		"title": "Œil du guerrier",
+		"description": "Coups critiques : +1 % de chances.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_sword"
+				"item": "minecraft:flint"
 			}
 		},
 		"cost": 1,
@@ -76,8 +76,50 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"balayage": {
+		"title": "Balayage",
+		"description": "Coup balayé : +10 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
 					"attribute": "minecraft:player.sweeping_damage_ratio",
-					"value": 0.15,
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"brise_armure": {
+		"title": "Brise-armure",
+		"description": "Vos coups ignorent 4 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.04,
 					"operation": "addition"
 				}
 			}
@@ -85,7 +127,7 @@
 	},
 	"soif": {
 		"title": "Soif de sang",
-		"description": "2 % des dégâts infligés rendus en vie.",
+		"description": "1 % des dégâts infligés rendus en vie.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -98,7 +140,157 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:life_steal",
-					"value": 0.02,
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"taille": {
+		"title": "Taille",
+		"description": "Épées : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"entaille": {
+		"title": "Entaille",
+		"description": "Haches : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coup_net": {
+		"title": "Coup net",
+		"description": "Coups critiques : +10 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:quartz"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitre_lame": {
+		"title": "Maître d'armes",
+		"description": "Vitesse d'attaque +4 %, coup balayé +10 %. Ferme la voie de la hache.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitre_hache": {
+		"title": "Hache de guerre",
+		"description": "Haches : +6 % de dégâts, recul +0,3. Ferme la voie de l'épée.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.3,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"rage": {
+		"title": "Rage",
+		"description": "Corps à corps : +3 % de dégâts ; 1 % de vol de vie en plus.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.01,
 					"operation": "addition"
 				}
 			}
@@ -116,13 +308,13 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"coup_puissant": {
-		"title": "Coup puissant",
-		"description": "Corps à corps : +6 % de dégâts.",
+	"frappe_2": {
+		"title": "Frappe de braise",
+		"description": "Corps à corps : +2 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:stone_sword"
+				"item": "minecraft:iron_sword"
 			}
 		},
 		"cost": 2,
@@ -131,40 +323,82 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.06,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"lame_affutee": {
-		"title": "Lame affûtée",
-		"description": "Épées : +8 % de dégâts.",
+	"lame_2": {
+		"title": "Lame de braise",
+		"description": "Épées : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:diamond_sword"
+				"item": "minecraft:stone_sword"
 			}
 		},
-		"cost": 2,
+		"cost": 1,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sword_damage",
-					"value": 0.08,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"hache_lourde": {
-		"title": "Hache lourde",
-		"description": "Haches : +8 % de dégâts.",
+	"fendoir_2": {
+		"title": "Fendoir de braise",
+		"description": "Haches : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:diamond_axe"
+				"item": "minecraft:stone_axe"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"oeil_guerrier_2": {
+		"title": "Œil du guerrier de braise",
+		"description": "Coups critiques : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"balayage_2": {
+		"title": "Balayage de braise",
+		"description": "Coup balayé : +3 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
 			}
 		},
 		"cost": 2,
@@ -172,20 +406,62 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:axe_damage",
-					"value": 0.08,
-					"operation": "multiply_base"
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.03,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"vampire": {
-		"title": "Vampire",
-		"description": "3 % des dégâts infligés rendus en vie.",
+	"brise_armure_2": {
+		"title": "Brise-armure de braise",
+		"description": "Vos coups ignorent 1,5 % de l'armure adverse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:nether_wart"
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_2": {
+		"title": "Soif de braise",
+		"description": "0,5 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vivacite_2": {
+		"title": "Vivacité de braise",
+		"description": "Vitesse d'attaque : +1,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
 			}
 		},
 		"cost": 3,
@@ -193,9 +469,130 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:life_steal",
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brutalite_2": {
+		"title": "Brutalité de braise",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coup_net_2": {
+		"title": "Coup net de braise",
+		"description": "Coups critiques : +3 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:quartz"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
 					"value": 0.03,
 					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_lame_2": {
+		"title": "Maîtrise de la lame de braise",
+		"description": "Épées : +2 % de dégâts ; coups critiques : +3 % de dégâts. Ferme « Maîtrise de la hache » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_hache_2": {
+		"title": "Maîtrise de la hache de braise",
+		"description": "Haches : +2 % de dégâts ; vos coups ignorent 0,5 point d'armure. Ferme « Maîtrise de la lame » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"rage_2": {
+		"title": "Rage de braise",
+		"description": "Corps à corps : +1,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.015,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -212,34 +609,160 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"estoc": {
-		"title": "Estoc",
-		"description": "Corps à corps : +5 % de dégâts.",
+	"frappe_3": {
+		"title": "Frappe de givre",
+		"description": "Corps à corps : +2 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:iron_sword"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.05,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"lame_runique": {
-		"title": "Lame runique",
-		"description": "Épées : +4 % de dégâts.",
+	"lame_3": {
+		"title": "Lame de givre",
+		"description": "Épées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendoir_3": {
+		"title": "Fendoir de givre",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"oeil_guerrier_3": {
+		"title": "Œil du guerrier de givre",
+		"description": "Coups critiques : +0,5 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"balayage_3": {
+		"title": "Balayage de givre",
+		"description": "Coup balayé : +3 % des dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"brise_armure_3": {
+		"title": "Brise-armure de givre",
+		"description": "Vos coups ignorent 1,5 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.015,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_3": {
+		"title": "Soif de givre",
+		"description": "0,5 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.005,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vivacite_3": {
+		"title": "Vivacité de givre",
+		"description": "Vitesse d'attaque : +1,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
 			}
 		},
 		"cost": 3,
@@ -247,20 +770,20 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:sword_damage",
-					"value": 0.04,
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.015,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"hache_runique": {
-		"title": "Hache runique",
-		"description": "Haches : +4 % de dégâts.",
+	"brutalite_3": {
+		"title": "Brutalité de givre",
+		"description": "Haches : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:golden_axe"
+				"item": "minecraft:iron_axe"
 			}
 		},
 		"cost": 3,
@@ -269,29 +792,108 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_damage",
-					"value": 0.04,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"saignee": {
-		"title": "Saignée",
-		"description": "Vol de vie : 2 % des dégâts infligés.",
+	"coup_net_3": {
+		"title": "Coup net de givre",
+		"description": "Coups critiques : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:redstone"
+				"item": "minecraft:quartz"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:life_steal",
-					"value": 0.02,
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.03,
 					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_lame_3": {
+		"title": "Maîtrise de la lame de givre",
+		"description": "Épées : +2,5 % de dégâts ; coups critiques : +3 % de dégâts. Ferme « Maîtrise de la hache » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.03,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_hache_3": {
+		"title": "Maîtrise de la hache de givre",
+		"description": "Haches : +2,5 % de dégâts ; vos coups ignorent 0,5 point d'armure. Ferme « Maîtrise de la lame » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"rage_3": {
+		"title": "Rage de givre",
+		"description": "Corps à corps : +1,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.015,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -308,30 +910,219 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"force_brute": {
-		"title": "Force brute",
-		"description": "Corps à corps : +5 % de dégâts.",
+	"frappe_4": {
+		"title": "Frappe crépusculaire",
+		"description": "Corps à corps : +2,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"lame_4": {
+		"title": "Lame crépusculaire",
+		"description": "Épées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendoir_4": {
+		"title": "Fendoir crépusculaire",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"oeil_guerrier_4": {
+		"title": "Œil du guerrier crépusculaire",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"balayage_4": {
+		"title": "Balayage crépusculaire",
+		"description": "Coup balayé : +4 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"brise_armure_4": {
+		"title": "Brise-armure crépusculaire",
+		"description": "Vos coups ignorent 2 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_4": {
+		"title": "Soif crépusculaire",
+		"description": "1 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vivacite_4": {
+		"title": "Vivacité crépusculaire",
+		"description": "Vitesse d'attaque : +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brutalite_4": {
+		"title": "Brutalité crépusculaire",
+		"description": "Haches : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:iron_axe"
 			}
 		},
-		"cost": 4,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.05,
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"tranchant": {
-		"title": "Tranchant",
-		"description": "Épées : +4 % de dégâts.",
+	"coup_net_4": {
+		"title": "Coup net crépusculaire",
+		"description": "Coups critiques : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:quartz"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_lame_4": {
+		"title": "Maîtrise de la lame crépusculaire",
+		"description": "Épées : +3 % de dégâts ; coups critiques : +4 % de dégâts. Ferme « Maîtrise de la hache » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -344,15 +1135,23 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:sword_damage",
-					"value": 0.04,
+					"value": 0.03,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"fendeur": {
-		"title": "Fendeur",
-		"description": "Haches : +4 % de dégâts.",
+	"maitrise_hache_4": {
+		"title": "Maîtrise de la hache crépusculaire",
+		"description": "Haches : +3 % de dégâts ; vos coups ignorent 1 point d'armure. Ferme « Maîtrise de la lame » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -365,29 +1164,37 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_damage",
-					"value": 0.04,
+					"value": 0.03,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 1,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"recul": {
-		"title": "Coup de bélier",
-		"description": "Les coups repoussent davantage.",
+	"rage_4": {
+		"title": "Rage crépusculaire",
+		"description": "Corps à corps : +2 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:piston"
+				"item": "minecraft:blaze_powder"
 			}
 		},
-		"cost": 5,
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.attack_knockback",
-					"value": 0.3,
-					"operation": "addition"
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -404,58 +1211,142 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"maitrise": {
-		"title": "Maîtrise",
-		"description": "Corps à corps : +5 % de dégâts.",
+	"frappe_5": {
+		"title": "Frappe du Néant",
+		"description": "Corps à corps : +2,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_sword"
+				"item": "minecraft:iron_sword"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.05,
+					"value": 0.025,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"tourbillon": {
-		"title": "Tourbillon",
-		"description": "Balayage : +15 % des dégâts.",
+	"lame_5": {
+		"title": "Lame du Néant",
+		"description": "Épées : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:wind_charge"
+				"item": "minecraft:stone_sword"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.sweeping_damage_ratio",
-					"value": 0.15,
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendoir_5": {
+		"title": "Fendoir du Néant",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"oeil_guerrier_5": {
+		"title": "Œil du guerrier du Néant",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"soif_ardente": {
-		"title": "Soif ardente",
-		"description": "Vol de vie : +1 %.",
+	"balayage_5": {
+		"title": "Balayage du Néant",
+		"description": "Coup balayé : +4 % des dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:crimson_fungus"
+				"item": "minecraft:golden_sword"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"brise_armure_5": {
+		"title": "Brise-armure du Néant",
+		"description": "Vos coups ignorent 2 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.02,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_5": {
+		"title": "Soif du Néant",
+		"description": "1 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -463,6 +1354,148 @@
 					"attribute": "puffish_attributes:life_steal",
 					"value": 0.01,
 					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vivacite_5": {
+		"title": "Vivacité du Néant",
+		"description": "Vitesse d'attaque : +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brutalite_5": {
+		"title": "Brutalité du Néant",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coup_net_5": {
+		"title": "Coup net du Néant",
+		"description": "Coups critiques : +4 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:quartz"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_lame_5": {
+		"title": "Maîtrise de la lame du Néant",
+		"description": "Épées : +3,5 % de dégâts ; coups critiques : +4 % de dégâts. Ferme « Maîtrise de la hache » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.035,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_hache_5": {
+		"title": "Maîtrise de la hache du Néant",
+		"description": "Haches : +3 % de dégâts ; vos coups ignorent 1 point d'armure. Ferme « Maîtrise de la lame » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"rage_5": {
+		"title": "Rage du Néant",
+		"description": "Corps à corps : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
 				}
 			}
 		]
@@ -479,37 +1512,226 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"legende": {
-		"title": "Légende",
-		"description": "Corps à corps : +6 % de dégâts.",
+	"frappe_6": {
+		"title": "Frappe stellaire",
+		"description": "Corps à corps : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:nether_star"
+				"item": "minecraft:iron_sword"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:melee_damage",
-					"value": 0.06,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"lame_legendaire": {
-		"title": "Lame légendaire",
-		"description": "Épées : +4 % de dégâts.",
+	"lame_6": {
+		"title": "Lame stellaire",
+		"description": "Épées : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_sword"
+				"item": "minecraft:stone_sword"
 			}
 		},
-		"cost": 6,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:sword_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fendoir_6": {
+		"title": "Fendoir stellaire",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_axe"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"oeil_guerrier_6": {
+		"title": "Œil du guerrier stellaire",
+		"description": "Coups critiques : +1 % de chances.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"balayage_6": {
+		"title": "Balayage stellaire",
+		"description": "Coup balayé : +5 % des dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"brise_armure_6": {
+		"title": "Brise-armure stellaire",
+		"description": "Vos coups ignorent 2,5 % de l'armure adverse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chainmail_chestplate"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.025,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"soif_6": {
+		"title": "Soif stellaire",
+		"description": "1 % des dégâts infligés rendus en vie.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:life_steal",
+					"value": 0.01,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"vivacite_6": {
+		"title": "Vivacité stellaire",
+		"description": "Vitesse d'attaque : +2,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"brutalite_6": {
+		"title": "Brutalité stellaire",
+		"description": "Haches : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"coup_net_6": {
+		"title": "Coup net stellaire",
+		"description": "Coups critiques : +5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:quartz"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"maitrise_lame_6": {
+		"title": "Maîtrise de la lame stellaire",
+		"description": "Épées : +4 % de dégâts ; coups critiques : +5 % de dégâts. Ferme « Maîtrise de la hache » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
@@ -518,47 +1740,63 @@
 					"value": 0.04,
 					"operation": "multiply_base"
 				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.05,
+					"operation": "addition"
+				}
 			}
 		]
 	},
-	"hache_legendaire": {
-		"title": "Hache légendaire",
-		"description": "Haches : +4 % de dégâts.",
+	"maitrise_hache_6": {
+		"title": "Maîtrise de la hache stellaire",
+		"description": "Haches : +3,5 % de dégâts ; vos coups ignorent 1 point d'armure. Ferme « Maîtrise de la lame » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:netherite_axe"
+				"item": "minecraft:diamond_axe"
 			}
 		},
-		"cost": 6,
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_damage",
-					"value": 0.04,
+					"value": 0.035,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 1,
+					"operation": "addition"
 				}
 			}
 		]
 	},
-	"vampire_ancien": {
-		"title": "Vampire ancien",
-		"description": "Vol de vie : +2 %.",
+	"rage_6": {
+		"title": "Rage stellaire",
+		"description": "Corps à corps : +2,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:wither_rose"
+				"item": "minecraft:blaze_powder"
 			}
 		},
-		"cost": 8,
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:life_steal",
-					"value": 0.02,
-					"operation": "addition"
+					"attribute": "puffish_attributes:melee_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
 				}
 			}
 		]

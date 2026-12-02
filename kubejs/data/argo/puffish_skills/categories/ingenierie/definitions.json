@@ -49,6 +49,48 @@
 			}
 		]
 	},
+	"manutention": {
+		"title": "Manutention",
+		"description": "Portée sur les créatures : +0,5 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"prudence": {
+		"title": "Prudence",
+		"description": "Explosions : recul 15 % moindre.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.15,
+					"operation": "addition"
+				}
+			}
+		]
+	},
 	"maitre_oeuvre": {
 		"title": "Maître d'œuvre",
 		"description": "Portée sur les blocs : +0,5 bloc.",
@@ -58,60 +100,6 @@
 				"item": "minecraft:scaffolding"
 			}
 		},
-		"cost": 1,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
-					"operation": "addition"
-				}
-			}
-		]
-	},
-	"marchepied": {
-		"title": "Marchepied",
-		"description": "Monte les marches d'un bloc sans sauter.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:oak_stairs"
-			}
-		},
-		"cost": 2,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "minecraft:generic.step_height",
-					"value": 0.4,
-					"operation": "addition"
-				}
-			}
-		]
-	},
-	"palier_2": {
-		"title": "Palier II : le Nether",
-		"description": "S'ouvre avec la clé de l'acte I.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:lodestone"
-			}
-		},
-		"cost": 0,
-		"rewards": []
-	},
-	"grue": {
-		"title": "Grue",
-		"description": "Portée sur les blocs : +0,5 bloc.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:chain"
-			}
-		},
 		"cost": 2,
 		"rewards": [
 			{
@@ -124,8 +112,50 @@
 			}
 		]
 	},
-	"charpentier": {
-		"title": "Charpentier",
+	"echafaudeur": {
+		"title": "Échafaudeur",
+		"description": "Chute : 1 bloc de plus sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant": {
+		"title": "Isolant",
+		"description": "Brûlure : 15 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier": {
+		"title": "Terrassier",
 		"description": "Haches et pelles : +10 % de vitesse de base.",
 		"icon": {
 			"type": "item",
@@ -153,13 +183,146 @@
 			}
 		]
 	},
-	"demolisseur": {
-		"title": "Démolisseur",
-		"description": "Casse de tout bloc : +5 % de vitesse.",
+	"monte_charge": {
+		"title": "Monte-charge",
+		"description": "Accroupi : 15 % plus rapide.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:tnt"
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage": {
+		"title": "Blindage",
+		"description": "Armure : +1.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"marchepied": {
+		"title": "Marchepied",
+		"description": "Monte les marches d'un bloc sans sauter. Ferme la voie de l'architecte.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"architecte": {
+		"title": "Architecte",
+		"description": "Portée sur les blocs : +0,5 bloc ; outils : +1 de vitesse (comme l'Efficacité). Ferme le marchepied.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_interaction_range",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur": {
+		"title": "Ingénieur",
+		"description": "Minage : +5 % de vitesse ; outils : +1 de vitesse (comme l'Efficacité).",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"palier_2": {
+		"title": "Palier II : le Nether",
+		"description": "S'ouvre avec la clé de l'acte I.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"cost": 0,
+		"rewards": []
+	},
+	"bras_articule_2": {
+		"title": "Bras articulé de braise",
+		"description": "Minage : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
 			}
 		},
 		"cost": 2,
@@ -168,8 +331,284 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"batisseur_2": {
+		"title": "Bâtisseur de braise",
+		"description": "Haches : +5 % de vitesse de base ; pelles : +5 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
 					"value": 0.05,
 					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"manutention_2": {
+		"title": "Manutention de braise",
+		"description": "Portée sur les créatures : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"prudence_2": {
+		"title": "Prudence de braise",
+		"description": "Recul des explosions : 5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_2": {
+		"title": "Charpentier de braise",
+		"description": "Haches : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_planks"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"echafaudeur_2": {
+		"title": "Échafaudeur de braise",
+		"description": "Chute : +0,4 bloc sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant_2": {
+		"title": "Isolant de braise",
+		"description": "Brûlure : 3 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier_2": {
+		"title": "Terrassier de braise",
+		"description": "Pelles : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"monte_charge_2": {
+		"title": "Monte-charge de braise",
+		"description": "Accroupi : +0,04 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage_2": {
+		"title": "Blindage de braise",
+		"description": "Armure : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grand_oeuvre_2": {
+		"title": "Grand œuvre de braise",
+		"description": "Minage : +2 % de vitesse. Ferme « Architecte » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"architecte_2": {
+		"title": "Architecte de braise",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité) ; recul des explosions : 5 % en moins. Ferme « Grand œuvre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur_2": {
+		"title": "Ingénieur de braise",
+		"description": "Minage : +1 % de vitesse ; outils : +0,5 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
+					"operation": "addition"
 				}
 			}
 		]
@@ -186,43 +625,43 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"echafaudeur": {
-		"title": "Échafaudeur",
-		"description": "+0,5 bloc de portée.",
+	"bras_articule_3": {
+		"title": "Bras articulé de givre",
+		"description": "Minage : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:scaffolding"
+				"item": "minecraft:piston"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
-					"operation": "addition"
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"charpentier_2": {
-		"title": "Charpentier",
-		"description": "Hache et pelle : +10 % de vitesse.",
+	"batisseur_3": {
+		"title": "Bâtisseur de givre",
+		"description": "Haches : +5 % de vitesse de base ; pelles : +5 % de vitesse de base.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:iron_shovel"
 			}
 		},
-		"cost": 3,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_speed",
-					"value": 0.1,
+					"value": 0.05,
 					"operation": "multiply_base"
 				}
 			},
@@ -230,8 +669,255 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:shovel_speed",
-					"value": 0.1,
+					"value": 0.05,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"manutention_3": {
+		"title": "Manutention de givre",
+		"description": "Portée sur les créatures : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"prudence_3": {
+		"title": "Prudence de givre",
+		"description": "Recul des explosions : 5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_3": {
+		"title": "Charpentier de givre",
+		"description": "Haches : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_planks"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"echafaudeur_3": {
+		"title": "Échafaudeur de givre",
+		"description": "Chute : +0,4 bloc sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant_3": {
+		"title": "Isolant de givre",
+		"description": "Brûlure : 3 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier_3": {
+		"title": "Terrassier de givre",
+		"description": "Pelles : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"monte_charge_3": {
+		"title": "Monte-charge de givre",
+		"description": "Accroupi : +0,04 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage_3": {
+		"title": "Blindage de givre",
+		"description": "Armure : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grand_oeuvre_3": {
+		"title": "Grand œuvre de givre",
+		"description": "Minage : +2 % de vitesse. Ferme « Architecte » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"architecte_3": {
+		"title": "Architecte de givre",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité) ; recul des explosions : 5 % en moins. Ferme « Grand œuvre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur_3": {
+		"title": "Ingénieur de givre",
+		"description": "Minage : +1 % de vitesse ; outils : +0,5 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
+					"operation": "addition"
 				}
 			}
 		]
@@ -248,34 +934,231 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"pas_de_loup": {
-		"title": "Pas de loup",
-		"description": "Accroupi, on avance deux fois plus vite.",
+	"bras_articule_4": {
+		"title": "Bras articulé crépusculaire",
+		"description": "Minage : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:sculk_sensor"
+				"item": "minecraft:piston"
 			}
 		},
-		"cost": 4,
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.sneaking_speed",
-					"value": 0.3,
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"batisseur_4": {
+		"title": "Bâtisseur crépusculaire",
+		"description": "Haches : +6 % de vitesse de base ; pelles : +6 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"manutention_4": {
+		"title": "Manutention crépusculaire",
+		"description": "Portée sur les créatures : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 0.1,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"demolisseur_2": {
-		"title": "Démolisseur",
-		"description": "Vitesse de minage : +5 %.",
+	"prudence_4": {
+		"title": "Prudence crépusculaire",
+		"description": "Recul des explosions : 5 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_4": {
+		"title": "Charpentier crépusculaire",
+		"description": "Haches : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_planks"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"echafaudeur_4": {
+		"title": "Échafaudeur crépusculaire",
+		"description": "Chute : +0,4 bloc sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant_4": {
+		"title": "Isolant crépusculaire",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier_4": {
+		"title": "Terrassier crépusculaire",
+		"description": "Pelles : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"monte_charge_4": {
+		"title": "Monte-charge crépusculaire",
+		"description": "Accroupi : +0,04 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage_4": {
+		"title": "Blindage crépusculaire",
+		"description": "Armure : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grand_oeuvre_4": {
+		"title": "Grand œuvre crépusculaire",
+		"description": "Minage : +3 % de vitesse. Ferme « Architecte » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
 			}
 		},
 		"cost": 4,
@@ -284,8 +1167,66 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"architecte_4": {
+		"title": "Architecte crépusculaire",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité) ; recul des explosions : 5 % en moins. Ferme « Grand œuvre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur_4": {
+		"title": "Ingénieur crépusculaire",
+		"description": "Minage : +1 % de vitesse ; outils : +0,5 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
+					"operation": "addition"
 				}
 			}
 		]
@@ -302,43 +1243,298 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"bras_long": {
-		"title": "Bras long",
-		"description": "+1 bloc de portée sur les créatures et les entités.",
+	"bras_articule_5": {
+		"title": "Bras articulé du Néant",
+		"description": "Minage : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:fishing_rod"
+				"item": "minecraft:piston"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"batisseur_5": {
+		"title": "Bâtisseur du Néant",
+		"description": "Haches : +6 % de vitesse de base ; pelles : +6 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"manutention_5": {
+		"title": "Manutention du Néant",
+		"description": "Portée sur les créatures : +0,1 bloc.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 1,
+					"value": 0.1,
 					"operation": "addition"
 				}
 			}
 		]
 	},
-	"couvreur": {
-		"title": "Couvreur",
-		"description": "+2 blocs de chute sans dégâts.",
+	"prudence_5": {
+		"title": "Prudence du Néant",
+		"description": "Recul des explosions : 5 % en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:hay_block"
+				"item": "minecraft:tnt"
 			}
 		},
-		"cost": 5,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_5": {
+		"title": "Charpentier du Néant",
+		"description": "Haches : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_planks"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"echafaudeur_5": {
+		"title": "Échafaudeur du Néant",
+		"description": "Chute : +0,4 bloc sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "minecraft:generic.safe_fall_distance",
-					"value": 2,
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant_5": {
+		"title": "Isolant du Néant",
+		"description": "Brûlure : 4 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.04,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier_5": {
+		"title": "Terrassier du Néant",
+		"description": "Pelles : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"monte_charge_5": {
+		"title": "Monte-charge du Néant",
+		"description": "Accroupi : +0,04 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage_5": {
+		"title": "Blindage du Néant",
+		"description": "Armure : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grand_oeuvre_5": {
+		"title": "Grand œuvre du Néant",
+		"description": "Minage : +3 % de vitesse. Ferme « Architecte » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"architecte_5": {
+		"title": "Architecte du Néant",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité) ; recul des explosions : 5 % en moins. Ferme « Grand œuvre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur_5": {
+		"title": "Ingénieur du Néant",
+		"description": "Minage : +1 % de vitesse ; outils : +0,5 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
 					"operation": "addition"
 				}
 			}
@@ -356,22 +1552,43 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"architecte": {
-		"title": "Architecte",
-		"description": "Hache et pelle : +20 % de vitesse.",
+	"bras_articule_6": {
+		"title": "Bras articulé stellaire",
+		"description": "Minage : +1 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:diamond_shovel"
+				"item": "minecraft:piston"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"batisseur_6": {
+		"title": "Bâtisseur stellaire",
+		"description": "Haches : +8 % de vitesse de base ; pelles : +8 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:axe_speed",
-					"value": 0.2,
+					"value": 0.08,
 					"operation": "multiply_base"
 				}
 			},
@@ -379,29 +1596,255 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:shovel_speed",
-					"value": 0.2,
+					"value": 0.08,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"maitre_batisseur": {
-		"title": "Maître bâtisseur",
-		"description": "Vitesse de minage : +10 %.",
+	"manutention_6": {
+		"title": "Manutention stellaire",
+		"description": "Portée sur les créatures : +0,1 bloc.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:beacon"
+				"item": "minecraft:minecart"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.entity_interaction_range",
+					"value": 0.1,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"prudence_6": {
+		"title": "Prudence stellaire",
+		"description": "Recul des explosions : 5 % en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"charpentier_6": {
+		"title": "Charpentier stellaire",
+		"description": "Haches : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_planks"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"echafaudeur_6": {
+		"title": "Échafaudeur stellaire",
+		"description": "Chute : +0,4 bloc sans dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.4,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"isolant_6": {
+		"title": "Isolant stellaire",
+		"description": "Brûlure : 5 % moins longue.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:water_bucket"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"terrassier_6": {
+		"title": "Terrassier stellaire",
+		"description": "Pelles : +3 % de vitesse de base.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"monte_charge_6": {
+		"title": "Monte-charge stellaire",
+		"description": "Accroupi : +0,04 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.04,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"blindage_6": {
+		"title": "Blindage stellaire",
+		"description": "Armure : +0,5.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_bars"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"grand_oeuvre_6": {
+		"title": "Grand œuvre stellaire",
+		"description": "Minage : +4 % de vitesse. Ferme « Architecte » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"cost": 5,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:breaking_speed",
-					"value": 0.1,
+					"value": 0.04,
 					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"architecte_6": {
+		"title": "Architecte stellaire",
+		"description": "Outils : +1 de vitesse (comme l'Efficacité) ; recul des explosions : 5 % en moins. Ferme « Grand œuvre » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "addition"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.explosion_knockback_resistance",
+					"value": 0.05,
+					"operation": "addition"
+				}
+			}
+		]
+	},
+	"ingenieur_6": {
+		"title": "Ingénieur stellaire",
+		"description": "Minage : +1 % de vitesse ; outils : +0,5 de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:breaking_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
+					"operation": "addition"
 				}
 			}
 		]

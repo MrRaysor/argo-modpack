@@ -1,7 +1,7 @@
 {
 	"lien": {
 		"title": "Lien",
-		"description": "Créatures apprivoisées : +5 % de dégâts.",
+		"description": "Créatures apprivoisées : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -14,7 +14,28 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.05,
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute": {
+		"title": "Meute",
+		"description": "Créatures apprivoisées : +3 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
@@ -22,7 +43,7 @@
 	},
 	"garde_du_corps": {
 		"title": "Garde du corps",
-		"description": "Créatures apprivoisées : 5 % de dégâts subis en moins.",
+		"description": "Créatures apprivoisées : 3 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -35,7 +56,7 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_resistance",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
@@ -43,7 +64,7 @@
 	},
 	"cavalier": {
 		"title": "Cavalier",
-		"description": "Montures : +5 % de vitesse.",
+		"description": "Montures : +3 % de vitesse.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -56,19 +77,19 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:mount_speed",
-					"value": 0.05,
+					"value": 0.03,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"meute": {
-		"title": "Meute",
-		"description": "Créatures apprivoisées : +5 % de dégâts.",
+	"crocs": {
+		"title": "Crocs",
+		"description": "Créatures apprivoisées : +3 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:lead"
+				"item": "minecraft:bone_block"
 			}
 		},
 		"cost": 2,
@@ -77,7 +98,183 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"caparacon": {
+		"title": "Caparaçon",
+		"description": "Créatures apprivoisées : 3 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eperons": {
+		"title": "Éperons",
+		"description": "Montures : +3 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute": {
+		"title": "Chasse en meute",
+		"description": "Créatures apprivoisées : +3 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite": {
+		"title": "Fidélité",
+		"description": "Créatures apprivoisées : 3 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"soins_de_campagne": {
+		"title": "Soins de campagne",
+		"description": "Soins reçus : +3 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute": {
+		"title": "Chef de meute",
+		"description": "Créatures apprivoisées : +5 % de dégâts. Ferme la voie du protecteur.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
 					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"protecteur": {
+		"title": "Protecteur",
+		"description": "Créatures apprivoisées : 5 % de dégâts subis en moins. Ferme la voie du chef de meute.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer": {
+		"title": "Écuyer",
+		"description": "Montures : +4 % de vitesse ; vous : marche +2 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
@@ -95,9 +292,93 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"lien_fort": {
-		"title": "Lien fort",
-		"description": "Créatures apprivoisées : +8 % de dégâts.",
+	"lien_2": {
+		"title": "Lien de braise",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute_2": {
+		"title": "Meute de braise",
+		"description": "Créatures apprivoisées : +1,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps_2": {
+		"title": "Garde du corps de braise",
+		"description": "Créatures apprivoisées : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier_2": {
+		"title": "Cavalier de braise",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"crocs_2": {
+		"title": "Crocs de braise",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -110,36 +391,15 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.08,
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"bouclier_vivant": {
-		"title": "Bouclier vivant",
-		"description": "Créatures apprivoisées : 8 % de dégâts subis en moins.",
-		"icon": {
-			"type": "item",
-			"data": {
-				"item": "minecraft:diamond_horse_armor"
-			}
-		},
-		"cost": 2,
-		"rewards": [
-			{
-				"type": "puffish_skills:attribute",
-				"data": {
-					"attribute": "puffish_attributes:tamed_resistance",
-					"value": 0.08,
-					"operation": "multiply_base"
-				}
-			}
-		]
-	},
-	"galop": {
-		"title": "Galop",
-		"description": "Montures : +8 % de vitesse.",
+	"caparacon_2": {
+		"title": "Caparaçon de braise",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -151,16 +411,100 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:mount_speed",
-					"value": 0.08,
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"alpha": {
-		"title": "Alpha",
-		"description": "Créatures apprivoisées : +7 % de dégâts.",
+	"eperons_2": {
+		"title": "Éperons de braise",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute_2": {
+		"title": "Chasse en meute de braise",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite_2": {
+		"title": "Fidélité de braise",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"soins_de_campagne_2": {
+		"title": "Soins de campagne de braise",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute_2": {
+		"title": "Chef de meute de braise",
+		"description": "Créatures apprivoisées : +2 % de dégâts. Ferme « Protecteur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -173,7 +517,57 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.07,
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"protecteur_2": {
+		"title": "Protecteur de braise",
+		"description": "Créatures apprivoisées : 2 % de dégâts subis en moins. Ferme « Chef de meute » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer_2": {
+		"title": "Écuyer de braise",
+		"description": "Montures : +1 % de vitesse ; vous : marche +0,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -191,13 +585,181 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"soin_meute": {
-		"title": "Soin de la meute",
+	"lien_3": {
+		"title": "Lien de givre",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute_3": {
+		"title": "Meute de givre",
+		"description": "Créatures apprivoisées : +1,5 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps_3": {
+		"title": "Garde du corps de givre",
+		"description": "Créatures apprivoisées : 1,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier_3": {
+		"title": "Cavalier de givre",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"crocs_3": {
+		"title": "Crocs de givre",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"caparacon_3": {
+		"title": "Caparaçon de givre",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eperons_3": {
+		"title": "Éperons de givre",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute_3": {
+		"title": "Chasse en meute de givre",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite_3": {
+		"title": "Fidélité de givre",
 		"description": "Vos compagnons proches regagnent 1 point de vie toutes les 5 s.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:glistering_melon_slice"
+				"item": "minecraft:cookie"
 			}
 		},
 		"cost": 3,
@@ -210,13 +772,34 @@
 			}
 		]
 	},
-	"lien_runique": {
-		"title": "Lien runique",
-		"description": "Compagnons : +6 % de dégâts.",
+	"soins_de_campagne_3": {
+		"title": "Soins de campagne de givre",
+		"description": "Soins reçus : +1 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:lead"
+				"item": "minecraft:leather_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute_3": {
+		"title": "Chef de meute de givre",
+		"description": "Créatures apprivoisées : +2 % de dégâts. Ferme « Protecteur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
 			}
 		},
 		"cost": 3,
@@ -225,7 +808,57 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.06,
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"protecteur_3": {
+		"title": "Protecteur de givre",
+		"description": "Créatures apprivoisées : 2 % de dégâts subis en moins. Ferme « Chef de meute » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer_3": {
+		"title": "Écuyer de givre",
+		"description": "Montures : +1 % de vitesse ; vous : marche +0,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -243,9 +876,219 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"protecteur": {
-		"title": "Protecteur",
-		"description": "Compagnons : 7 % de dégâts subis en moins.",
+	"lien_4": {
+		"title": "Lien crépusculaire",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute_4": {
+		"title": "Meute crépusculaire",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps_4": {
+		"title": "Garde du corps crépusculaire",
+		"description": "Créatures apprivoisées : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier_4": {
+		"title": "Cavalier crépusculaire",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"crocs_4": {
+		"title": "Crocs crépusculaire",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"caparacon_4": {
+		"title": "Caparaçon crépusculaire",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eperons_4": {
+		"title": "Éperons crépusculaire",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute_4": {
+		"title": "Chasse en meute crépusculaire",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite_4": {
+		"title": "Fidélité crépusculaire",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"soins_de_campagne_4": {
+		"title": "Soins de campagne crépusculaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute_4": {
+		"title": "Chef de meute crépusculaire",
+		"description": "Créatures apprivoisées : +2,5 % de dégâts. Ferme « Protecteur » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
@@ -257,20 +1100,41 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "puffish_attributes:tamed_resistance",
-					"value": 0.07,
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.025,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"galop_vif": {
-		"title": "Galop vif",
-		"description": "Montures : +6 % de vitesse.",
+	"protecteur_4": {
+		"title": "Protecteur crépusculaire",
+		"description": "Créatures apprivoisées : 2,5 % de dégâts subis en moins. Ferme « Chef de meute » de ce palier.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:saddle"
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer_4": {
+		"title": "Écuyer crépusculaire",
+		"description": "Montures : +1 % de vitesse ; vous : marche +0,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
 			}
 		},
 		"cost": 4,
@@ -279,7 +1143,15 @@
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:mount_speed",
-					"value": 0.06,
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -297,16 +1169,184 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"fidele": {
-		"title": "Fidèle",
+	"lien_5": {
+		"title": "Lien du Néant",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"meute_5": {
+		"title": "Meute du Néant",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:name_tag"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps_5": {
+		"title": "Garde du corps du Néant",
+		"description": "Créatures apprivoisées : 2 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier_5": {
+		"title": "Cavalier du Néant",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"crocs_5": {
+		"title": "Crocs du Néant",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"caparacon_5": {
+		"title": "Caparaçon du Néant",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eperons_5": {
+		"title": "Éperons du Néant",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute_5": {
+		"title": "Chasse en meute du Néant",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite_5": {
+		"title": "Fidélité du Néant",
 		"description": "Un coup fatal laisse votre compagnon en vie (une fois toutes les 10 min par compagnon).",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:totem_of_undying"
+				"item": "minecraft:cookie"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:tag",
@@ -316,22 +1356,93 @@
 			}
 		]
 	},
-	"lien_eternel": {
-		"title": "Lien éternel",
-		"description": "Compagnons : +7 % de dégâts.",
+	"soins_de_campagne_5": {
+		"title": "Soins de campagne du Néant",
+		"description": "Soins reçus : +1 %.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:name_tag"
+				"item": "minecraft:leather_horse_armor"
 			}
 		},
-		"cost": 5,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute_5": {
+		"title": "Chef de meute du Néant",
+		"description": "Créatures apprivoisées : +2,5 % de dégâts. Ferme « Protecteur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"cost": 4,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.07,
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"protecteur_5": {
+		"title": "Protecteur du Néant",
+		"description": "Créatures apprivoisées : 2,5 % de dégâts subis en moins. Ferme « Chef de meute » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer_5": {
+		"title": "Écuyer du Néant",
+		"description": "Montures : +1 % de vitesse ; vous : marche +0,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}
@@ -349,43 +1460,282 @@
 		"cost": 0,
 		"rewards": []
 	},
-	"chef_de_meute": {
-		"title": "Chef de meute",
-		"description": "Compagnons : +7 % de dégâts.",
+	"lien_6": {
+		"title": "Lien stellaire",
+		"description": "Créatures apprivoisées : +2 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
 				"item": "minecraft:bone"
 			}
 		},
-		"cost": 6,
+		"cost": 3,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_damage",
-					"value": 0.07,
+					"value": 0.02,
 					"operation": "multiply_base"
 				}
 			}
 		]
 	},
-	"rempart_vivant": {
-		"title": "Rempart vivant",
-		"description": "Compagnons : 10 % de dégâts subis en moins.",
+	"meute_6": {
+		"title": "Meute stellaire",
+		"description": "Créatures apprivoisées : +2,5 % de dégâts.",
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:armadillo_scute"
+				"item": "minecraft:name_tag"
 			}
 		},
-		"cost": 8,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"garde_du_corps_6": {
+		"title": "Garde du corps stellaire",
+		"description": "Créatures apprivoisées : 2,5 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_horse_armor"
+			}
+		},
+		"cost": 2,
 		"rewards": [
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
 					"attribute": "puffish_attributes:tamed_resistance",
-					"value": 0.1,
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"cavalier_6": {
+		"title": "Cavalier stellaire",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"crocs_6": {
+		"title": "Crocs stellaire",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"caparacon_6": {
+		"title": "Caparaçon stellaire",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"eperons_6": {
+		"title": "Éperons stellaire",
+		"description": "Montures : +1 % de vitesse.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:carrot_on_a_stick"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chasse_en_meute_6": {
+		"title": "Chasse en meute stellaire",
+		"description": "Créatures apprivoisées : +1 % de dégâts.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_hide"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"fidelite_6": {
+		"title": "Fidélité stellaire",
+		"description": "Créatures apprivoisées : 1 % de dégâts subis en moins.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cookie"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"soins_de_campagne_6": {
+		"title": "Soins de campagne stellaire",
+		"description": "Soins reçus : +1 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_horse_armor"
+			}
+		},
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:healing",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"chef_de_meute_6": {
+		"title": "Chef de meute stellaire",
+		"description": "Créatures apprivoisées : +3 % de dégâts. Ferme « Protecteur » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wolf_armor"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_damage",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"protecteur_6": {
+		"title": "Protecteur stellaire",
+		"description": "Créatures apprivoisées : 3 % de dégâts subis en moins. Ferme « Chef de meute » de ce palier.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_horse_armor"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:tamed_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		]
+	},
+	"ecuyer_6": {
+		"title": "Écuyer stellaire",
+		"description": "Montures : +1 % de vitesse ; vous : marche +0,5 %.",
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_carrot"
+			}
+		},
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.005,
 					"operation": "multiply_base"
 				}
 			}

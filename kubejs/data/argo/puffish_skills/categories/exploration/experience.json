@@ -2,9 +2,9 @@
 	"experience_per_level": {
 		"type": "expression",
 		"data": {
-			"expression": "20 + 5 * level"
+			"expression": "40 + 10 * level"
 		}
 	},
-	"level_limit": 60,
+	"level_limit": 150,
 	"sources": []
 }

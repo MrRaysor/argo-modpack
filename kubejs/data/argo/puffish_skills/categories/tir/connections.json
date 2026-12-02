@@ -10,96 +10,332 @@
 				"carreau"
 			],
 			[
-				"arc",
-				"tireur"
-			],
-			[
-				"carreau",
-				"tireur"
-			],
-			[
-				"palier_2",
-				"fleche_lourde"
-			],
-			[
-				"fleche_lourde",
-				"arc_long"
-			],
-			[
-				"fleche_lourde",
-				"arbalete_lourde"
-			],
-			[
-				"arc_long",
-				"oeil_de_faucon"
-			],
-			[
-				"arbalete_lourde",
-				"oeil_de_faucon"
-			],
-			[
-				"palier_3",
+				"oeil",
 				"visee"
 			],
 			[
-				"visee",
-				"arc_composite"
+				"arc",
+				"bandaison"
+			],
+			[
+				"carreau",
+				"vireton"
 			],
 			[
 				"visee",
-				"arbalete_composite"
+				"souffle_retenu"
 			],
 			[
-				"arc_composite",
-				"tireur_embusque"
+				"bandaison",
+				"arc_long"
 			],
 			[
-				"arbalete_composite",
-				"tireur_embusque"
+				"vireton",
+				"brise_maille"
+			],
+			[
+				"souffle_retenu",
+				"flecheur"
+			],
+			[
+				"arc_long",
+				"archer"
+			],
+			[
+				"brise_maille",
+				"arbaletrier"
+			],
+			[
+				"flecheur",
+				"chasseur"
+			],
+			[
+				"palier_2",
+				"oeil_2"
+			],
+			[
+				"oeil_2",
+				"arc_2"
+			],
+			[
+				"oeil_2",
+				"carreau_2"
+			],
+			[
+				"oeil_2",
+				"visee_2"
+			],
+			[
+				"arc_2",
+				"bandaison_2"
+			],
+			[
+				"carreau_2",
+				"vireton_2"
+			],
+			[
+				"visee_2",
+				"souffle_retenu_2"
+			],
+			[
+				"bandaison_2",
+				"arc_long_2"
+			],
+			[
+				"vireton_2",
+				"brise_maille_2"
+			],
+			[
+				"souffle_retenu_2",
+				"flecheur_2"
+			],
+			[
+				"arc_long_2",
+				"maitrise_arc_2"
+			],
+			[
+				"brise_maille_2",
+				"maitrise_arbalete_2"
+			],
+			[
+				"flecheur_2",
+				"chasseur_2"
+			],
+			[
+				"palier_3",
+				"oeil_3"
+			],
+			[
+				"oeil_3",
+				"arc_3"
+			],
+			[
+				"oeil_3",
+				"carreau_3"
+			],
+			[
+				"oeil_3",
+				"visee_3"
+			],
+			[
+				"arc_3",
+				"bandaison_3"
+			],
+			[
+				"carreau_3",
+				"vireton_3"
+			],
+			[
+				"visee_3",
+				"souffle_retenu_3"
+			],
+			[
+				"bandaison_3",
+				"arc_long_3"
+			],
+			[
+				"vireton_3",
+				"brise_maille_3"
+			],
+			[
+				"souffle_retenu_3",
+				"flecheur_3"
+			],
+			[
+				"arc_long_3",
+				"maitrise_arc_3"
+			],
+			[
+				"brise_maille_3",
+				"maitrise_arbalete_3"
+			],
+			[
+				"flecheur_3",
+				"chasseur_3"
 			],
 			[
 				"palier_4",
-				"tir_precis"
+				"oeil_4"
 			],
 			[
-				"tir_precis",
-				"arc_tendu"
+				"oeil_4",
+				"arc_4"
 			],
 			[
-				"tir_precis",
-				"carreau_lourd"
+				"oeil_4",
+				"carreau_4"
+			],
+			[
+				"oeil_4",
+				"visee_4"
+			],
+			[
+				"arc_4",
+				"bandaison_4"
+			],
+			[
+				"carreau_4",
+				"vireton_4"
+			],
+			[
+				"visee_4",
+				"souffle_retenu_4"
+			],
+			[
+				"bandaison_4",
+				"arc_long_4"
+			],
+			[
+				"vireton_4",
+				"brise_maille_4"
+			],
+			[
+				"souffle_retenu_4",
+				"flecheur_4"
+			],
+			[
+				"arc_long_4",
+				"maitrise_arc_4"
+			],
+			[
+				"brise_maille_4",
+				"maitrise_arbalete_4"
+			],
+			[
+				"flecheur_4",
+				"chasseur_4"
 			],
 			[
 				"palier_5",
-				"oeil_d_aigle"
+				"oeil_5"
 			],
 			[
-				"oeil_d_aigle",
-				"arc_de_guerre"
+				"oeil_5",
+				"arc_5"
 			],
 			[
-				"oeil_d_aigle",
-				"arbalete_de_siege"
+				"oeil_5",
+				"carreau_5"
+			],
+			[
+				"oeil_5",
+				"visee_5"
+			],
+			[
+				"arc_5",
+				"bandaison_5"
+			],
+			[
+				"carreau_5",
+				"vireton_5"
+			],
+			[
+				"visee_5",
+				"souffle_retenu_5"
+			],
+			[
+				"bandaison_5",
+				"arc_long_5"
+			],
+			[
+				"vireton_5",
+				"brise_maille_5"
+			],
+			[
+				"souffle_retenu_5",
+				"flecheur_5"
+			],
+			[
+				"arc_long_5",
+				"maitrise_arc_5"
+			],
+			[
+				"brise_maille_5",
+				"maitrise_arbalete_5"
+			],
+			[
+				"flecheur_5",
+				"chasseur_5"
 			],
 			[
 				"palier_6",
-				"tireur_d_elite"
+				"oeil_6"
 			],
 			[
-				"tireur_d_elite",
-				"arc_legendaire"
+				"oeil_6",
+				"arc_6"
 			],
 			[
-				"tireur_d_elite",
-				"arbalete_legendaire"
+				"oeil_6",
+				"carreau_6"
 			],
 			[
-				"arc_legendaire",
-				"oeil_divin"
+				"oeil_6",
+				"visee_6"
 			],
 			[
-				"arbalete_legendaire",
-				"oeil_divin"
+				"arc_6",
+				"bandaison_6"
+			],
+			[
+				"carreau_6",
+				"vireton_6"
+			],
+			[
+				"visee_6",
+				"souffle_retenu_6"
+			],
+			[
+				"bandaison_6",
+				"arc_long_6"
+			],
+			[
+				"vireton_6",
+				"brise_maille_6"
+			],
+			[
+				"souffle_retenu_6",
+				"flecheur_6"
+			],
+			[
+				"arc_long_6",
+				"maitrise_arc_6"
+			],
+			[
+				"brise_maille_6",
+				"maitrise_arbalete_6"
+			],
+			[
+				"flecheur_6",
+				"chasseur_6"
+			]
+		]
+	},
+	"exclusive": {
+		"bidirectional": [
+			[
+				"arbaletrier",
+				"archer"
+			],
+			[
+				"maitrise_arbalete_2",
+				"maitrise_arc_2"
+			],
+			[
+				"maitrise_arbalete_3",
+				"maitrise_arc_3"
+			],
+			[
+				"maitrise_arbalete_4",
+				"maitrise_arc_4"
+			],
+			[
+				"maitrise_arbalete_5",
+				"maitrise_arc_5"
+			],
+			[
+				"maitrise_arbalete_6",
+				"maitrise_arc_6"
 			]
 		]
 	}

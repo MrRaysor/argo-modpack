@@ -6,98 +6,413 @@
 		"root": true
 	},
 	"batisseur": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "batisseur"
 	},
-	"maitre_oeuvre": {
-		"x": 20,
+	"manutention": {
+		"x": 0,
 		"y": 36,
-		"definition": "maitre_oeuvre"
+		"definition": "manutention"
 	},
-	"marchepied": {
-		"x": 0,
+	"prudence": {
+		"x": 40,
+		"y": 36,
+		"definition": "prudence"
+	},
+	"maitre_oeuvre": {
+		"x": -40,
 		"y": 72,
-		"definition": "marchepied"
-	},
-	"palier_2": {
-		"x": 0,
-		"y": 138,
-		"definition": "palier_2"
-	},
-	"grue": {
-		"x": 0,
-		"y": 174,
-		"definition": "grue"
-	},
-	"charpentier": {
-		"x": -20,
-		"y": 210,
-		"definition": "charpentier"
-	},
-	"demolisseur": {
-		"x": 20,
-		"y": 210,
-		"definition": "demolisseur"
-	},
-	"palier_3": {
-		"x": 0,
-		"y": 276,
-		"definition": "palier_3"
+		"definition": "maitre_oeuvre"
 	},
 	"echafaudeur": {
 		"x": 0,
-		"y": 312,
+		"y": 72,
 		"definition": "echafaudeur"
 	},
-	"charpentier_2": {
-		"x": 0,
-		"y": 348,
-		"definition": "charpentier_2"
+	"isolant": {
+		"x": 40,
+		"y": 72,
+		"definition": "isolant"
 	},
-	"palier_4": {
-		"x": 0,
-		"y": 414,
-		"definition": "palier_4"
+	"terrassier": {
+		"x": -40,
+		"y": 108,
+		"definition": "terrassier"
 	},
-	"pas_de_loup": {
+	"monte_charge": {
 		"x": 0,
-		"y": 450,
-		"definition": "pas_de_loup"
+		"y": 108,
+		"definition": "monte_charge"
 	},
-	"demolisseur_2": {
-		"x": 0,
-		"y": 486,
-		"definition": "demolisseur_2"
+	"blindage": {
+		"x": 40,
+		"y": 108,
+		"definition": "blindage"
 	},
-	"palier_5": {
-		"x": 0,
-		"y": 552,
-		"definition": "palier_5"
-	},
-	"bras_long": {
-		"x": 0,
-		"y": 588,
-		"definition": "bras_long"
-	},
-	"couvreur": {
-		"x": 0,
-		"y": 624,
-		"definition": "couvreur"
-	},
-	"palier_6": {
-		"x": 0,
-		"y": 690,
-		"definition": "palier_6"
+	"marchepied": {
+		"x": -40,
+		"y": 144,
+		"definition": "marchepied"
 	},
 	"architecte": {
 		"x": 0,
-		"y": 726,
+		"y": 144,
 		"definition": "architecte"
 	},
-	"maitre_batisseur": {
+	"ingenieur": {
+		"x": 40,
+		"y": 144,
+		"definition": "ingenieur"
+	},
+	"palier_2": {
 		"x": 0,
-		"y": 762,
-		"definition": "maitre_batisseur"
+		"y": 210,
+		"definition": "palier_2"
+	},
+	"bras_articule_2": {
+		"x": 0,
+		"y": 246,
+		"definition": "bras_articule_2"
+	},
+	"batisseur_2": {
+		"x": -40,
+		"y": 282,
+		"definition": "batisseur_2"
+	},
+	"manutention_2": {
+		"x": 0,
+		"y": 282,
+		"definition": "manutention_2"
+	},
+	"prudence_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "prudence_2"
+	},
+	"charpentier_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "charpentier_2"
+	},
+	"echafaudeur_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "echafaudeur_2"
+	},
+	"isolant_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "isolant_2"
+	},
+	"terrassier_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "terrassier_2"
+	},
+	"monte_charge_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "monte_charge_2"
+	},
+	"blindage_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "blindage_2"
+	},
+	"grand_oeuvre_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "grand_oeuvre_2"
+	},
+	"architecte_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "architecte_2"
+	},
+	"ingenieur_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "ingenieur_2"
+	},
+	"palier_3": {
+		"x": 0,
+		"y": 456,
+		"definition": "palier_3"
+	},
+	"bras_articule_3": {
+		"x": 0,
+		"y": 492,
+		"definition": "bras_articule_3"
+	},
+	"batisseur_3": {
+		"x": -40,
+		"y": 528,
+		"definition": "batisseur_3"
+	},
+	"manutention_3": {
+		"x": 0,
+		"y": 528,
+		"definition": "manutention_3"
+	},
+	"prudence_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "prudence_3"
+	},
+	"charpentier_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "charpentier_3"
+	},
+	"echafaudeur_3": {
+		"x": 0,
+		"y": 564,
+		"definition": "echafaudeur_3"
+	},
+	"isolant_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "isolant_3"
+	},
+	"terrassier_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "terrassier_3"
+	},
+	"monte_charge_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "monte_charge_3"
+	},
+	"blindage_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "blindage_3"
+	},
+	"grand_oeuvre_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "grand_oeuvre_3"
+	},
+	"architecte_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "architecte_3"
+	},
+	"ingenieur_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "ingenieur_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 702,
+		"definition": "palier_4"
+	},
+	"bras_articule_4": {
+		"x": 0,
+		"y": 738,
+		"definition": "bras_articule_4"
+	},
+	"batisseur_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "batisseur_4"
+	},
+	"manutention_4": {
+		"x": 0,
+		"y": 774,
+		"definition": "manutention_4"
+	},
+	"prudence_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "prudence_4"
+	},
+	"charpentier_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "charpentier_4"
+	},
+	"echafaudeur_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "echafaudeur_4"
+	},
+	"isolant_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "isolant_4"
+	},
+	"terrassier_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "terrassier_4"
+	},
+	"monte_charge_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "monte_charge_4"
+	},
+	"blindage_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "blindage_4"
+	},
+	"grand_oeuvre_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "grand_oeuvre_4"
+	},
+	"architecte_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "architecte_4"
+	},
+	"ingenieur_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "ingenieur_4"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 948,
+		"definition": "palier_5"
+	},
+	"bras_articule_5": {
+		"x": 0,
+		"y": 984,
+		"definition": "bras_articule_5"
+	},
+	"batisseur_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "batisseur_5"
+	},
+	"manutention_5": {
+		"x": 0,
+		"y": 1020,
+		"definition": "manutention_5"
+	},
+	"prudence_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "prudence_5"
+	},
+	"charpentier_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "charpentier_5"
+	},
+	"echafaudeur_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "echafaudeur_5"
+	},
+	"isolant_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "isolant_5"
+	},
+	"terrassier_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "terrassier_5"
+	},
+	"monte_charge_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "monte_charge_5"
+	},
+	"blindage_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "blindage_5"
+	},
+	"grand_oeuvre_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "grand_oeuvre_5"
+	},
+	"architecte_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "architecte_5"
+	},
+	"ingenieur_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "ingenieur_5"
+	},
+	"palier_6": {
+		"x": 0,
+		"y": 1194,
+		"definition": "palier_6"
+	},
+	"bras_articule_6": {
+		"x": 0,
+		"y": 1230,
+		"definition": "bras_articule_6"
+	},
+	"batisseur_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "batisseur_6"
+	},
+	"manutention_6": {
+		"x": 0,
+		"y": 1266,
+		"definition": "manutention_6"
+	},
+	"prudence_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "prudence_6"
+	},
+	"charpentier_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "charpentier_6"
+	},
+	"echafaudeur_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "echafaudeur_6"
+	},
+	"isolant_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "isolant_6"
+	},
+	"terrassier_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "terrassier_6"
+	},
+	"monte_charge_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "monte_charge_6"
+	},
+	"blindage_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "blindage_6"
+	},
+	"grand_oeuvre_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "grand_oeuvre_6"
+	},
+	"architecte_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "architecte_6"
+	},
+	"ingenieur_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "ingenieur_6"
 	}
 }

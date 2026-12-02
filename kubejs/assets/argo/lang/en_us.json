@@ -67,5 +67,7 @@
   "argo.hordes.debut.acte5": "The Void overflows: an End horde is coming!",
   "argo.hordes.debut.acte6": "Creatures from the stars are swarming: a horde is coming!",
   "argo.hordes.fin": "Dawn breaks: the horde retreats.",
-  "item.argo.plaque_eternium": "Eternium Plate"
+  "item.argo.plaque_eternium": "Eternium Plate",
+  "block.argo.oeuvre_trophee": "The Work",
+  "item.argo.oeuvre_piece": "Piece of the Work"
 }

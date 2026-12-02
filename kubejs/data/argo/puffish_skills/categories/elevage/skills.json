@@ -6,93 +6,413 @@
 		"root": true
 	},
 	"croissance": {
-		"x": -20,
+		"x": -40,
 		"y": 36,
 		"definition": "croissance"
 	},
 	"boucher": {
-		"x": 20,
+		"x": 0,
 		"y": 36,
 		"definition": "boucher"
 	},
+	"berger": {
+		"x": 40,
+		"y": 36,
+		"definition": "berger"
+	},
 	"troupeau": {
-		"x": 0,
+		"x": -40,
 		"y": 72,
 		"definition": "troupeau"
 	},
+	"saigneur": {
+		"x": 0,
+		"y": 72,
+		"definition": "saigneur"
+	},
+	"vacher": {
+		"x": 40,
+		"y": 72,
+		"definition": "vacher"
+	},
+	"pepiniere": {
+		"x": -40,
+		"y": 108,
+		"definition": "pepiniere"
+	},
+	"charcutier": {
+		"x": 0,
+		"y": 108,
+		"definition": "charcutier"
+	},
+	"soigneur": {
+		"x": 40,
+		"y": 108,
+		"definition": "soigneur"
+	},
+	"eleveur": {
+		"x": -40,
+		"y": 144,
+		"definition": "eleveur"
+	},
+	"maitre_boucher": {
+		"x": 0,
+		"y": 144,
+		"definition": "maitre_boucher"
+	},
+	"gardien_troupeau": {
+		"x": 40,
+		"y": 144,
+		"definition": "gardien_troupeau"
+	},
 	"palier_2": {
 		"x": 0,
-		"y": 138,
+		"y": 210,
 		"definition": "palier_2"
 	},
-	"troupeau_2": {
+	"jumeaux_2": {
 		"x": 0,
-		"y": 174,
-		"definition": "troupeau_2"
+		"y": 246,
+		"definition": "jumeaux_2"
 	},
 	"croissance_2": {
-		"x": -20,
-		"y": 210,
+		"x": -40,
+		"y": 282,
 		"definition": "croissance_2"
 	},
 	"boucher_2": {
-		"x": 20,
-		"y": 210,
+		"x": 0,
+		"y": 282,
 		"definition": "boucher_2"
+	},
+	"vacher_2": {
+		"x": 40,
+		"y": 282,
+		"definition": "vacher_2"
+	},
+	"troupeau_2": {
+		"x": -40,
+		"y": 318,
+		"definition": "troupeau_2"
+	},
+	"saigneur_2": {
+		"x": 0,
+		"y": 318,
+		"definition": "saigneur_2"
+	},
+	"soigneur_2": {
+		"x": 40,
+		"y": 318,
+		"definition": "soigneur_2"
+	},
+	"pepiniere_2": {
+		"x": -40,
+		"y": 354,
+		"definition": "pepiniere_2"
+	},
+	"charcutier_2": {
+		"x": 0,
+		"y": 354,
+		"definition": "charcutier_2"
+	},
+	"bon_air_2": {
+		"x": 40,
+		"y": 354,
+		"definition": "bon_air_2"
+	},
+	"eleveur_2": {
+		"x": -40,
+		"y": 390,
+		"definition": "eleveur_2"
+	},
+	"maitre_boucher_2": {
+		"x": 0,
+		"y": 390,
+		"definition": "maitre_boucher_2"
+	},
+	"tondeur_2": {
+		"x": 40,
+		"y": 390,
+		"definition": "tondeur_2"
 	},
 	"palier_3": {
 		"x": 0,
-		"y": 276,
+		"y": 456,
 		"definition": "palier_3"
 	},
-	"tondeur": {
+	"jumeaux_3": {
 		"x": 0,
-		"y": 312,
-		"definition": "tondeur"
-	},
-	"troupeau_3": {
-		"x": 0,
-		"y": 348,
-		"definition": "troupeau_3"
-	},
-	"palier_4": {
-		"x": 0,
-		"y": 414,
-		"definition": "palier_4"
+		"y": 492,
+		"definition": "jumeaux_3"
 	},
 	"croissance_3": {
-		"x": 0,
-		"y": 450,
+		"x": -40,
+		"y": 528,
 		"definition": "croissance_3"
 	},
 	"boucher_3": {
 		"x": 0,
-		"y": 486,
+		"y": 528,
 		"definition": "boucher_3"
 	},
-	"palier_5": {
-		"x": 0,
-		"y": 552,
-		"definition": "palier_5"
+	"vacher_3": {
+		"x": 40,
+		"y": 528,
+		"definition": "vacher_3"
 	},
-	"troupeau_4": {
+	"troupeau_3": {
+		"x": -40,
+		"y": 564,
+		"definition": "troupeau_3"
+	},
+	"saigneur_3": {
 		"x": 0,
-		"y": 588,
-		"definition": "troupeau_4"
+		"y": 564,
+		"definition": "saigneur_3"
+	},
+	"soigneur_3": {
+		"x": 40,
+		"y": 564,
+		"definition": "soigneur_3"
+	},
+	"pepiniere_3": {
+		"x": -40,
+		"y": 600,
+		"definition": "pepiniere_3"
+	},
+	"charcutier_3": {
+		"x": 0,
+		"y": 600,
+		"definition": "charcutier_3"
+	},
+	"bon_air_3": {
+		"x": 40,
+		"y": 600,
+		"definition": "bon_air_3"
+	},
+	"eleveur_3": {
+		"x": -40,
+		"y": 636,
+		"definition": "eleveur_3"
+	},
+	"maitre_boucher_3": {
+		"x": 0,
+		"y": 636,
+		"definition": "maitre_boucher_3"
+	},
+	"tondeur_3": {
+		"x": 40,
+		"y": 636,
+		"definition": "tondeur_3"
+	},
+	"palier_4": {
+		"x": 0,
+		"y": 702,
+		"definition": "palier_4"
+	},
+	"jumeaux_4": {
+		"x": 0,
+		"y": 738,
+		"definition": "jumeaux_4"
+	},
+	"croissance_4": {
+		"x": -40,
+		"y": 774,
+		"definition": "croissance_4"
 	},
 	"boucher_4": {
 		"x": 0,
-		"y": 624,
+		"y": 774,
 		"definition": "boucher_4"
+	},
+	"vacher_4": {
+		"x": 40,
+		"y": 774,
+		"definition": "vacher_4"
+	},
+	"troupeau_4": {
+		"x": -40,
+		"y": 810,
+		"definition": "troupeau_4"
+	},
+	"saigneur_4": {
+		"x": 0,
+		"y": 810,
+		"definition": "saigneur_4"
+	},
+	"soigneur_4": {
+		"x": 40,
+		"y": 810,
+		"definition": "soigneur_4"
+	},
+	"pepiniere_4": {
+		"x": -40,
+		"y": 846,
+		"definition": "pepiniere_4"
+	},
+	"charcutier_4": {
+		"x": 0,
+		"y": 846,
+		"definition": "charcutier_4"
+	},
+	"bon_air_4": {
+		"x": 40,
+		"y": 846,
+		"definition": "bon_air_4"
+	},
+	"eleveur_4": {
+		"x": -40,
+		"y": 882,
+		"definition": "eleveur_4"
+	},
+	"maitre_boucher_4": {
+		"x": 0,
+		"y": 882,
+		"definition": "maitre_boucher_4"
+	},
+	"tondeur_4": {
+		"x": 40,
+		"y": 882,
+		"definition": "tondeur_4"
+	},
+	"palier_5": {
+		"x": 0,
+		"y": 948,
+		"definition": "palier_5"
+	},
+	"jumeaux_5": {
+		"x": 0,
+		"y": 984,
+		"definition": "jumeaux_5"
+	},
+	"croissance_5": {
+		"x": -40,
+		"y": 1020,
+		"definition": "croissance_5"
+	},
+	"boucher_5": {
+		"x": 0,
+		"y": 1020,
+		"definition": "boucher_5"
+	},
+	"vacher_5": {
+		"x": 40,
+		"y": 1020,
+		"definition": "vacher_5"
+	},
+	"troupeau_5": {
+		"x": -40,
+		"y": 1056,
+		"definition": "troupeau_5"
+	},
+	"saigneur_5": {
+		"x": 0,
+		"y": 1056,
+		"definition": "saigneur_5"
+	},
+	"soigneur_5": {
+		"x": 40,
+		"y": 1056,
+		"definition": "soigneur_5"
+	},
+	"pepiniere_5": {
+		"x": -40,
+		"y": 1092,
+		"definition": "pepiniere_5"
+	},
+	"charcutier_5": {
+		"x": 0,
+		"y": 1092,
+		"definition": "charcutier_5"
+	},
+	"bon_air_5": {
+		"x": 40,
+		"y": 1092,
+		"definition": "bon_air_5"
+	},
+	"eleveur_5": {
+		"x": -40,
+		"y": 1128,
+		"definition": "eleveur_5"
+	},
+	"maitre_boucher_5": {
+		"x": 0,
+		"y": 1128,
+		"definition": "maitre_boucher_5"
+	},
+	"tondeur_5": {
+		"x": 40,
+		"y": 1128,
+		"definition": "tondeur_5"
 	},
 	"palier_6": {
 		"x": 0,
-		"y": 690,
+		"y": 1194,
 		"definition": "palier_6"
 	},
-	"tondeur_2": {
+	"jumeaux_6": {
 		"x": 0,
-		"y": 726,
-		"definition": "tondeur_2"
+		"y": 1230,
+		"definition": "jumeaux_6"
+	},
+	"croissance_6": {
+		"x": -40,
+		"y": 1266,
+		"definition": "croissance_6"
+	},
+	"boucher_6": {
+		"x": 0,
+		"y": 1266,
+		"definition": "boucher_6"
+	},
+	"vacher_6": {
+		"x": 40,
+		"y": 1266,
+		"definition": "vacher_6"
+	},
+	"troupeau_6": {
+		"x": -40,
+		"y": 1302,
+		"definition": "troupeau_6"
+	},
+	"saigneur_6": {
+		"x": 0,
+		"y": 1302,
+		"definition": "saigneur_6"
+	},
+	"soigneur_6": {
+		"x": 40,
+		"y": 1302,
+		"definition": "soigneur_6"
+	},
+	"pepiniere_6": {
+		"x": -40,
+		"y": 1338,
+		"definition": "pepiniere_6"
+	},
+	"charcutier_6": {
+		"x": 0,
+		"y": 1338,
+		"definition": "charcutier_6"
+	},
+	"bon_air_6": {
+		"x": 40,
+		"y": 1338,
+		"definition": "bon_air_6"
+	},
+	"eleveur_6": {
+		"x": -40,
+		"y": 1374,
+		"definition": "eleveur_6"
+	},
+	"maitre_boucher_6": {
+		"x": 0,
+		"y": 1374,
+		"definition": "maitre_boucher_6"
+	},
+	"tondeur_6": {
+		"x": 40,
+		"y": 1374,
+		"definition": "tondeur_6"
 	}
 }

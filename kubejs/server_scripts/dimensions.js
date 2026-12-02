@@ -48,3 +48,29 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityT
   event.setCanceled(true)
   refuses.forEach(j => j.setStatusMessage(Text.gold(regle[1])))
 })
+
+// Portail du Nether éteint tant que personne n'a ouvert l'acte II (journal du serveur de l'hôte, 2026-12-02 : gel de
+// 4,5 s). En 1.21.1, le jeu crée le portail d'arrivée et génère le Nether autour avant de demander le voyage : le refus
+// ci-dessus venait après coup. Le portail ne s'allume que si un joueur connecté a l'étape argo_acte2 (elle s'ouvre pour
+// toute l'équipe) ; sinon, les joueurs à 16 blocs reçoivent le même message qu'au voyage refusé.
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.level.BlockEvent$PortalSpawnEvent'), event => {
+  try {
+    let niveau = event.getLevel()
+    if (niveau.isClientSide()) return
+    let ouvert = false
+    niveau.server.players.forEach(p => { if (p.stages.has('argo_acte2')) ouvert = true })
+    if (ouvert) return
+    event.setCanceled(true)
+    let pos = event.getPos()
+    console.info('dimensions : portail du Nether resté éteint en ' + pos.getX() + ' ' + pos.getY() + ' ' + pos.getZ()
+      + ' (étape argo_acte2 absente)')
+    niveau.players.forEach(p => {
+      let dx = Number(p.getX()) - pos.getX() - 0.5
+      let dy = Number(p.getY()) - pos.getY() - 0.5
+      let dz = Number(p.getZ()) - pos.getZ() - 0.5
+      if (dx * dx + dy * dy + dz * dz <= 256) p.setStatusMessage(Text.gold(ARGO_DIMENSIONS['minecraft:the_nether'][1]))
+    })
+  } catch (err) {
+    console.error('dimensions (portail) : ' + err)
+  }
+})
