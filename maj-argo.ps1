@@ -14,7 +14,7 @@ $CurseForge = Join-Path $env:USERPROFILE "curseforge\minecraft"
 
 function Fin([string]$message) {
     Write-Host $message
-    Read-Host "Appuie sur Entree pour fermer" | Out-Null
+    if (-not $env:ARGO_SANS_PAUSE) { Read-Host "Appuie sur Entree pour fermer" | Out-Null }
 }
 
 try {
@@ -77,7 +77,9 @@ try {
     Write-Host "Mise a jour d'Argo..."
     Push-Location $Instance
     try {
-        & $java -jar $jar -s client $Pack
+        $options = @("-s", "client")
+        if ($env:ARGO_SANS_FENETRE) { $options += "-g" }  # essais : pas de fenetre
+        & $java -jar $jar @options $Pack
         $code = $LASTEXITCODE
     } finally {
         Pop-Location
