@@ -73,7 +73,17 @@ try {
         Invoke-WebRequest -UseBasicParsing -Uri $Bootstrap -OutFile $jar
     }
 
-    # 4. Mise a jour (seuls les fichiers changes sont telecharges ; une fenetre s'ouvre si un mod
+    # 4. Mods retires du pack depuis une version publiee : l'installeur ne supprime que les fichiers qu'il a poses
+    #    lui-meme ; ceux venus du zip importe resteraient, et le serveur refuserait la connexion
+    $Retires = @("StructureCompass-*.jar")
+    foreach ($motif in $Retires) {
+        foreach ($f in Get-ChildItem (Join-Path $Instance "mods") -Filter $motif -File -ErrorAction SilentlyContinue) {
+            Remove-Item -LiteralPath $f.FullName -Force
+            Write-Host "Retire (n'est plus dans le pack) : $($f.Name)"
+        }
+    }
+
+    # 5. Mise a jour (seuls les fichiers changes sont telecharges ; une fenetre s'ouvre si un mod
     #    doit etre telecharge a la main : suivre son lien, le fichier est repris tout seul)
     Write-Host "Mise a jour d'Argo..."
     Push-Location $Instance
