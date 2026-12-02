@@ -12,8 +12,8 @@
 		{
 			id: "5C7BA9A9612D4AA9"
 			linked_quest: "23522211574D68B7"
-			x: 12.0d
-			y: 24.0d
+			x: 8.25d
+			y: 10.75d
 		}
 	]
 	quests: [
@@ -40,7 +40,7 @@
 				}
 			]
 			x: 0.0d
-			y: 2.25d
+			y: 1.875d
 		}
 		{
 			dependencies: ["255DC6FEF0BD8BAF"]
@@ -65,8 +65,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["255DC6FEF0BD8BAF"]
@@ -99,7 +99,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 1.5d
 			y: 0.0d
 		}
 		{
@@ -125,8 +125,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 1.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["255DC6FEF0BD8BAF"]
@@ -159,8 +159,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.5d
+			x: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1C80EFD08F0A0FE4", "59B31C2D59053182"]
@@ -185,8 +185,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.25d
+			x: 3.0d
+			y: 1.875d
 		}
 		{
 			dependencies: ["0878C79406C15C8B"]
@@ -202,6 +202,7 @@
 					xp: 1000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "493E415B19D302B9"
@@ -212,8 +213,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.25d
+			x: 4.5d
+			y: 1.875d
 		}
 		{
 			icon: {
@@ -228,8 +229,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "4459267F9DB7C2E5"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -253,8 +254,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 6.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["51AA5DABBD6014A5", "59B31C2D59053182"]
@@ -279,8 +280,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 7.5d
+			x: 8.25d
+			y: 0.0d
 		}
 		{
 			icon: {
@@ -304,8 +305,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 6.75d
+			y: 1.25d
 		}
 		{
 			icon: {
@@ -337,8 +338,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 1.5d
+			x: 8.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -363,8 +364,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 3.0d
+			x: 9.75d
+			y: 1.25d
 		}
 		{
 			icon: {
@@ -388,8 +389,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.5d
+			x: 6.75d
+			y: 2.5d
 		}
 		{
 			icon: {
@@ -413,8 +414,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 7.5d
+			x: 8.25d
+			y: 2.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -439,8 +440,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 9.0d
+			x: 9.75d
+			y: 2.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -465,8 +466,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 10.5d
+			x: 6.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -491,8 +492,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 12.0d
+			x: 8.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -517,8 +518,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 13.5d
+			x: 9.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -543,8 +544,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 15.0d
+			x: 6.75d
+			y: 5.0d
 		}
 		{
 			icon: {
@@ -569,7 +570,7 @@
 				}
 			]
 			x: 0.0d
-			y: 7.5d
+			y: 7.0d
 		}
 		{
 			icon: {
@@ -593,8 +594,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 9.0d
+			x: 1.5d
+			y: 7.0d
 		}
 		{
 			icon: {
@@ -618,8 +619,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.5d
+			x: 3.0d
+			y: 7.0d
 		}
 		{
 			icon: {
@@ -652,7 +653,7 @@
 				}
 			]
 			x: 0.0d
-			y: 12.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -677,8 +678,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 13.5d
+			x: 1.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -703,8 +704,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 16.5d
+			x: 3.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -730,7 +731,7 @@
 				}
 			]
 			x: 0.0d
-			y: 18.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -756,7 +757,7 @@
 				}
 			]
 			x: 0.0d
-			y: 15.0d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -781,8 +782,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 19.5d
+			x: 1.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -798,8 +799,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "7142F2518FFD3939"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -815,8 +816,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 21.0d
+			x: 3.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["30842CF5B4FBBA63", "1565F70CAAE19607"]
@@ -832,6 +833,7 @@
 					xp: 3000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "1BF61973D3D5D6FB"
@@ -842,8 +844,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 14.25d
+			x: 1.5d
+			y: 5.75d
 		}
 		{
 			icon: {
@@ -867,8 +869,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 18.0d
+			x: 6.75d
+			y: 12.0d
 		}
 		{
 			icon: {
@@ -892,8 +894,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 19.5d
+			x: 8.25d
+			y: 12.0d
 		}
 		{
 			icon: {
@@ -917,8 +919,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 21.0d
+			x: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["4A23CAE1CA16A78E", "59B31C2D59053182"]
@@ -943,8 +945,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 19.5d
+			x: 8.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -969,8 +971,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 22.5d
+			x: 6.75d
+			y: 9.5d
 		}
 		{
 			dependencies: ["037666E01ABC2BCA"]
@@ -995,8 +997,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 21.0d
+			x: 8.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["61D4936C39A046E0"]
@@ -1012,8 +1014,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:magie 1"
-					elevate_perms: true
 					id: "0817A19E8DB695CD"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1029,8 +1031,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 21.0d
+			x: 9.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["037666E01ABC2BCA"]
@@ -1055,8 +1057,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 22.5d
+			x: 8.25d
+			y: 9.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1081,8 +1083,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 24.0d
+			x: 9.75d
+			y: 12.0d
 		}
 		{
 			dependencies: ["23522211574D68B7", "61D4936C39A046E0"]
@@ -1107,8 +1109,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 22.5d
+			x: 9.75d
+			y: 9.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1133,8 +1135,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 25.5d
+			x: 6.75d
+			y: 13.25d
 		}
 		{
 			icon: {
@@ -1149,8 +1151,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "6AA52EAC4B7A175A"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1167,7 +1169,7 @@
 				}
 			]
 			x: 0.0d
-			y: 24.0d
+			y: 11.5d
 		}
 		{
 			icon: {
@@ -1191,8 +1193,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 25.5d
+			x: 1.5d
+			y: 11.5d
 		}
 		{
 			icon: {
@@ -1224,8 +1226,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 27.0d
+			x: 3.0d
+			y: 11.5d
 		}
 		{
 			icon: {
@@ -1249,8 +1251,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 28.5d
+			x: 4.5d
+			y: 11.5d
 		}
 		{
 			icon: {
@@ -1276,7 +1278,7 @@
 				}
 			]
 			x: 0.0d
-			y: 30.0d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1300,8 +1302,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 31.5d
+			x: 1.5d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1325,8 +1327,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 33.0d
+			x: 3.0d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1350,8 +1352,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 34.5d
+			x: 4.5d
+			y: 12.75d
 		}
 	]
 }

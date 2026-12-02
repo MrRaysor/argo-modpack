@@ -13,31 +13,31 @@
 			id: "5F30AE3EA249AC70"
 			linked_quest: "03B0BCAE13B5E68F"
 			x: 0.0d
-			y: 3.0d
+			y: 1.25d
 		}
 		{
 			id: "172A2C1F7EDEEDCA"
 			linked_quest: "7DC7C19BE11BC9BC"
 			x: 0.0d
-			y: 27.0d
+			y: 14.0d
 		}
 		{
 			id: "16DE84C21B90B568"
 			linked_quest: "6C37974FFFDA2D26"
-			x: 2.0d
-			y: 31.5d
+			x: 1.5d
+			y: 17.75d
 		}
 		{
 			id: "3F612FBB52939125"
 			linked_quest: "387C6F9A6B9DD49B"
-			x: 2.0d
-			y: 33.0d
+			x: 1.5d
+			y: 19.0d
 		}
 		{
 			id: "23AE62879488D4FF"
 			linked_quest: "430D7D20C58B845A"
-			x: 0.0d
-			y: 18.0d
+			x: 6.75d
+			y: 10.25d
 		}
 	]
 	quests: [
@@ -60,8 +60,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["66F734831B72A269"]
@@ -83,8 +83,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.25d
+			x: 3.0d
+			y: 0.625d
 		}
 		{
 			id: "49AB1787AD78B282"
@@ -105,8 +105,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 0.0d
+			y: 3.75d
 		}
 		{
 			id: "785843627153571C"
@@ -127,8 +127,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 1.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["785843627153571C"]
@@ -150,8 +150,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 3.75d
+			x: 3.0d
+			y: 1.875d
 		}
 		{
 			id: "1559E447C4A96A8C"
@@ -172,8 +172,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 6.0d
+			x: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["03B0BCAE13B5E68F"]
@@ -195,8 +195,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.5d
+			x: 1.5d
+			y: 2.5d
 		}
 		{
 			id: "534ECAD33A13855B"
@@ -217,7 +217,7 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
+			x: 6.75d
 			y: 0.0d
 		}
 		{
@@ -239,8 +239,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 1.5d
+			x: 8.25d
+			y: 0.0d
 		}
 		{
 			id: "7DF619475F0650E0"
@@ -252,6 +252,7 @@
 					xp: 500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "1185E443B2967759"
@@ -331,8 +332,8 @@
 					type: "observation"
 				}
 			]
-			x: 8.0d
-			y: 3.0d
+			x: 9.75d
+			y: 0.0d
 		}
 		{
 			id: "503F66FB2B8E7C92"
@@ -344,8 +345,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "4D53679B488243C6"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -381,8 +382,8 @@
 					type: "observation"
 				}
 			]
-			x: 8.0d
-			y: 4.5d
+			x: 11.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["03B0BCAE13B5E68F"]
@@ -412,8 +413,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 6.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["66F734831B72A269"]
@@ -436,8 +437,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 7.5d
+			x: 8.25d
+			y: 1.25d
 		}
 		{
 			id: "46D53703501768F3"
@@ -458,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 9.0d
+			x: 9.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["19E762A068D2FA06"]
@@ -482,8 +483,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 9.0d
+			x: 6.75d
+			y: 3.25d
 		}
 		{
 			dependencies: ["2B0B1B780F21B904"]
@@ -505,8 +506,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 9.75d
+			x: 8.25d
+			y: 3.875d
 		}
 		{
 			id: "33EE9C4F2B681500"
@@ -527,8 +528,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.5d
+			x: 6.75d
+			y: 4.5d
 		}
 		{
 			id: "4DE85C4689CC9453"
@@ -549,8 +550,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 12.0d
+			x: 6.75d
+			y: 5.75d
 		}
 		{
 			dependencies: ["4DE85C4689CC9453"]
@@ -572,8 +573,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 11.25d
+			x: 8.25d
+			y: 5.125d
 		}
 		{
 			dependencies: ["2014A6D28282C802"]
@@ -595,8 +596,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 10.5d
+			x: 9.75d
+			y: 4.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -609,8 +610,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:elevage 1"
-					elevate_perms: true
 					id: "66C0CA9FF11C54E9"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -626,8 +627,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 12.0d
+			x: 0.0d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -649,8 +650,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 13.5d
+			x: 1.5d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -672,8 +673,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 15.0d
+			x: 3.0d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -695,8 +696,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 16.5d
+			x: 4.5d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -718,8 +719,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 18.0d
+			x: 0.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -741,8 +742,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 19.5d
+			x: 1.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -764,8 +765,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 15.0d
+			x: 6.75d
+			y: 7.75d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -778,8 +779,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:elevage 1"
-					elevate_perms: true
 					id: "3B99911D2DAEB825"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -795,8 +796,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 16.5d
+			x: 6.75d
+			y: 9.0d
 		}
 		{
 			dependencies: ["070900F3AB0D0CCC"]
@@ -818,8 +819,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 15.75d
+			x: 8.25d
+			y: 8.375d
 		}
 		{
 			dependencies: ["3CDF2A2ECC2A8B35"]
@@ -841,8 +842,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 15.75d
+			x: 9.75d
+			y: 8.375d
 		}
 		{
 			dependencies: ["070900F3AB0D0CCC"]
@@ -864,8 +865,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 17.25d
+			x: 8.25d
+			y: 9.625d
 		}
 		{
 			dependencies: ["289011DF5E88E58C"]
@@ -878,6 +879,7 @@
 					xp: 4000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "6F785A9FCD4065D1"
@@ -888,8 +890,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 17.25d
+			x: 9.75d
+			y: 9.625d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -911,8 +913,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 21.0d
+			x: 1.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -932,8 +934,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 22.5d
+			x: 1.5d
+			y: 10.25d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -960,8 +962,8 @@
 					type: "structure"
 				}
 			]
-			x: 2.0d
-			y: 25.5d
+			x: 1.5d
+			y: 12.75d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1003,8 +1005,8 @@
 					type: "observation"
 				}
 			]
-			x: 2.0d
-			y: 24.0d
+			x: 1.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1024,8 +1026,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 27.0d
+			x: 1.5d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1047,8 +1049,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 28.5d
+			x: 1.5d
+			y: 15.25d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1061,6 +1063,7 @@
 					xp: 600
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					biome: "the_bumblezone:pollinated_fields"
@@ -1108,8 +1111,8 @@
 					type: "biome"
 				}
 			]
-			x: 2.0d
-			y: 30.0d
+			x: 1.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3EC90FB180F22C8E"]
@@ -1122,6 +1125,7 @@
 					xp: 1500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "the_bumblezone:structures/enter_all_structures"
@@ -1130,8 +1134,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 27.0d
+			x: 3.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1154,8 +1158,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 22.5d
+			x: 6.75d
+			y: 13.5d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1178,8 +1182,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 24.0d
+			x: 6.75d
+			y: 12.25d
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
@@ -1202,8 +1206,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 25.5d
+			x: 8.25d
+			y: 13.5d
 		}
 		{
 			dependencies: ["1BBC39F5ACB9E459"]
@@ -1226,8 +1230,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 27.0d
+			x: 9.75d
+			y: 13.5d
 		}
 		{
 			dependencies: ["357ACDEDA6506E91"]
@@ -1240,6 +1244,7 @@
 					xp: 600
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "the_bumblezone:armor/warrior_bee"
@@ -1248,8 +1253,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 24.75d
+			x: 8.25d
+			y: 12.25d
 		}
 		{
 			dependencies: ["387C6F9A6B9DD49B"]
@@ -1270,8 +1275,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
-			y: 30.0d
+			x: 6.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["1E69576F97EF96DA"]
@@ -1309,8 +1314,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 30.0d
+			x: 8.25d
+			y: 15.5d
 		}
 		{
 			dependencies: ["1DB35E9FBE170217"]
@@ -1348,8 +1353,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 30.0d
+			x: 9.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["39976CBFF7F80709"]
@@ -1375,8 +1380,8 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
-			y: 30.0d
+			x: 11.25d
+			y: 15.5d
 		}
 		{
 			dependencies: ["3CC322B33EA532BE", "59B31C2D59053182"]
@@ -1396,8 +1401,8 @@
 					type: "advancement"
 				}
 			]
-			x: 16.0d
-			y: 30.0d
+			x: 12.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["4776BA0FCFD71208"]
@@ -1429,8 +1434,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.0d
-			y: 30.0d
+			x: 14.25d
+			y: 15.5d
 		}
 		{
 			dependencies: ["26A98A8F3B4CDFA9", "1565F70CAAE19607"]
@@ -1450,8 +1455,8 @@
 					type: "advancement"
 				}
 			]
-			x: 20.0d
-			y: 30.0d
+			x: 15.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["3394B61A873C7E9F"]
@@ -1471,8 +1476,8 @@
 					type: "advancement"
 				}
 			]
-			x: 22.0d
-			y: 30.0d
+			x: 17.25d
+			y: 15.5d
 		}
 		{
 			dependencies: ["115779C24B7F7B75"]
@@ -1485,8 +1490,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "39088E8E02FDDAAB"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1500,8 +1505,8 @@
 					type: "advancement"
 				}
 			]
-			x: 24.0d
-			y: 30.0d
+			x: 18.75d
+			y: 15.5d
 		}
 		{
 			dependencies: ["2551EF45A85ED643"]
@@ -1522,8 +1527,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
-			y: 36.75d
+			x: 6.75d
+			y: 20.625d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1543,8 +1548,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 33.0d
+			x: 8.25d
+			y: 17.5d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1564,8 +1569,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 34.5d
+			x: 8.25d
+			y: 18.75d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1585,8 +1590,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 36.0d
+			x: 8.25d
+			y: 20.0d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1606,8 +1611,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 37.5d
+			x: 8.25d
+			y: 21.25d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1627,8 +1632,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 39.0d
+			x: 8.25d
+			y: 22.5d
 		}
 		{
 			dependencies: ["0E171945784D5310"]
@@ -1648,8 +1653,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 40.5d
+			x: 8.25d
+			y: 23.75d
 		}
 	]
 }

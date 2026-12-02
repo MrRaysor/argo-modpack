@@ -30,7 +30,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.75d
+			y: 0.625d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -53,8 +53,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 0.75d
+			x: 1.5d
+			y: 0.625d
 		}
 		{
 			dependencies: ["703A457D61A1BA9F"]
@@ -70,8 +70,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "5EC028B69EDA79F2"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -84,8 +84,8 @@
 					type: "dimension"
 				}
 			]
-			x: 4.0d
-			y: 0.75d
+			x: 3.0d
+			y: 0.625d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -108,7 +108,7 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -138,8 +138,8 @@
 					value: 1L
 				}
 			]
-			x: 6.0d
-			y: 1.5d
+			x: 4.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -163,8 +163,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 1.5d
+			x: 6.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["4ECF30765E91FCEC"]
@@ -180,8 +180,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:combat 1"
-					elevate_perms: true
 					id: "1F440C3966BA383A"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -206,8 +206,8 @@
 					value: 1L
 				}
 			]
-			x: 12.0d
-			y: 0.75d
+			x: 8.25d
+			y: 0.625d
 		}
 		{
 			dependencies: ["4ECF30765E91FCEC"]
@@ -220,8 +220,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:magie 1"
-					elevate_perms: true
 					id: "3A0837FF66040BEF"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -237,8 +237,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 2.25d
+			x: 8.25d
+			y: 1.875d
 		}
 		{
 			dependencies: ["01E6113B4DE380C9"]
@@ -263,7 +263,7 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 9.75d
 			y: 0.0d
 		}
 		{
@@ -280,6 +280,7 @@
 					xp: 2000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "518CAB5F314CCB57"
@@ -290,8 +291,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 1.5d
+			x: 9.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["01E6113B4DE380C9"]
@@ -307,6 +308,7 @@
 					xp: 3000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecraft:end/respawn_dragon"
@@ -315,8 +317,8 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
-			y: 3.0d
+			x: 9.75d
+			y: 2.5d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -339,8 +341,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 3.0d
+			x: 6.75d
+			y: 2.5d
 		}
 		{
 			dependencies: ["13E9674D2866A7C2"]
@@ -356,8 +358,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:defense 1"
-					elevate_perms: true
 					id: "0701AED269BB4DAE"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -382,8 +384,8 @@
 					value: 1L
 				}
 			]
-			x: 12.0d
-			y: 3.75d
+			x: 8.25d
+			y: 3.125d
 		}
 		{
 			dependencies: ["01E6113B4DE380C9", "61D6950C480FAAD6"]
@@ -400,88 +402,88 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:combat 1"
-					elevate_perms: true
 					id: "67BD2E298E8C94C3"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:tir 1"
-					elevate_perms: true
 					id: "2B8DE50E004E809A"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:magie 1"
-					elevate_perms: true
 					id: "4A246E3D2E495053"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:defense 1"
-					elevate_perms: true
 					id: "052061C224452188"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "41A9B4F5ED0EB660"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:minage 1"
-					elevate_perms: true
 					id: "0FAD90A5640CB940"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "1B135D6AAC7A8824"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:elevage 1"
-					elevate_perms: true
 					id: "0516A9DF75D28B04"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:dressage 1"
-					elevate_perms: true
 					id: "1BD3A0AC0B0862F2"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:cuisine 1"
-					elevate_perms: true
 					id: "5686FCEF4BF18CA9"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "3C8E491976045719"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -499,8 +501,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 4.5d
+			x: 9.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["01E6113B4DE380C9"]
@@ -525,7 +527,7 @@
 				}
 			]
 			x: 0.0d
-			y: 6.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["01E6113B4DE380C9"]
@@ -542,8 +544,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "13492CB96DECB0E6"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -557,7 +559,7 @@
 				}
 			]
 			x: 0.0d
-			y: 7.5d
+			y: 5.75d
 		}
 		{
 			dependencies: ["717FF8BE7C4F792C"]
@@ -580,8 +582,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 6.0d
+			x: 1.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["4CAA6FF6BE939DE2"]
@@ -594,6 +596,7 @@
 					xp: 2000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:end_city/conqueror"
@@ -602,8 +605,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 6.75d
+			x: 3.0d
+			y: 5.125d
 		}
 		{
 			dependencies: ["717FF8BE7C4F792C"]
@@ -616,8 +619,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "7364F6B80633778F"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -633,8 +636,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.5d
+			x: 1.5d
+			y: 3.25d
 		}
 		{
 			dependencies: ["717FF8BE7C4F792C"]
@@ -650,6 +653,7 @@
 					xp: 4000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecraft:end/levitate"
@@ -658,8 +662,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 7.5d
+			x: 1.5d
+			y: 5.75d
 		}
 		{
 			dependencies: ["717FF8BE7C4F792C"]
@@ -672,8 +676,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:elevage 1"
-					elevate_perms: true
 					id: "5FC7908D984DECA5"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -689,8 +693,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 9.0d
+			x: 1.5d
+			y: 7.0d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -704,8 +708,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "741762016CAD3568"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -718,8 +722,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 7.5d
+			x: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -742,8 +746,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 9.0d
+			x: 8.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -766,8 +770,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 10.5d
+			x: 9.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -782,13 +786,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:cuisine 1"
-					elevate_perms: true
 					id: "39215B396381F90C"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:void_fishing/void_reels"
@@ -797,8 +802,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 12.0d
+			x: 6.75d
+			y: 6.375d
 		}
 		{
 			dependencies: ["04D781AD63105B9E"]
@@ -814,6 +819,7 @@
 					xp: 1200
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:void_fishing/the_void_provides"
@@ -822,8 +828,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 11.25d
+			x: 8.25d
+			y: 5.75d
 		}
 		{
 			dependencies: ["04D781AD63105B9E"]
@@ -839,6 +845,7 @@
 					xp: 2000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:void_fishing/topped_off"
@@ -847,8 +854,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 12.75d
+			x: 8.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -871,8 +878,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 13.5d
+			x: 6.75d
+			y: 9.5d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -895,8 +902,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 15.0d
+			x: 8.25d
+			y: 9.5d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -914,13 +921,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "58D6CC8CEE2FF79D"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "69534802F094F02F"
@@ -973,8 +981,8 @@
 					type: "structure"
 				}
 			]
-			x: 10.0d
-			y: 16.5d
+			x: 9.75d
+			y: 9.5d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -995,7 +1003,7 @@
 				}
 			]
 			x: 0.0d
-			y: 12.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -1020,7 +1028,7 @@
 				}
 			]
 			x: 0.0d
-			y: 13.5d
+			y: 10.25d
 		}
 		{
 			dependencies: ["0F94498EB34BFA69"]
@@ -1043,8 +1051,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 13.5d
+			x: 1.5d
+			y: 10.25d
 		}
 		{
 			dependencies: ["7FB3889A9FDEDF27"]
@@ -1060,6 +1068,7 @@
 					xp: 1500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:exploration/shimmer/ambrosia"
@@ -1068,8 +1077,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 15.0d
+			x: 3.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["0F94498EB34BFA69"]
@@ -1092,8 +1101,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 15.0d
+			x: 1.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["3C99A9FFB1FC8EE3"]
@@ -1107,13 +1116,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:tir 1"
-					elevate_perms: true
 					id: "0298773054A70A12"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:eol/summon_empress"
@@ -1122,8 +1132,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 12.0d
+			x: 1.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["3AEAB0B641671829"]
@@ -1140,13 +1150,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:combat 1"
-					elevate_perms: true
 					id: "160A2B3076CB83ED"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:eol/fae_flayer"
@@ -1155,8 +1166,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 13.5d
+			x: 3.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -1170,8 +1181,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:magie 1"
-					elevate_perms: true
 					id: "611738A880E35C1D"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1186,7 +1197,7 @@
 				}
 			]
 			x: 0.0d
-			y: 15.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["5998ADC7398F0E05"]
@@ -1211,7 +1222,7 @@
 				}
 			]
 			x: 0.0d
-			y: 16.5d
+			y: 12.75d
 		}
 		{
 			dependencies: ["3E8D2233026038DF"]
@@ -1224,6 +1235,7 @@
 					xp: 3000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:dragons_den/obtain_dragonblade"
@@ -1232,8 +1244,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 16.5d
+			x: 1.5d
+			y: 12.75d
 		}
 		{
 			dependencies: ["19880487DB83AA85"]
@@ -1247,8 +1259,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "04D069B8BD2BEE7B"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1264,8 +1276,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 21.0d
+			x: 6.75d
+			y: 11.5d
 		}
 		{
 			dependencies: ["00513AC6E628E3E0"]
@@ -1282,13 +1294,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "19B511758B19660F"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "stellarity:husbandry/otherwordly_botanist"
@@ -1297,8 +1310,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 22.5d
+			x: 8.25d
+			y: 11.5d
 		}
 		{
 			dependencies: ["16D9EAF413874EF1"]
@@ -1312,8 +1325,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "041C65BFF94057E0"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1329,8 +1342,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 19.5d
+			x: 6.75d
+			y: 12.75d
 		}
 		{
 			dependencies: ["16D9EAF413874EF1"]
@@ -1344,8 +1357,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "4E90EFCBE816E454"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1361,8 +1374,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 22.5d
+			x: 8.25d
+			y: 12.75d
 		}
 		{
 			dependencies: ["5998ADC7398F0E05"]
@@ -1376,6 +1389,7 @@
 					xp: 2000
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "705FBA2030F5D79C"
@@ -1386,8 +1400,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 24.0d
+			x: 9.75d
+			y: 12.75d
 		}
 		{
 			dependencies: ["5998ADC7398F0E05"]
@@ -1401,6 +1415,7 @@
 					xp: 800
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "5E70B65F6758E3C2"
@@ -1411,8 +1426,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 25.5d
+			x: 6.75d
+			y: 14.0d
 		}
 	]
 }

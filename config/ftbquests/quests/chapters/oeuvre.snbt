@@ -26,7 +26,7 @@
 			shape: "hexagon"
 			tasks: [ ]
 			x: 0.0d
-			y: 8.25d
+			y: 6.875d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -51,13 +51,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "5B4BA189D808A6D9"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecraft:adventure/adventuring_time"
@@ -98,7 +99,7 @@
 					type: "dimension"
 				}
 			]
-			x: 2.0d
+			x: 1.5d
 			y: 0.0d
 		}
 		{
@@ -124,13 +125,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:combat 1"
-					elevate_perms: true
 					id: "6CE86B04666185DB"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					entity: "divinerpg:ancient_entity"
@@ -277,8 +279,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -303,13 +305,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "54559383C42712E9"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "1572CC39FE0D812C"
@@ -347,8 +350,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 1.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -373,13 +376,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "4660E0CCDD048F1F"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "7C9DA68504DFD910"
@@ -412,8 +416,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 4.5d
+			x: 1.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -438,13 +442,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:elevage 1"
-					elevate_perms: true
 					id: "75B15C3DDFA1C91E"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "15893A30CDF65F01"
@@ -489,8 +494,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 6.0d
+			x: 1.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -515,13 +520,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:agriculture 1"
-					elevate_perms: true
 					id: "1920AC11E971DBE2"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "5F7CFCDBDDBD3309"
@@ -556,8 +562,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 7.5d
+			x: 1.5d
+			y: 6.25d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -582,13 +588,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:cuisine 1"
-					elevate_perms: true
 					id: "7E36FCA0381FE168"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "farmersdelight:main/master_chef"
@@ -615,8 +622,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 9.0d
+			x: 1.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -641,13 +648,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:dressage 1"
-					elevate_perms: true
 					id: "27B49FB580040E60"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "argo:oeuvre/dragon_adulte"
@@ -668,8 +676,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 10.5d
+			x: 1.5d
+			y: 8.75d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -694,13 +702,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:dressage 1"
-					elevate_perms: true
 					id: "599C358DDAE75221"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "modulargolems:golems/max"
@@ -721,8 +730,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 12.0d
+			x: 1.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -747,13 +756,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:magie 1"
-					elevate_perms: true
 					id: "3A29DE0DFCB9B546"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "ars_nouveau:archmage_spell_book"
@@ -786,8 +796,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 13.5d
+			x: 1.5d
+			y: 11.25d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -812,13 +822,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "052DA76765ABA7AE"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecolonies:minecolonies/colony_population_75"
@@ -839,8 +850,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 15.0d
+			x: 1.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
@@ -865,13 +876,14 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "47E52EA11951C23E"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "aeronautics:head_in_the_clouds"
@@ -904,8 +916,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 16.5d
+			x: 1.5d
+			y: 13.75d
 		}
 		{
 			dependencies: ["6C1C8AE3617D5292", "1AE50FC704BE1AF5", "7B25B189E82F925B", "79B2FF7359F864E0", "430D7D20C58B845A", "69E81A77F75E3C49", "567E2CCDDD4562D0", "19C21769DE0BA6EF", "3CF63A503578481F", "7D2E755E604C6F59", "62FA61A5634CBC6F", "7CAE02BEF37B6090"]
@@ -927,8 +939,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
-			y: 8.25d
+			x: 3.0d
+			y: 6.875d
 		}
 		{
 			dependencies: ["042C8699C4EF13AC", "7BAC05BB581F3AAA"]
@@ -983,8 +995,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 8.25d
+			x: 4.5d
+			y: 6.875d
 		}
 	]
 }

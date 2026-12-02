@@ -12,8 +12,8 @@
 		{
 			id: "66EB7E6EFC73318E"
 			linked_quest: "62FA61A5634CBC6F"
-			x: 10.0d
-			y: 3.0d
+			x: 6.75d
+			y: 2.5d
 		}
 	]
 	quests: [
@@ -38,7 +38,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -63,7 +63,7 @@
 				}
 			]
 			x: 0.0d
-			y: 1.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["79D8B7D1D2BABAFC"]
@@ -86,8 +86,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 1.5d
+			x: 1.5d
+			y: 0.625d
 		}
 		{
 			dependencies: ["394DC8F0E594A2D3"]
@@ -110,8 +110,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 2.25d
+			x: 3.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -134,8 +134,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: 0.75d
+			x: 4.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -151,8 +151,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "124214BB3D87D7FE"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -166,8 +166,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: 2.25d
+			x: 4.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -190,8 +190,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: 3.75d
+			x: 4.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["79D8B7D1D2BABAFC"]
@@ -216,8 +216,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 1.5d
+			y: 1.875d
 		}
 		{
 			icon: {
@@ -241,8 +241,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.0d
+			x: 1.5d
+			y: 3.75d
 		}
 		{
 			icon: {
@@ -266,8 +266,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.5d
+			x: 3.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -291,7 +291,7 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
+			x: 6.75d
 			y: 0.0d
 		}
 		{
@@ -316,8 +316,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 1.5d
+			x: 6.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["622E54C3EFDE6410", "0EAA5A0C53C18006"]
@@ -341,8 +341,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 1.5d
+			x: 8.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2BDCE958077A10E8"]
@@ -365,8 +365,8 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
-			y: 1.5d
+			x: 9.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["4D1D2EE1F1789D25"]
@@ -382,8 +382,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:ingenierie 1"
-					elevate_perms: true
 					id: "2DF23933E882C50D"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -397,8 +397,8 @@
 					type: "advancement"
 				}
 			]
-			x: 16.0d
-			y: 1.5d
+			x: 11.25d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7BCB19912AA23823"]
@@ -421,8 +421,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.0d
-			y: 1.5d
+			x: 12.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -446,8 +446,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 6.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -471,8 +471,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 7.5d
+			x: 6.75d
+			y: 5.125d
 		}
 		{
 			dependencies: ["2D494773C8C768D9"]
@@ -495,8 +495,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 7.5d
+			x: 8.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -520,8 +520,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 9.0d
+			x: 6.75d
+			y: 6.375d
 		}
 		{
 			dependencies: ["2E587D453EBD55A5"]
@@ -544,8 +544,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 9.0d
+			x: 8.25d
+			y: 5.75d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -569,8 +569,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 10.5d
+			x: 8.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -594,8 +594,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 12.0d
+			x: 9.75d
+			y: 8.25d
 		}
 		{
 			dependencies: ["2E587D453EBD55A5"]
@@ -618,8 +618,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 10.5d
+			x: 8.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -644,7 +644,7 @@
 				}
 			]
 			x: 0.0d
-			y: 10.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["533FB4C77E2D4A6D"]
@@ -667,8 +667,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 10.5d
+			x: 1.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["31889469467ACB5B"]
@@ -691,8 +691,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 7.5d
+			x: 3.0d
+			y: 5.75d
 		}
 		{
 			dependencies: ["31889469467ACB5B"]
@@ -715,8 +715,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 9.0d
+			x: 3.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["31889469467ACB5B"]
@@ -739,8 +739,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 10.5d
+			x: 3.0d
+			y: 8.25d
 		}
 		{
 			dependencies: ["31889469467ACB5B"]
@@ -763,8 +763,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 12.0d
+			x: 3.0d
+			y: 9.5d
 		}
 		{
 			dependencies: ["113762A3BC59C571"]
@@ -780,6 +780,7 @@
 					xp: 500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecolonies:production/build_smeltery_3"
@@ -794,8 +795,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: 10.5d
+			x: 4.5d
+			y: 8.25d
 		}
 		{
 			dependencies: ["31889469467ACB5B"]
@@ -818,8 +819,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 13.5d
+			x: 3.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["79D8B7D1D2BABAFC"]
@@ -845,8 +846,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 18.75d
+			x: 6.75d
+			y: 13.375d
 		}
 		{
 			dependencies: ["25C7788D2192E512"]
@@ -869,8 +870,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 15.0d
+			x: 8.25d
+			y: 10.25d
 		}
 		{
 			dependencies: ["25C7788D2192E512"]
@@ -895,8 +896,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 16.5d
+			x: 8.25d
+			y: 11.5d
 		}
 		{
 			dependencies: ["25C7788D2192E512"]
@@ -919,8 +920,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 18.0d
+			x: 8.25d
+			y: 12.75d
 		}
 		{
 			dependencies: ["4B24F18882AB03C5"]
@@ -936,6 +937,7 @@
 					xp: 500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecolonies:minecolonies/undertaker_totem"
@@ -944,8 +946,8 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
-			y: 18.0d
+			x: 9.75d
+			y: 12.75d
 		}
 		{
 			dependencies: ["25C7788D2192E512"]
@@ -968,8 +970,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 19.5d
+			x: 8.25d
+			y: 14.0d
 		}
 		{
 			dependencies: ["06EAC16F9E8C6034"]
@@ -985,6 +987,7 @@
 					xp: 500
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecolonies:minecolonies/build_mysticalsite_5"
@@ -993,8 +996,8 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
-			y: 19.5d
+			x: 9.75d
+			y: 14.0d
 		}
 		{
 			dependencies: ["25C7788D2192E512", "59B31C2D59053182"]
@@ -1019,8 +1022,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 21.0d
+			x: 8.25d
+			y: 15.25d
 		}
 		{
 			dependencies: ["25C7788D2192E512", "59B31C2D59053182"]
@@ -1045,8 +1048,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 22.5d
+			x: 8.25d
+			y: 16.5d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -1071,7 +1074,7 @@
 				}
 			]
 			x: 0.0d
-			y: 19.5d
+			y: 15.25d
 		}
 		{
 			dependencies: ["0EF2961EA77B1FF2"]
@@ -1094,8 +1097,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 18.75d
+			x: 1.5d
+			y: 14.625d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -1120,7 +1123,7 @@
 				}
 			]
 			x: 0.0d
-			y: 18.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["24DBDF5602B0BA67"]
@@ -1137,8 +1140,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:defense 1"
-					elevate_perms: true
 					id: "6A45737EA78AA8B4"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1153,7 +1156,7 @@
 				}
 			]
 			x: 0.0d
-			y: 16.5d
+			y: 12.75d
 		}
 		{
 			dependencies: ["3751DEF25D4BDF83"]
@@ -1176,8 +1179,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 17.25d
+			x: 1.5d
+			y: 13.375d
 		}
 		{
 			dependencies: ["68597A05BD54B52A"]
@@ -1193,6 +1196,7 @@
 					xp: 600
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					advancement: "minecolonies:military/army_80"
@@ -1201,8 +1205,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 19.5d
+			x: 3.0d
+			y: 15.25d
 		}
 		{
 			icon: {
@@ -1227,7 +1231,7 @@
 				}
 			]
 			x: 0.0d
-			y: 21.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["6A13330CEAA075AC"]
@@ -1250,8 +1254,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 20.25d
+			x: 1.5d
+			y: 15.875d
 		}
 		{
 			icon: {
@@ -1266,8 +1270,8 @@
 				}
 				{
 					command: "/puffish_skills points add {p} argo:exploration 1"
-					elevate_perms: true
 					id: "5FAFCBF3BD21A297"
+					permission_level: 2
 					silent: true
 					team_reward: false
 					type: "command"
@@ -1287,7 +1291,7 @@
 				}
 			]
 			x: 0.0d
-			y: 22.5d
+			y: 17.75d
 		}
 		{
 			dependencies: ["10927FED4109659E"]
@@ -1303,6 +1307,7 @@
 					xp: 600
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "7BF44D44A6AB099C"
@@ -1320,8 +1325,8 @@
 					type: "structure"
 				}
 			]
-			x: 2.0d
-			y: 21.75d
+			x: 1.5d
+			y: 17.125d
 		}
 	]
 }

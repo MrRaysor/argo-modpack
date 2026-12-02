@@ -256,7 +256,7 @@
 	quest.09B2C0ABAD01BD45.quest_desc: ["Le prudentium ne suffit plus : les cultures de ressources demandent maintenant le feu des blazes. L'essence de tertium compte parmi les productions de la clé."]
 	quest.09B2C0ABAD01BD45.quest_subtitle: "Le troisième palier"
 	quest.09B2C0ABAD01BD45.title: "Essence de tertium"
-	quest.09BCAB6600489552.quest_desc: ["Le bâton charge longtemps, puis libère une explosion géante, et la pluie suit. Tirez loin de vos bases."]
+	quest.09BCAB6600489552.quest_desc: ["Le bâton charge longtemps, puis libère une explosion géante, et la pluie suit. Vos chunks revendiqués n'en souffrent pas ; ailleurs, tout ce qui est pris dans l'explosion disparaît."]
 	quest.09BCAB6600489552.quest_subtitle: "La condensation explosive"
 	quest.09BCAB6600489552.title: "Explosion !"
 	quest.0A1673B846F74A7B.quest_desc: ["Jetez un bloc près du brasero avant de lancer le rituel : pendant un temps, vous le verrez à travers toute la roche, proche ou lointain. Une essence de manipulation l'allonge à un quart d'heure."]
@@ -1348,7 +1348,7 @@
 	quest.31891E5E47477ED0.quest_desc: ["Lancée sur un bloc, elle allume une lumière qui ne s'éteint plus ; sur vous-même, elle vous donne la vision nocturne. Les grottes n'ont qu'à bien se tenir."]
 	quest.31891E5E47477ED0.quest_subtitle: "Plus besoin de torches"
 	quest.31891E5E47477ED0.title: "Que la lumière soit"
-	quest.3191670BE8AFBD37.quest_desc: ["Perle, or, fer : le dernier sort du compendium enterre ce qui l'entoure et brûle la terre. Lancez-le loin de ce qui vous est cher, la casse est réelle."]
+	quest.3191670BE8AFBD37.quest_desc: ["Perle, or, fer : le dernier sort du compendium enterre ce qui l'entoure et brûle la terre. La casse est réelle, sauf dans vos chunks revendiqués."]
 	quest.3191670BE8AFBD37.quest_subtitle: "Le dernier sort"
 	quest.3191670BE8AFBD37.title: "Ensevelir"
 	quest.31C05849ECF480AA.quest_desc: ["Gardez une créature ou une plante dans la longue-vue le temps que l'observation aboutisse : elle entre dans votre Guide de terrain (touche « Ouvrir le Guide de Terrain »). Les boss ne s'y inscrivent qu'une fois vaincus.", "", "Chacun tient son propre guide. Les créatures comptent pour les paliers de ce chapitre, les plantes non ; le premier de l'équipe à franchir un palier rapporte son trophée."]

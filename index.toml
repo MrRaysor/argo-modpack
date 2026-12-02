@@ -50,91 +50,91 @@ hash = "21f5729b316f41bcec297dd51d8f50c1bb044fa0a7ac7cdfc54c3ceec8c2747b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/abeilles.snbt"
-hash = "bb05c295a9d5e9f22594eee2644ee13c289605c341daf99f3c7ee1b4ac3f7b7c"
+hash = "862e82e76eb9c0a03e4c9df106af1360022a930a28ef5d245b5865f67f18b13e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte1.snbt"
-hash = "0f9bf12fd0443b30c11bdd5d94445128f7f25cb8bbd7c05c84906e7c47d26423"
+hash = "dc98f07ce88a4504a1e854d11980d233830a51cbcfb7156e0b19a14df7b73142"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte2.snbt"
-hash = "454db2592f50b54d2bf8c70fbbbbbed4792d00518ed7189a4dfbfbe873c9ceb0"
+hash = "fa8b8b1c7138d16940bb9a032ae7d55b6d3d525797e853e2378bcbe9a8077fda"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte3.snbt"
-hash = "3710657b158b9695f602df19cfee96d1ad3b7bf214bbd5022e2952196b9a088a"
+hash = "2a7979a54ca8dd63d60513b0f9ccfb6e776bee6b0bcacd8a1ee1953f33a61a31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte4.snbt"
-hash = "5f973317b8e707cdead8708583a793db29d866913b839f2f3ecda9090f8f513a"
+hash = "afc530d7d0923b257658b698aae240728d07eb3edfe77c3427c0c1695224d012"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte5.snbt"
-hash = "3168fbcb5fa29450ec0a4438d8d91db5cc2d7eb94c3c23173ed268c299a9f06b"
+hash = "5f4d310e9e4dec5f3ea2cd19a207b7e460516f28eac0b6e546d6c8bf2a66d6dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte6.snbt"
-hash = "d13378c5888a609510c6f1f09c0bd5a437acfd6225c0715db2a2a66101b1e105"
+hash = "2a591fd4697460cc89c09254699762869853e7e4d416a1780d1fd7cbe5751f59"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "42d9569cb487cccd22045494cf8bf83c474e71c79263ae40cca59cde8f2aee2f"
+hash = "f7acb44f7bfef36cc42a137a056794cd538ce02f14eb6ab9a7a43cfb9ec64ee4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/compagnons.snbt"
-hash = "62b9ff62e2c81a9aabf4136e678f72d16713def5f1ec36792e41f0dace206726"
+hash = "18d22b40f7f7fce662decb28d69363101d3d5fba38d2015879dbb3dcfc9bb7ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "6033825677801028eaf63fcfb6da6d00d21b6079e3fe4be321d3956ee1236768"
+hash = "59794097a33f1aa1b00414cd8bb68b917eae8bbf953275a0adfd578f76867ffd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/divinerpg.snbt"
-hash = "ff1bf2461ece52519568325b36504677aef1c58b509965dc42fb9c864c220dc6"
+hash = "a1d7fe1103c509e3a814740790f1d9674dd11026573e61293e54848ff33321e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons.snbt"
-hash = "2652d25c5a43c9759fc106ab8f45c6e282d370c94c26a94eb41f874c2eaea645"
+hash = "4274858880f398a4f0ce97f8e27012a9b9d4e1d7cd57384fad9e75c74a272582"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchantement.snbt"
-hash = "76e1723c793c1469346621f027b883550d155f2be29c4070785885e4edf8a469"
+hash = "9ca565da2765617f6e9845cb4bb01c215cc359cb84cf0e93b8fff25f1ac68950"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energie.snbt"
-hash = "c433b9a6ed0057818085ac83bc9940b7de449e6fe510721886f6079ace21560b"
+hash = "4a5628003e9f4e9e2f2a4c2f9d2a52a05e1a71fa71ca0424ef10dcf800f17bc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mahou.snbt"
-hash = "01e4b75035afccb6b7382b319c48a98eacb490f1c3f9a3bc5b7365ee28813086"
+hash = "d2366f21d7e56a8aa93d3b0190a0f6e63d101d51e26435b94ea969f57202c8a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "548dbab2b7da336a381ef5b1d7cfc5553c0184d53f613e91559bec1bdce5225e"
+hash = "76cf450ff9776044c2fb8daa79eb190b477c5be2bdf4ab1dddb8ac9deb92ad83"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecolonies.snbt"
-hash = "b8306c1680885ea3e8a0f837c153367c89296ad85735ff08cec0e4bd13ec80cb"
+hash = "b028af159ff0cdb0218d57ffeb8b9860daff3e70372a5f6eb7a58238b1bd8977"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical.snbt"
-hash = "86f2072ec78ef42cabb7138b0fac5abe1a91c93bfa000a42a018d8055bb7025d"
+hash = "ec04b78cd25635264cd6b9eecaa4bc8650a7fd21ef4f0c058799a5794b6391b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oeuvre.snbt"
-hash = "2c41093498480c25cde349766616fca7a1b857b7d7f72272cb2fcf5b9fca34a7"
+hash = "fced7db3413bef350416f92fb85fad405a4cfb9e1076b19f56969f9579ae8011"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/outils.snbt"
-hash = "693ac948c4e10642f6073d397747439ed4daa42201630db0a448f98b44418cb4"
+hash = "70b909217b3c845eeae1268fe025fa44532e1e64500255c07cb359839b69d932"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stockage.snbt"
-hash = "df0d0f7c557551145df2d1cfdb1269c33395e445916ab4e456580aa8a777b489"
+hash = "c13bee1330a4766389049a33e71a38abd8bc6585cdd95671802bc15a166c0991"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trophees.snbt"
-hash = "25a37c9aca7f1a1e4b35e28b9ece3fb929452220096461cc2c3387a57c1aac7e"
+hash = "20fbb76509f6c66f68d5f7db27dd206db6bcc74ca668d91b44ed595b4df573c9"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -142,11 +142,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d7f231df3a2b46269a872f96e9e3dd9fdc361f1dd909a6f509b129617e737698"
+hash = "fd1ae9c61ad7c64bf35fdbf15f1f23bb854b13b277afe974852c24f311395d8c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "d7f231df3a2b46269a872f96e9e3dd9fdc361f1dd909a6f509b129617e737698"
+hash = "fd1ae9c61ad7c64bf35fdbf15f1f23bb854b13b277afe974852c24f311395d8c"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -206,7 +206,7 @@ hash = "3abf1b347f3cf1c9cf047fbc8580b7564dce9f661138a49297a43c3edbe7e447"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "e7968307809476d6ef5f629e4489f8611a9f8c5732d94621c2fdaff20bf2e470"
+hash = "7225817ad3e956d7535e6749ad9c7f61a9b1ab3ad3222dcfbfe65bc374246109"
 
 [[files]]
 file = "config/reliquary-client.toml"
@@ -271,6 +271,38 @@ hash = "5a59b28bd6c3d02ed21925c232b86e67e343d4de688a6879df897b692e4e3ef6"
 [[files]]
 file = "kubejs/assets/argo/textures/item/cle_acte5.png"
 hash = "d6aa5ca1b0e879450ada120a7cda9671a55bbd5fb9dbb8b124f058b0b6c6d8b0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/eclat_oeuvre.png"
+hash = "0e64bcdece505a32f1aaac864f8cb829532799145fcd06bfea721bef2c3c74ad"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/objet_scelle.png"
+hash = "76be1140b39e0eac50881b39e2268cb67817dcb1214784a34d11df734b70a2ff"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/parchemin_oubli.png"
+hash = "dbb785d9adb542961afec9af92078ccee381abfbcd4dd83f22f52f4b9db5ce16"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/plaque_eternium.png"
+hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
+hash = "7ae34199d90b16c726aa6c036097925292fac7d9f7b61100e753650970692fc6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png.mcmeta"
+hash = "906e1e8734d7e6b3d69de0ae106c62067ccd574e13f6648f9c0c6a8dd1e9ce59"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
+hash = "7ae34199d90b16c726aa6c036097925292fac7d9f7b61100e753650970692fc6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png.mcmeta"
+hash = "906e1e8734d7e6b3d69de0ae106c62067ccd574e13f6648f9c0c6a8dd1e9ce59"
 
 [[files]]
 file = "kubejs/assets/pylons/lang/en_us.json"
@@ -1006,7 +1038,7 @@ hash = "85967a9b8c45d1dc987ef0b10c1edf0a74165ad541d2d71a07a797b878de2e4a"
 
 [[files]]
 file = "kubejs/startup_scripts/competences.js"
-hash = "14f81c92eb8dc08948270e7b57f843647bdd9b72b4ccd2e6f73802f0b062f4b6"
+hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
@@ -1018,15 +1050,15 @@ hash = "36e9f4c39d1b6a359add1216f8d88c1f3bfb3d367c44fe1a1625661a42a81d8b"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_eternium.js"
-hash = "0419858fc83708d8af939cc6297be5bf6880afa7b77b6dd7c17cb4226f3aa8d1"
+hash = "9241987db0332c39d9b9ac0e9a2713001796224bf5c9e753cbf48de1b032289f"
 
 [[files]]
 file = "kubejs/startup_scripts/oeuvre.js"
-hash = "5d6791a460d5f32b6ad17c21975803ed3037c1b5a52e887f1a9f8c2900240fcd"
+hash = "80db1b05d03ddebf1eedb2e6ec81749e59aba59ec5401bd935e72388d234e2ee"
 
 [[files]]
 file = "kubejs/startup_scripts/sceaux.js"
-hash = "7a292a5cbd9e420230101c1a678d1de97bb1840ed5f8b3bdd42b2d939412e307"
+hash = "5e6ef29106058b17a0832ff31429f90934a3c7913b25863f228e106dc20339ac"
 
 [[files]]
 file = "kubejs/startup_scripts/stellarity_jei.js"
@@ -1175,6 +1207,11 @@ metafile = true
 [[files]]
 file = "mods/companion.pw.toml"
 hash = "64bdbf000323918cc6e465303e1400ab8f167382f83c2432249d7a4d14279b82"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "6e7519fda96ab9b7d199cd9ba7d8c4098a60d2294445566383608ad85664d3be"
 metafile = true
 
 [[files]]
@@ -1775,6 +1812,11 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "f2c81cf494b7b6c1063563d7377224cf64b29e0b86bcf87bcf4da8eb79b9c800"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
 metafile = true
 
 [[files]]
