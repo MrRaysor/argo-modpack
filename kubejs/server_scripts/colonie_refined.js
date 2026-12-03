@@ -89,7 +89,12 @@ const argoBRTailler = (stockage, hutte, citoyen, modele, voulu) => {
   let n = Math.min(voulu, modele.getMaxStackSize())
   let cles = Object.keys(matieres)
   let besoin = cle => Math.ceil(n * matieres[cle].parts / blocs)
-  if (cles.some(cle => argoBRPrendre(stockage, matieres[cle].objet, besoin(cle), ArgoBRAction.SIMULATE) < besoin(cle))) return 0
+  // Autant de blocs que le réseau a de matières
+  cles.forEach(cle => {
+    let dispo = argoBRPrendre(stockage, matieres[cle].objet, n, ArgoBRAction.SIMULATE)
+    n = Math.min(n, Math.floor(dispo * blocs / matieres[cle].parts))
+  })
+  if (n <= 0) return 0
   let reste = argoBRRemettre(hutte, citoyen, modele.copyWithCount(n))
   n -= reste
   if (n > 0) cles.forEach(cle => argoBRPrendre(stockage, matieres[cle].objet, besoin(cle), ArgoBRAction.EXECUTE))
