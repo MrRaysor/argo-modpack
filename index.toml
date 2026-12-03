@@ -1683,7 +1683,7 @@ metafile = true
 
 [[files]]
 file = "mods/hybrid-api.pw.toml"
-hash = "97380d6b146a5a3dd439bdca058e9c7799282fa55831295ad214bf86be01a493"
+hash = "d2a5dbd90b927d700febdfb08bd2ce5ef1ab5684fa1eee5ca2dc5e1a412f6551"
 metafile = true
 
 [[files]]
