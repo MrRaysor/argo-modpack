@@ -13,10 +13,10 @@
 [jobs]
 	# Default: 500
 	# Range: > 0
-	blockMiningDelay = 500
+	blockMiningDelay = 167
 	# Default: 15
 	# Range: > 0
-	blockBuildingDelay = 15
+	blockBuildingDelay = 5
 	#for restaurant, netherworker
 	# Default: 5
 	# Range: > 0

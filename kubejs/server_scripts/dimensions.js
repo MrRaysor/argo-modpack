@@ -74,3 +74,28 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.level.BlockEve
     console.error('dimensions (portail) : ' + err)
   }
 })
+
+// Portails des autres dimensions (DivineRPG surtout) : là aussi, la dimension est générée avant que le jeu demande le
+// voyage, refusé plus haut (gel du serveur). Ces portails s'allument de plusieurs façons (globe de neige, horloge, objet
+// jeté au feu) : un joueur sans l'étape est plutôt tenu hors du portail, dont le compte à rebours ne démarre jamais.
+const argoPortailVers = (bloc, dimension) => {
+  let m = /^divinerpg:(\w+)_(portal|rift)$/.exec(bloc)
+  let cible = m ? 'divinerpg:' + m[1] : bloc === 'minecraft:nether_portal' ? 'minecraft:the_nether' : ''
+  return cible === dimension ? '' : cible
+}
+
+PlayerEvents.tick(event => {
+  let joueur = event.player
+  let passage = joueur.portalProcess
+  if (!passage) return
+  try {
+    let cible = argoPortailVers(String(joueur.level.getBlock(passage.getEntryPosition()).id), String(joueur.level.dimension))
+    let regle = ARGO_DIMENSIONS[cible]
+    if (!regle || joueur.stages.has(regle[0])) return
+    joueur.setPortalCooldown()
+    joueur.portalProcess = null
+    joueur.setStatusMessage(Text.gold(regle[1]))
+  } catch (err) {
+    console.error('dimensions (portail) : ' + err)
+  }
+})

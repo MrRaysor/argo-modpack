@@ -174,7 +174,7 @@ hash = "f61e4170b4cbbaa33b555f20a624db05244c577749e466dc69e01cd88eb27085"
 
 [[files]]
 file = "config/l2configs/l2hostility-server.toml"
-hash = "5b90c6bb9c6a3f6c8944a0f0c773b51e4b5eca1cb1dd4c7fd86d29f61c4021e6"
+hash = "f4b1432fed75a628d78452851673207899010761da4c1f46e713268aced84fd1"
 
 [[files]]
 file = "config/lunar-common.toml"
@@ -194,7 +194,7 @@ hash = "d4df05d32155578f707588ea04a2f6efba4b086bb90b316db00cb5d081503cc6"
 
 [[files]]
 file = "config/minecolonies_tweaks-server.toml"
-hash = "a29ed4399f3e375f653c9fbc1469448786a7e50628a19bb58c4ddeac616204cd"
+hash = "42d03021986f4e326e290b696366722cd905c49f1ce5dec12b1d90cc18aa6814"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -371,6 +371,10 @@ hash = "dbb785d9adb542961afec9af92078ccee381abfbcd4dd83f22f52f4b9db5ce16"
 [[files]]
 file = "kubejs/assets/argo/textures/item/plaque_eternium.png"
 hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
+
+[[files]]
+file = "kubejs/assets/hordes/lang/fr_fr.json"
+hash = "071872b92d3214b17599d997cd5568f8d900909b459f322dd1d2a813985fb245"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
@@ -961,8 +965,12 @@ file = "kubejs/data/l2complements/modulargolems_config/materials/totemic_gold.js
 hash = "1648d672f4019e51a27740d772aa0a0590cdfad2e59902bb3fd9c09d743b6d8b"
 
 [[files]]
+file = "kubejs/data/l2damagetracker/tags/damage_type/ignore_scaling.json"
+hash = "d46d88328179cae144de9abd617243bd9d3576d2dcafe7c8597c2c675c99ca81"
+
+[[files]]
 file = "kubejs/data/l2hostility/l2hostility_config/difficulty/argo_dimensions.json"
-hash = "8b7ba34f71d43db53498af7afd8acdeb94a5e906cbf6f6717d1a971e08b08d02"
+hash = "13c1f4286829cd04e3f6e81733e06b93a8a785e1851deccf6a9c72b380dc4037"
 
 [[files]]
 file = "kubejs/data/l2hostility/l2hostility_config/difficulty/end.json"
@@ -1061,6 +1069,10 @@ file = "kubejs/server_scripts/cles.js"
 hash = "93606d9eacd9958b390f9693546a5e809632a9deb1b74eb2ddf1464ee4de39b7"
 
 [[files]]
+file = "kubejs/server_scripts/colonie_stockage.js"
+hash = "78b8be4a7a3e8e26a74c0c2d911fa45096e7d082ed0e5c1b9343ebc27277ccb7"
+
+[[files]]
 file = "kubejs/server_scripts/competences.js"
 hash = "6a2464bb45c5f0ac518cdf3be16ebfc9ea6c6735a569e8453eeb57c420b04580"
 
@@ -1074,7 +1086,7 @@ hash = "21db73d5559f784f6459badc723847a7400d847067053e9d4cb87ecb61965cce"
 
 [[files]]
 file = "kubejs/server_scripts/dimensions.js"
-hash = "63b36bf859b815bf63a032b02a31e48d6134bf6dc28c63147ee55410d99629cc"
+hash = "35c8f0fafdcd08ff520fe28e0958391097e13181e930e9c7bd4829307c031d99"
 
 [[files]]
 file = "kubejs/server_scripts/echanges.js"
@@ -1101,12 +1113,20 @@ file = "kubejs/server_scripts/golems_portes.js"
 hash = "d4cfed0053762f72c3242ac1fedd65f8ff17fc36af6d1dda71c2674db1eead4b"
 
 [[files]]
+file = "kubejs/server_scripts/golems_table.js"
+hash = "f8cbf58055535f0a0924105da92b706bfebf7e07cd1b7519785f0cf46c3e0c20"
+
+[[files]]
 file = "kubejs/server_scripts/hordes.js"
 hash = "727cc2cff4f0218b1833468c4d5b07a7aba403ffcd77608fdc5844f7bc52a61b"
 
 [[files]]
 file = "kubejs/server_scripts/hordes_acte1.js"
 hash = "2e2ffa6f9ed66707c977df676e04442e8e2f1df7503e9b54bd6f48556ea3b405"
+
+[[files]]
+file = "kubejs/server_scripts/hordes_connexion.js"
+hash = "5858ebafaa1ccfb0076355ac106e0b6569d52d02beb3f7182009bbaac615f764"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
@@ -1135,6 +1155,10 @@ hash = "d477d136ab761c604b989129e5773e9d3d9a206f80f81b4bbd81dc3191e9be6c"
 [[files]]
 file = "kubejs/server_scripts/pylones.js"
 hash = "8f7fcafd9767f6e9d0f6276ca0495921d24c6abd8b40b05550041b362fa8125d"
+
+[[files]]
+file = "kubejs/server_scripts/reapparition.js"
+hash = "a814359e94892672af36dbd9c62bc68ead1ba2a77b611f9f2b1d3846782f0007"
 
 [[files]]
 file = "kubejs/server_scripts/recolte.js"

@@ -1,6 +1,415 @@
 {
   "biomeMap": {},
-  "levelDefaultTraits": {},
+  "levelDefaultTraits": {
+    "divinerpg:apalachia": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "divinerpg:skythern": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "divinerpg:mortum": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "divinerpg:arcana": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "minecraft:the_end": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:moon": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:moon_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:mars": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:mars_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:venus": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:venus_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:mercury": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:mercury_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:glacio": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:glacio_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "ad_astra:earth_orbit": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ],
+    "divinerpg:vethea": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 0.6,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
+    ]
+  },
   "levelMap": {
     "the_bumblezone:the_bumblezone": {
       "apply_chance": 1.0,

@@ -5,11 +5,11 @@ enableEquipmentDatapack = true
 [scaling]
 	# Default: 0.03
 	# Range: 0.0 ~ 1000.0
-	healthFactor = 0.03
+	healthFactor = 0.05
 	exponentialHealth = false
 	# Default: 0.02
 	# Range: 0.0 ~ 1000.0
-	damageFactor = 0.01
+	damageFactor = 0.02
 	exponentialDamage = false
 	# Default: 0.05
 	# Range: 0.0 ~ 1000.0

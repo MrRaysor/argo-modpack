@@ -1,0 +1,6 @@
+{
+  "message.hordes.TrySleep": "Une horde te traque, elle vient à minuit : impossible de dormir.",
+  "message.hordes.OtherPlayerTrySleep": "Une horde traque %1$s, elle vient à minuit : impossible de dormir.",
+  "message.hordes.EventStart": "Des hurlements : une horde approche.",
+  "message.hordes.EventEnd": "Le calme revient : la horde s'est retirée."
+}
