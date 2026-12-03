@@ -9,5 +9,5 @@
 	"background": "textures/gui/advancements/backgrounds/stone.png",
 	"unlocked_by_default": true,
 	"starting_points": 0,
-	"description": "Se gagne en fabriquant des objets des mods de machines."
+	"description": "Se gagne en fabriquant et en posant des machines, surtout le premier exemplaire de chacune."
 }

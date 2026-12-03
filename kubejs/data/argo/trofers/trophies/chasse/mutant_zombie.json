@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.chasse.mutant_zombie",
+    "color": "#5C8A3C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.chasse",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "mutantmonsters:mutant_zombie"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2F4A23",
+    "accent": "#5C8A3C"
+  }
+}

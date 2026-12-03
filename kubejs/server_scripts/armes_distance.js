@@ -47,6 +47,7 @@ const ArgoDistId = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const ArgoDistChunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
 const ArgoDistPosChunk = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
 const ArgoDistBloc = Java.loadClass('net.minecraft.core.BlockPos')
+const ArgoDistFentes = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 
 // Une exception dans un gestionnaire d'événement natif ferait tomber le serveur : rattrapée, écrite une fois
 const argoDistErreurs = {}
@@ -83,6 +84,15 @@ const argoDistTicks = (arc, objet, charge) => {
   return -1
 }
 
+// Plastron du squelette mutant (Mutant Monsters) : bande l'arc trois fois plus vite, 2 ticks de plus par tick jusqu'à la
+// pleine charge (20). Gardé pour l'arc ordinaire et ses flèches dès l'acte II (18 par seconde, plafond 29) ; avec les
+// arcs et flèches des mods, déjà au plafond de leur acte, c'est le temps réel qui compte.
+const argoDistReel = (joueur, arc, speciale, ecoule) => {
+  if (String(joueur.getItemBySlot(ArgoDistFentes.CHEST).id) !== 'mutantmonsters:mutant_skeleton_chestplate') return ecoule
+  if (String(arc.id) === 'minecraft:bow' && !speciale && joueur.stages.has('argo_acte2')) return ecoule
+  return ecoule <= 21 ? Math.ceil(ecoule / 3) : ecoule - 14
+}
+
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.player.ArrowLooseEvent'), event => {
   try {
     if (event.getLevel().isClientSide()) return
@@ -90,9 +100,11 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.player.
     let objet = arc.getItem()
     let charge = event.getCharge()
     let ticks = argoDistTicks(arc, objet, charge)
-    if (ticks < 0 || ticks >= charge) return
-    if (!argoDistSpeciale(argoDistMunition(event.getEntity(), arc, objet))) return
-    event.setCharge(ticks)
+    let ecoule = ticks < 0 ? charge : ticks
+    let speciale = argoDistSpeciale(argoDistMunition(event.getEntity(), arc, objet))
+    let reel = argoDistReel(event.getEntity(), arc, speciale, ecoule)
+    let voulue = speciale ? reel : Math.floor(charge * reel / Math.max(1, ecoule))
+    if (voulue < charge) event.setCharge(voulue)
   } catch (err) {
     argoDistErreur('charge', err)
   }

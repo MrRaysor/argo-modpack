@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.chasse.mutant_enderman",
+    "color": "#B86BE0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.chasse",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "mutantmonsters:mutant_enderman"
+  },
+  "display": {
+    "scale": 0.16
+  },
+  "colors": {
+    "base": "#1B1422",
+    "accent": "#B86BE0"
+  }
+}

@@ -9,5 +9,5 @@
 	"background": "textures/gui/advancements/backgrounds/adventure.png",
 	"unlocked_by_default": true,
 	"starting_points": 0,
-	"description": "Se gagne en découvrant des biomes et des structures."
+	"description": "Se gagne en découvrant des biomes et des structures, en fouillant des coffres et en remplissant le Guide de terrain."
 }

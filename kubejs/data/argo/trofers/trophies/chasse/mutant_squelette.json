@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.chasse.mutant_squelette",
+    "color": "#D8D2C0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.chasse",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "mutantmonsters:mutant_skeleton"
+  },
+  "display": {
+    "scale": 0.18
+  },
+  "colors": {
+    "base": "#6B6658",
+    "accent": "#D8D2C0"
+  }
+}

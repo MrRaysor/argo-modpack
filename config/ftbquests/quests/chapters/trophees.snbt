@@ -375,5 +375,358 @@
 			x: 1.5d
 			y: 1.25d
 		}
+		{
+			dependencies: ["35F32F8029E0D84D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "4B5D9742C9421210"
+			rewards: [
+				{
+					id: "6E4AAE51930CF421"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					advancement: "mutantmonsters:root"
+					criterion: ""
+					id: "0A524778C2044925"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 6.375d
+		}
+		{
+			dependencies: ["4B5D9742C9421210"]
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "5BB61D49605050EF"
+			rewards: [
+				{
+					id: "42FA68301A702545"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "0033899F6041007B"
+					item: {
+						components: {
+							"trofers:trophy": "argo:chasse/mutant_zombie"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_zombie"
+					id: "49479EACD363C522"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 3.875d
+		}
+		{
+			dependencies: ["4B5D9742C9421210"]
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_skull"
+			}
+			id: "533BD9CA39E058DE"
+			rewards: [
+				{
+					id: "37E7590DCCA09A12"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5011F37182EFF63E"
+					item: {
+						components: {
+							"trofers:trophy": "argo:chasse/mutant_squelette"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_skeleton"
+					id: "04710BC99E43CC2C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 5.125d
+		}
+		{
+			dependencies: ["4B5D9742C9421210"]
+			icon: {
+				id: "mutantmonsters:creeper_shard"
+			}
+			id: "361CB131238ADEC1"
+			rewards: [
+				{
+					id: "55C048416AC7A871"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "1A89D40688DD03C9"
+					item: {
+						components: {
+							"trofers:trophy": "argo:chasse/mutant_creeper"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_creeper"
+					id: "558AD12071B11AD4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 7.625d
+		}
+		{
+			dependencies: ["4B5D9742C9421210"]
+			icon: {
+				id: "mutantmonsters:endersoul_hand"
+			}
+			id: "5A8C6B876121067F"
+			rewards: [
+				{
+					id: "443448AE40551483"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "0C8A0DA930BBC8FB"
+					item: {
+						components: {
+							"trofers:trophy": "argo:chasse/mutant_enderman"
+						}
+						count: 1
+						id: "trofers:medium_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "mutantmonsters:mutant_enderman"
+					id: "18C8AB7B17912D7C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 6.375d
+		}
+		{
+			dependencies: ["5BB61D49605050EF", "533BD9CA39E058DE", "361CB131238ADEC1", "5A8C6B876121067F"]
+			icon: {
+				id: "trofers:medium_pillar"
+			}
+			id: "1DEEF2379431774B"
+			rewards: [
+				{
+					id: "6FE490F09AF06976"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "096EF4AD2D09712B"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "2433EE7413BF7D50"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["4B5D9742C9421210", "59B31C2D59053182"]
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "0B3C9E99A10301F5"
+			optional: true
+			rewards: [
+				{
+					id: "4A546E9F9F8D0EDC"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:gunpowder_spice"
+					criterion: ""
+					id: "1887DDE07CCADE27"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 8.875d
+		}
+		{
+			dependencies: ["361CB131238ADEC1"]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			id: "06802B8BA1291281"
+			optional: true
+			rewards: [
+				{
+					id: "582BF7C391465861"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:you_da_bomby"
+					criterion: ""
+					id: "60112ABE5A85F503"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0B3C9E99A10301F5"]
+			icon: {
+				id: "minecraft:cobweb"
+			}
+			id: "58404EA72924CF0D"
+			optional: true
+			rewards: [
+				{
+					id: "17B62019A749F8FA"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:spider_pig_spider_pig"
+					criterion: ""
+					id: "5ED8CBCED7943B64"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["0B3C9E99A10301F5"]
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "045DF5DE181836F9"
+			optional: true
+			rewards: [
+				{
+					id: "6AB500F84D6C4678"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:frosty_the_snow_golem"
+					criterion: ""
+					id: "1C1B76D4DADAF4E0"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5BB61D49605050EF"]
+			icon: {
+				id: "mutantmonsters:hulk_hammer"
+			}
+			id: "34E30AAF519DAD90"
+			optional: true
+			rewards: [
+				{
+					id: "5C7F48E146E0CF09"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:hulk_smash"
+					criterion: ""
+					id: "412E44C73AE5F64B"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["533BD9CA39E058DE"]
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_chestplate"
+			}
+			id: "63EC8D5576CC81F3"
+			optional: true
+			rewards: [
+				{
+					id: "706FD02B24F75A46"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "mutantmonsters:no_bones_about_it"
+					criterion: ""
+					id: "0339FE7726AEA5A2"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
 	]
 }

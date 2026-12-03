@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.chasse.mutant_creeper",
+    "color": "#51A03E"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.chasse",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "mutantmonsters:mutant_creeper"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#1F3D1A",
+    "accent": "#51A03E"
+  }
+}

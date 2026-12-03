@@ -124,6 +124,9 @@
 	quest.0450DE254AB893F7.quest_desc: ["Un cube de murs de coffre, un seul cœur colossal dans la paroi : un coffre immense. Une interface dans le mur laisse entrer tuyaux et entonnoirs."]
 	quest.0450DE254AB893F7.quest_subtitle: "Un coffre-bâtiment"
 	quest.0450DE254AB893F7.title: "Le coffre colossal"
+	quest.045DF5DE181836F9.quest_desc: ["Le Produit X réussit aux golems de neige : des bras énormes, et la tête froide."]
+	quest.045DF5DE181836F9.quest_subtitle: "Un allié, cette fois"
+	quest.045DF5DE181836F9.title: "De gros bras en neige"
 	quest.0462C27B3B353302.quest_desc: ["Rapide, deux places, seize emplacements de soute, et gare aux créatures sur sa route. Il boit du carburant, comme la fusée."]
 	quest.0462C27B3B353302.quest_subtitle: "Facultatif : rouler sur la Lune"
 	quest.0462C27B3B353302.title: "Le rover"
@@ -184,6 +187,9 @@
 	quest.0668646122C75C3B.quest_desc: ["L'accordeur (or et lapis) accorde un diamant, qui garde 10 000 de mana, ou une émeraude, 5 000. Clic droit pour les remplir : les sorts y puisent d'eux-mêmes."]
 	quest.0668646122C75C3B.quest_subtitle: "Les gemmes accordées"
 	quest.0668646122C75C3B.title: "Mana en réserve"
+	quest.06802B8BA1291281.quest_desc: ["L'œuf met plus d'une heure à éclore, moins si quelque chose explose à côté. Il n'éclôt que près de celui qui a vaincu son parent."]
+	quest.06802B8BA1291281.quest_subtitle: "L'œuf du creeper mutant"
+	quest.06802B8BA1291281.title: "Un creeper de poche"
 	quest.069704ADBCC0C37D.quest_desc: ["Ses âmes et du supremium : une culture dont l'essence se change en crânes de wither squelette. Le Wither n'aura jamais été si facile à invoquer."]
 	quest.069704ADBCC0C37D.quest_subtitle: "Des crânes en culture"
 	quest.069704ADBCC0C37D.title: "Le wither squelette"
@@ -298,6 +304,9 @@
 	quest.0B25359E4D47F3F6.quest_desc: ["Le sorcier, l'arcaniste, le mage de guerre : les onze autres pièces des trois écoles, de la tête aux pieds. De quoi vêtir tout le groupe, et choisir en connaissance de cause."]
 	quest.0B25359E4D47F3F6.quest_subtitle: "Défi : les trois écoles"
 	quest.0B25359E4D47F3F6.title: "Trois garde-robes"
+	quest.0B3C9E99A10301F5.quest_desc: ["Une potion épaisse et un morceau de mutant dans l'alambic : marteau, crâne, éclat ou main. Jetée sur une créature ordinaire, la mixture en fait un mutant trois fois sur quatre ; sinon, elle explose."]
+	quest.0B3C9E99A10301F5.quest_subtitle: "Fabriquer ses monstres"
+	quest.0B3C9E99A10301F5.title: "Le Produit X"
 	quest.0B448D1A16536132.quest_desc: ["Il se cache parmi les cactus des déserts et crache de loin. Il laisse des éclats terrestres."]
 	quest.0B448D1A16536132.quest_subtitle: "Sous le sable"
 	quest.0B448D1A16536132.title: "Le ver des saguaros"
@@ -814,6 +823,9 @@
 	quest.1DB35E9FBE170217.quest_desc: ["Six ruches fabriquées, trente-deux araignées écrasées, huit bouteilles de miel bues, vingt-quatre cibles touchées au pollen. La Reine commence doucement."]
 	quest.1DB35E9FBE170217.quest_subtitle: "Ruches, araignées, miel"
 	quest.1DB35E9FBE170217.title: "Les premiers vœux"
+	quest.1DEEF2379431774B.quest_desc: ["Quatre trophées au mur. La lune, elle, reviendra."]
+	quest.1DEEF2379431774B.quest_subtitle: "Les quatre mutants"
+	quest.1DEEF2379431774B.title: "Le tableau de chasse"
 	quest.1DFFEA2618739A3D.quest_desc: ["Laine rouge et fer, passés à l'autel : un sac à dos pour votre servante. Plus grand le sac, plus elle emporte."]
 	quest.1DFFEA2618739A3D.quest_subtitle: "Elle porte pour vous"
 	quest.1DFFEA2618739A3D.title: "Un sac sur le dos"
@@ -1024,7 +1036,7 @@
 	quest.24AD18E80696F803.quest_desc: ["Une créature tuée par elle laisse son âme dans vos bocaux. Repassée sur l'autel, elle s'accorde aux bêtes paisibles ou aux monstres, et en tire moitié plus."]
 	quest.24AD18E80696F803.quest_subtitle: "Récolter les âmes"
 	quest.24AD18E80696F803.title: "La dague de soulium"
-	quest.24DBDF5602B0BA67.quest_desc: ["Posez sa hutte, engagez un colon, puis nourrissez-le et apportez-lui ce qu'il réclame jusqu'au dernier bloc. Ensuite, c'est lui qui construira tout le reste."]
+	quest.24DBDF5602B0BA67.quest_desc: ["Posez sa hutte, engagez un colon, puis nourrissez-le et apportez-lui ce qu'il réclame jusqu'au dernier bloc. Ensuite, c'est lui qui construira tout le reste.", "", "Un contrôleur de Refined Storage allumé dans la colonie lui épargne l'attente : il prend lui-même ses blocs dans le réseau, et y fait tailler les décors dont les matières s'y trouvent."]
 	quest.24DBDF5602B0BA67.quest_subtitle: "Le premier ouvrier"
 	quest.24DBDF5602B0BA67.title: "Le bâtisseur"
 	quest.24E0D255EA5F2C51.quest_desc: ["Le dragon laisse parfois sa tête en tombant. Parfois seulement : il faudra peut-être le rappeler plus d'une fois."]
@@ -1417,6 +1429,9 @@
 	quest.34C581DAFCA76159.quest_desc: ["Le desh fait la fusée du deuxième palier : elle mène à Mars."]
 	quest.34C581DAFCA76159.quest_subtitle: "Vers Mars"
 	quest.34C581DAFCA76159.title: "Deuxième palier"
+	quest.34E30AAF519DAD90.quest_desc: ["Achevez un zombie mutant avec le marteau d'un autre."]
+	quest.34E30AAF519DAD90.quest_subtitle: "Défi : à coups de marteau"
+	quest.34E30AAF519DAD90.title: "Retour de marteau"
 	quest.34ED24A57D286105.quest_desc: ["Plantées, elles rendent de l'inferium à chaque récolte. Sur une terre d'essence, elles en rendent davantage."]
 	quest.34ED24A57D286105.quest_subtitle: "L'essence qui repousse"
 	quest.34ED24A57D286105.title: "Graines d'inferium"
@@ -1456,6 +1471,9 @@
 	quest.3610718822D3C4CB.quest_desc: ["Au fond d'une caverne pousse une fleur qui n'a rien d'une fleur."]
 	quest.3610718822D3C4CB.quest_subtitle: "Facultatif"
 	quest.3610718822D3C4CB.title: "La Fleur du vide"
+	quest.361CB131238ADEC1.quest_desc: ["Il bondit pour exploser, et explose encore en mourant : dès qu'il s'effondre, reculez de vingt pas.", "", "L'œuf qu'il laisse est plus gentil que lui."]
+	quest.361CB131238ADEC1.quest_subtitle: "Creeper mutant"
+	quest.361CB131238ADEC1.title: "La bombe vivante"
 	quest.3664800CD0EE3141.quest_desc: ["La table dépasse ici le niveau 30 du jeu, et certains enchantements ne se montrent qu'au-delà.", "", "Sa force suit l'acte : 45 sur la Terre, 65 au Nether, 75 dans les royaumes, 80 dans les royaumes profonds, 100 dans l'End."]
 	quest.3664800CD0EE3141.quest_subtitle: "Une table sans plafond"
 	quest.3664800CD0EE3141.title: "Au-delà de trente"
@@ -2002,6 +2020,9 @@
 	quest.4B24F18882AB03C5.quest_desc: ["Un colon tombé laisse une tombe ; le fossoyeur l'enterre avant qu'elle ne disparaisse. Sa recherche, « Souvenir », veut huit os et un hôtel de ville au niveau 2."]
 	quest.4B24F18882AB03C5.quest_subtitle: "Un triste jour"
 	quest.4B24F18882AB03C5.title: "Le cimetière"
+	quest.4B5D9742C9421210.quest_desc: ["Certaines nuits, la lune vire au rouge et des mutants quittent l'ombre. Un cri les annonce, le tchat dit de quel côté.", "", "Ce sont des mini-boss : plus vous êtes nombreux autour d'eux, plus ils ont de vie. Allez-y préparés."]
+	quest.4B5D9742C9421210.quest_subtitle: "Ils sortent cette nuit-là"
+	quest.4B5D9742C9421210.title: "La lune de sang"
 	quest.4B62905D9C1FBF0D.quest_desc: ["Leurs autels dorment dans les couches du rêve : Karos, Quadro et Raglok s'éveillent au silex de rêve, Lady Luna à l'horloge de lune. Wreck garde sa salle, la reine de la ruche la sienne."]
 	quest.4B62905D9C1FBF0D.quest_subtitle: "Facultatif"
 	quest.4B62905D9C1FBF0D.title: "Les seigneurs du rêve"
@@ -2185,6 +2206,9 @@
 	quest.533042E37DFCC610.quest_desc: ["Ce colosse porte parfois des graines de moonbulb : de quoi lancer une culture sans fouiller toutes les herbes de la forêt."]
 	quest.533042E37DFCC610.quest_subtitle: "Une graine dans la pierre"
 	quest.533042E37DFCC610.title: "Le golem de Wildwood"
+	quest.533BD9CA39E058DE.quest_desc: ["Il vise loin et tire par salves : gardez un abri à portée. Vaincu, il tombe en morceaux ; ramassés, ils s'assemblent en armure d'archer."]
+	quest.533BD9CA39E058DE.quest_subtitle: "Squelette mutant"
+	quest.533BD9CA39E058DE.title: "L'archer géant"
 	quest.533DF9ADC7054B2B.quest_desc: ["L'autel posé montre la place de ses quatre piédestaux et de ses quatre récipients. Chaque récipient tient quarante essences d'un seul élément ; un signal de redstone lance l'éveil."]
 	quest.533DF9ADC7054B2B.quest_subtitle: "Quatre piédestaux, quatre vases"
 	quest.533DF9ADC7054B2B.title: "L'autel d'éveil"
@@ -2347,6 +2371,9 @@
 	quest.583DDA827774A44D.quest_desc: ["De la poudre de glowstone pressée à l'osmium : un métal qui luit. Il ferme le cadre des téléporteurs."]
 	quest.583DDA827774A44D.quest_subtitle: "De la lumière solide"
 	quest.583DDA827774A44D.title: "Glowstone raffinée"
+	quest.58404EA72924CF0D.quest_desc: ["Un cochon, un œil d'araignée fermenté, une giclée de Produit X. Il grimpe aux murs, et il se monte."]
+	quest.58404EA72924CF0D.quest_subtitle: "Ne demandez pas pourquoi"
+	quest.58404EA72924CF0D.title: "Un cochon au plafond"
 	quest.587CC4767C1AAF7D.quest_desc: ["Des pointes, un diamant, de la redstone : le hachoir frappe comme un joueur, butin rare compris."]
 	quest.587CC4767C1AAF7D.quest_subtitle: "Il frappe comme vous"
 	quest.587CC4767C1AAF7D.title: "Le hachoir à monstres"
@@ -2392,6 +2419,9 @@
 	quest.5A4CAD00DE9B9698.quest_desc: ["Ils viennent ensemble et s'entraident : le rouge soigne les autres, le vert les protège des flèches, le bleu les presse, le jaune les rend plus forts, le violet les déplace. Abattez-les dans le bon ordre."]
 	quest.5A4CAD00DE9B9698.quest_subtitle: "Une horde de couleurs"
 	quest.5A4CAD00DE9B9698.title: "La horde d'Ayeraco"
+	quest.5A8C6B876121067F.quest_desc: ["Il lance le décor, se dédouble, disparaît. Vaincu, il sème des éclats d'âme prêts à exploser : un clic droit les calme, un œil de l'Ender jeté à côté les change en main.", "", "Elle ne répondra qu'à l'acte III."]
+	quest.5A8C6B876121067F.quest_subtitle: "Enderman mutant"
+	quest.5A8C6B876121067F.title: "L'ombre aux longs bras"
 	quest.5A8D685A365539CE.quest_desc: ["Bâti puis éveillé au gohei, le sanctuaire transforme ce qu'on y dépose, contre des points spirituels. Le livre du mod en donne le plan."]
 	quest.5A8D685A365539CE.quest_subtitle: "Le début de toute chose"
 	quest.5A8D685A365539CE.title: "Le sanctuaire"
@@ -2419,6 +2449,9 @@
 	quest.5B80BD449C2A98AA.quest_desc: ["Des coquilles de nautile et un cœur de la mer : un trident sans vie. Posé dans la table quand ses trois forces tombent juste, il s'éveille : c'est l'infusion."]
 	quest.5B80BD449C2A98AA.quest_subtitle: "Une arme qui dort"
 	quest.5B80BD449C2A98AA.title: "Le trident inerte"
+	quest.5BB61D49605050EF.quest_desc: ["À terre, il n'est pas mort : il se relève, jusqu'à trois fois. Un coup de briquet pendant qu'il est au sol règle la question.", "", "Attirez-le loin des champs : ses coups au sol arrachent les cultures."]
+	quest.5BB61D49605050EF.quest_subtitle: "Zombie mutant"
+	quest.5BB61D49605050EF.title: "Le colosse"
 	quest.5BBB7958257C2BBE.quest_desc: ["Chaque cran agrandit la zone que la pioche abat d'un coup. Le quatrième, de supremium, creuse comme une machine."]
 	quest.5BBB7958257C2BBE.quest_subtitle: "Le quatrième cran"
 	quest.5BBB7958257C2BBE.title: "Minage en grand"
@@ -2629,6 +2662,9 @@
 	quest.63C6D931401132E3.quest_desc: ["Posé dans l'eau et muni d'une canne, il pêche seul. Les prises tombent à côté : prévoyez de quoi les ramasser."]
 	quest.63C6D931401132E3.quest_subtitle: "Pêcher en dormant"
 	quest.63C6D931401132E3.title: "Le filet de pêche"
+	quest.63EC8D5576CC81F3.quest_desc: ["Vêtu des os du premier, abattez un second squelette mutant à l'arbalète."]
+	quest.63EC8D5576CC81F3.quest_subtitle: "Défi : archer contre archer"
+	quest.63EC8D5576CC81F3.title: "Jusqu'à l'os"
 	quest.63F8024BEE0B3A93.quest_desc: ["Il pousse les créatures dans le sens où il souffle, droit vers vos pointes. Ses améliorations l'élargissent et l'allongent."]
 	quest.63F8024BEE0B3A93.quest_subtitle: "Pousser sans toucher"
 	quest.63F8024BEE0B3A93.title: "Ventilateur"
@@ -3320,6 +3356,7 @@
 	quest.7FD6D469718B93FB.quest_subtitle: "La vapeur qui tourne"
 	quest.7FD6D469718B93FB.title: "La turbine industrielle"
 	task.0A46C67F8CAB30CB.title: "Lu"
+	task.0A524778C2044925.title: "Affronter un mutant"
 	task.16C83B127ED89400.title: "Conquis"
 	task.327665FE13B0D5FF.title: "Lu"
 	task.4A414F4E884777D3.title: "Six merveilles"

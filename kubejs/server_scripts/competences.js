@@ -190,9 +190,33 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
   }
 })
 
-// --- Fabrication : cuisine (nourriture), ingénierie (objets des mods de tech, première fabrication en prime) ---
-const ARGO_COMP_TECH = ['mekanism', 'mekanismgenerators', 'create', 'refinedstorage', 'industrialforegoing', 'powah',
-  'oritech', 'modulargolems', 'pylons']
+// --- Fabrication et pose : cuisine (nourriture), ingénierie (machines et composants des mods de tech) ---
+// Ingénierie (2026-12-03, demande de l'hôte : il en fait beaucoup, elle rapportait peu) : le premier exemplaire de chaque
+// type compte le plus, à la fabrication comme à la pose, sans plafond (types en nombre limité) ; refaire le même objet ne
+// rapporte presque rien. Un type ignore la couleur ; un bloc sans données (décor de Create...) ne compte pas.
+const ArgoCompObjets = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
+const ArgoCompObjetBloc = Java.loadClass('net.minecraft.world.item.BlockItem')
+const ArgoCompAvecDonnees = Java.loadClass('net.minecraft.world.level.block.EntityBlock')
+const ArgoCompStats = Java.loadClass('net.minecraft.stats.Stats')
+// Statistique d'un joueur : celles que KubeJS en donne (joueur.stats) ne se lisent pas par statistique (banc, 2026-12-03)
+const argoCompStat = (joueur, stat) => joueur.server.getPlayerList().getPlayerStats(joueur)['getValue(net.minecraft.stats.Stat)'](stat)
+// Mods dont tout compte (machines et composants), puis mods dont seules les machines comptent
+const ARGO_COMP_TECH = ['mekanism', 'mekanismgenerators', 'create', 'simulated', 'aeronautics', 'offroad', 'refinedstorage',
+  'extrastorage', 'extradisks', 'refinedstorage_mekanism_integration', 'industrialforegoing', 'powah', 'modulargolems',
+  'hostilenetworks', 'ad_astra']
+const ARGO_COMP_MACHINES = ['cyclic', 'pipez', 'ironfurnaces', 'easy_villagers', 'easy_piglins', 'mob_grinding_utils',
+  'itemcollectors', 'pylons']
+const ARGO_COMP_COULEUR = /^(white|orange|magenta|light_blue|yellow|lime|pink|light_gray|gray|cyan|purple|blue|brown|green|red|black)_/
+const ARGO_COMP_XP_FABRIQUE = 10, ARGO_COMP_XP_POSE = 15, ARGO_COMP_XP_POSE_SUITE = 3, ARGO_COMP_POSES = 5
+
+const argoCompTech = objet => {
+  let id = String(ArgoCompObjets.getKey(objet)).split(':')
+  let complet = ARGO_COMP_TECH.indexOf(id[0]) >= 0
+  if (!complet && ARGO_COMP_MACHINES.indexOf(id[0]) < 0) return ''
+  let machine = objet instanceof ArgoCompObjetBloc && objet.getBlock() instanceof ArgoCompAvecDonnees
+  if (!machine && (!complet || objet instanceof ArgoCompObjetBloc)) return ''
+  return id[0] + ':' + id[1].replace(ARGO_COMP_COULEUR, '')
+}
 const argoCompFabrique = (joueur, pile, serveur, cuit) => {
   if (!argoCompJoueurValide(joueur) || pile.isEmpty()) return
   let nourriture = pile.get(ArgoCompComposants.FOOD)
@@ -202,22 +226,89 @@ const argoCompFabrique = (joueur, pile, serveur, cuit) => {
     return
   }
   if (cuit) return
-  let id = String(pile.id)
-  if (ARGO_COMP_TECH.indexOf(id.split(':')[0]) < 0) return
-  // Première fabrication d'un objet : 5 (variantes de couleur nombreuses : prime modeste), ensuite 1 ; un seul plafond
+  let type = argoCompTech(pile.getItem())
+  if (!type) return
   let vus = joueur.persistentData.getCompound('argo_ingenierie')
-  let xp = vus.getBoolean(id) ? 1 : 5
-  if (!argoCompPermis(joueur.username + '|ingenierie', xp, 40, 600)) return
-  if (xp === 5) {
-    vus.putBoolean(id, true)
-    joueur.persistentData.put('argo_ingenierie', vus)
+  if (vus.getBoolean(type)) {
+    if (argoCompPermis(joueur.username + '|ingenierie', 1, 40, 600)) argoCompAjouter(serveur, joueur, 'ingenierie', 1)
+    return
   }
-  argoCompAjouter(serveur, joueur, 'ingenierie', xp)
+  vus.putBoolean(type, true)
+  joueur.persistentData.put('argo_ingenierie', vus)
+  argoCompAjouter(serveur, joueur, 'ingenierie', ARGO_COMP_XP_FABRIQUE)
 }
 ItemEvents.crafted(event => argoCompFabrique(event.player, event.item, event.server, false))
 ItemEvents.smelted(event => argoCompFabrique(event.player, event.item, event.server, true))
 
-// --- Exploration : premier passage dans chaque biome et dans chaque structure (toutes les 5 s) ---
+// Pose d'une machine : les cinq premières de chaque type comptent (poser et reprendre la même ne rapporte donc rien). Comptée
+// au tick suivant, bloc en place : une pose annulée par un autre mod (chunk protégé) ne rapporte rien
+const argoCompPose = (serveur, joueur, type) => {
+  let vus = joueur.persistentData.getCompound('argo_ingenierie')
+  let n = vus.getInt('pose|' + type)
+  if (n >= ARGO_COMP_POSES) return
+  vus.putInt('pose|' + type, n + 1)
+  joueur.persistentData.put('argo_ingenierie', vus)
+  argoCompAjouter(serveur, joueur, 'ingenierie', n === 0 ? ARGO_COMP_XP_POSE : ARGO_COMP_XP_POSE_SUITE)
+}
+BlockEvents.placed(event => {
+  try {
+    let joueur = event.entity
+    if (!argoCompJoueurValide(joueur)) return
+    let type = argoCompTech(event.block.blockState.getBlock().asItem())
+    if (!type) return
+    let id = String(event.block.id)
+    let pos = event.block.pos
+    let niveau = event.level
+    event.server.scheduleInTicks(1, () => {
+      if (String(niveau.getBlock(pos).id) === id) argoCompPose(event.server, joueur, type)
+    })
+  } catch (err) {
+    console.error('compétences (pose) : ' + err)
+  }
+})
+
+// Ce qui a été fabriqué et posé avant cette règle compte aussi, une fois (statistiques du joueur)
+const argoCompRattrapage = (serveur, joueur) => {
+  let vus = joueur.persistentData.getCompound('argo_ingenierie')
+  if (vus.getBoolean('rattrapage')) return
+  vus.putBoolean('rattrapage', true)
+  let lire = stat => argoCompStat(joueur, stat)
+  let xp = 0
+  // Trié d'abord sur l'identifiant : lire la classe de chaque objet du jeu écrirait des dizaines d'erreurs (classes de
+  // client absentes du serveur, banc du 2026-12-03)
+  ArgoCompObjets.keySet().forEach(cle => {
+    let mod = String(cle).split(':')[0]
+    if (ARGO_COMP_TECH.indexOf(mod) < 0 && ARGO_COMP_MACHINES.indexOf(mod) < 0) return
+    let objet = ArgoCompObjets.get(cle)
+    let type = argoCompTech(objet)
+    if (!type) return
+    if (!vus.getBoolean(type) && lire(ArgoCompStats.ITEM_CRAFTED.get(objet)) > 0) {
+      vus.putBoolean(type, true)
+      xp += ARGO_COMP_XP_FABRIQUE
+    }
+    if (objet instanceof ArgoCompObjetBloc && vus.getInt('pose|' + type) === 0 && lire(ArgoCompStats.ITEM_USED.get(objet)) > 0) {
+      vus.putInt('pose|' + type, 1)
+      xp += ARGO_COMP_XP_POSE
+    }
+  })
+  joueur.persistentData.put('argo_ingenierie', vus)
+  argoCompAjouter(serveur, joueur, 'ingenierie', xp)
+  joueur.tell(Text.gold('Compétences : poser des machines (ingénierie), fouiller des coffres et remplir le Guide de terrain '
+    + '(exploration) donnent maintenant de l\'expérience. Ce que vous aviez déjà fait est compté.'))
+  console.info('compétences : ingénierie de ' + joueur.username + ', rattrapage de ' + xp)
+}
+
+// --- Exploration (toutes les 5 s) : premier passage dans chaque biome et dans chaque structure, coffres de butin ouverts
+// pour la première fois (Lootr en tient le compte par joueur) et pages du Guide de terrain (2026-12-03) ---
+const ArgoCompLootr = Java.loadClass('noobanidus.mods.lootr.common.api.registry.LootrRegistry')
+const ARGO_COMP_XP_COFFRE = 2, ARGO_COMP_XP_GUIDE = 5
+// Hausse d'un compteur depuis la dernière lecture, retenue dans les données du joueur
+const argoCompHausse = (vus, cle, valeur) => {
+  let hausse = valeur - vus.getInt(cle)
+  if (hausse <= 0) return 0
+  vus.putInt(cle, valeur)
+  return hausse
+}
 PlayerEvents.tick(event => {
   let joueur = event.player
   if (joueur.tickCount % 100 !== 0 || !argoCompJoueurValide(joueur)) return
@@ -234,6 +325,9 @@ PlayerEvents.tick(event => {
       let cle = 's|' + nom + '|' + depart.getChunkPos().x + ',' + depart.getChunkPos().z
       if (!vus.getBoolean(cle)) { vus.putBoolean(cle, true); gain += 15 }
     }
+    gain += ARGO_COMP_XP_COFFRE * argoCompHausse(vus, 'n|coffres',
+      argoCompStat(joueur, ArgoCompLootr.getLootedStat()))
+    gain += ARGO_COMP_XP_GUIDE * argoCompHausse(vus, 'n|guide', FieldGuide.getUnlockedCount(joueur))
     if (gain > 0) {
       joueur.persistentData.put('argo_exploration', vus)
       argoCompAjouter(event.server, joueur, 'exploration', gain)
@@ -282,6 +376,18 @@ PlayerEvents.loggedIn(event => {
   argoCompOublier(event.server, joueur)
   joueur.tell(Text.gold('Les arbres de compétences ont été refaits : plus grands, plus chers, avec des choix. '
     + 'Vos compétences sont remises à zéro et vos points vous sont rendus, recomptés.'))
+})
+// Deux secondes après la connexion, l'arbre du joueur est chargé
+PlayerEvents.loggedIn(event => {
+  let nom = event.player.username, serveur = event.server
+  serveur.scheduleInTicks(40, () => {
+    try {
+      let joueur = serveur.getPlayerList().getPlayerByName(nom)
+      if (joueur) argoCompRattrapage(serveur, joueur)
+    } catch (err) {
+      console.error('compétences (rattrapage) : ' + err)
+    }
+  })
 })
 ItemEvents.rightClicked('argo:parchemin_oubli', event => {
   if (!argoCompJoueurValide(event.player)) return
