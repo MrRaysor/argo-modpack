@@ -1102,7 +1102,7 @@ hash = "93606d9eacd9958b390f9693546a5e809632a9deb1b74eb2ddf1464ee4de39b7"
 
 [[files]]
 file = "kubejs/server_scripts/colonie_refined.js"
-hash = "cbf8510ca244576f70577c0bddeb37d198dbcebcd242c23d4a2e7a232a73d717"
+hash = "a1b716d25f7e761c187291939fc2e2f36adb88e02835f9dd964845cba6f48fc0"
 
 [[files]]
 file = "kubejs/server_scripts/colonie_stockage.js"

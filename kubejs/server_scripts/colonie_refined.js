@@ -2,14 +2,15 @@
 // blocs). Ni entrepôt ni coursier : un contrôleur de Refined Storage alimenté, dans les limites de la colonie, suffit.
 // Toutes les dix secondes, les blocs demandés par un bâtisseur sont pris dans le réseau et remis comme par un joueur (même
 // appel que la fenêtre de MineColonies). Ce qui manque est commandé à la fabrication automatique si le réseau a le modèle.
-// Blocs décoratifs de Domum Ornamentum (colombages, bardeaux...) : taillés dans leurs matières, prises dans le réseau, un
-// bloc de matière par bloc fini, comme à la scie d'architecte. Seules les demandes d'un objet précis sont servies (requestable
+// Blocs décoratifs de Domum Ornamentum (colombages, bardeaux...) : taillés dans leurs matières, prises dans le réseau, au
+// rendement de la scie d'architecte (recettes). Seules les demandes d'un objet précis sont servies (requestable
 // Stack) : ni outils, ni nourriture, que le bâtisseur prendrait au hasard dans les affaires des joueurs.
 const ArgoBRColonies = Java.loadClass('com.minecolonies.api.colony.IColonyManager')
 const ArgoBRBatisseur = Java.loadClass('com.minecolonies.core.colony.buildings.workerbuildings.BuildingBuilder')
 const ArgoBRDemande = Java.loadClass('com.minecolonies.api.colony.requestsystem.requestable.Stack')
 const ArgoBRPiles = Java.loadClass('com.minecolonies.api.util.InventoryUtils')
 const ArgoBRMatieres = Java.loadClass('com.ldtteam.domumornamentum.client.model.data.MaterialTextureData')
+const ArgoBRScie = Java.loadClass('com.ldtteam.domumornamentum.recipe.architectscutter.ArchitectsCutterRecipe')
 const ArgoBRControleur = Java.loadClass('com.refinedmods.refinedstorage.common.controller.ControllerBlockEntity')
 const ArgoBRStockage = Java.loadClass('com.refinedmods.refinedstorage.api.network.storage.StorageNetworkComponent')
 const ArgoBREnergie = Java.loadClass('com.refinedmods.refinedstorage.api.network.energy.EnergyNetworkComponent')
@@ -22,6 +23,7 @@ const ArgoBRJeton = Java.loadClass('com.refinedmods.refinedstorage.api.autocraft
 const ARGO_BR_CHUNKS = 12       // recherche du contrôleur : chunks chargés autour du centre de la colonie
 const ARGO_BR_RECHERCHE = 1200  // ticks entre deux recherches vaines
 const argoBRControleurs = {}    // colonie : { pos, t }
+let argoBRRendements = null     // bloc taillé : blocs donnés par la scie pour une matière de chaque sorte
 
 // Réseau alimenté d'un contrôleur posé dans la colonie (position retenue, cherchée de nouveau si elle ne vaut plus)
 const argoBRReseau = (colonie, t) => {
@@ -75,6 +77,14 @@ const argoBRDirect = (stockage, hutte, citoyen, modele, voulu) => {
   return n - reste
 }
 
+const argoBRLireScie = serveur => {
+  argoBRRendements = {}
+  serveur.getRecipeManager().getRecipes().forEach(r => {
+    let recette = r.value()
+    if (recette instanceof ArgoBRScie) argoBRRendements[String(recette.getBlockName())] = recette.getCount()
+  })
+}
+
 // Bloc de Domum Ornamentum taillé dans ses matières : nombre remis (0 s'il en manque une)
 const argoBRTailler = (stockage, hutte, citoyen, modele, voulu) => {
   let matieres = {}
@@ -86,13 +96,14 @@ const argoBRTailler = (stockage, hutte, citoyen, modele, voulu) => {
     matieres[id].parts++
   })
   if (blocs === 0) return 0
+  let rendement = Math.max(blocs, argoBRRendements[String(modele.id)] || 1)
   let n = Math.min(voulu, modele.getMaxStackSize())
   let cles = Object.keys(matieres)
-  let besoin = cle => Math.ceil(n * matieres[cle].parts / blocs)
+  let besoin = cle => Math.ceil(n * matieres[cle].parts / rendement)
   // Autant de blocs que le réseau a de matières
   cles.forEach(cle => {
     let dispo = argoBRPrendre(stockage, matieres[cle].objet, n, ArgoBRAction.SIMULATE)
-    n = Math.min(n, Math.floor(dispo * blocs / matieres[cle].parts))
+    n = Math.min(n, Math.floor(dispo * rendement / matieres[cle].parts))
   })
   if (n <= 0) return 0
   let reste = argoBRRemettre(hutte, citoyen, modele.copyWithCount(n))
@@ -138,6 +149,7 @@ ServerEvents.tick(event => {
   let t = event.server.tickCount
   if (t % 200 !== 71) return
   try {
+    if (!argoBRRendements) argoBRLireScie(event.server)
     ArgoBRColonies.getInstance().getAllColonies().forEach(colonie => {
       let reseau = argoBRReseau(colonie, t)
       if (!reseau) return
