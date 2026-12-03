@@ -1,0 +1,33 @@
+{
+  "name": {
+    "translate": "trophy.argo.guide.creatures_500",
+    "color": "#7FE3FF"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.guide.info",
+      "with": [
+        "500"
+      ],
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "minecraft:heart_of_the_sea",
+    "count": 1,
+    "components": {
+      "minecraft:enchantment_glint_override": true
+    }
+  },
+  "display": {
+    "scale": 1.0
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#1D3F52",
+    "accent": "#7FE3FF"
+  }
+}

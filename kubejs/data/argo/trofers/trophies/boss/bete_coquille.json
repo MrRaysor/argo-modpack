@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.bete_coquille",
+    "color": "#5FB7C9"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.mer",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "hybrid_aquatic:comically_large_nautilus_shell",
+    "count": 1
+  },
+  "display": {
+    "scale": 1.0
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#173D4A",
+    "accent": "#5FB7C9"
+  }
+}

@@ -39,6 +39,7 @@
   "trophy.argo.guide.creatures_200": "Scholar of the Realms Trophy",
   "trophy.argo.guide.creatures_250": "Encyclopedist Trophy",
   "trophy.argo.guide.creatures_390": "Great Bestiary Trophy",
+  "trophy.argo.guide.creatures_500": "Ark Trophy",
   "trophy.argo.chasse.mutant_zombie": "Mutant Zombie Trophy",
   "trophy.argo.chasse.mutant_squelette": "Mutant Skeleton Trophy",
   "trophy.argo.chasse.mutant_creeper": "Mutant Creeper Trophy",
@@ -66,6 +67,8 @@
   "advancements.argo.guide.creatures_250.description": "Record 250 creatures in the Field Guide",
   "advancements.argo.guide.creatures_390.title": "The Great Bestiary",
   "advancements.argo.guide.creatures_390.description": "Record 390 creatures in the Field Guide",
+  "advancements.argo.guide.creatures_500.title": "The Ark",
+  "advancements.argo.guide.creatures_500.description": "Record 500 creatures in the Field Guide",
   "argo.hordes.debut.acte2": "A Nether rift opens: a horde is coming!",
   "argo.hordes.debut.acte3": "The Dread rises: a horde is coming from the frozen realms!",
   "argo.hordes.debut.acte4": "The deep realms invade this world: a horde is coming!",
@@ -74,5 +77,10 @@
   "argo.hordes.fin": "Dawn breaks: the horde retreats.",
   "item.argo.plaque_eternium": "Eternium Plate",
   "block.argo.oeuvre_trophee": "The Work",
-  "item.argo.oeuvre_piece": "Piece of the Work"
+  "item.argo.oeuvre_piece": "Piece of the Work",
+  "trophy.argo.boss.karkinos": "Karkinos Trophy",
+  "trophy.argo.boss.bete_coquille": "Shell Beast Trophy",
+  "trophy.argo.chasse.mimique": "Mimic Trophy",
+  "trophy.argo.mer": "Defeated in the depths",
+  "trophy.argo.coffre": "The chest that bit back"
 }

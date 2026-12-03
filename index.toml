@@ -21,6 +21,14 @@ file = "config/ars_nouveau-client.toml"
 hash = "f7d5b325ba39c11e22dc4934df14cdf4b34fe1a3cb1933e2a9c4daff23293f45"
 
 [[files]]
+file = "config/artifacts/general.toml"
+hash = "da8ee699731633e65ae23d99ead2205e19fe9a71655ca9ee4e54ab79fcf02f95"
+
+[[files]]
+file = "config/artifacts/items.toml"
+hash = "8577dc493fe52743b67aa69d62f6ee3b68a9ad293b86f58bc6d4dbf06ba83cd6"
+
+[[files]]
 file = "config/block_factorys_bosses-client.toml"
 hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
@@ -51,6 +59,10 @@ hash = "21f5729b316f41bcec297dd51d8f50c1bb044fa0a7ac7cdfc54c3ceec8c2747b"
 [[files]]
 file = "config/ftbquests/quests/chapters/abeilles.snbt"
 hash = "862e82e76eb9c0a03e4c9df106af1360022a930a28ef5d245b5865f67f18b13e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/accessoires.snbt"
+hash = "d157e6f2c76c4d12dae205407f883fff247b9fc8a4ec3de063cf56990ee8f3a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte1.snbt"
@@ -113,6 +125,10 @@ file = "config/ftbquests/quests/chapters/mekanism.snbt"
 hash = "76cf450ff9776044c2fb8daa79eb190b477c5be2bdf4ab1dddb8ac9deb92ad83"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/mers.snbt"
+hash = "1cd607045f7924ea782670d5e89c8c7fe6ab2aa3f4e494d170793169a3759202"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/minecolonies.snbt"
 hash = "b028af159ff0cdb0218d57ffeb8b9860daff3e70372a5f6eb7a58238b1bd8977"
 
@@ -134,7 +150,7 @@ hash = "c13bee1330a4766389049a33e71a38abd8bc6585cdd95671802bc15a166c0991"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trophees.snbt"
-hash = "bd123c747b467551fc1ac989b3ccd7024c451a75acfc064384513b12c8ebd57f"
+hash = "5bdd483315e25e17abd2e5a167a591a7240aa55efd26e41b878521c18710f0ad"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -142,11 +158,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b9d5aca28c3613399c2f024c24a600fd64984c5414991ae67488aef301cea45b"
+hash = "16a1fcebc63c6b76374c327db87769e032cab32ad27c1d5755ec0a2c0dbd9335"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "b9d5aca28c3613399c2f024c24a600fd64984c5414991ae67488aef301cea45b"
+hash = "16a1fcebc63c6b76374c327db87769e032cab32ad27c1d5755ec0a2c0dbd9335"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -250,11 +266,11 @@ hash = "40451ee889c6796ea870097dc73f6bec4be1a67955eaab2a7a34f6ad45cdf6e7"
 
 [[files]]
 file = "kubejs/assets/argo/lang/en_us.json"
-hash = "4a0974f6ebb6886eb395645fde9d58b3e9831a63f65152fadce7c41473c48bb5"
+hash = "096a52e932f02eece4be3ab58362400311d90d74afc68f2b65af5dd5a26bdea8"
 
 [[files]]
 file = "kubejs/assets/argo/lang/fr_fr.json"
-hash = "c072c851709d2e0ead6e1eadc3f5909e30b76e09a307e115927d7ee98ebc1f15"
+hash = "130f4aa127cdd5ac70ce4ce62e4babbeee1619c1810304cce500b6d3abda97bc"
 
 [[files]]
 file = "kubejs/assets/argo/models/block/oeuvre_socle.json"
@@ -373,8 +389,16 @@ file = "kubejs/assets/argo/textures/item/plaque_eternium.png"
 hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
 
 [[files]]
+file = "kubejs/assets/artifacts/lang/fr_fr.json"
+hash = "e0ed0de92ee0cc4c7d2b63b94d963451d409da9758ed5588ecf3e6b977876f80"
+
+[[files]]
 file = "kubejs/assets/hordes/lang/fr_fr.json"
 hash = "071872b92d3214b17599d997cd5568f8d900909b459f322dd1d2a813985fb245"
+
+[[files]]
+file = "kubejs/assets/hybrid_aquatic/lang/fr_fr.json"
+hash = "5aaf31598e8ea1e5a34a783330e1a610e3553d5c59f3995efce2e158a31444c2"
 
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
@@ -471,6 +495,10 @@ hash = "154624f1c380a1a8485e3da7ed266fb9f05a59c34b67d5ed95110e376a60102a"
 [[files]]
 file = "kubejs/data/argo/advancement/guide/creatures_50.json"
 hash = "153b85ef15a38cf41c64d685f6e3103f24c1105189c51c2aa7abc7064a5ed5a6"
+
+[[files]]
+file = "kubejs/data/argo/advancement/guide/creatures_500.json"
+hash = "0ae40316b913990b41eeab738eccbc7e780125c9af097370c8ecca524d241992"
 
 [[files]]
 file = "kubejs/data/argo/advancement/oeuvre/dragon_adulte.json"
@@ -749,6 +777,10 @@ file = "kubejs/data/argo/puffish_skills/config.json"
 hash = "c8ce15590fd5dd4ba9a303d07ae58efefb4070ba6f0fbcf060c1d8c5627abe7f"
 
 [[files]]
+file = "kubejs/data/argo/trofers/trophies/boss/bete_coquille.json"
+hash = "f1a2c7f0bff9802dbd7d6903bacb5d2b353601446188420ee69adb5e46addb5c"
+
+[[files]]
 file = "kubejs/data/argo/trofers/trophies/boss/chevalier_enfers.json"
 hash = "363e3f2a47842ff7395cb762dd904a0204989f83b5800ce20c083d288533a5cd"
 
@@ -763,6 +795,10 @@ hash = "72659d4984a7d0aca40fd6e9c4dcc8afbe5d0369857a6c90862cbd81a94069aa"
 [[files]]
 file = "kubejs/data/argo/trofers/trophies/boss/gantelet.json"
 hash = "44e32a2dee02da3644c87455138e75b0124aafafef1662c70753e71f38e5ec9a"
+
+[[files]]
+file = "kubejs/data/argo/trofers/trophies/boss/karkinos.json"
+hash = "4e91a60ee6657b6c7c9d9e4e01d9ddfb17785f4f823ca2f7e4d7adc404903c62"
 
 [[files]]
 file = "kubejs/data/argo/trofers/trophies/boss/karos.json"
@@ -837,6 +873,10 @@ file = "kubejs/data/argo/trofers/trophies/boss/yeti.json"
 hash = "02bb08e3ff34047994d3641597f255c2488c837974ab21b6c6e6c5115368e46a"
 
 [[files]]
+file = "kubejs/data/argo/trofers/trophies/chasse/mimique.json"
+hash = "891b33ac563fc52e641a7c99b5130d96ac1d15d608917faec7e1ece490d05bab"
+
+[[files]]
 file = "kubejs/data/argo/trofers/trophies/chasse/mutant_creeper.json"
 hash = "8b6ef414801f59a005b408f7a1f1ae795f21ae0c824a24ed4825e0e8e56ef1b2"
 
@@ -885,6 +925,10 @@ file = "kubejs/data/argo/trofers/trophies/guide/creatures_50.json"
 hash = "44e00264b3d99909065cc443532e5ad919599b8224f4bf8f4040c8ea90527935"
 
 [[files]]
+file = "kubejs/data/argo/trofers/trophies/guide/creatures_500.json"
+hash = "e28cca2056f5e1d0bc25b4ba8d5472532bfeddd49342f8b83ac32563653709c0"
+
+[[files]]
 file = "kubejs/data/bosses_of_mass_destruction/l2hostility_config/entity/gauntlet.json"
 hash = "3a0ce33f2fe354cc36067f8fe214ba6b14896710b55e5281b5e86a59ffedf651"
 
@@ -902,7 +946,7 @@ hash = "5e31d51ab4a0615dd8762203c054fe53133373b2fd14d189448c0f835402d5f6"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/bosses.json"
-hash = "657f4bc3a80f3add91b47dc509f51356002c46b1edebc3051bb52f0510cb0a58"
+hash = "418224d9e018014e54034e29279c77b3cada435a7281819377b51be71053eec7"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/andesite_alloy.json"
@@ -947,6 +991,10 @@ hash = "769ec4ea9e197da9fa78284ff14f7f7caf9138070a5a6e96acdb405f60d45676"
 [[files]]
 file = "kubejs/data/hostilenetworks/data_models/wither.json"
 hash = "b0f6bb1e998fd23664434780c8d5dd9dceca35277e3559e400d582ff9801fc48"
+
+[[files]]
+file = "kubejs/data/hybrid_aquatic/l2hostility_config/entity/bosses.json"
+hash = "97daee127587baa2c5d7773416132946e2bf762ada9ab6562e5c0c87a23d23b2"
 
 [[files]]
 file = "kubejs/data/iceandfire/advancement/iceandfire/root.json"
@@ -1069,6 +1117,10 @@ file = "kubejs/server_scripts/abeilles_bumblezone.js"
 hash = "d704b88d9dde4b517b1f62287544bf2817d221535bf9c778bfc83c272a814a76"
 
 [[files]]
+file = "kubejs/server_scripts/accessoires.js"
+hash = "1812519585626bc7d5e4a41348c40a9850fab000cf2061be12b78e4fcc41ec8b"
+
+[[files]]
 file = "kubejs/server_scripts/actes.js"
 hash = "fdcd11379b9a64ed583097b03ecdf87949b171ef5eb0d27c41c57a3c2f8071be"
 
@@ -1094,7 +1146,7 @@ hash = "15ba8541740c080e1891cafbcfae1a8315c5228aa8d609b74edbfa557f9c793c"
 
 [[files]]
 file = "kubejs/server_scripts/butin_donnees.js"
-hash = "8135783dcd3b770fee6ceb7a6bdb195fc6b0defa7bcc93c067a21677939ef89b"
+hash = "ff132436c44609bfe57a154c23746fc8d1c7eda676c3093cd30798548ec73a4a"
 
 [[files]]
 file = "kubejs/server_scripts/cles.js"
@@ -1206,7 +1258,7 @@ hash = "31f17b0ae56fd54a804fab3e430a8d3781035f08b8524ad6e132ad279f89b827"
 
 [[files]]
 file = "kubejs/server_scripts/recolte_donnees.js"
-hash = "f3f3707f256e75490b6dd21e07fa449af5229c843a5984765f35198eeb984a09"
+hash = "67dbc81508936d25a6d965ad7c996ac09a0a12b6952b184f9d95d063a694d445"
 
 [[files]]
 file = "kubejs/server_scripts/sommeil.js"
@@ -1226,7 +1278,7 @@ hash = "e237a377f3dbb0a78189755ef132b8f4c42793499133e1b9676d46123e76e415"
 
 [[files]]
 file = "kubejs/server_scripts/trophees.js"
-hash = "68564166d9532c0606546dd9d8939535cbe2fb8c6b5adf9ff99669083570838d"
+hash = "27399ed3f685df6c779718daa67b3febeeeb8c75395f2f07fe063659f361b3d7"
 
 [[files]]
 file = "kubejs/server_scripts/verrous.js"
@@ -1242,7 +1294,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "ca191619ccf16c51b72eebe07ae9c8c125460ee683b84273e187103a992381de"
+hash = "3a7afba3066254a3be039457125fa8049f5124b5c4a1726ff77057de508489f2"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"
@@ -1312,6 +1364,11 @@ metafile = true
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "13dc68f3429beff58fd9d02b2d48318087fc7e1281163587f07df40fd1e6a44a"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "df0b0f316ef6a5c3225f8ee00e53085b404b4388bcf8f118b0be1835d4daa271"
 metafile = true
 
 [[files]]
@@ -1622,6 +1679,16 @@ metafile = true
 [[files]]
 file = "mods/hostile-neural-networks.pw.toml"
 hash = "692dd645cc3fde405fb9d930a92e88f1de02f4249c4c52ad72a954176ad167a7"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "97380d6b146a5a3dd439bdca058e9c7799282fa55831295ad214bf86be01a493"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic.pw.toml"
+hash = "7429ac663e643c94fce5bbfe87ca22abda84e2fc23108f477d94cb1a982e85ab"
 metafile = true
 
 [[files]]
@@ -2032,6 +2099,11 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
+metafile = true
+
+[[files]]
+file = "mods/rs-polymorph.pw.toml"
+hash = "39b981cf17a391708da15c895e582ffe5d0e2498ec07089e6a412699977fc07a"
 metafile = true
 
 [[files]]

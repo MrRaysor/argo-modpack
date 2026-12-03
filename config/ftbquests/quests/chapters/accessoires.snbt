@@ -1,0 +1,1383 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "accessoires"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "artifacts:night_vision_goggles"
+	}
+	id: "6EA88FFBF1C97591"
+	order_index: 23
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "artifacts:umbrella"
+			}
+			id: "32E0B3CD7332E3C7"
+			rewards: [
+				{
+					id: "47EC10BB0923B412"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					advancement: "artifacts:amateur_archaeologist"
+					criterion: ""
+					id: "51894082769482ED"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "4F2372E68232D1E6"
+			rewards: [
+				{
+					id: "3E3335F504C25601"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "03944C2AB23DA7E6"
+					item: {
+						components: {
+							"trofers:trophy": "argo:chasse/mimique"
+						}
+						count: 1
+						id: "trofers:small_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "artifacts:mimic"
+					id: "5976403CFBDBC7AF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["4F2372E68232D1E6"]
+			icon: {
+				id: "minecraft:ender_chest"
+			}
+			id: "168CC18E3BD0294E"
+			optional: true
+			rewards: [
+				{
+					id: "3A5B69E0C21CB66E"
+					type: "xp"
+					xp: 600
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "54E3753C12C963F8"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "artifacts:mimic"
+					id: "740C9C903A282E4A"
+					type: "kill"
+					value: 10L
+				}
+			]
+			x: 1.5d
+			y: 0.625d
+		}
+		{
+			icon: {
+				id: "artifacts:snorkel"
+			}
+			id: "18017415211C2003"
+			rewards: [
+				{
+					id: "7D3A84E07F93BD22"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3A958D702D5DEE04"
+					item: {
+						count: 1
+						id: "artifacts:snorkel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:night_vision_goggles"
+			}
+			id: "1B8F3D62AEB78C0B"
+			rewards: [
+				{
+					id: "20874C2126128146"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "44BA920385C5A453"
+					item: {
+						count: 1
+						id: "artifacts:night_vision_goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:plastic_drinking_hat"
+			}
+			id: "6CC101841BBA23B5"
+			rewards: [
+				{
+					id: "41A7A949F8060583"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "67759DF7E978C26A"
+					item: {
+						count: 1
+						id: "artifacts:plastic_drinking_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:cowboy_hat"
+			}
+			id: "47DC089D09DAAD8C"
+			rewards: [
+				{
+					id: "2173267ECCB2AC30"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5E914F689FEB6A52"
+					item: {
+						count: 1
+						id: "artifacts:cowboy_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "artifacts:anglers_hat"
+			}
+			id: "1775979E72AC4E58"
+			rewards: [
+				{
+					id: "21F024B72C7FF787"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "6DA27855B88488FF"
+					item: {
+						count: 1
+						id: "artifacts:anglers_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:superstitious_hat"
+			}
+			id: "049EACDA48C095C2"
+			rewards: [
+				{
+					id: "61A008E9166EB3FD"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "47DF269A10B1D84C"
+					item: {
+						count: 1
+						id: "artifacts:superstitious_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:villager_hat"
+			}
+			id: "11D0AAF4CE424D6E"
+			rewards: [
+				{
+					id: "3BA5A695C0352EA7"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "59BFE1AD20228164"
+					item: {
+						count: 1
+						id: "artifacts:villager_hat"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "artifacts:panic_necklace"
+			}
+			id: "0AB619626BA3C5DF"
+			rewards: [
+				{
+					id: "750B5413AF197185"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0C7AD73FF46A53B5"
+					item: {
+						count: 1
+						id: "artifacts:panic_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "artifacts:thorn_pendant"
+			}
+			id: "0586B57F205508DA"
+			rewards: [
+				{
+					id: "45EA87354915A346"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7234A6932163E3FD"
+					item: {
+						count: 1
+						id: "artifacts:thorn_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "artifacts:charm_of_sinking"
+			}
+			id: "6D77C8EB1CE79586"
+			rewards: [
+				{
+					id: "16C5C714253F4828"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2B842B6B169B9BED"
+					item: {
+						count: 1
+						id: "artifacts:charm_of_sinking"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:charm_of_shrinking"
+			}
+			id: "0E6A4DC32AA178F5"
+			rewards: [
+				{
+					id: "5B3B6D91B18D96FB"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "6A1C8CD6A59BD782"
+					item: {
+						count: 1
+						id: "artifacts:charm_of_shrinking"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:flame_pendant"
+			}
+			id: "54DEE3F401C0D2D0"
+			rewards: [
+				{
+					id: "62A56077232BEF2A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "4B41A991B86AB0DB"
+					item: {
+						count: 1
+						id: "artifacts:flame_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:lucky_scarf"
+			}
+			id: "689E2C288906EF49"
+			rewards: [
+				{
+					id: "250EDF2A50796894"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "5AC0B3641BD22030"
+					item: {
+						count: 1
+						id: "artifacts:lucky_scarf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:cross_necklace"
+			}
+			id: "41C480253FC6BEA0"
+			rewards: [
+				{
+					id: "4933755E4F9FF522"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "049B3D59DA07E8B3"
+					item: {
+						count: 1
+						id: "artifacts:cross_necklace"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:shock_pendant"
+			}
+			id: "633B15EA750444D9"
+			rewards: [
+				{
+					id: "203AC414756299D4"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "07C5A77B56C97816"
+					item: {
+						count: 1
+						id: "artifacts:shock_pendant"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "artifacts:scarf_of_invisibility"
+			}
+			id: "704B028C8D13709C"
+			rewards: [
+				{
+					id: "1EC17F89F235DA59"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "2FFCBDCFE3256150"
+					item: {
+						count: 1
+						id: "artifacts:scarf_of_invisibility"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "artifacts:digging_claws"
+			}
+			id: "32CC33724E2E6C07"
+			rewards: [
+				{
+					id: "7F740BD03DD3E1C6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "19778C7C704EF408"
+					item: {
+						count: 1
+						id: "artifacts:digging_claws"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "artifacts:pocket_piston"
+			}
+			id: "4EDCEA58FD19986A"
+			rewards: [
+				{
+					id: "483C34EBD06A3EE4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7274E17C54D166A9"
+					item: {
+						count: 1
+						id: "artifacts:pocket_piston"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "artifacts:fire_gauntlet"
+			}
+			id: "48C09AD2316241A8"
+			rewards: [
+				{
+					id: "6B5B074F8C54B287"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "74BEFB5D3D119DF2"
+					item: {
+						count: 1
+						id: "artifacts:fire_gauntlet"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "artifacts:pickaxe_heater"
+			}
+			id: "0F97324C11A53202"
+			rewards: [
+				{
+					id: "2F00865BDDF1037D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "25A426BC2C7DEFAA"
+					item: {
+						count: 1
+						id: "artifacts:pickaxe_heater"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:feral_claws"
+			}
+			id: "366DCB9FAF1BC8EB"
+			rewards: [
+				{
+					id: "5E51B76AD85D7B74"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "542D8874C50EBE11"
+					item: {
+						count: 1
+						id: "artifacts:feral_claws"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:power_glove"
+			}
+			id: "436C7286624CEC80"
+			rewards: [
+				{
+					id: "3728C6AF817BDD58"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "778A2238D664E7BC"
+					item: {
+						count: 1
+						id: "artifacts:power_glove"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:golden_hook"
+			}
+			id: "71D9888CE02B6939"
+			rewards: [
+				{
+					id: "4966B25B36580053"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "174B957E6C7E239D"
+					item: {
+						count: 1
+						id: "artifacts:golden_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:onion_ring"
+			}
+			id: "0E2A735BEF492C3D"
+			rewards: [
+				{
+					id: "150A46EACC7658D3"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0B15D3B860C003A1"
+					item: {
+						count: 1
+						id: "artifacts:onion_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:withered_bracelet"
+			}
+			id: "003B5F054CBA84C0"
+			rewards: [
+				{
+					id: "5AD0244ACF79AE17"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "190BBEF36450084B"
+					item: {
+						count: 1
+						id: "artifacts:withered_bracelet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:vampiric_glove"
+			}
+			id: "4B0E92C273C0DFB1"
+			rewards: [
+				{
+					id: "55EC06D0A1E17DC7"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1F34816065F0576C"
+					item: {
+						count: 1
+						id: "artifacts:vampiric_glove"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "artifacts:universal_attractor"
+			}
+			id: "21198BF673203EC7"
+			rewards: [
+				{
+					id: "0BC2CA098464941D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "04237AEB03366DC4"
+					item: {
+						count: 1
+						id: "artifacts:universal_attractor"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:obsidian_skull"
+			}
+			id: "5F4DCDE9AC47290A"
+			rewards: [
+				{
+					id: "5E589D6A2D5D0F7A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "138BA0577F7C97AC"
+					item: {
+						count: 1
+						id: "artifacts:obsidian_skull"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:chorus_totem"
+			}
+			id: "47267CA7B36D282D"
+			rewards: [
+				{
+					id: "5BDE752742A316C9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "74B7541EBAC7F60C"
+					item: {
+						count: 1
+						id: "artifacts:chorus_totem"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:crystal_heart"
+			}
+			id: "17C2F51832D9E92C"
+			rewards: [
+				{
+					id: "239595CAD0368A0E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1AA2A1516446CC6F"
+					item: {
+						count: 1
+						id: "artifacts:crystal_heart"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+			}
+			id: "208AE0FB8ED6227F"
+			rewards: [
+				{
+					id: "2DBDD4047D1795B7"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "55E81D71135C49C8"
+					item: {
+						count: 1
+						id: "artifacts:cloud_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:helium_flamingo"
+			}
+			id: "70FF3EFE65F85C76"
+			rewards: [
+				{
+					id: "721C3995AE9FD411"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "40CE19242D59B4F0"
+					item: {
+						count: 1
+						id: "artifacts:helium_flamingo"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "artifacts:warp_drive"
+			}
+			id: "7F1E2D2280E23B4C"
+			rewards: [
+				{
+					id: "69BFF5E1D5BDC1A7"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "408D614061DB1FF6"
+					item: {
+						count: 1
+						id: "artifacts:warp_drive"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "artifacts:antidote_vessel"
+			}
+			id: "1A078D57F5339D65"
+			rewards: [
+				{
+					id: "27558FEFF6AAD11D"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "63AF04E2571B52AB"
+					item: {
+						count: 1
+						id: "artifacts:antidote_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			icon: {
+				id: "artifacts:aqua_dashers"
+			}
+			id: "6D20BB0D39845482"
+			rewards: [
+				{
+					id: "1E352DE4BC2D4EFD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3A1E538976F36065"
+					item: {
+						count: 1
+						id: "artifacts:aqua_dashers"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 7.75d
+		}
+		{
+			icon: {
+				id: "artifacts:flippers"
+			}
+			id: "4F316488A465DD4D"
+			rewards: [
+				{
+					id: "24BE73506E4235D0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0E33EB4293E44F97"
+					item: {
+						count: 1
+						id: "artifacts:flippers"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 7.75d
+		}
+		{
+			icon: {
+				id: "artifacts:snowshoes"
+			}
+			id: "472477F541806673"
+			rewards: [
+				{
+					id: "534FF0D00945E779"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0D8314AD3FB15B91"
+					item: {
+						count: 1
+						id: "artifacts:snowshoes"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:bunny_hoppers"
+			}
+			id: "610BEE19220A72B4"
+			rewards: [
+				{
+					id: "603F2E0FF53D37CC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "4FD97B3D06C1EDDD"
+					item: {
+						count: 1
+						id: "artifacts:bunny_hoppers"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:kitty_slippers"
+			}
+			id: "3926D69EDE74543B"
+			rewards: [
+				{
+					id: "14BD20CAF7507A30"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "195C42872EE71973"
+					item: {
+						count: 1
+						id: "artifacts:kitty_slippers"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:rooted_boots"
+			}
+			id: "4A966AA1DC9E04BB"
+			rewards: [
+				{
+					id: "4793CA2F726D4E6A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0651BB9E52046576"
+					item: {
+						count: 1
+						id: "artifacts:rooted_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:running_shoes"
+			}
+			id: "5F671C389EE60567"
+			rewards: [
+				{
+					id: "0BA4F77CD65B45F1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "31FD555D14C3D223"
+					item: {
+						count: 1
+						id: "artifacts:running_shoes"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:steadfast_spikes"
+			}
+			id: "39FCDE93678F94AC"
+			rewards: [
+				{
+					id: "213BDC12980EB85A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "2F8F1D345B990A03"
+					item: {
+						count: 1
+						id: "artifacts:steadfast_spikes"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:strider_shoes"
+			}
+			id: "6EC6B61EA2D976F2"
+			rewards: [
+				{
+					id: "0DD98DAF46C28640"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "696B10317BBD89D0"
+					item: {
+						count: 1
+						id: "artifacts:strider_shoes"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 10.25d
+		}
+		{
+			icon: {
+				id: "artifacts:umbrella"
+			}
+			id: "186C5D917098FE66"
+			rewards: [
+				{
+					id: "783B7426D0FA9B89"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "348096464622DBA2"
+					item: {
+						count: 1
+						id: "artifacts:umbrella"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			icon: {
+				id: "artifacts:whoopee_cushion"
+			}
+			id: "44475F84D01EEE95"
+			rewards: [
+				{
+					id: "5AFF89B4BBE37A70"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "41B86EB17AEB5083"
+					item: {
+						count: 1
+						id: "artifacts:whoopee_cushion"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "artifacts:eternal_steak"
+			}
+			id: "4F65490ED62D2E00"
+			rewards: [
+				{
+					id: "42A3124DFB7269EC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "312890131B4AD21F"
+					item: {
+						count: 1
+						id: "artifacts:eternal_steak"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["18017415211C2003", "1B8F3D62AEB78C0B", "6CC101841BBA23B5", "47DC089D09DAAD8C", "1775979E72AC4E58", "049EACDA48C095C2", "11D0AAF4CE424D6E", "0AB619626BA3C5DF", "0586B57F205508DA", "6D77C8EB1CE79586", "0E6A4DC32AA178F5", "54DEE3F401C0D2D0", "689E2C288906EF49", "41C480253FC6BEA0", "633B15EA750444D9", "704B028C8D13709C", "32CC33724E2E6C07", "4EDCEA58FD19986A", "48C09AD2316241A8", "0F97324C11A53202", "366DCB9FAF1BC8EB", "436C7286624CEC80", "71D9888CE02B6939", "0E2A735BEF492C3D", "003B5F054CBA84C0", "4B0E92C273C0DFB1", "21198BF673203EC7", "5F4DCDE9AC47290A", "47267CA7B36D282D", "17C2F51832D9E92C", "208AE0FB8ED6227F", "70FF3EFE65F85C76", "7F1E2D2280E23B4C", "1A078D57F5339D65", "6D20BB0D39845482", "4F316488A465DD4D", "472477F541806673", "610BEE19220A72B4", "3926D69EDE74543B", "4A966AA1DC9E04BB", "5F671C389EE60567", "39FCDE93678F94AC", "6EC6B61EA2D976F2", "186C5D917098FE66", "44475F84D01EEE95", "4F65490ED62D2E00"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:decorated_pot"
+			}
+			id: "1834620EC10372C6"
+			min_required_dependencies: 10
+			rewards: [
+				{
+					id: "25F014E034382CE6"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "283EE0C4647A9AA8"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "40FA2FABEE252209"
+					type: "checkmark"
+				}
+			]
+			x: 6.75d
+			y: 12.25d
+		}
+		{
+			dependencies: ["18017415211C2003", "1B8F3D62AEB78C0B", "6CC101841BBA23B5", "47DC089D09DAAD8C", "1775979E72AC4E58", "049EACDA48C095C2", "11D0AAF4CE424D6E", "0AB619626BA3C5DF", "0586B57F205508DA", "6D77C8EB1CE79586", "0E6A4DC32AA178F5", "54DEE3F401C0D2D0", "689E2C288906EF49", "41C480253FC6BEA0", "633B15EA750444D9", "704B028C8D13709C", "32CC33724E2E6C07", "4EDCEA58FD19986A", "48C09AD2316241A8", "0F97324C11A53202", "366DCB9FAF1BC8EB", "436C7286624CEC80", "71D9888CE02B6939", "0E2A735BEF492C3D", "003B5F054CBA84C0", "4B0E92C273C0DFB1", "21198BF673203EC7", "5F4DCDE9AC47290A", "47267CA7B36D282D", "17C2F51832D9E92C", "208AE0FB8ED6227F", "70FF3EFE65F85C76", "7F1E2D2280E23B4C", "1A078D57F5339D65", "6D20BB0D39845482", "4F316488A465DD4D", "472477F541806673", "610BEE19220A72B4", "3926D69EDE74543B", "4A966AA1DC9E04BB", "5F671C389EE60567", "39FCDE93678F94AC", "6EC6B61EA2D976F2", "186C5D917098FE66", "44475F84D01EEE95", "4F65490ED62D2E00"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:decorated_pot"
+			}
+			id: "5414F88C1F953636"
+			min_required_dependencies: 25
+			rewards: [
+				{
+					id: "27DB032CE438BCBE"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "767F3016BEA73678"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "741B1A0037FD6A7F"
+					type: "checkmark"
+				}
+			]
+			x: 8.25d
+			y: 12.25d
+		}
+		{
+			dependencies: ["18017415211C2003", "1B8F3D62AEB78C0B", "6CC101841BBA23B5", "47DC089D09DAAD8C", "1775979E72AC4E58", "049EACDA48C095C2", "11D0AAF4CE424D6E", "0AB619626BA3C5DF", "0586B57F205508DA", "6D77C8EB1CE79586", "0E6A4DC32AA178F5", "54DEE3F401C0D2D0", "689E2C288906EF49", "41C480253FC6BEA0", "633B15EA750444D9", "704B028C8D13709C", "32CC33724E2E6C07", "4EDCEA58FD19986A", "48C09AD2316241A8", "0F97324C11A53202", "366DCB9FAF1BC8EB", "436C7286624CEC80", "71D9888CE02B6939", "0E2A735BEF492C3D", "003B5F054CBA84C0", "4B0E92C273C0DFB1", "21198BF673203EC7", "5F4DCDE9AC47290A", "47267CA7B36D282D", "17C2F51832D9E92C", "208AE0FB8ED6227F", "70FF3EFE65F85C76", "7F1E2D2280E23B4C", "1A078D57F5339D65", "6D20BB0D39845482", "4F316488A465DD4D", "472477F541806673", "610BEE19220A72B4", "3926D69EDE74543B", "4A966AA1DC9E04BB", "5F671C389EE60567", "39FCDE93678F94AC", "6EC6B61EA2D976F2", "186C5D917098FE66", "44475F84D01EEE95", "4F65490ED62D2E00"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:decorated_pot"
+			}
+			id: "68325160CC2D2FE4"
+			min_required_dependencies: 40
+			optional: true
+			rewards: [
+				{
+					id: "35CAFC5A00F005BB"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "7D901948B782A011"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "3085CDF77C115665"
+					type: "checkmark"
+				}
+			]
+			x: 9.75d
+			y: 12.25d
+		}
+	]
+}

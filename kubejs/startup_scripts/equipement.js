@@ -36,6 +36,11 @@ const ARGO_EMERAUDE_OUTILS = {
 // points d'armure et résistance au recul gardés (accord de l'utilisateur, 2026-11-28). Les armures de golem de Modular
 // Golems, plus fortes encore, ne se portent pas : le mod les réserve aux golems (canEquip).
 const ARGO_ROBUSTESSE_ACTE1 = ['divinerpg:elite_realmite', 'divinerpg:corrupted', 'mysticalagriculture:prudentium']
+// Combinaison de plongée renforcée et plastron de tortue de Hybrid Aquatic (acte I, 2026-12-03) : une seule pièce donnait 100 %
+// de résistance au recul (30 % pour la tortue), contre 10 % par pièce de netherite à l'acte II ; ramenées à 10 % par pièce.
+const ARGO_RECUL = ['hybrid_aquatic:reinforced_diving_helmet', 'hybrid_aquatic:reinforced_diving_suit',
+  'hybrid_aquatic:reinforced_diving_leggings', 'hybrid_aquatic:reinforced_diving_boots', 'hybrid_aquatic:turtle_chestplate']
+const ARGO_RECUL_PIECES = { helmet: 'HEAD', suit: 'CHEST', chestplate: 'CHEST', leggings: 'LEGS', boots: 'FEET' }
 const ARGO_PIECES_ARMURE = { helmet: 'HEAD', chestplate: 'CHEST', leggings: 'LEGS', boots: 'FEET' }
 
 // Variables déclarées par « let » en tête du rappel : un « const » dans un bloc d'un rappel répété a déjà fait échouer
@@ -47,6 +52,14 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
   let slot = null
   let cle = null
   let piece = armure || outil ? null : id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
+  if (ARGO_RECUL.indexOf(id) >= 0) {
+    slot = ARGO_RECUL_PIECES[id.substring(id.lastIndexOf('_') + 1)]
+    event.removeAllModifiersFor(ArgoAttributs.KNOCKBACK_RESISTANCE)
+    event.addModifier(ArgoAttributs.KNOCKBACK_RESISTANCE, new ArgoModificateur(
+      ArgoId.withDefaultNamespace('armor.' + (slot === 'CHEST' ? 'chestplate' : id.substring(id.lastIndexOf('_') + 1))),
+      0.1, ArgoOperation.ADD_VALUE), ArgoEmplacements[slot])
+    return
+  }
   if (piece && ARGO_ROBUSTESSE_ACTE1.indexOf(piece[1]) >= 0) {
     event.removeAllModifiersFor(ArgoAttributs.ARMOR_TOUGHNESS)
     event.addModifier(ArgoAttributs.ARMOR_TOUGHNESS, new ArgoModificateur(ArgoId.withDefaultNamespace('armor.' + piece[2]),

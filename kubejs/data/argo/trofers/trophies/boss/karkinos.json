@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.karkinos",
+    "color": "#E0663C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.mer",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "hybrid_aquatic:karkinos"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#5A2416",
+    "accent": "#E0663C"
+  }
+}

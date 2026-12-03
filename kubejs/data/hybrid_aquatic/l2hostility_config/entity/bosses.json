@@ -1,0 +1,52 @@
+{
+  "list": [
+    {
+      "attackScale": 1.0,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "hybrid_aquatic:karkinos"
+      ],
+      "healthScale": 0.5,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 2,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": []
+    },
+    {
+      "attackScale": 4.0,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "hybrid_aquatic:shell_beast"
+      ],
+      "healthScale": 0.5,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 2,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": []
+    }
+  ]
+}

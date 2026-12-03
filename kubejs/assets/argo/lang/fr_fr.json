@@ -39,6 +39,7 @@
   "trophy.argo.guide.creatures_200": "Trophée du savant des royaumes",
   "trophy.argo.guide.creatures_250": "Trophée de l'encyclopédiste",
   "trophy.argo.guide.creatures_390": "Trophée du Grand Bestiaire",
+  "trophy.argo.guide.creatures_500": "Trophée de l'Arche",
   "trophy.argo.chasse.mutant_zombie": "Trophée du Zombie mutant",
   "trophy.argo.chasse.mutant_squelette": "Trophée du Squelette mutant",
   "trophy.argo.chasse.mutant_creeper": "Trophée du Creeper mutant",
@@ -66,6 +67,8 @@
   "advancements.argo.guide.creatures_250.description": "Enregistrer 250 créatures dans le Guide de terrain",
   "advancements.argo.guide.creatures_390.title": "Le Grand Bestiaire",
   "advancements.argo.guide.creatures_390.description": "Enregistrer 390 créatures dans le Guide de terrain",
+  "advancements.argo.guide.creatures_500.title": "L'Arche",
+  "advancements.argo.guide.creatures_500.description": "Enregistrer 500 créatures dans le Guide de terrain",
   "argo.hordes.debut.acte2": "Une faille du Nether s'ouvre : une horde arrive !",
   "argo.hordes.debut.acte3": "L'Effroi se lève : une horde arrive des royaumes glacés !",
   "argo.hordes.debut.acte4": "Les royaumes profonds envahissent ce monde : une horde arrive !",
@@ -74,5 +77,10 @@
   "argo.hordes.fin": "L'aube se lève : la horde se retire.",
   "item.argo.plaque_eternium": "Plaque d'éternium",
   "block.argo.oeuvre_trophee": "L'Œuvre",
-  "item.argo.oeuvre_piece": "Pièce de l'Œuvre"
+  "item.argo.oeuvre_piece": "Pièce de l'Œuvre",
+  "trophy.argo.boss.karkinos": "Trophée de Karkinos",
+  "trophy.argo.boss.bete_coquille": "Trophée de la Bête de la coquille",
+  "trophy.argo.chasse.mimique": "Trophée de la mimique",
+  "trophy.argo.mer": "Vaincu dans les profondeurs",
+  "trophy.argo.coffre": "Le coffre qui mordait"
 }

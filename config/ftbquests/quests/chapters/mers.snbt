@@ -1,0 +1,1016 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mers"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "hybrid_aquatic:diving_helmet"
+	}
+	id: "58F061F940AF9F73"
+	order_index: 22
+	quest_links: [
+		{
+			id: "53D1415195612183"
+			linked_quest: "7702A7150EAFD568"
+			x: 0.0d
+			y: 15.25d
+		}
+		{
+			id: "2643F8F1D768A3A7"
+			linked_quest: "46FEA843062938CF"
+			x: 0.0d
+			y: 16.5d
+		}
+	]
+	quests: [
+		{
+			icon: {
+				id: "hybrid_aquatic:ghost_crab_claw"
+			}
+			id: "03F840DDB8EAD210"
+			rewards: [
+				{
+					id: "29F12A6213D8E42A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "65A6ED5E7948DEB0"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:ghost_crab"
+					type: "observation"
+				}
+				{
+					id: "7CD98F5042238841"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:dungeness_crab"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["03F840DDB8EAD210"]
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "7622C172809CB40B"
+			rewards: [
+				{
+					id: "782914EDF24E57E0"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "7D230BA973C74B14"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:otter"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03F840DDB8EAD210"]
+			icon: {
+				id: "hybrid_aquatic:message_in_a_bottle"
+			}
+			id: "0D1FDEF94EB04370"
+			rewards: [
+				{
+					id: "0CFDF08C44D2B4DB"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [
+				{
+					id: "55AD55E3A320CF9B"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:message_in_a_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: ["03F840DDB8EAD210"]
+			icon: {
+				id: "minecraft:brush"
+			}
+			id: "0FB63A70EFDB3523"
+			rewards: [
+				{
+					id: "21AD99239F7511A8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "0261A71755F8A8F6"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:diving_armor_upgrade_template"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["03F840DDB8EAD210"]
+			icon: {
+				id: "hybrid_aquatic:oak_crate"
+			}
+			id: "264D4B148FB67F50"
+			rewards: [
+				{
+					id: "257919E6F720F364"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "58B95BC47DB87D0C"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:crab_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["03F840DDB8EAD210"]
+			icon: {
+				id: "hybrid_aquatic:magnetic_hook"
+			}
+			id: "44888D3CD9784ED5"
+			rewards: [
+				{
+					id: "44868F818EB429E9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "42F5924B2C61F9BC"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:barbed_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "51C234EC4A028707"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:glowing_hook"
+					}
+					type: "item"
+				}
+				{
+					id: "76236483A558A2F0"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:magnetic_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "minecraft:seagrass"
+			}
+			id: "4B6BD4490493FB84"
+			rewards: [
+				{
+					id: "645509453F5617B2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					biome: "hybrid_aquatic:seagrass_bed"
+					id: "0C9D6880FF5433DA"
+					type: "biome"
+				}
+			]
+			x: 5.25d
+			y: 0.625d
+		}
+		{
+			dependencies: ["4B6BD4490493FB84"]
+			icon: {
+				id: "hybrid_aquatic:pearl"
+			}
+			id: "39DE065E5172101C"
+			rewards: [
+				{
+					id: "3D86430E9D67E3E4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "7F89613611FCF327"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4B6BD4490493FB84"]
+			icon: {
+				id: "hybrid_aquatic:sea_lettuce"
+			}
+			id: "3C59C72C3786304E"
+			rewards: [
+				{
+					id: "60D2C2DE64B0DBFD"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "266F6FCF045F9D19"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:dugong"
+					type: "observation"
+				}
+				{
+					id: "4EDD21872582AA99"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:manatee"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "minecraft:tube_coral"
+			}
+			id: "730D9CEB182E7FFF"
+			rewards: [
+				{
+					id: "181A08F6ABDA817C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					biome: "hybrid_aquatic:coral_reef"
+					id: "4A2DE010201427A2"
+					type: "biome"
+				}
+				{
+					id: "21DA3737C831DADB"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:clownfish"
+					type: "observation"
+				}
+				{
+					id: "1B26C5CD792730C4"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:seahorse"
+					type: "observation"
+				}
+			]
+			x: 5.25d
+			y: 1.875d
+		}
+		{
+			dependencies: ["730D9CEB182E7FFF"]
+			icon: {
+				id: "hybrid_aquatic:coral_chunk"
+			}
+			id: "53638A38FE531DBE"
+			rewards: [
+				{
+					id: "31F4F2E9878BFF16"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "1513F775B1753EA2"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:coral_chunk"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:whale_shark_plushie"
+			}
+			id: "58740D4A3535E27D"
+			rewards: [
+				{
+					id: "6AE84F5C4CCF27C0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "5E2CE2125CB0DF84"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:whale_shark"
+					type: "observation"
+				}
+			]
+			x: 5.25d
+			y: 6.375d
+		}
+		{
+			dependencies: ["58740D4A3535E27D"]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "481C6AD4AB73B000"
+			rewards: [
+				{
+					id: "0DF1AB2DB0B57B9E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "2379C49ACA811BF3"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:manta_ray"
+					type: "observation"
+				}
+				{
+					id: "2863A409C8890C67"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:ocean_sunfish"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["58740D4A3535E27D"]
+			icon: {
+				id: "minecraft:ice"
+			}
+			id: "6F48768A04D33D28"
+			rewards: [
+				{
+					id: "61CE4D8530CDF572"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0B305D7C19296E85"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:orca"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["58740D4A3535E27D"]
+			icon: {
+				id: "hybrid_aquatic:shark_tooth"
+			}
+			id: "328A3F7CEDD7D292"
+			rewards: [
+				{
+					id: "4CA2B74501892600"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					entity: "hybrid_aquatic:great_white_shark"
+					id: "617E9164EF834E36"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 3
+					id: "6CC04A2B8533A47B"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:shark_tooth"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["58740D4A3535E27D"]
+			icon: {
+				id: "minecraft:bone_block"
+			}
+			id: "464B5B7D4F0C6335"
+			rewards: [
+				{
+					id: "00357DBE4BF1DCDC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "3C61BC71FA12060A"
+					structure: "hybrid_aquatic:whale_fall"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 8.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:diving_suit"
+			}
+			id: "00DB3FC9E2899396"
+			rewards: [
+				{
+					id: "22BD9EA1ABCE118E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "7622C6A56F7C20EC"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "3842375AFABC6DFB"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:diving_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "402CB7B544691B70"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:diving_suit"
+					}
+					type: "item"
+				}
+				{
+					id: "68B35007CEE1BAF7"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:diving_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "7A4FE2264B0B27FF"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:diving_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.875d
+		}
+		{
+			dependencies: ["00DB3FC9E2899396"]
+			icon: {
+				id: "hybrid_aquatic:glowstick"
+			}
+			id: "0C9FB4F4724003EA"
+			rewards: [
+				{
+					id: "7E1B7EE402855CC3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 8
+					id: "3394724CA5DB4C7A"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:glowstick"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["00DB3FC9E2899396"]
+			icon: {
+				id: "hybrid_aquatic:glowing_diving_suit"
+			}
+			id: "1EC9A504C75055B5"
+			rewards: [
+				{
+					id: "37E4DD26139ADFA2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "4DD31B73A30AFD86"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:glowing_diving_suit"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["00DB3FC9E2899396"]
+			icon: {
+				id: "hybrid_aquatic:reinforced_diving_suit"
+			}
+			id: "27D3B4E522DB9A27"
+			rewards: [
+				{
+					id: "28E315FAED08FE01"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0ECE42D7C32C1A28"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:reinforced_diving_suit"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["00DB3FC9E2899396"]
+			icon: {
+				id: "hybrid_aquatic:depth_charge"
+			}
+			id: "063D8F9D45916BDC"
+			rewards: [
+				{
+					id: "41F7085B263E105E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "5AA3C6030642179D"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:depth_charge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 10.75d
+		}
+		{
+			icon: {
+				id: "minecraft:black_concrete"
+			}
+			id: "26164571D3F44AD0"
+			rewards: [
+				{
+					id: "6E73AC374F15165B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					biome: "#hapi:all_trenches"
+					id: "22D459A667062B91"
+					type: "biome"
+				}
+			]
+			x: 5.25d
+			y: 12.75d
+		}
+		{
+			dependencies: ["26164571D3F44AD0"]
+			icon: {
+				id: "minecraft:glow_ink_sac"
+			}
+			id: "2674B58579FBB818"
+			rewards: [
+				{
+					id: "281C4D4F3A95089F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "5F20775745A1DC03"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:anglerfish"
+					type: "observation"
+				}
+				{
+					id: "6ACDCD2AB54BED1C"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:viperfish"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["26164571D3F44AD0"]
+			icon: {
+				id: "minecraft:ink_sac"
+			}
+			id: "1D03008CED27A1B2"
+			rewards: [
+				{
+					id: "64D0CEA67AC92070"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "063BAADAC98EE3A3"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:giant_squid"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 11.5d
+		}
+		{
+			dependencies: ["26164571D3F44AD0"]
+			icon: {
+				id: "minecraft:nautilus_shell"
+			}
+			id: "265D1466B5048F06"
+			rewards: [
+				{
+					id: "181080CA1FC5262B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "6053242446176A8F"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:coelacanth"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 12.75d
+		}
+		{
+			dependencies: ["26164571D3F44AD0"]
+			icon: {
+				id: "hybrid_aquatic:chimneystone"
+			}
+			id: "449859B79CC62C8B"
+			rewards: [
+				{
+					id: "2864D996227F9D08"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "3CACA9BA262706E9"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:chimneystone"
+					}
+					type: "item"
+				}
+				{
+					id: "08CE6EAAFDA1A189"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:yeti_crab"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["26164571D3F44AD0"]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "66B7E5B6D6C92D03"
+			optional: true
+			rewards: [
+				{
+					id: "7706889BF658F33C"
+					type: "xp"
+					xp: 800
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "1AB186F83524CCB5"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "59FB24DD6AA7EEA3"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:colossal_squid"
+					type: "observation"
+				}
+				{
+					id: "0394D980BFC13A8B"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:oarfish"
+					type: "observation"
+				}
+				{
+					id: "0E302A49DA4404A1"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:goblin_shark"
+					type: "observation"
+				}
+				{
+					id: "54DEAF94B7A3C291"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:barreleye"
+					type: "observation"
+				}
+				{
+					id: "76B3A759E26BEF4F"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:sea_angel"
+					type: "observation"
+				}
+				{
+					id: "03900AE7557230DD"
+					observe_type: 4
+					timer: 0L
+					to_observe: "hybrid_aquatic:cosmic_jellyfish"
+					type: "observation"
+				}
+			]
+			x: 6.75d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:ominous_hook"
+			}
+			id: "5FE00428A3D5625E"
+			rewards: [
+				{
+					id: "67B8E174C64D8B75"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "62451C8AE68081E5"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:ominous_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["5FE00428A3D5625E"]
+			icon: {
+				id: "hybrid_aquatic:karkinos_claw"
+			}
+			id: "5AF6510382F28C0A"
+			rewards: [
+				{
+					id: "07586414CD8E4124"
+					type: "xp"
+					xp: 800
+				}
+				{
+					id: "23730D27322A9A6E"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/karkinos"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "5558C37ED7F14F90"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "hybrid_aquatic:karkinos"
+					id: "428AEC308909C648"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 14.0d
+		}
+		{
+			icon: {
+				id: "hybrid_aquatic:ominous_conch"
+			}
+			id: "73219382C0DB3F94"
+			rewards: [
+				{
+					id: "688C7BE22EDC6F8E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "702CD608F3746A7F"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:ominous_conch"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["73219382C0DB3F94"]
+			icon: {
+				id: "hybrid_aquatic:comically_large_nautilus_shell"
+			}
+			id: "68DCC90F6FA6598F"
+			rewards: [
+				{
+					id: "58E491DF70E19E3B"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "414A187A3E2E4BCA"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/bete_coquille"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "06E9F01D74BB58AB"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "hybrid_aquatic:shell_beast"
+					id: "3BAE96DBF881FAFD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 15.25d
+		}
+		{
+			dependencies: ["68DCC90F6FA6598F"]
+			icon: {
+				id: "hybrid_aquatic:argonaut"
+			}
+			id: "76ADE91FF1F5BE07"
+			rewards: [
+				{
+					id: "561E255B427F24CE"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "7535EE2D105BD661"
+					item: {
+						count: 1
+						id: "hybrid_aquatic:argonaut"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 14.625d
+		}
+	]
+}

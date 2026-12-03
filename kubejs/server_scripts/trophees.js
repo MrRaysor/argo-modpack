@@ -5,7 +5,7 @@
 // la quête du palier, qui l'attend, donne le trophée à l'équipe (Trofers). Recompté à chaque nouvelle créature
 // (événement de Field Guide pour KubeJS) et deux secondes après la connexion (paliers ajoutés en cours de partie,
 // entrées données par commande ou par page copiée). Les trophées ne donnent aucun pouvoir.
-const ARGO_GUIDE_PALIERS = [10, 25, 50, 100, 150, 200, 250, 390]  // 390 : 90 % des 432 créatures (banc, 2026-11-30)
+const ARGO_GUIDE_PALIERS = [10, 25, 50, 100, 150, 200, 250, 390, 500]  // 500 : 87 % des 576 créatures (banc, 2026-12-03)
 const ARGO_GUIDE_CATEGORIES = ['fieldguide:animals', 'fieldguide:monsters', 'fieldguide:bosses']
 let argoGuideRepli = false
 

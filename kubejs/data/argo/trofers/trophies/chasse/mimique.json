@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.chasse.mimique",
+    "color": "#C79A4B"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.coffre",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "artifacts:mimic"
+  },
+  "display": {
+    "scale": 0.4
+  },
+  "colors": {
+    "base": "#4A3214",
+    "accent": "#C79A4B"
+  }
+}

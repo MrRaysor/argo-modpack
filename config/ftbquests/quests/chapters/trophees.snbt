@@ -350,6 +350,42 @@
 			y: 0.625d
 		}
 		{
+			dependencies: ["2449F02A797F7448"]
+			icon: {
+				id: "minecraft:heart_of_the_sea"
+			}
+			id: "1EB1D0BA8B3CBEFC"
+			rewards: [
+				{
+					id: "3017692B0198B2FD"
+					item: {
+						components: {
+							"trofers:trophy": "argo:guide/creatures_500"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					id: "001DC281B3BE1B24"
+					type: "xp"
+					xp: 8000
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:guide/creatures_500"
+					criterion: ""
+					id: "2D790F407EA4C69A"
+					type: "advancement"
+				}
+			]
+			x: 15.0d
+			y: 0.625d
+		}
+		{
 			dependencies: ["35F32F8029E0D84D"]
 			icon: {
 				id: "lootr:trophy"
