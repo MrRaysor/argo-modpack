@@ -1,0 +1,489 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "sift"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "the_sift:siftite_ingot"
+	}
+	id: "2B2677AB3D4CC441"
+	order_index: 28
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			id: "201330780360A9E0"
+			rewards: [
+				{
+					id: "575BA3B8061A304C"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:story/fallen_civilization"
+					criterion: ""
+					id: "2FA4E3188E418991"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["201330780360A9E0"]
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "58A99A05EBE4FC69"
+			rewards: [
+				{
+					id: "0ECD4C167BDE8B56"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:story/song_of_the_past"
+					criterion: ""
+					id: "729A59A78777E979"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58A99A05EBE4FC69"]
+			icon: {
+				id: "the_sift:healthy_sculk"
+			}
+			id: "309FBF6F399A1C38"
+			rewards: [
+				{
+					id: "5212ABADAE2943EA"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "27F99F8BCA3CC781"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					dimension: "the_sift:the_sift"
+					id: "474E209EA34218F0"
+					type: "dimension"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:charoite"
+			}
+			id: "6C4FDA15E7D727AD"
+			rewards: [
+				{
+					id: "52777F6737A1E0A7"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					count: 8
+					id: "497B6930C204D95D"
+					item: {
+						count: 1
+						id: "the_sift:charoite"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C4FDA15E7D727AD"]
+			icon: {
+				id: "the_sift:ichor_bucket"
+			}
+			id: "7688BAA3F66B67A6"
+			rewards: [
+				{
+					id: "77F11E0E65E8B80F"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/soul_absorption"
+					criterion: ""
+					id: "77BBF97A400DD876"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:siftite_ingot"
+			}
+			id: "08D0610A5240CDF4"
+			rewards: [
+				{
+					id: "2F80D7815283FF2B"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "053841F02F756262"
+					item: {
+						count: 1
+						id: "the_sift:siftite_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["08D0610A5240CDF4"]
+			icon: {
+				id: "the_sift:siftite_chestplate"
+			}
+			id: "2E24936EF0908E23"
+			optional: true
+			rewards: [
+				{
+					id: "4A2897B99BA9DF17"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/cover_me_in_siftite"
+					criterion: ""
+					id: "0992DB8E5E45B098"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:blubby_berries"
+			}
+			id: "279BB5F936FE9355"
+			rewards: [
+				{
+					id: "4B7F34F6AD6BFEEF"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/blub"
+					criterion: ""
+					id: "729F60C5A6A86621"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:soul_block"
+			}
+			id: "20CA1A7B05B3617F"
+			rewards: [
+				{
+					id: "72DF3785B81B481A"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/pitch_perfect"
+					criterion: ""
+					id: "1D2C83444146CC22"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:polished_soulshale"
+			}
+			id: "05305E17BFD973DB"
+			rewards: [
+				{
+					id: "5C4F537E637AE888"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/choir_conductor"
+					criterion: ""
+					id: "060B4377E24B34AE"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
+			id: "4A8F0EF7856471CD"
+			optional: true
+			rewards: [
+				{
+					id: "4EA2FA6B2C9A8180"
+					type: "xp"
+					xp: 3500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "177E4304B5D2F73C"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/sift_slayer"
+					criterion: ""
+					id: "0DF3B612B2680142"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:ichor_glass"
+			}
+			id: "59157730F10E2052"
+			rewards: [
+				{
+					id: "5D02794478A1AA9E"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/tidzimi_was_right"
+					criterion: ""
+					id: "5287EAA2919B52F4"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:soulshale_bricks"
+			}
+			id: "50CB1A6227B4F781"
+			rewards: [
+				{
+					id: "312BC5D9562DF457"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/grim_vibes"
+					criterion: ""
+					id: "4F5BE1387036C062"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "the_sift:monarch_upgrade_smithing_template"
+			}
+			id: "13CD18897F04EC89"
+			rewards: [
+				{
+					id: "62D131918DE8B716"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/toxic_chambers"
+					criterion: ""
+					id: "1C51DAC7D83DA1A2"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["13CD18897F04EC89"]
+			icon: {
+				id: "the_sift:monarch_membrane"
+			}
+			id: "7C4C13F22E8E33D5"
+			rewards: [
+				{
+					id: "2FB3765F950625C8"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					id: "0215BAC486D909EC"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/monarque"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "4DB715DE11AF212F"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "the_sift:monarch"
+					id: "72079BA0D76B2D11"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["7C4C13F22E8E33D5"]
+			icon: {
+				id: "the_sift:monarch_elytra"
+			}
+			id: "35C6E62087A94CC8"
+			rewards: [
+				{
+					id: "5C83F376191A0A57"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					id: "5664F5EC6472AE20"
+					item: {
+						count: 1
+						id: "the_sift:monarch_elytra"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["309FBF6F399A1C38"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "78B546F9E623EA20"
+			optional: true
+			rewards: [
+				{
+					id: "16CB6EBB91F9D178"
+					type: "xp"
+					xp: 3500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "710280BD252DEA6B"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "the_sift:the_sift/certified_sifter"
+					criterion: ""
+					id: "22BD2E68375AFCD3"
+					type: "advancement"
+				}
+			]
+			x: 9.75d
+			y: 4.5d
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.abomination",
+    "color": "#8E8E8E"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte2",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:withered_bone",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#1E1E1E",
+    "accent": "#8E8E8E"
+  }
+}

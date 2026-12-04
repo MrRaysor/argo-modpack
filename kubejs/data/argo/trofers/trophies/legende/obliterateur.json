@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.obliterateur",
+    "color": "#CFF53F"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte5",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:portal_shard",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#2E3A0A",
+    "accent": "#CFF53F"
+  }
+}

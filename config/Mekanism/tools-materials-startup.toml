@@ -333,7 +333,7 @@
 		#Attack speed of Osmium pickaxes.
 		osmiumPickaxeAtkSpeed = -2.799999952316284
 		#Attack damage modifier of Osmium hoes. Must be greater than or equal to negative Base Damage.
-		osmiumHoeDamage = -4.0
+		osmiumHoeDamage = -3.0
 		#Attack speed of Osmium hoes.
 		osmiumHoeAtkSpeed = 1.0
 		#Attack damage modifier of Osmium paxels. Must be greater than or equal to negative Base Damage.

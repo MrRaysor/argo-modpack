@@ -1,0 +1,1040 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "animaux"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "inventorypets:pet_chicken"
+	}
+	id: "6E8F89BDA1B5DDF0"
+	order_index: 27
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "inventorypets:pet_chest"
+			}
+			id: "16B5A48DF6C650BF"
+			rewards: [
+				{
+					id: "2C962A82E3B6543F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "652D7175C2603CB0"
+					item: {
+						count: 1
+						id: "inventorypets:pet_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF"]
+			icon: {
+				id: "inventorypets:feed_bag"
+			}
+			id: "296C14407A0D7411"
+			rewards: [
+				{
+					id: "41FBB7B7340F976F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1F8466A641B1A4A9"
+					item: {
+						count: 1
+						id: "inventorypets:feed_bag"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_chicken"
+			}
+			id: "2A81B82026B4E027"
+			rewards: [
+				{
+					id: "1ADC40B1AB6827B6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "16A329B7BABACBD8"
+					item: {
+						count: 1
+						id: "inventorypets:pet_chicken"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_sheep"
+			}
+			id: "3D44DA4437780E5A"
+			rewards: [
+				{
+					id: "1FEFE0AB40AF2457"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4DAD53EDE06B3B20"
+					item: {
+						count: 1
+						id: "inventorypets:pet_sheep"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_squid"
+			}
+			id: "3F53136D01932E44"
+			rewards: [
+				{
+					id: "4E2898231D37C23A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3E9C67DD0CD2FFCF"
+					item: {
+						count: 1
+						id: "inventorypets:pet_squid"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_sponge"
+			}
+			id: "5F48BBBFF555640F"
+			rewards: [
+				{
+					id: "696C2055BA9E1F7E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "5920525D7F3C7EA8"
+					item: {
+						count: 1
+						id: "inventorypets:pet_sponge"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_wolf"
+			}
+			id: "3DCE45B440BC0C47"
+			rewards: [
+				{
+					id: "49171C7684812B20"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "49C54C16E11F510F"
+					item: {
+						count: 1
+						id: "inventorypets:pet_wolf"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_mooshroom"
+			}
+			id: "5770997A7BB5C91E"
+			rewards: [
+				{
+					id: "636180A12A021163"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "2A7304203861DADE"
+					item: {
+						count: 1
+						id: "inventorypets:pet_mooshroom"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_saddle"
+			}
+			id: "406667A5A682FDC0"
+			rewards: [
+				{
+					id: "5B66A39B2C1BDB2E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "335636937A378255"
+					item: {
+						count: 1
+						id: "inventorypets:pet_saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "minecraft:oak_leaves"
+			}
+			id: "0B93ABA0DB78A8BB"
+			rewards: [
+				{
+					id: "4BBBE6347A91ABDA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "49C0CD694D1C888E"
+					structure: "inventorypets:tree_top"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+			}
+			id: "3A6794A48E2178FB"
+			rewards: [
+				{
+					id: "4474CCB9CE65DBA1"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "17E5251098BCEFD9"
+					structure: "inventorypets:underground_dungeon"
+					type: "structure"
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:prismarine"
+			}
+			id: "0DD883828C10E493"
+			rewards: [
+				{
+					id: "4CEA9A6C8A6E2D55"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "11FA256011EF6EE3"
+					structure: "inventorypets:sea_cave"
+					type: "structure"
+				}
+			]
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:cloud_block"
+			}
+			id: "7CB25754894F15CD"
+			rewards: [
+				{
+					id: "3DDACD75A236A5BC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "62FE98F90C331F32"
+					structure: "inventorypets:sky_dungeon"
+					type: "structure"
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "049B198DE68C29DD"
+			rewards: [
+				{
+					id: "14855C5E477BA046"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "4C0D2A1608027F2F"
+					structure: "inventorypets:nether_dungeon"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "5F4B4B417FA0EA31"
+			rewards: [
+				{
+					id: "42BE2CF48C53D341"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "1F380D7F5114C2D4"
+					structure: "inventorypets:space_dungeon"
+					type: "structure"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_enderman"
+			}
+			id: "116A03D4DBD5BC13"
+			rewards: [
+				{
+					id: "1576B72002326ACF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "68DB8BF2385E5CB1"
+					item: {
+						count: 1
+						id: "inventorypets:pet_enderman"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_blaze"
+			}
+			id: "22B50759BBFC6930"
+			rewards: [
+				{
+					id: "36258EC2846D1500"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "567E74AB8554116C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_blaze"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_magma_cube"
+			}
+			id: "7855CB356FC4F0C4"
+			rewards: [
+				{
+					id: "3825081EFD9A2303"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "69B4BAC831916D54"
+					item: {
+						count: 1
+						id: "inventorypets:pet_magma_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_spider"
+			}
+			id: "57CAA663924D40DB"
+			rewards: [
+				{
+					id: "6428F46C4FA33D3E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "60FCC14CE5A990CD"
+					item: {
+						count: 1
+						id: "inventorypets:pet_spider"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_ocelot"
+			}
+			id: "7464EF184734ADC8"
+			rewards: [
+				{
+					id: "2C7557F211318DA8"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "016EA1278C4E6551"
+					item: {
+						count: 1
+						id: "inventorypets:pet_ocelot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_house"
+			}
+			id: "77CFE999DDC1CD1F"
+			rewards: [
+				{
+					id: "197AB2729B86EF44"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "02FB1530C99C1457"
+					item: {
+						count: 1
+						id: "inventorypets:pet_house"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_pixie"
+			}
+			id: "021B8AC36FE348DF"
+			rewards: [
+				{
+					id: "63F092CBC0F68106"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0D010C5A1C1E55EF"
+					item: {
+						count: 1
+						id: "inventorypets:pet_pixie"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_anvil"
+			}
+			id: "7F4DEBAD845B00AF"
+			rewards: [
+				{
+					id: "5B10BEFD5A01B64D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "7A127323A4332158"
+					item: {
+						count: 1
+						id: "inventorypets:pet_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["406667A5A682FDC0", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "inventorypets:pet_flying_saddle"
+			}
+			id: "6C3EA6D580E90360"
+			rewards: [
+				{
+					id: "4F2BEFC10EDE9044"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "6C0E3C54EB955CE1"
+					item: {
+						count: 1
+						id: "inventorypets:pet_flying_saddle"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_iron_golem"
+			}
+			id: "37C0922345226A3F"
+			rewards: [
+				{
+					id: "1C71CC42CF4E0552"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "5661F5D9ED433D8D"
+					item: {
+						count: 1
+						id: "inventorypets:pet_iron_golem"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_heart"
+			}
+			id: "1C04C21C680E1A06"
+			rewards: [
+				{
+					id: "22992B1C156ED2A8"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "6F8B4DC076CEA051"
+					item: {
+						count: 1
+						id: "inventorypets:pet_heart"
+					}
+					type: "item"
+				}
+				{
+					id: "08FAF70654BE7FF1"
+					item: {
+						count: 1
+						id: "inventorypets:pet_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_siamese"
+			}
+			id: "2257DB4A18B89002"
+			rewards: [
+				{
+					id: "47AAA95BA5A03F04"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "4602FDB41EBE301A"
+					item: {
+						count: 1
+						id: "inventorypets:pet_siamese"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_sun"
+			}
+			id: "29A57B6CCC63D309"
+			rewards: [
+				{
+					id: "227213C06303D852"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "43D27EFB376B3F51"
+					item: {
+						count: 1
+						id: "inventorypets:pet_sun"
+					}
+					type: "item"
+				}
+				{
+					id: "4B849428C3696D57"
+					item: {
+						count: 1
+						id: "inventorypets:pet_moon"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_black_hole"
+			}
+			id: "4289909B58FA613E"
+			rewards: [
+				{
+					id: "7982A0681A9E41FF"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "3FCDF64E4C255E86"
+					item: {
+						count: 1
+						id: "inventorypets:pet_black_hole"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_dingot"
+			}
+			id: "4F757E6E858BC616"
+			rewards: [
+				{
+					id: "40AD0C8B13F034E4"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "189B45C157A77DE4"
+					item: {
+						count: 1
+						id: "inventorypets:pet_dingot"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_purplicious_cow"
+			}
+			id: "4E1285C22D9B557A"
+			rewards: [
+				{
+					id: "47F9B881AA22A2CB"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "494593354C1D6047"
+					item: {
+						count: 1
+						id: "inventorypets:pet_purplicious_cow"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_mickerson"
+			}
+			id: "76FE7E46A560896E"
+			rewards: [
+				{
+					id: "7693F92EFF1A6817"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "04733FFB99407CAC"
+					item: {
+						count: 1
+						id: "inventorypets:pet_mickerson"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "inventorypets:pet_cloud"
+			}
+			id: "0DDDA2B953A35A75"
+			rewards: [
+				{
+					id: "067DD318AB6972A2"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					id: "1D13361A1418749B"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "058FF1BEE2C11A67"
+					item: {
+						count: 1
+						id: "inventorypets:pet_cloud"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "inventorypets:pet_slime"
+			}
+			id: "60814DE496F2CF4C"
+			rewards: [
+				{
+					id: "1E42A5CEE779EC62"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "7B2632629DEA8939"
+					item: {
+						count: 1
+						id: "inventorypets:pet_slime"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_juggernaut"
+			}
+			id: "7D451A40DB5881FC"
+			rewards: [
+				{
+					id: "2A5C71EE1E884873"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "23A9BD5306FA8560"
+					item: {
+						count: 1
+						id: "inventorypets:pet_juggernaut"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_illuminati"
+			}
+			id: "5F55879B25DA11DC"
+			rewards: [
+				{
+					id: "099634AD223E29E2"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "6280CA651AFBFF86"
+					item: {
+						count: 1
+						id: "inventorypets:pet_illuminati"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_meta"
+			}
+			id: "57BF2DC59C865E95"
+			optional: true
+			rewards: [
+				{
+					id: "52266525F9F933EF"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4FDC32CA7CA77C97"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "6C3EA6D580E90360", "37C0922345226A3F", "2257DB4A18B89002", "4F757E6E858BC616", "4289909B58FA613E", "4E1285C22D9B557A", "76FE7E46A560896E", "0DDDA2B953A35A75", "60814DE496F2CF4C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "inventorypets:pet_wolf"
+			}
+			id: "490F10878D8CCB3F"
+			min_required_dependencies: 15
+			optional: true
+			rewards: [
+				{
+					id: "5E9A3B738852173A"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					id: "2FC51A824C5D9318"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2FA696B40838A219"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0B93ABA0DB78A8BB", "3A6794A48E2178FB", "0DD883828C10E493", "7CB25754894F15CD", "049B198DE68C29DD", "5F4B4B417FA0EA31"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "28F38180E0A1E880"
+			optional: true
+			rewards: [
+				{
+					id: "3EA2A24FC5882B13"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "6546E086A62851A5"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6241836ECF1AED0F"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.mangeur_lave",
+    "color": "#EE6A2E"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte2",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:lava_eaters_skin",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#4A1A0C",
+    "accent": "#EE6A2E"
+  }
+}

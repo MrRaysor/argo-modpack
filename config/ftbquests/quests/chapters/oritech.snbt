@@ -1,0 +1,1086 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oritech"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "oritech:assembler_block"
+	}
+	id: "31D969B3442F78CB"
+	order_index: 26
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "oritech:raw_nickel"
+			}
+			id: "07C7FF57CAC9A24D"
+			rewards: [
+				{
+					id: "150D13B390DFC9E3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					count: 16
+					id: "21B5B504CAF91BB4"
+					item: {
+						count: 1
+						id: "oritech:raw_nickel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.625d
+		}
+		{
+			dependencies: ["07C7FF57CAC9A24D"]
+			icon: {
+				id: "oritech:magnetic_coil"
+			}
+			id: "54BDFFD8F1B15C0E"
+			rewards: [
+				{
+					id: "6817B81C4E4C2EB4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					count: 4
+					id: "37F8802A90EC5932"
+					item: {
+						count: 1
+						id: "oritech:magnetic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["54BDFFD8F1B15C0E"]
+			icon: {
+				id: "oritech:basic_generator_block"
+			}
+			id: "1BE5D2CED7F14E20"
+			rewards: [
+				{
+					id: "5E39E74E687DD4C7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "0A71C85FD1DD1007"
+					item: {
+						count: 1
+						id: "oritech:basic_generator_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.625d
+		}
+		{
+			dependencies: ["1BE5D2CED7F14E20"]
+			icon: {
+				id: "oritech:powered_furnace_block"
+			}
+			id: "09D7BC131FC2D50E"
+			rewards: [
+				{
+					id: "60F2A9BF433AE5C3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "037ACB679C526FDC"
+					item: {
+						count: 1
+						id: "oritech:powered_furnace_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.625d
+		}
+		{
+			dependencies: ["07C7FF57CAC9A24D"]
+			icon: {
+				id: "oritech:adamant_ingot"
+			}
+			id: "4B82B793327B5623"
+			rewards: [
+				{
+					id: "0CBCD251A3C098DA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "436A8FE9727FACF2"
+					item: {
+						count: 1
+						id: "oritech:adamant_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: ["54BDFFD8F1B15C0E", "59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:motor"
+			}
+			id: "3C9FB70877B18A2F"
+			rewards: [
+				{
+					id: "0336BD1CCD5DC2E1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "652836B2AB044ECD"
+					item: {
+						count: 1
+						id: "oritech:motor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			icon: {
+				id: "oritech:pulverizer_block"
+			}
+			id: "30675CAA5DE0AE0A"
+			rewards: [
+				{
+					id: "0F15ED44D0E9C613"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "1F199DC7BD2C1176"
+					item: {
+						count: 1
+						id: "oritech:pulverizer_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			icon: {
+				id: "oritech:foundry_block"
+			}
+			id: "074DECA80FA99AD3"
+			rewards: [
+				{
+					id: "1819CC648FABD710"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "1B184B65AE64A035"
+					item: {
+						count: 1
+						id: "oritech:foundry_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			icon: {
+				id: "oritech:assembler_block"
+			}
+			id: "6DA7D6E3D699EF9C"
+			rewards: [
+				{
+					id: "4F66D7CD70BA8624"
+					type: "xp"
+					xp: 350
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					id: "61C3562751C8CC54"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "444130B568868753"
+					item: {
+						count: 1
+						id: "oritech:assembler_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6DA7D6E3D699EF9C"]
+			icon: {
+				id: "oritech:fragment_forge_block"
+			}
+			id: "05C9775F76AAED47"
+			rewards: [
+				{
+					id: "31119B2BD02A7DC2"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "3F2549AD5803AE83"
+					item: {
+						count: 1
+						id: "oritech:fragment_forge_block"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 0.625d
+		}
+		{
+			dependencies: ["6DA7D6E3D699EF9C"]
+			icon: {
+				id: "oritech:machine_speed_addon"
+			}
+			id: "67BF4FE3F7F72DD9"
+			rewards: [
+				{
+					id: "59788CCF624E01D2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "1E4170F542AC30D0"
+					item: {
+						count: 1
+						id: "oritech:machine_speed_addon"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 1.875d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:pump_block"
+			}
+			id: "31EB02D52C1C42F3"
+			rewards: [
+				{
+					id: "77FCDF593ED6DE5C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "051B1629D0064CE2"
+					item: {
+						count: 1
+						id: "oritech:pump_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["31EB02D52C1C42F3"]
+			icon: {
+				id: "oritech:refinery_block"
+			}
+			id: "6F6277705BD1FE5F"
+			rewards: [
+				{
+					id: "2A2A6413FCCD01AD"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "7FA952BCF2B96B63"
+					item: {
+						count: 1
+						id: "oritech:refinery_block"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:centrifuge_block"
+			}
+			id: "5A669430B6E7A07F"
+			rewards: [
+				{
+					id: "0811D1A52D2C71F2"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "7AB8EA49A8F1A0AD"
+					item: {
+						count: 1
+						id: "oritech:centrifuge_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A669430B6E7A07F"]
+			icon: {
+				id: "oritech:plastic_sheet"
+			}
+			id: "120391AACB69B93B"
+			rewards: [
+				{
+					id: "1EABF260310ADC72"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 16
+					id: "75B02521984316D3"
+					item: {
+						count: 1
+						id: "oritech:plastic_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["120391AACB69B93B", "6DA7D6E3D699EF9C"]
+			icon: {
+				id: "oritech:processing_unit"
+			}
+			id: "1845BD622314BB13"
+			rewards: [
+				{
+					id: "56E458375FCE5DF4"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					id: "2D59EAA3993BFC0C"
+					item: {
+						count: 1
+						id: "oritech:processing_unit"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6F6277705BD1FE5F"]
+			icon: {
+				id: "oritech:fuel_generator_block"
+			}
+			id: "49479B866A952EB3"
+			rewards: [
+				{
+					id: "6792FDD49774BBFB"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "7A35A83EB7CC8A44"
+					item: {
+						count: 1
+						id: "oritech:fuel_generator_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["07C7FF57CAC9A24D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:fluxite"
+			}
+			id: "598562AB4E8FA301"
+			rewards: [
+				{
+					id: "6A2D55D63481B459"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "6F7F0D803993D3EC"
+					item: {
+						count: 1
+						id: "oritech:fluxite"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:laser_arm_block"
+			}
+			id: "4BA6EE46D4924DAA"
+			rewards: [
+				{
+					id: "2E47BD1B2D7A8C16"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "6583E972DC6C223E"
+					item: {
+						count: 1
+						id: "oritech:laser_arm_block"
+					}
+					type: "item"
+				}
+				{
+					id: "63B78A2A0944848F"
+					item: {
+						count: 1
+						id: "oritech:target_designator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:fertilizer_block"
+			}
+			id: "610F2548703728B3"
+			rewards: [
+				{
+					id: "2A52E2509B7A7FCA"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					count: 16
+					id: "42855647D3E76E49"
+					item: {
+						count: 1
+						id: "oritech:machine_frame_block"
+					}
+					type: "item"
+				}
+				{
+					id: "44653B3389C18CA8"
+					item: {
+						count: 1
+						id: "oritech:fertilizer_block"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:chainsaw"
+			}
+			id: "314D119E9D0F793B"
+			rewards: [
+				{
+					id: "4C502F919954491C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "3C862FA10874EB5B"
+					item: {
+						count: 1
+						id: "oritech:chainsaw"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:power_pole_block"
+			}
+			id: "7500B0BDEC72E564"
+			rewards: [
+				{
+					id: "78026825AAA183C9"
+					type: "xp"
+					xp: 350
+				}
+			]
+			tasks: [
+				{
+					count: 2
+					id: "408D3DD2CC2484C5"
+					item: {
+						count: 1
+						id: "oritech:power_pole_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["4BA6EE46D4924DAA", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:atomic_forge_block"
+			}
+			id: "2C3F0D029B14D73A"
+			rewards: [
+				{
+					id: "32BC1134F1EE8B06"
+					type: "xp"
+					xp: 600
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					id: "5A79E31C0911139B"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "00304A5AA43D4C44"
+					item: {
+						count: 1
+						id: "oritech:atomic_forge_block"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "oritech:reactor_controller"
+			}
+			id: "5691660A280B0D17"
+			rewards: [
+				{
+					id: "11556C31DE3E1EEA"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "6B6DF6B4BA624F9D"
+					item: {
+						count: 1
+						id: "oritech:reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "oritech:jetpack"
+			}
+			id: "1665A951965DAB57"
+			rewards: [
+				{
+					id: "25B42D9578B45235"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "6AB1F3AEADC73789"
+					item: {
+						count: 1
+						id: "oritech:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "oritech:augment_application_block"
+			}
+			id: "084B321FD6AB39C8"
+			rewards: [
+				{
+					id: "14566D2CFF716BFF"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "23749E5C517118E8"
+					item: {
+						count: 1
+						id: "oritech:augment_application_block"
+					}
+					type: "item"
+				}
+				{
+					id: "67ACC1938CFDA038"
+					item: {
+						count: 1
+						id: "oritech:simple_augment_station"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["084B321FD6AB39C8"]
+			icon: {
+				id: "oritech:advanced_augment_station"
+			}
+			id: "6C20AFB1377D929D"
+			rewards: [
+				{
+					id: "016FF6EF62832DED"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "489A551C14DE0DE8"
+					item: {
+						count: 1
+						id: "oritech:advanced_augment_station"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["2C3F0D029B14D73A"]
+			icon: {
+				id: "oritech:drone_port_block"
+			}
+			id: "58C219B4C7C27E30"
+			rewards: [
+				{
+					id: "698D2E53813F2713"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					count: 2
+					id: "052A22D2B95C4CCC"
+					item: {
+						count: 1
+						id: "oritech:drone_port_block"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "oritech:spawner_controller_block"
+			}
+			id: "72706D8A0F596B3B"
+			rewards: [
+				{
+					id: "6B6B6BC2E7CF1EF5"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "27632BD42252B2D0"
+					item: {
+						count: 1
+						id: "oritech:spawner_controller_block"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2C3F0D029B14D73A", "45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:heisenberg_compensator"
+			}
+			id: "612E5D36E66F263D"
+			rewards: [
+				{
+					id: "59C16FB34C72DB8C"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					id: "45F41AC71750DA73"
+					item: {
+						count: 1
+						id: "oritech:heisenberg_compensator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["612E5D36E66F263D"]
+			icon: {
+				id: "oritech:deep_drill_block"
+			}
+			id: "483BD81776FEAE74"
+			rewards: [
+				{
+					id: "4B6E5CCA5C97ED90"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					id: "59218D5A259E270D"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "62176672D615FE83"
+					item: {
+						count: 1
+						id: "oritech:deep_drill_block"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "oritech:portable_laser"
+			}
+			id: "21415F92635B910A"
+			rewards: [
+				{
+					id: "19C66EA64F5399C5"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					id: "64C0FFB39E95BF3E"
+					item: {
+						count: 1
+						id: "oritech:portable_laser"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["084B321FD6AB39C8", "45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:arcane_augment_station"
+			}
+			id: "4840F9612B562B4C"
+			rewards: [
+				{
+					id: "3357B5B131C7BF12"
+					type: "xp"
+					xp: 900
+				}
+			]
+			tasks: [
+				{
+					id: "31328472162178E5"
+					item: {
+						count: 1
+						id: "oritech:arcane_augment_station"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "oritech:accelerator_controller"
+			}
+			id: "1BB0406DBB3AA5A3"
+			rewards: [
+				{
+					id: "140F5494BB2460F4"
+					type: "xp"
+					xp: 1800
+				}
+			]
+			tasks: [
+				{
+					id: "08DC0D1AC0F1A6AB"
+					item: {
+						count: 1
+						id: "oritech:accelerator_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "oritech:enchanter_block"
+			}
+			id: "18DB32E937831CBA"
+			rewards: [
+				{
+					id: "2E950FC8A61D6DDF"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			tasks: [
+				{
+					id: "0733E7046BBAD2CB"
+					item: {
+						count: 1
+						id: "oritech:enchanter_block"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["3C9FB70877B18A2F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:exo_chestplate"
+			}
+			id: "725F5FCF7FCABF65"
+			optional: true
+			rewards: [
+				{
+					id: "476901594930AC8B"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4E786BD77855DAE8"
+					item: {
+						count: 1
+						id: "oritech:exo_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "088167B6D3F11191"
+					item: {
+						count: 1
+						id: "oritech:exo_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "0F6FC81A50BAD6CF"
+					item: {
+						count: 1
+						id: "oritech:exo_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "1C043FC4372CA4FF"
+					item: {
+						count: 1
+						id: "oritech:exo_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["612E5D36E66F263D"]
+			hide_dependency_lines: true
+			icon: {
+				id: "oritech:promethium_axe"
+			}
+			id: "1BE8BC231D2E13C9"
+			optional: true
+			rewards: [
+				{
+					id: "047E771658CE806F"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					id: "1FF531C38B5FE969"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "440D332A226695C8"
+					item: {
+						count: 1
+						id: "oritech:promethium_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "2607093BEDB97BF6"
+					item: {
+						count: 1
+						id: "oritech:promethium_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 11.0d
+		}
+	]
+}

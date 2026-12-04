@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.chorusent",
+    "color": "#B67BE0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte5",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:chorus_crystal",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#3A1F4C",
+    "accent": "#B67BE0"
+  }
+}

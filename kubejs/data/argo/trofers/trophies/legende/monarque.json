@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.monarque",
+    "color": "#5FE0D8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte5",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "the_sift:monarch_membrane",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#0E2B33",
+    "accent": "#5FE0D8"
+  }
+}

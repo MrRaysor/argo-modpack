@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.colosse",
+    "color": "#6FA83C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:nature_crystal",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#2B3D1C",
+    "accent": "#6FA83C"
+  }
+}

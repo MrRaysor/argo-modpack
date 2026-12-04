@@ -211,7 +211,8 @@
 	#Allows to auto-equip the slots from Curio mod [false/true|default:true]
 	curio_auto_equip = true
 	#Keeps the cosmetic armor when you die [false/true|default:true]
-	keep_cosmetic_armor = true
+	#Argo : dans la tombe comme le reste ; gardée, une sacoche portée dans la case du torse échappait à la mort (banc, 2026-12-04)
+	keep_cosmetic_armor = false
 	#Ensure the potion effects to stay on the player after returning from end conquered [false/true|default:true]
 	preserve_effects_on_return_end_conquered = true
 

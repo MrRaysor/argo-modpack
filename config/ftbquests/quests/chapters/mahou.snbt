@@ -7,7 +7,7 @@
 		id: "mahoutsukai:guidebook"
 	}
 	id: "128228ADB7161EBF"
-	order_index: 21
+	order_index: 22
 	quest_links: [ ]
 	quests: [
 		{
@@ -221,14 +221,6 @@
 					id: "3EB7AE1DA8E9E29C"
 					type: "xp"
 					xp: 200
-				}
-				{
-					command: "/puffish_skills points add {p} argo:magie 1"
-					id: "7A9E3ED55EBFFC4E"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
 				}
 			]
 			tasks: [

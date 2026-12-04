@@ -1060,5 +1060,218 @@
 			x: 1.5d
 			y: 14.0d
 		}
+		{
+			icon: {
+				id: "dungeonsdelight:stained_scrap"
+			}
+			id: "4A1C94379F17002E"
+			rewards: [
+				{
+					id: "7017AD11163456A7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6E76642206A7D085"
+					item: {
+						count: 1
+						id: "dungeonsdelight:stained_scrap"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 12.75d
+		}
+		{
+			dependencies: ["4A1C94379F17002E"]
+			icon: {
+				id: "dungeonsdelight:monster_pot"
+			}
+			id: "66F1730030700F56"
+			rewards: [
+				{
+					id: "2F9D550592181ED2"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "5D051D1036C89A51"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "53ECF254A14F6912"
+					item: {
+						count: 1
+						id: "dungeonsdelight:living_campfire"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "dungeonsdelight:iron_cleaver"
+			}
+			id: "641F7DB6E81411C1"
+			rewards: [
+				{
+					id: "1FB8B0E9B23006DE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7DE2820C579BC810"
+					item: {
+						count: 1
+						id: "dungeonsdelight:iron_cleaver"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 15.25d
+		}
+		{
+			icon: {
+				id: "dungeonsdelight:smoked_spider_meat"
+			}
+			id: "120F9FCA1A369992"
+			rewards: [
+				{
+					id: "465AD51E2E677071"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "70BBA163E7615AB1"
+					item: {
+						count: 1
+						id: "dungeonsdelight:smoked_spider_meat"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 15.25d
+		}
+		{
+			dependencies: ["66F1730030700F56"]
+			icon: {
+				id: "dungeonsdelight:monster_burger"
+			}
+			id: "369347BC7D037B10"
+			rewards: [
+				{
+					id: "33FEB5EB34A4FE28"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0293BBEFA42356DD"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_burger"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 11.5d
+		}
+		{
+			dependencies: ["66F1730030700F56"]
+			icon: {
+				id: "dungeonsdelight:sculk_tart"
+			}
+			id: "3095D05549202322"
+			rewards: [
+				{
+					id: "6F1A1F0FDC26C7E2"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "3CB8DA3B715FE79F"
+					item: {
+						count: 1
+						id: "dungeonsdelight:sculk_tart"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 12.75d
+		}
+		{
+			dependencies: ["66F1730030700F56"]
+			icon: {
+				id: "dungeonsdelight:monster_cake"
+			}
+			id: "7E3E2921D02C16B8"
+			optional: true
+			rewards: [
+				{
+					id: "463E78B2F99F2897"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "43B58D566E27AEAA"
+					item: {
+						count: 1
+						id: "dungeonsdelight:monster_cake"
+					}
+					type: "item"
+				}
+				{
+					id: "354F145C1ABEBA3F"
+					item: {
+						count: 1
+						id: "dungeonsdelight:polterghast_pizza"
+					}
+					type: "item"
+				}
+				{
+					id: "72EBFA79F938BC26"
+					item: {
+						count: 1
+						id: "dungeonsdelight:ossobuco_block"
+					}
+					type: "item"
+				}
+				{
+					id: "5167E337C9423397"
+					item: {
+						count: 1
+						id: "dungeonsdelight:guardian_angel_block"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 14.0d
+		}
 	]
 }

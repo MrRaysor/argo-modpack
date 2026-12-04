@@ -7,7 +7,7 @@
 		id: "doggytalents:training_treat"
 	}
 	id: "52E10E94DE4850D0"
-	order_index: 18
+	order_index: 19
 	quest_links: [
 		{
 			id: "0A7B2286A7A2A386"
@@ -421,7 +421,7 @@
 				}
 			]
 			x: 0.0d
-			y: 6.375d
+			y: 5.75d
 		}
 		{
 			icon: {
@@ -450,7 +450,7 @@
 				}
 			]
 			x: 0.0d
-			y: 7.625d
+			y: 7.0d
 		}
 		{
 			dependencies: ["2B8F4D3FFF5B6056"]
@@ -474,7 +474,7 @@
 				}
 			]
 			x: 1.5d
-			y: 7.0d
+			y: 6.375d
 		}
 		{
 			dependencies: ["5A8D685A365539CE"]
@@ -673,6 +673,73 @@
 			]
 			x: 6.0d
 			y: 7.0d
+		}
+		{
+			icon: {
+				id: "maid_restaurant:chef_license"
+			}
+			id: "3D132638D051FBBE"
+			rewards: [
+				{
+					id: "2BB51018A4C47DF0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "1953921F5537EEDA"
+					item: {
+						count: 1
+						id: "maid_restaurant:chef_license"
+					}
+					type: "item"
+				}
+				{
+					id: "06A02B69449C56AC"
+					item: {
+						count: 1
+						id: "maid_restaurant:order_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.25d
+		}
+		{
+			dependencies: ["3D132638D051FBBE"]
+			icon: {
+				id: "maid_restaurant:restaurant_core"
+			}
+			id: "5CB92B4E94F8ABF8"
+			rewards: [
+				{
+					id: "74857CF97116B0C7"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "43F681E9EF27B7C8"
+					item: {
+						count: 1
+						id: "maid_restaurant:restaurant_core"
+					}
+					type: "item"
+				}
+				{
+					id: "0B6624CA32A8A2DB"
+					item: {
+						count: 1
+						id: "maid_restaurant:waiter_license"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.625d
 		}
 		{
 			icon: {

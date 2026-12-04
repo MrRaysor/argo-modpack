@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.golem_nuages",
+    "color": "#D4E8F8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:air_rune",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#4A6480",
+    "accent": "#D4E8F8"
+  }
+}

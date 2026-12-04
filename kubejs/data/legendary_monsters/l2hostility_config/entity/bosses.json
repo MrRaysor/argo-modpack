@@ -1,0 +1,66 @@
+{
+  "list": [
+    {
+      "attackScale": 0.5,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "legendary_monsters:cloud_golem",
+        "legendary_monsters:posessed_paladin",
+        "legendary_monsters:the_obliterator"
+      ],
+      "healthScale": 0.5,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 2,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": []
+    },
+    {
+      "attackScale": 0.5,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "legendary_monsters:frostbitten_golem",
+        "legendary_monsters:annihilation_pursuer",
+        "legendary_monsters:skeletosaurus",
+        "legendary_monsters:endersent",
+        "legendary_monsters:shulker_mimic",
+        "legendary_monsters:beheaded_knight",
+        "legendary_monsters:withered_abomination",
+        "legendary_monsters:resurrected_knight",
+        "legendary_monsters:lava_eater",
+        "legendary_monsters:overgrown_colossus",
+        "legendary_monsters:ancient_guardian",
+        "legendary_monsters:dune_sentinel",
+        "legendary_monsters:warped_fungussus"
+      ],
+      "healthScale": 1.0,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 2,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": []
+    }
+  ]
+}

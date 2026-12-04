@@ -1,0 +1,13 @@
+{
+  "flag": "mod:argo_absent",
+  "name": "Annihilation Plasma Upgrade",
+  "icon": "modulargolems:annihilation_bomb",
+  "category": "modulargolems:upgrades",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "modulargolems:annihilation_bomb",
+      "text": "-"
+    }
+  ]
+}

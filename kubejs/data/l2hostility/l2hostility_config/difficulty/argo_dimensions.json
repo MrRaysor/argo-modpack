@@ -408,6 +408,30 @@
         "specialConditions": [],
         "traits": []
       }
+    ],
+    "the_sift:the_sift": [
+      {
+        "attackScale": 0.5,
+        "blacklist": [],
+        "difficulty": {
+          "apply_chance": 1.0,
+          "base": 0,
+          "min": 0,
+          "scale": 0.0,
+          "suppression": 0.0,
+          "trait_chance": 1.0,
+          "variation": 0.0
+        },
+        "entities": [],
+        "healthScale": 1.0,
+        "items": [],
+        "maxLevel": 0,
+        "maxTraitCount": -1,
+        "minSpawnLevel": 0,
+        "presetTraitsOnly": false,
+        "specialConditions": [],
+        "traits": []
+      }
     ]
   },
   "levelMap": {
@@ -585,6 +609,15 @@
     "divinerpg:vethea": {
       "apply_chance": 1.0,
       "base": 60,
+      "min": 0,
+      "scale": 0.5,
+      "suppression": 0.0,
+      "trait_chance": 1.0,
+      "variation": 8.0
+    },
+    "the_sift:the_sift": {
+      "apply_chance": 1.0,
+      "base": 40,
       "min": 0,
       "scale": 0.5,
       "suppression": 0.0,

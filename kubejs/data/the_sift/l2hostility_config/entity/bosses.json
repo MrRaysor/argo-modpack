@@ -1,0 +1,28 @@
+{
+  "list": [
+    {
+      "attackScale": 0.5,
+      "blacklist": [],
+      "difficulty": {
+        "apply_chance": 1.0,
+        "base": 0,
+        "min": 0,
+        "scale": 0.0,
+        "suppression": 0.0,
+        "trait_chance": 1.0,
+        "variation": 0.0
+      },
+      "entities": [
+        "the_sift:monarch"
+      ],
+      "healthScale": 1.0,
+      "items": [],
+      "maxLevel": 0,
+      "maxTraitCount": 2,
+      "minSpawnLevel": 0,
+      "presetTraitsOnly": false,
+      "specialConditions": [],
+      "traits": []
+    }
+  ]
+}

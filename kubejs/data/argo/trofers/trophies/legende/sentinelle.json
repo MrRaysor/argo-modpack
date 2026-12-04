@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.sentinelle",
+    "color": "#E0BC6A"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:crystal_of_sandstorm",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#5C4420",
+    "accent": "#E0BC6A"
+  }
+}

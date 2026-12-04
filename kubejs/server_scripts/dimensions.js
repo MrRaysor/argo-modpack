@@ -14,6 +14,7 @@ const ARGO_DIMENSIONS = {
   'divinerpg:mortum': ['argo_acte4', "Mortum s'ouvrira avec la clé de l'acte III."],
   'divinerpg:arcana': ['argo_acte4', "Arcana s'ouvrira avec la clé de l'acte III."],
   'minecraft:the_end': ['argo_acte5', "L'End s'ouvrira avec la clé de l'acte IV."],
+  'the_sift:the_sift': ['argo_acte5', "Le Sift s'ouvrira avec la clé de l'acte IV."],
   'divinerpg:vethea': ['argo_acte6', "Vethea s'ouvrira avec la clé de l'acte V."],
   // Ad Astra (acte VI) : planètes et orbites, station de l'orbite terrestre comprise
   'ad_astra:earth_orbit': ['argo_acte6', "L'orbite de la Terre s'ouvrira avec la clé de l'acte V."],

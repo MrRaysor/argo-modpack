@@ -7,7 +7,7 @@
 		id: "cyclic:mattock"
 	}
 	id: "7C3B1B164C795D48"
-	order_index: 20
+	order_index: 21
 	quest_links: [
 		{
 			id: "5C7BA9A9612D4AA9"
@@ -849,6 +849,27 @@
 		}
 		{
 			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "4128B0135BA61514"
+			rewards: [
+				{
+					id: "182FE3A3E43CCE3D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "4D1468E1957632DB"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 10.75d
+		}
+		{
+			icon: {
 				id: "reliquary:fertile_lily_pad"
 			}
 			id: "25DF7A1FD77D5CF3"
@@ -1169,7 +1190,7 @@
 				}
 			]
 			x: 0.0d
-			y: 11.5d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1194,7 +1215,7 @@
 				}
 			]
 			x: 1.5d
-			y: 11.5d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1227,7 +1248,7 @@
 				}
 			]
 			x: 3.0d
-			y: 11.5d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1252,7 +1273,7 @@
 				}
 			]
 			x: 4.5d
-			y: 11.5d
+			y: 12.75d
 		}
 		{
 			icon: {
@@ -1278,7 +1299,7 @@
 				}
 			]
 			x: 0.0d
-			y: 12.75d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -1303,7 +1324,7 @@
 				}
 			]
 			x: 1.5d
-			y: 12.75d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -1328,7 +1349,7 @@
 				}
 			]
 			x: 3.0d
-			y: 12.75d
+			y: 14.0d
 		}
 		{
 			icon: {
@@ -1353,7 +1374,7 @@
 				}
 			]
 			x: 4.5d
-			y: 12.75d
+			y: 14.0d
 		}
 	]
 }

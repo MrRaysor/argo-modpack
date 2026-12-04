@@ -1,0 +1,27 @@
+{
+  "name": {
+    "translate": "trophy.argo.legende.gardien_antique",
+    "color": "#C08E5C"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte1",
+      "color": "gray"
+    }
+  ],
+  "item": {
+    "id": "legendary_monsters:anchor_handle",
+    "count": 1
+  },
+  "display": {
+    "scale": 0.8
+  },
+  "animation": {
+    "type": "spinning",
+    "speed": 1.0
+  },
+  "colors": {
+    "base": "#46301D",
+    "accent": "#C08E5C"
+  }
+}

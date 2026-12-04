@@ -32,7 +32,8 @@ ServerEvents.loaded(event => {
 // coupées le 2026-11-27 puis rendues ; avant l'acte du joueur, l'effet s'efface (vérifié toutes les deux secondes).
 const ARGO_EFFETS_ACTE = {
   'cyclic:flight': [5, "Le vol libre s'ouvrira à l'acte V."],
-  'cyclic:noclip': [6, "Traverser les murs s'ouvrira à l'acte VI."]
+  'cyclic:noclip': [6, "Traverser les murs s'ouvrira à l'acte VI."],
+  'legendary_monsters:unbreakable': [6, "L'invulnérabilité s'ouvrira à l'acte VI."]
 }
 
 const argoActesEffets = serveur => {

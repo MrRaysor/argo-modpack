@@ -6,8 +6,8 @@
 const COUPES_OBJETS = [
   // Cyclic : désassembleur (défait n'importe quelle recette : duplications avec 160 mods)
   'cyclic:uncrafter',
-  // Industrial Foregoing : bombe Infinity (explosion géante, multijoueur)
-  'industrialforegoing:infinity_nuke'
+  // Industrial Foregoing : bombe Infinity (explosion géante, multijoueur) ; Oritech : ses deux bombes atomiques
+  'industrialforegoing:infinity_nuke', 'oritech:low_yield_nuke', 'oritech:nuke'
 ]
 const COUPES_RECETTES = [
   // L2 Complements : livre Invincible (« créatif seulement » pourtant fabricable : immunité totale) et mangeurs de

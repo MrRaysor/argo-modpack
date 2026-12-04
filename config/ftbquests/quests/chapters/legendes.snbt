@@ -1,0 +1,1068 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "legendes"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "legendary_monsters:soul_great_sword"
+	}
+	id: "04BC148BF872D459"
+	order_index: 25
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_moss"
+			}
+			id: "53E155B466530E1F"
+			rewards: [
+				{
+					id: "769DD7BBF8F99E82"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3B5EE86CFDDCCA12"
+					item: {
+						count: 1
+						id: "legendary_monsters:eye_of_moss"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53E155B466530E1F"]
+			icon: {
+				id: "minecraft:moss_block"
+			}
+			id: "5FA3E647E7FAAB31"
+			rewards: [
+				{
+					id: "7C200377EB48FFDB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_mossy_temple"
+					criterion: ""
+					id: "3010130BCE5ABEC2"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FA3E647E7FAAB31"]
+			icon: {
+				id: "legendary_monsters:nature_crystal"
+			}
+			id: "46A25C2453B58715"
+			rewards: [
+				{
+					id: "240D309B5C71837D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "1EB0027E6B33DE9F"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/colosse"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:overgrown_colossus"
+					id: "4E5EC1DAE86DDD9B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46A25C2453B58715"]
+			icon: {
+				id: "legendary_monsters:totem_of_moss"
+			}
+			id: "7E6800E89343C205"
+			rewards: [
+				{
+					id: "780F0B7584F9E66F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "2EC8ECCA8A401650"
+					item: {
+						count: 1
+						id: "legendary_monsters:totem_of_moss"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.625d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_frost"
+			}
+			id: "0BCD0612F1A9DE60"
+			rewards: [
+				{
+					id: "3D028FDFA9B99A36"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_frostbitten_temple"
+					criterion: ""
+					id: "690E50A94EDE0C28"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["0BCD0612F1A9DE60"]
+			icon: {
+				id: "legendary_monsters:frozen_rune"
+			}
+			id: "7F252E4703D3DF4F"
+			rewards: [
+				{
+					id: "75FB00E4526D4E5B"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "30216D28DAD49EB6"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/golem_givre"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:frostbitten_golem"
+					id: "7FC9CA2D0B397AE1"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7F252E4703D3DF4F"]
+			icon: {
+				id: "legendary_monsters:the_great_frost"
+			}
+			id: "587B367DCAF2C9AD"
+			rewards: [
+				{
+					id: "2AB357D48F5FE061"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "2009CEEB18FFBD8F"
+					item: {
+						count: 1
+						id: "legendary_monsters:the_great_frost"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_sandstorm"
+			}
+			id: "52284F09563DEFD1"
+			rewards: [
+				{
+					id: "734934F805294A0F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_ruined_pyramid"
+					criterion: ""
+					id: "4C68B7B37BEF0DF6"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["52284F09563DEFD1"]
+			icon: {
+				id: "legendary_monsters:crystal_of_sandstorm"
+			}
+			id: "764C59F407880940"
+			rewards: [
+				{
+					id: "0BEC14F7FDA81A2D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "7541E2E8E4154526"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/sentinelle"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:dune_sentinel"
+					id: "105D962ECEA30D44"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["764C59F407880940"]
+			icon: {
+				id: "legendary_monsters:sand_cannon"
+			}
+			id: "532ED21115BCF129"
+			rewards: [
+				{
+					id: "155A81C01D0CA008"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "56460D57D382F0AC"
+					item: {
+						count: 1
+						id: "legendary_monsters:sand_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_many_ribs"
+			}
+			id: "43A710DA7BADCFAE"
+			rewards: [
+				{
+					id: "5A53782A8407CD5D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_ancient_stronghold"
+					criterion: ""
+					id: "7699BF18C29572A1"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["43A710DA7BADCFAE"]
+			icon: {
+				id: "legendary_monsters:anchor_handle"
+			}
+			id: "7057A61EFEE545F1"
+			rewards: [
+				{
+					id: "715CEDE6E4826841"
+					type: "xp"
+					xp: 700
+				}
+				{
+					id: "377A1470522468C1"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/gardien_antique"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:ancient_guardian"
+					id: "0F1C6F054D95A2A2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7057A61EFEE545F1"]
+			icon: {
+				id: "legendary_monsters:monstrous_anchor"
+			}
+			id: "44FD138B7DBFAD91"
+			rewards: [
+				{
+					id: "2203EF51DA009B72"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "73CC4A6B9318F6C7"
+					item: {
+						count: 1
+						id: "legendary_monsters:monstrous_anchor"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_air"
+			}
+			id: "73DAC5C356A01C4C"
+			rewards: [
+				{
+					id: "0B377B53C6CD6738"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_cloudy_temple"
+					criterion: ""
+					id: "661B2C8FC1F33523"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["73DAC5C356A01C4C"]
+			icon: {
+				id: "legendary_monsters:air_rune"
+			}
+			id: "7CF502C24E132E1F"
+			rewards: [
+				{
+					id: "3CBD69F1AA46712F"
+					type: "xp"
+					xp: 1200
+				}
+				{
+					id: "6EA83B6902F21F82"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/golem_nuages"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "26D719E0459B26CC"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:cloud_golem"
+					id: "437B046BD12E8107"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["7CF502C24E132E1F", "59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:axe_of_lightning"
+			}
+			id: "011F50DCAA2463E5"
+			rewards: [
+				{
+					id: "7762F24F13107BF8"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0EEC16078A3ACA4E"
+					item: {
+						count: 1
+						id: "legendary_monsters:axe_of_lightning"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "legendary_monsters:eye_of_ghost"
+			}
+			id: "4359A2631C0759AE"
+			rewards: [
+				{
+					id: "14E210CA692B8534"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_abandoned_crypt"
+					criterion: ""
+					id: "7CDE7ABB728B92EF"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4359A2631C0759AE"]
+			icon: {
+				id: "legendary_monsters:somber_key"
+			}
+			id: "0AE78892A67D0019"
+			rewards: [
+				{
+					id: "5389B81DD565A4AD"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "2B67FC883236D2B2"
+					item: {
+						count: 1
+						id: "legendary_monsters:somber_key"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0AE78892A67D0019"]
+			icon: {
+				id: "legendary_monsters:corrupted_soul"
+			}
+			id: "1828833B148EEEAA"
+			rewards: [
+				{
+					id: "3CC3921038455EB1"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					id: "31D7FA1038BE11D7"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/paladin"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "1021FA8B87DD3B53"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:posessed_paladin"
+					id: "5E3535BFA93C6E61"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1828833B148EEEAA", "59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:knight_summoner"
+			}
+			id: "4965200ABFADFBAC"
+			rewards: [
+				{
+					id: "0E14E018A2EBE8EA"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0FACF3AB637BF63F"
+					item: {
+						count: 1
+						id: "legendary_monsters:knight_summoner"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.875d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:lava_eaters_skin"
+			}
+			id: "1DA705842EA6A7DF"
+			rewards: [
+				{
+					id: "234D658A80C54F3D"
+					type: "xp"
+					xp: 900
+				}
+				{
+					id: "483709F986C30D60"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/mangeur_lave"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:lava_eater"
+					id: "00DF541D34B8D6A6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:dinosaur_bone"
+			}
+			id: "554182EC079FDB35"
+			rewards: [
+				{
+					id: "4256939EF2F173BE"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "70DD43420C7D014B"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/squelettosaure"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:skeletosaurus"
+					id: "53E37CDD408EA321"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["554182EC079FDB35"]
+			icon: {
+				id: "legendary_monsters:skeletosaurus_egg"
+			}
+			id: "21FF781873C1AEFE"
+			rewards: [
+				{
+					id: "66FD152F6C5F663D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0EDC148A24A895B9"
+					item: {
+						count: 1
+						id: "legendary_monsters:skeletosaurus_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:withered_bone"
+			}
+			id: "5722E60C398C4B3C"
+			rewards: [
+				{
+					id: "00E60B84B941B21B"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "2952F6A5C359FA49"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/abomination"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:withered_abomination"
+					id: "6CC97C95F3C09AD4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 6.75d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5722E60C398C4B3C"]
+			icon: {
+				id: "legendary_monsters:withered_scythe"
+			}
+			id: "280F29FC9D0984C2"
+			rewards: [
+				{
+					id: "2D277F4375605B05"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "67A4FA8A40828D49"
+					item: {
+						count: 1
+						id: "legendary_monsters:withered_scythe"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "legendary_monsters:warped_mushroom_cap_part"
+			}
+			id: "678A48F1A6E1672B"
+			rewards: [
+				{
+					id: "11B4F67381742F72"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1CBEADFD16B3F7BB"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/fongus"
+						}
+						count: 1
+						id: "trofers:small_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "legendary_monsters:warped_fungussus"
+					id: "3EF639CF375CC2A3"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.25d
+			y: 5.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "legendary_monsters:chorus_crystal"
+			}
+			id: "737BBB21C29E8165"
+			rewards: [
+				{
+					id: "4B0AF719FD9A0D5F"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "1C38B733E721BB86"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/chorusent"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:endersent"
+					id: "27E8E03DA883E82C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "legendary_monsters:large_shulker_shell"
+			}
+			id: "42A4D37B5C8D5F4D"
+			rewards: [
+				{
+					id: "26AB5B9B86C9FDBF"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "0BC63B3D5DE75684"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/mimique_shulker"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:shulker_mimic"
+					id: "0B74AF6795673F38"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "legendary_monsters:eye_of_annihilation"
+			}
+			id: "4E2F3FB40738D258"
+			rewards: [
+				{
+					id: "1766D4A5B6C5EF5C"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					advancement: "legendary_monsters:locate_space_station"
+					criterion: ""
+					id: "3BDED867358D5959"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4E2F3FB40738D258"]
+			icon: {
+				id: "legendary_monsters:portal_shard"
+			}
+			id: "6E054E3D00A7E234"
+			rewards: [
+				{
+					id: "4B3F01889E943738"
+					type: "xp"
+					xp: 4000
+				}
+				{
+					id: "7A81F7F2CD0F2B17"
+					item: {
+						components: {
+							"trofers:trophy": "argo:legende/obliterateur"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "6F03EE11B92D41EA"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					entity: "legendary_monsters:the_obliterator"
+					id: "6ABAEA7265E7C9A4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6E054E3D00A7E234"]
+			icon: {
+				id: "legendary_monsters:the_tesseract"
+			}
+			id: "7D08DC83FE2DE124"
+			rewards: [
+				{
+					id: "1C396B6873E3A8D5"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "270DBE4BD8187CDE"
+					item: {
+						count: 1
+						id: "legendary_monsters:the_tesseract"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7057A61EFEE545F1"]
+			hide_dependency_lines: true
+			icon: {
+				id: "legendary_monsters:molten_metal_ingot"
+			}
+			id: "2DAE7ADE877A59BE"
+			rewards: [
+				{
+					id: "1FC58A9B84A2F2EE"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "05271192484DA2A0"
+					item: {
+						count: 1
+						id: "legendary_monsters:molten_metal_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["7CF502C24E132E1F", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "modulargolems:cloud_cube"
+			}
+			id: "7AC5860718347138"
+			rewards: [
+				{
+					id: "2F9065C2014D05B7"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "33E1B7C18D013B1E"
+					item: {
+						count: 1
+						id: "modulargolems:cloud_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 7.75d
+		}
+		{
+			dependencies: ["1828833B148EEEAA", "45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "modulargolems:posessed_soul_cube"
+			}
+			id: "0BE8CA65515AE126"
+			rewards: [
+				{
+					id: "4E674A4F8AD0D1A3"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "7EF73A50F9AC6BF1"
+					item: {
+						count: 1
+						id: "modulargolems:posessed_soul_cube"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["46A25C2453B58715", "7F252E4703D3DF4F", "764C59F407880940", "7057A61EFEE545F1", "7CF502C24E132E1F", "1828833B148EEEAA", "1DA705842EA6A7DF", "554182EC079FDB35", "5722E60C398C4B3C", "678A48F1A6E1672B", "737BBB21C29E8165", "42A4D37B5C8D5F4D", "6E054E3D00A7E234"]
+			hide_dependency_lines: true
+			icon: {
+				id: "legendary_monsters:soul_great_sword"
+			}
+			id: "77B66C59224DC1E6"
+			min_required_dependencies: 10
+			optional: true
+			rewards: [
+				{
+					id: "6AD902E8EB74192A"
+					type: "xp"
+					xp: 3000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "513A1A446167F751"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1E07E38CAB770264"
+					type: "checkmark"
+				}
+			]
+			x: 11.25d
+			y: 7.75d
+		}
+	]
+}
