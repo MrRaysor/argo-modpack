@@ -35,7 +35,8 @@ const ARGO_EMERAUDE_OUTILS = {
 // netherite de l'acte II ; prudentium : 2,25) : robustesse ramenée à celle du diamant, 2 par pièce, 8 par ensemble ;
 // points d'armure et résistance au recul gardés (accord de l'utilisateur, 2026-11-28). Les armures de golem de Modular
 // Golems, plus fortes encore, ne se portent pas : le mod les réserve aux golems (canEquip).
-const ARGO_ROBUSTESSE_ACTE1 = ['divinerpg:elite_realmite', 'divinerpg:corrupted', 'mysticalagriculture:prudentium']
+// Armure du solstice (cadeaux de décembre d'Inventory Pets, dès l'acte I) : robustesse de la netherite, ramenée de même (2026-12-04).
+const ARGO_ROBUSTESSE_ACTE1 = ['divinerpg:elite_realmite', 'divinerpg:corrupted', 'mysticalagriculture:prudentium', 'inventorypets:solstice']
 // Combinaison de plongée renforcée et plastron de tortue de Hybrid Aquatic (acte I, 2026-12-03) : une seule pièce donnait 100 %
 // de résistance au recul (30 % pour la tortue), contre 10 % par pièce de netherite à l'acte II ; ramenées à 10 % par pièce.
 const ARGO_RECUL = ['hybrid_aquatic:reinforced_diving_helmet', 'hybrid_aquatic:reinforced_diving_suit',

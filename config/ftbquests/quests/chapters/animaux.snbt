@@ -238,6 +238,484 @@
 		}
 		{
 			icon: {
+				id: "inventorypets:pet_snow_golem"
+			}
+			id: "341664D61C149388"
+			rewards: [
+				{
+					id: "0B9C3B18814C7C34"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "68FB525F29FB8C7A"
+					item: {
+						count: 1
+						id: "inventorypets:pet_snow_golem"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_crafting_table"
+			}
+			id: "34CDFE739EDE9AC2"
+			rewards: [
+				{
+					id: "30663FF3BD164449"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "0883A93DCAA0BF1A"
+					item: {
+						count: 1
+						id: "inventorypets:pet_crafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_furnace"
+			}
+			id: "137B9C46E0D3B669"
+			rewards: [
+				{
+					id: "7B3A3D5542B68DF0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4BA06AC04BAAA898"
+					item: {
+						count: 1
+						id: "inventorypets:pet_furnace"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_torch"
+			}
+			id: "7B39E501EC5E4C3A"
+			rewards: [
+				{
+					id: "4B4F3FA710338DC1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "45FD602BA6A5DC70"
+					item: {
+						count: 1
+						id: "inventorypets:pet_torch"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_bed"
+			}
+			id: "646E7A0E84D961AD"
+			rewards: [
+				{
+					id: "4DC115A57032BDE9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "289A3597945EAFB2"
+					item: {
+						count: 1
+						id: "inventorypets:pet_bed"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_jukebox"
+			}
+			id: "05DCBBC8DCD179CA"
+			rewards: [
+				{
+					id: "17EEEB7504AB3AC3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "7FEF686C6F8E6F03"
+					item: {
+						count: 1
+						id: "inventorypets:pet_jukebox"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_enchanting_table"
+			}
+			id: "3CF9E486375D62FC"
+			rewards: [
+				{
+					id: "1ADE5FA0448A54C5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "465E84736145C642"
+					item: {
+						count: 1
+						id: "inventorypets:pet_enchanting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_brewing_stand"
+			}
+			id: "19E784B1F22FA5EB"
+			rewards: [
+				{
+					id: "5FFBC4B7A015ECA5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2DDF1BAE750A6DCC"
+					item: {
+						count: 1
+						id: "inventorypets:pet_brewing_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_double_chest"
+			}
+			id: "48A49276012510D5"
+			rewards: [
+				{
+					id: "1471897F377F47DF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "43171C9C9C3D394D"
+					item: {
+						count: 1
+						id: "inventorypets:pet_double_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF"]
+			hide_dependency_lines: true
+			icon: {
+				id: "inventorypets:pet_sated_chest"
+			}
+			id: "029D9BAC91185C06"
+			rewards: [
+				{
+					id: "227D69A89DD974D9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "5FC0D35A0AC65994"
+					item: {
+						count: 1
+						id: "inventorypets:pet_sated_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["48A49276012510D5"]
+			icon: {
+				id: "inventorypets:pet_sated_double_chest"
+			}
+			id: "6653826095F81E92"
+			rewards: [
+				{
+					id: "5D9244E4D40829A8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "01E76F206B17E8CE"
+					item: {
+						count: 1
+						id: "inventorypets:pet_sated_double_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_apple"
+			}
+			id: "664441F89B31C553"
+			rewards: [
+				{
+					id: "53C17A811358ADFB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4821F355CB9D2EF6"
+					item: {
+						count: 1
+						id: "inventorypets:pet_apple"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_banana"
+			}
+			id: "24E6A39330F7D358"
+			rewards: [
+				{
+					id: "32073087EF1B3BFB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4EED501D4665723C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_banana"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_pacman"
+			}
+			id: "2A0DA246780B1BF5"
+			rewards: [
+				{
+					id: "7B025C559259A193"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "62F973E473CE838C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_pacman"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_april_fool"
+			}
+			id: "407FF04FEFF3FA0D"
+			rewards: [
+				{
+					id: "29B88E3CA2A93DED"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "231759688F2813F4"
+					item: {
+						count: 1
+						id: "inventorypets:pet_april_fool"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 5.75d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_christmas_tree"
+			}
+			id: "7459999E3D539D56"
+			rewards: [
+				{
+					id: "3AEDE8441DD52F31"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "4B65ACC5C1606EEA"
+					item: {
+						count: 1
+						id: "inventorypets:pet_christmas_tree"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_menorah"
+			}
+			id: "757AAE34495E52D8"
+			rewards: [
+				{
+					id: "588F60FE14E6F2DA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "760F2C13C446B836"
+					item: {
+						count: 1
+						id: "inventorypets:pet_menorah"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_mishumaa_saba"
+			}
+			id: "36704BC24C87AFA6"
+			rewards: [
+				{
+					id: "53D90363242B377B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "74C5892018183736"
+					item: {
+						count: 1
+						id: "inventorypets:pet_mishumaa_saba"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				id: "inventorypets:pet_politically_correct"
+			}
+			id: "4E28FBA9DC86C2BF"
+			rewards: [
+				{
+					id: "51956DF1163362EB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "1DC8FDC6C5893A6F"
+					item: {
+						count: 1
+						id: "inventorypets:pet_politically_correct"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 7.0d
+		}
+		{
+			icon: {
 				id: "minecraft:oak_leaves"
 			}
 			id: "0B93ABA0DB78A8BB"
@@ -256,7 +734,7 @@
 				}
 			]
 			x: 6.75d
-			y: 0.0d
+			y: 5.75d
 		}
 		{
 			icon: {
@@ -278,7 +756,7 @@
 				}
 			]
 			x: 8.25d
-			y: 0.0d
+			y: 5.75d
 		}
 		{
 			icon: {
@@ -300,7 +778,7 @@
 				}
 			]
 			x: 9.75d
-			y: 0.0d
+			y: 5.75d
 		}
 		{
 			icon: {
@@ -322,7 +800,7 @@
 				}
 			]
 			x: 11.25d
-			y: 0.0d
+			y: 5.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -345,7 +823,7 @@
 				}
 			]
 			x: 6.75d
-			y: 1.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -368,7 +846,7 @@
 				}
 			]
 			x: 8.25d
-			y: 1.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -393,8 +871,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 3.25d
+			x: 0.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -419,8 +897,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 3.25d
+			x: 1.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -445,8 +923,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 3.25d
+			x: 3.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -471,8 +949,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 3.25d
+			x: 4.5d
+			y: 9.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -497,8 +975,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 4.5d
+			x: 0.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -523,8 +1001,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 4.5d
+			x: 1.5d
+			y: 10.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -549,8 +1027,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 4.5d
+			x: 3.0d
+			y: 10.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -575,8 +1053,112 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 4.5d
+			x: 4.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_ender_chest"
+			}
+			id: "78C7AF9B584F54C2"
+			rewards: [
+				{
+					id: "5C3F00DC092AB265"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0681E1C46D42D5A0"
+					item: {
+						count: 1
+						id: "inventorypets:pet_ender_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_ghast"
+			}
+			id: "2E6A175491E07839"
+			rewards: [
+				{
+					id: "4DB0C375CE0ECA82"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "3AB70DF717B6F900"
+					item: {
+						count: 1
+						id: "inventorypets:pet_ghast"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_nether_portal"
+			}
+			id: "3E99AACF764A3BDD"
+			rewards: [
+				{
+					id: "4975D4D2F0427763"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "0BE7364401321E89"
+					item: {
+						count: 1
+						id: "inventorypets:pet_nether_portal"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "inventorypets:pet_pig"
+			}
+			id: "77E27E25054398CB"
+			rewards: [
+				{
+					id: "3B2E54F4C3753166"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "2147EAEC0A7B742C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_pig"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["406667A5A682FDC0", "136523592C3D5EA6"]
@@ -602,8 +1184,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 5.75d
+			x: 6.75d
+			y: 9.0d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -628,8 +1210,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 5.75d
+			x: 8.25d
+			y: 9.0d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -662,8 +1244,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 5.75d
+			x: 9.75d
+			y: 9.0d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -688,8 +1270,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 5.75d
+			x: 11.25d
+			y: 9.0d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -722,8 +1304,164 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: 6.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_biome"
+			}
+			id: "635ED9A9E78BE8B7"
+			rewards: [
+				{
+					id: "46B385E592C1AB6C"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "070A588B6702C894"
+					item: {
+						count: 1
+						id: "inventorypets:pet_biome"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_creeper"
+			}
+			id: "18832CBE2BEF60EB"
+			rewards: [
+				{
+					id: "7FCDD1FBEF6A610E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0F276981AD1ABF10"
+					item: {
+						count: 1
+						id: "inventorypets:pet_creeper"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_dubstep"
+			}
+			id: "0F875746F3CBFFEB"
+			rewards: [
+				{
+					id: "76AE03401E73917D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "0F4C5501D184EAA3"
+					item: {
+						count: 1
+						id: "inventorypets:pet_dubstep"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_lead"
+			}
+			id: "0267960B7009A6FE"
+			rewards: [
+				{
+					id: "2297A983E5C7746D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "49976D4DC2353F9C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_lead"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 11.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_pufferfish"
+			}
+			id: "4CF8F6B080B20E08"
+			rewards: [
+				{
+					id: "67E655C83859E18E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "35D0F2A3D8670E9C"
+					item: {
+						count: 1
+						id: "inventorypets:pet_pufferfish"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 11.5d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "inventorypets:pet_qcm"
+			}
+			id: "63589E2E2A3260DB"
+			rewards: [
+				{
+					id: "547068A9C37CB557"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "0FCFFA759864C3EB"
+					item: {
+						count: 1
+						id: "inventorypets:pet_qcm"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 11.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -748,8 +1486,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 6.5d
+			x: 0.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -774,8 +1512,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 6.5d
+			x: 1.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -800,8 +1538,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 6.5d
+			x: 3.0d
+			y: 13.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -826,8 +1564,112 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 6.5d
+			x: 4.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_cobblestone"
+			}
+			id: "5286CB9C6C2B5647"
+			rewards: [
+				{
+					id: "519B21403EE61F35"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "1395EF7407D2DAB9"
+					item: {
+						count: 1
+						id: "inventorypets:pet_cobblestone"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_dirt"
+			}
+			id: "4E7C538A50C8C3FA"
+			rewards: [
+				{
+					id: "63E556EF805F9A35"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "2AD892960BF85149"
+					item: {
+						count: 1
+						id: "inventorypets:pet_dirt"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 14.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_pingot"
+			}
+			id: "2C4F48ED844DF598"
+			rewards: [
+				{
+					id: "446C3C3C09628662"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "5BB9A40ED5E67F85"
+					item: {
+						count: 1
+						id: "inventorypets:pet_pingot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "inventorypets:pet_quiver"
+			}
+			id: "3AD0B30401A0373D"
+			rewards: [
+				{
+					id: "7A018981EA3F1013"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "4A719AA1CB3C5483"
+					item: {
+						count: 1
+						id: "inventorypets:pet_quiver"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 14.75d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -861,7 +1703,7 @@
 				}
 			]
 			x: 6.75d
-			y: 7.75d
+			y: 13.5d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -887,7 +1729,85 @@
 				}
 			]
 			x: 8.25d
-			y: 7.75d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "inventorypets:pet_cheetah"
+			}
+			id: "35F70FD34B5058CB"
+			rewards: [
+				{
+					id: "16B959AA2D8FF355"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "760D343138E9C812"
+					item: {
+						count: 1
+						id: "inventorypets:pet_cheetah"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "inventorypets:pet_end_portal"
+			}
+			id: "21EAD895C66DA735"
+			rewards: [
+				{
+					id: "38AFFCD75026C8AD"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "7899EFB00AB29424"
+					item: {
+						count: 1
+						id: "inventorypets:pet_end_portal"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "inventorypets:pet_wither"
+			}
+			id: "7170B2C3E75433EF"
+			rewards: [
+				{
+					id: "3A8114D2670A4F7C"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "1F26AD46FA6C75C0"
+					item: {
+						count: 1
+						id: "inventorypets:pet_wither"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 14.75d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -912,8 +1832,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 7.75d
+			x: 8.25d
+			y: 14.75d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -938,8 +1858,60 @@
 					type: "item"
 				}
 			]
+			x: 9.75d
+			y: 14.75d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_cow"
+			}
+			id: "2568391D43B68216"
+			rewards: [
+				{
+					id: "7831519752723732"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "0AEF20D02AAF7FF0"
+					item: {
+						count: 1
+						id: "inventorypets:pet_cow"
+					}
+					type: "item"
+				}
+			]
 			x: 11.25d
-			y: 7.75d
+			y: 14.75d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_silverfish"
+			}
+			id: "630CD757D7BC9A30"
+			rewards: [
+				{
+					id: "286D8718E1632F3D"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [
+				{
+					id: "1C9CA79ECEBBF975"
+					item: {
+						count: 1
+						id: "inventorypets:pet_silverfish"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 16.0d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -966,11 +1938,139 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 9.0d
+			x: 8.25d
+			y: 16.0d
 		}
 		{
-			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "6C3EA6D580E90360", "37C0922345226A3F", "2257DB4A18B89002", "4F757E6E858BC616", "4289909B58FA613E", "4E1285C22D9B557A", "76FE7E46A560896E", "0DDDA2B953A35A75", "60814DE496F2CF4C"]
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_meta_aoe"
+			}
+			id: "24445313BBA8FE2C"
+			optional: true
+			rewards: [
+				{
+					id: "0766963B8708DBB0"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "65BB6BE64F8D3D6A"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_aoe"
+					}
+					type: "item"
+				}
+				{
+					id: "3306A8CAA5E48BA7"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_fan"
+					}
+					type: "item"
+				}
+				{
+					id: "75B307632F602F04"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_mob"
+					}
+					type: "item"
+				}
+				{
+					id: "0C0BBCE7D668C586"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_peaceful"
+					}
+					type: "item"
+				}
+				{
+					id: "5FE2D8E9FD53815E"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_special"
+					}
+					type: "item"
+				}
+				{
+					id: "11D431831576AE76"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_utility"
+					}
+					type: "item"
+				}
+				{
+					id: "637B7BB27B6B5C55"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_youtuber"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 16.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "inventorypets:pet_meta_25"
+			}
+			id: "2EFF8718EF32F8A5"
+			optional: true
+			rewards: [
+				{
+					id: "72905C79CA99248E"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "548143A2F2C46D89"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_25"
+					}
+					type: "item"
+				}
+				{
+					id: "0E2B4BFB3CA7D4AA"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_50"
+					}
+					type: "item"
+				}
+				{
+					id: "4FAC002770CB3CC2"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_75"
+					}
+					type: "item"
+				}
+				{
+					id: "62A779EB9DFEA174"
+					item: {
+						count: 1
+						id: "inventorypets:pet_meta_100"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 16.0d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
 			hide_dependency_lines: true
 			icon: {
 				id: "inventorypets:pet_wolf"
@@ -1001,7 +2101,66 @@
 				}
 			]
 			x: 0.0d
-			y: 9.0d
+			y: 16.75d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "inventorypets:pet_ocelot"
+			}
+			id: "0D6B6570F1FC815C"
+			min_required_dependencies: 30
+			optional: true
+			rewards: [
+				{
+					id: "1D50B8E89B36326A"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3EF2CB7EFF988B3F"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 16.75d
+		}
+		{
+			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "inventorypets:pet_purplicious_cow"
+			}
+			id: "69167EFAD2FA4460"
+			optional: true
+			rewards: [
+				{
+					id: "5820E87B29673090"
+					type: "xp"
+					xp: 9000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:dressage 1"
+					id: "0CDD9ADFF1073BE2"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3C350EB3F95574DB"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 16.75d
 		}
 		{
 			dependencies: ["0B93ABA0DB78A8BB", "3A6794A48E2178FB", "0DD883828C10E493", "7CB25754894F15CD", "049B198DE68C29DD", "5F4B4B417FA0EA31"]
@@ -1033,8 +2192,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.5d
-			y: 9.0d
+			x: 4.5d
+			y: 16.75d
 		}
 	]
 }

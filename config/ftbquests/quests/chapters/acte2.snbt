@@ -284,7 +284,7 @@
 					type: "structure"
 				}
 			]
-			x: 3.75d
+			x: 6.75d
 			y: 0.625d
 		}
 		{
@@ -317,7 +317,7 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
+			x: 6.75d
 			y: 5.0d
 		}
 		{
@@ -343,7 +343,7 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
+			x: 8.25d
 			y: 0.0d
 		}
 		{
@@ -372,7 +372,7 @@
 					type: "structure"
 				}
 			]
-			x: 3.75d
+			x: 6.75d
 			y: 1.875d
 		}
 		{
@@ -397,7 +397,7 @@
 					type: "advancement"
 				}
 			]
-			x: 5.25d
+			x: 8.25d
 			y: 5.0d
 		}
 		{
@@ -421,7 +421,7 @@
 					value: 1L
 				}
 			]
-			x: 5.25d
+			x: 8.25d
 			y: 1.25d
 		}
 		{
@@ -447,7 +447,7 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
+			x: 8.25d
 			y: 2.5d
 		}
 		{
@@ -479,7 +479,7 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
+			x: 6.75d
 			y: 3.125d
 		}
 		{
@@ -502,7 +502,7 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
+			x: 8.25d
 			y: 3.75d
 		}
 		{
@@ -528,8 +528,155 @@
 					type: "advancement"
 				}
 			]
-			x: 6.75d
+			x: 9.75d
 			y: 1.875d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gilded_blackstone"
+			}
+			id: "7CA58DB0619D0F46"
+			rewards: [
+				{
+					id: "5649BB3625D73F92"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "42B457B066E103E1"
+					structure: "eternalnether:piglin_manor"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternalnether:netherite_bell"
+			}
+			id: "3EE0A5A761A6DA3E"
+			rewards: [
+				{
+					id: "75137E37C7E4B556"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					advancement: "eternalnether:rescue_piglin_prisoner"
+					criterion: ""
+					id: "303BF639A9B516C2"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternalnether:warped_ender_pearl"
+			}
+			id: "6F7E0D303DFF1237"
+			rewards: [
+				{
+					id: "15F6C7020E83FB4C"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "676F963E7D215D36"
+					structure: "eternalnether:citadel"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6F7E0D303DFF1237"]
+			icon: {
+				id: "minecraft:shears"
+			}
+			id: "7CAD32CD462E0053"
+			rewards: [
+				{
+					id: "7274CABC98E7CCF9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "eternalnether:summon_enderman"
+					criterion: ""
+					id: "53EB347F8F2C0BBF"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 7.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternalnether:withered_bone"
+			}
+			id: "1C73AD0FD7604085"
+			rewards: [
+				{
+					id: "21CFF8EC99227286"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "67C8BBB6885DC0A3"
+					structure: "eternalnether:catacomb"
+					type: "structure"
+				}
+			]
+			x: 6.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1C73AD0FD7604085"]
+			icon: {
+				id: "minecraft:saddle"
+			}
+			id: "19DEDAA6759B3DD6"
+			optional: true
+			rewards: [
+				{
+					id: "036C9FC70C1F9B61"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "eternalnether:ride_wither_skeleton_horse"
+					criterion: ""
+					id: "138B19BF2B035AC2"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -560,8 +707,8 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
-			y: 8.25d
+			x: 0.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -584,8 +731,8 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
-			y: 8.25d
+			x: 1.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -610,8 +757,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 8.25d
+			x: 3.0d
+			y: 12.0d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -635,8 +782,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.75d
-			y: 9.5d
+			x: 0.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -660,8 +807,8 @@
 					value: 1L
 				}
 			]
-			x: 5.25d
-			y: 9.5d
+			x: 1.5d
+			y: 13.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -685,8 +832,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.75d
-			y: 7.0d
+			x: 0.0d
+			y: 10.75d
 		}
 		{
 			dependencies: ["58EB1480CE23BDE8"]
@@ -711,8 +858,8 @@
 					type: "advancement"
 				}
 			]
-			x: 5.25d
-			y: 7.0d
+			x: 1.5d
+			y: 10.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -736,8 +883,8 @@
 					value: 1L
 				}
 			]
-			x: 6.75d
-			y: 9.5d
+			x: 3.0d
+			y: 13.25d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -761,8 +908,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.75d
-			y: 10.75d
+			x: 0.0d
+			y: 14.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -796,8 +943,8 @@
 					type: "advancement"
 				}
 			]
-			x: 5.25d
-			y: 10.75d
+			x: 1.5d
+			y: 14.5d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -831,8 +978,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 11.375d
+			x: 6.75d
+			y: 12.125d
 		}
 		{
 			dependencies: ["59AF9E416996B61D"]
@@ -855,8 +1002,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 10.75d
+			x: 8.25d
+			y: 11.5d
 		}
 		{
 			dependencies: ["59AF9E416996B61D"]
@@ -879,8 +1026,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 12.0d
+			x: 8.25d
+			y: 12.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -904,8 +1051,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 14.5d
+			x: 6.75d
+			y: 15.25d
 		}
 		{
 			dependencies: ["68E16B7A709DAC46"]
@@ -929,8 +1076,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 14.5d
+			x: 8.25d
+			y: 15.25d
 		}
 		{
 			dependencies: ["56DF683C3AA32FBF"]
@@ -954,8 +1101,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 12.625d
+			x: 6.75d
+			y: 13.375d
 		}
 		{
 			dependencies: ["49D3CAFE4C347737"]
@@ -980,8 +1127,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 13.25d
+			x: 8.25d
+			y: 14.0d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -1012,8 +1159,8 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
-			y: 12.75d
+			x: 0.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -1044,8 +1191,8 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
-			y: 12.75d
+			x: 1.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -1070,8 +1217,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 12.75d
+			x: 3.0d
+			y: 16.5d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -1096,8 +1243,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 12.75d
+			x: 4.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["22E63900A43949DA"]
@@ -1122,8 +1269,8 @@
 					type: "item"
 				}
 			]
-			x: 3.75d
-			y: 14.0d
+			x: 0.0d
+			y: 17.75d
 		}
 		{
 			dependencies: ["405128B770C44192"]
@@ -1154,8 +1301,8 @@
 					type: "item"
 				}
 			]
-			x: 5.25d
-			y: 14.0d
+			x: 1.5d
+			y: 17.75d
 		}
 		{
 			dependencies: ["56DF683C3AA32FBF"]
@@ -1180,8 +1327,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 14.0d
+			x: 3.0d
+			y: 17.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1201,8 +1348,8 @@
 					type: "structure"
 				}
 			]
-			x: 3.75d
-			y: 16.0d
+			x: 6.75d
+			y: 17.25d
 		}
 		{
 			dependencies: ["7EF9B3A7A3E661C2"]
@@ -1241,8 +1388,8 @@
 					value: 1L
 				}
 			]
-			x: 5.25d
-			y: 16.625d
+			x: 8.25d
+			y: 17.875d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1262,8 +1409,8 @@
 					type: "structure"
 				}
 			]
-			x: 3.75d
-			y: 18.5d
+			x: 6.75d
+			y: 19.75d
 		}
 		{
 			dependencies: ["032464E9680A5FA0"]
@@ -1286,8 +1433,8 @@
 					value: 1L
 				}
 			]
-			x: 5.25d
-			y: 17.875d
+			x: 8.25d
+			y: 19.125d
 		}
 		{
 			dependencies: ["032464E9680A5FA0"]
@@ -1326,8 +1473,8 @@
 					value: 1L
 				}
 			]
-			x: 5.25d
-			y: 19.125d
+			x: 8.25d
+			y: 20.375d
 		}
 		{
 			dependencies: ["6D833E694E7EC0F7"]
@@ -1352,8 +1499,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.75d
-			y: 17.875d
+			x: 9.75d
+			y: 19.125d
 		}
 		{
 			dependencies: ["6D833E694E7EC0F7"]
@@ -1378,8 +1525,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.75d
-			y: 19.125d
+			x: 9.75d
+			y: 20.375d
 		}
 		{
 			dependencies: ["0D09ECD1920D7E0A"]
@@ -1419,8 +1566,8 @@
 					value: 1L
 				}
 			]
-			x: 3.75d
-			y: 17.25d
+			x: 6.75d
+			y: 18.5d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1451,8 +1598,8 @@
 					value: 1L
 				}
 			]
-			x: 3.75d
-			y: 19.75d
+			x: 6.75d
+			y: 21.0d
 		}
 		{
 			dependencies: ["179A392DD835E587", "6D833E694E7EC0F7", "56DF683C3AA32FBF"]
@@ -1568,8 +1715,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 16.625d
+			x: 9.75d
+			y: 17.875d
 		}
 	]
 }

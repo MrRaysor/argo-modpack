@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "pv:dungeon_ad_astra_earth",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 85667565,
+    "spacing": 64,
+    "separation": 32
+  }
+}

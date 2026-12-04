@@ -48,8 +48,7 @@
 	#Disable random TNT in Tree Top chests (default:false)
 	disableTreeTopTNT = false
 	#Disable all holiday pets (default:false)
-	#Argo : leurs cadeaux donnent l'épée du solstice, dont les dégâts s'ajoutent sans limite (défaut false)
-	disableHolidayPets = true
+	disableHolidayPets = false
 	#Disable the April Fool pet and messages (default:false)
 	disableAprilFoolHoliday = false
 	#Allow April Fool all year round (default:false)
@@ -338,8 +337,7 @@
 	#Disable the Chicken pet (default:false)
 	disableChicken = false
 	#Disable the Christmas Tree pet (default:false)
-	#Argo : animal de fête (défaut false)
-	disableChristmasTree = true
+	disableChristmasTree = false
 	#Disable the Cloud pet (default:false)
 	disableCloud = false
 	#Disable the Cobblestone pet (default:false)
@@ -392,15 +390,13 @@
 	#Disable the Magma Cube pet (default:false)
 	disableMagmaCube = false
 	#Disable the Menorah pet (default:false)
-	#Argo : animal de fête (défaut false)
-	disableMenorah = true
+	disableMenorah = false
 	#Disable the Meta pet (default:false)
 	disableMeta = false
 	#Disable the Mickerson pet (default:false)
 	disableMickerson = false
 	#Disable the Mishumaa Saba pet (default:false)
-	#Argo : animal de fête (défaut false)
-	disableMishumaaSaba = true
+	disableMishumaaSaba = false
 	#Disable the Moon pet (default:false)
 	disableMoon = false
 	#Disable the Mooshroom pet (default:false)
@@ -418,8 +414,7 @@
 	#Disable the Pixie pet (default:false)
 	disablePixie = false
 	#Disable the Politically Correct pet (default:false)
-	#Argo : animal de fête (défaut false)
-	disablePoliticallyCorrect = true
+	disablePoliticallyCorrect = false
 	#Disable the Pufferfish pet (default:false)
 	disablePufferfish = false
 	#Disable the Purplicious Cow pet (default:false)

@@ -90,7 +90,14 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJ
     if (event.getLevel().isClientSide()) return
     let e = event.getEntity()
     let genre = ARGO_IAF_SUIVIS[String(e.type)]
-    if (genre) argoIafSuivis[String(e.uuid)] = { e: e, genre: genre }
+    if (!genre) return
+    // Bébés dragons errants de Dragon Care (dragons.js) : avec l'acte III, comme les autres dragons
+    if (genre === 'dragon' && ARGO_ACTE_OUVERT < 3 && !event.loadedFromDisk() && !e.isTame()
+        && String(event.getLevel().dimension) === 'minecraft:overworld') {
+      event.setCanceled(true)
+      return
+    }
+    argoIafSuivis[String(e.uuid)] = { e: e, genre: genre }
   } catch (err) {
     argoIafErreur('entrée dans le monde', err)
   }

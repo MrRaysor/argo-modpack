@@ -66,13 +66,13 @@
 		{
 			id: "6F87C3010D15AFF0"
 			linked_quest: "0EB4FBB823626971"
-			x: 0.0d
+			x: 9.75d
 			y: 23.0d
 		}
 		{
 			id: "242AD8B0176B6F9B"
 			linked_quest: "051C17F24E6C67D7"
-			x: 1.5d
+			x: 11.25d
 			y: 24.25d
 		}
 	]
@@ -1602,6 +1602,123 @@
 			y: 17.25d
 		}
 		{
+			dependencies: ["1D422E5C8C482519"]
+			hide_dependency_lines: true
+			id: "545215510440494D"
+			rewards: [
+				{
+					id: "24D6BA3925D06E6E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "66A0E4AE40B99C2E"
+					item: {
+						count: 1
+						id: "mekanism_turrets:basic_laser_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 18.5d
+		}
+		{
+			dependencies: ["545215510440494D", "1DA9522221DD4E80"]
+			id: "2E39DB1ECE779197"
+			rewards: [
+				{
+					id: "0943BCB17FA6E5F7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "72529B152B2E5A77"
+					item: {
+						count: 1
+						id: "mekanism_turrets:advanced_laser_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 19.125d
+		}
+		{
+			dependencies: ["1D422E5C8C482519"]
+			hide_dependency_lines: true
+			id: "3A4C0263FF5C633E"
+			rewards: [
+				{
+					id: "19FAD3F2792D2D4F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "632D8BB46FD5A753"
+					item: {
+						count: 1
+						id: "mekanism_turrets:electric_fence"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 19.75d
+		}
+		{
+			dependencies: ["2E39DB1ECE779197", "43A3F1B0A51A0775"]
+			id: "4F8C0984A4D7EE97"
+			rewards: [
+				{
+					id: "54927337436EE640"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "33879C951E80A4E6"
+					item: {
+						count: 1
+						id: "mekanism_turrets:elite_laser_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 12.75d
+			y: 19.125d
+		}
+		{
+			dependencies: ["4F8C0984A4D7EE97", "7C09053171B3253F"]
+			id: "1A34B7FA2462497C"
+			rewards: [
+				{
+					id: "299D86A8AD0A4DAE"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "7C690F725989D030"
+					item: {
+						count: 1
+						id: "mekanism_turrets:ultimate_laser_turret"
+					}
+					type: "item"
+				}
+			]
+			x: 14.25d
+			y: 19.125d
+		}
+		{
 			dependencies: ["1D95017AF91B0D25"]
 			hide_dependency_lines: true
 			id: "25D04FEF590F61B8"
@@ -1622,8 +1739,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 18.5d
+			x: 0.0d
+			y: 21.75d
 		}
 		{
 			dependencies: ["7C09053171B3253F"]
@@ -1646,8 +1763,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 19.75d
+			x: 0.0d
+			y: 23.0d
 		}
 		{
 			dependencies: ["1842B4D5424D600A", "1DA9522221DD4E80"]
@@ -1695,8 +1812,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 22.25d
+			x: 0.0d
+			y: 25.5d
 		}
 		{
 			dependencies: ["1842B4D5424D600A", "1DA9522221DD4E80"]
@@ -1769,8 +1886,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 22.25d
+			x: 1.5d
+			y: 25.5d
 		}
 		{
 			dependencies: ["047E00CC27DDEAEA", "25D04FEF590F61B8"]
@@ -1825,8 +1942,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 19.75d
+			x: 1.5d
+			y: 23.0d
 		}
 		{
 			dependencies: ["43A3F1B0A51A0775", "27B311368973037B"]
@@ -1849,8 +1966,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 21.0d
+			x: 0.0d
+			y: 24.25d
 		}
 		{
 			dependencies: ["1E97220DB02B0AFE", "08FAD1E212099270"]
@@ -1872,8 +1989,8 @@
 					type: "item"
 				}
 			]
-			x: 12.75d
-			y: 20.375d
+			x: 3.0d
+			y: 23.625d
 		}
 		{
 			dependencies: ["1E97220DB02B0AFE"]
@@ -1895,8 +2012,8 @@
 					type: "item"
 				}
 			]
-			x: 12.75d
-			y: 19.125d
+			x: 3.0d
+			y: 22.375d
 		}
 		{
 			dependencies: ["1C948C706FE8BF58", "1D422E5C8C482519"]
@@ -1919,7 +2036,7 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
+			x: 11.25d
 			y: 21.75d
 		}
 		{
@@ -1959,7 +2076,7 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
+			x: 12.75d
 			y: 23.0d
 		}
 		{
@@ -1982,7 +2099,7 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
+			x: 11.25d
 			y: 23.0d
 		}
 	]

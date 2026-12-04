@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ],
+  "type": "dragoncare:add_guild_map",
+  "conditions": [],
+  "loot_tables": [],
+  "chance": 0.0,
+  "scale": 3
+}

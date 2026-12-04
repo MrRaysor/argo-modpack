@@ -197,7 +197,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
     let source = event.getSource()
     let direct = source.immediate
     if (!direct) return
-    let eclat = direct.isPlayer() && String(source.type).indexOf('explosion') === 0
+    let eclat = direct.isPlayer() && String(source.getType()).indexOf('explosion') === 0
     if (!eclat && String(direct.type) !== 'mutantmonsters:creeper_minion') return
     let permis = argoMahouPermis(direct, event.getEntity(), event.getAmount())
     if (permis < event.getAmount()) event.setAmount(permis)

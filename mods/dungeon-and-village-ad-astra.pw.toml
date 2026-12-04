@@ -1,0 +1,13 @@
+name = "Dungeons And Villages: Ad Astra"
+filename = "Dungeon-And-Village-Ad-Astra-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u9zCDhSS/versions/eEvVkGa1/Dungeon%20And%20Village%20Ad%20Astra%201.21.1.jar"
+hash-format = "sha512"
+hash = "46a5e1e7bb451a0eca1ca038082d10f4fb76ecfaa3f78d3ff339a06623d3a66b1d68043bd73bad5344b08daea3f6a0b8487c8f3104e63b4ac48e67c007f755d6"
+
+[update]
+[update.modrinth]
+mod-id = "u9zCDhSS"
+version = "eEvVkGa1"

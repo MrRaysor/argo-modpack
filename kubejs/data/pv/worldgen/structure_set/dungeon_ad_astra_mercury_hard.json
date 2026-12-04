@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "pv:dungeon_ad_astra_mercury_hard",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 48457845,
+    "spacing": 32,
+    "separation": 16
+  }
+}

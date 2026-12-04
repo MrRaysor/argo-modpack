@@ -1,0 +1,13 @@
+{
+  "cwb.fullscreenMode.off": "Non",
+  "cwb.fullscreenMode.exclusive": "Exclusif",
+  "cwb.fullscreenMode.borderless": "Sans bordure",
+  "cwb.fullscreenMode.windowed": "Fenêtré",
+  "cwb.options.fullscreenMode": "Plein écran",
+  "cwb.options.fullscreenMode.tooltip": "§lExclusif§r : le jeu se réduit quand vous passez à une autre fenêtre.\n\n§lSans bordure§r : le jeu reste affiché derrière les autres fenêtres.\n\n§lFenêtré§r : pareil, à essayer si l'écran clignote en changeant de fenêtre ; un peu moins fluide.\n",
+  "cwb.options.fullscreenMode.tooltip.windows": "§lExclusif§r : le jeu se réduit quand vous passez à une autre fenêtre.\n\n§lSans bordure§r : le jeu reste affiché derrière les autres fenêtres.\n\n§lFenêtré§r : pareil, à essayer si l'écran clignote en changeant de fenêtre ; un peu moins fluide.\n",
+  "cwb.options.pauseOnLostFocus": "Pause hors du jeu",
+  "cwb.options.pauseOnLostFocus.tooltip": "Met le jeu en pause quand sa fenêtre n'est plus au premier plan.",
+  "cwb.options.pauseOnLostFocusDuringMultiplayer": "Pause hors du jeu (multijoueur)",
+  "cwb.options.pauseOnLostFocusDuringMultiplayer.tooltip": "Même chose en multijoueur, où le menu s'ouvre sans arrêter la partie."
+}

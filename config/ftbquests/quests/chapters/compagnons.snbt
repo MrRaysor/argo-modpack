@@ -943,6 +943,406 @@
 		}
 		{
 			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "687CCBC3AA5E7E0B"
+			rewards: [
+				{
+					id: "4B5C2A9A8B1F6D39"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "798538B3A4800B93"
+					observe_type: 4
+					timer: 0L
+					to_observe: "golemoverhaul:barrel_golem"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			id: "57F72E02B40E9290"
+			rewards: [
+				{
+					id: "1237946B19080339"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "25F2CA46AC365EB0"
+					item: {
+						count: 1
+						id: "golemoverhaul:candle_golem_block"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 11.5d
+		}
+		{
+			id: "4B5E988CB85F524D"
+			rewards: [
+				{
+					id: "704C21E0AF93EDE5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "03AACAC0E741294E"
+					item: {
+						count: 1
+						id: "golemoverhaul:clay_golem_statue"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			id: "221AA202CB951C8D"
+			rewards: [
+				{
+					id: "5C0B7FACF7D56255"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "101A0A227533C0AE"
+					item: {
+						count: 1
+						id: "golemoverhaul:coal_golem"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 11.5d
+		}
+		{
+			icon: {
+				id: "minecraft:hay_block"
+			}
+			id: "717C393DC1FD4247"
+			rewards: [
+				{
+					id: "328A0886431EC161"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4A7F64BC8974EC01"
+					observe_type: 4
+					timer: 0L
+					to_observe: "golemoverhaul:hay_golem"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "minecraft:dried_kelp_block"
+			}
+			id: "6525E88CF0299088"
+			rewards: [
+				{
+					id: "29CF8FEDD82C2994"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "5FE38AEE141C8044"
+					observe_type: 4
+					timer: 0L
+					to_observe: "golemoverhaul:kelp_golem"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "golemoverhaul:honey_blob"
+			}
+			id: "7E20A77F67DEB8C7"
+			rewards: [
+				{
+					id: "30A047A0B0339F99"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "62C7A65616FF9DEB"
+					observe_type: 4
+					timer: 0L
+					to_observe: "golemoverhaul:honey_golem"
+					type: "observation"
+				}
+			]
+			x: 3.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:netherite_block"
+			}
+			id: "5A2B6E7C48F6AA32"
+			optional: true
+			rewards: [
+				{
+					id: "7748F619A8D46E94"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "52379F61039A19F6"
+					observe_type: 4
+					timer: 0L
+					to_observe: "golemoverhaul:netherite_golem"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: 12.75d
+		}
+		{
+			icon: {
+				id: "minecraft:copper_block"
+			}
+			id: "176C9168BFE88EE8"
+			rewards: [
+				{
+					id: "42C952981A205CB5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "643F02BB0DC26C15"
+					structure: "golemdungeons:abandoned_factory"
+					type: "structure"
+				}
+			]
+			x: 8.25d
+			y: 11.5d
+		}
+		{
+			dependencies: ["176C9168BFE88EE8"]
+			icon: {
+				id: "golemdungeons:medal_of_conqueror"
+			}
+			id: "083471810B2A0812"
+			rewards: [
+				{
+					id: "0E63DC68279EFEE0"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "golemdungeons:dungeons/defeat_abandoned_factory"
+					criterion: ""
+					id: "3B36933429AEE9BD"
+					type: "advancement"
+				}
+			]
+			x: 9.75d
+			y: 11.5d
+		}
+		{
+			dependencies: ["176C9168BFE88EE8"]
+			id: "7EF748DE00D0A763"
+			rewards: [
+				{
+					id: "70BF117D4F866188"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0963642876A4F67C"
+					item: {
+						count: 1
+						id: "golemdungeons:ancient_forge"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 12.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			id: "31BC13700B73ED0B"
+			rewards: [
+				{
+					id: "62F40E0E801AB56B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "72A448087D06A3FE"
+					item: {
+						count: 1
+						id: "golemdungeons:eye_of_ancient_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 12.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:netherite_scrap"
+			}
+			id: "412CE4EC5CA91F87"
+			rewards: [
+				{
+					id: "31ECB42F501C81AF"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "1E5ACA3874472121"
+					structure: "golemdungeons:piglin_factory"
+					type: "structure"
+				}
+			]
+			x: 8.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["412CE4EC5CA91F87"]
+			icon: {
+				id: "golemdungeons:flame_sword"
+			}
+			id: "434D5F21D8100CD5"
+			rewards: [
+				{
+					id: "29BB5AA71A100152"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					advancement: "golemdungeons:dungeons/defeat_piglin_factory"
+					criterion: ""
+					id: "679A1E6B93EC9242"
+					type: "advancement"
+				}
+			]
+			x: 9.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["434D5F21D8100CD5"]
+			id: "4446048706D4387B"
+			rewards: [
+				{
+					id: "16F8471B6A29910C"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "34399EC70B075F76"
+					item: {
+						count: 1
+						id: "golemdungeons:reforge_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 13.375d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:sculk"
+			}
+			id: "249A7E3DA25D1637"
+			rewards: [
+				{
+					id: "5E0992390E674601"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "563373D7C4C140CB"
+					structure: "golemdungeons:sculk_factory"
+					type: "structure"
+				}
+			]
+			x: 8.25d
+			y: 15.25d
+		}
+		{
+			dependencies: ["249A7E3DA25D1637"]
+			icon: {
+				id: "golemdungeons:sculk_golem_scythe"
+			}
+			id: "61E3199F2813D976"
+			optional: true
+			rewards: [
+				{
+					id: "14800354B9558AFA"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "golemdungeons:dungeons/defeat_sculk_factory"
+					criterion: ""
+					id: "3FD82A75809A63CC"
+					type: "advancement"
+				}
+			]
+			x: 9.75d
+			y: 15.25d
+		}
+		{
+			icon: {
 				id: "redomesticate:collar_tag"
 			}
 			id: "2F36C86ADCDC1574"
@@ -964,7 +1364,7 @@
 				}
 			]
 			x: 0.0d
-			y: 12.75d
+			y: 16.0d
 		}
 		{
 			icon: {
@@ -989,7 +1389,7 @@
 				}
 			]
 			x: 1.5d
-			y: 12.75d
+			y: 16.0d
 		}
 		{
 			icon: {
@@ -1014,7 +1414,7 @@
 				}
 			]
 			x: 3.0d
-			y: 12.75d
+			y: 16.0d
 		}
 		{
 			icon: {
@@ -1047,7 +1447,7 @@
 				}
 			]
 			x: 0.0d
-			y: 11.5d
+			y: 14.75d
 		}
 		{
 			dependencies: ["410CE9D1A4A59F1F"]
@@ -1089,7 +1489,7 @@
 				}
 			]
 			x: 1.5d
-			y: 11.5d
+			y: 14.75d
 		}
 		{
 			icon: {
@@ -1114,7 +1514,7 @@
 				}
 			]
 			x: 8.25d
-			y: 13.375d
+			y: 19.125d
 		}
 		{
 			dependencies: ["3EF7FBB102FA701B"]
@@ -1140,7 +1540,7 @@
 				}
 			]
 			x: 9.75d
-			y: 12.75d
+			y: 18.5d
 		}
 		{
 			dependencies: ["3EF7FBB102FA701B"]
@@ -1166,7 +1566,7 @@
 				}
 			]
 			x: 9.75d
-			y: 11.5d
+			y: 17.25d
 		}
 		{
 			dependencies: ["3EF7FBB102FA701B"]
@@ -1208,7 +1608,7 @@
 				}
 			]
 			x: 9.75d
-			y: 14.0d
+			y: 19.75d
 		}
 		{
 			dependencies: ["3EF7FBB102FA701B"]
@@ -1234,7 +1634,7 @@
 				}
 			]
 			x: 9.75d
-			y: 15.25d
+			y: 21.0d
 		}
 		{
 			dependencies: ["3EF7FBB102FA701B"]
@@ -1260,7 +1660,7 @@
 				}
 			]
 			x: 9.75d
-			y: 16.5d
+			y: 22.25d
 		}
 		{
 			dependencies: ["6D860F3D9F5F5B9B", "59B31C2D59053182"]
@@ -1286,7 +1686,7 @@
 				}
 			]
 			x: 11.25d
-			y: 14.0d
+			y: 19.75d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1312,7 +1712,7 @@
 				}
 			]
 			x: 8.25d
-			y: 14.625d
+			y: 20.375d
 		}
 	]
 }

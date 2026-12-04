@@ -57,7 +57,7 @@ LootJS.modifiers(event => {
   // compris. L'étoile du Nether reste : le Wither, boss de l'acte II, se combat souvent à la surface.
   // Listes lues aussi par progression.py (verrou de surface).
   const matieresNether = ['minecraft:blaze_rod', 'minecraft:blaze_powder', 'minecraft:fire_charge',
-    'minecraft:ghast_tear', 'minecraft:magma_cream', 'minecraft:nether_wart', 'minecraft:wither_skeleton_skull',
+    'minecraft:ghast_tear', 'minecraft:magma_cream', 'minecraft:nether_wart', 'minecraft:wither_skeleton_skull', 'eternalnether:withered_bone',
     'minecraft:wither_rose', 'minecraft:ancient_debris', 'minecraft:netherite_upgrade_smithing_template',
     'minecraft:nether_star', 'minecraft:ender_eye', 'reliquary:molten_core', 'reliquary:withered_rib']
   const matieresEnd = ['minecraft:shulker_shell', 'minecraft:chorus_fruit', 'minecraft:popped_chorus_fruit',

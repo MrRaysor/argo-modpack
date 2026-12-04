@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "min": 2, "max": 3 },
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 10,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 8 } }] },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 6,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 6,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 9 } }] },
+        { "type": "minecraft:item", "name": "ad_astra:calorite_nugget", "weight": 5,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "ad_astra:steel_ingot", "weight": 4,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } }] },
+        { "type": "minecraft:item", "name": "minecraft:diamond_sword", "weight": 3,
+          "functions": [{ "function": "minecraft:enchant_randomly",
+            "options": ["minecraft:sharpness","minecraft:looting","minecraft:unbreaking","minecraft:fire_aspect","minecraft:sweeping_edge"] }] },
+        { "type": "minecraft:item", "name": "minecraft:diamond_chestplate", "weight": 2,
+          "functions": [{ "function": "minecraft:enchant_randomly",
+            "options": ["minecraft:protection","minecraft:unbreaking","minecraft:mending","minecraft:thorns"] }] },
+        { "type": "minecraft:item", "name": "minecraft:enchanted_golden_apple", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:netherite_scrap", "weight": 2,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } }] }
+      ]
+    },
+    {
+      "rolls": { "min": 5, "max": 12 },
+      "entries": [
+        { "type": "minecraft:item", "name": "ad_astra:venus_stone", "weight": 10,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 12 } }] },
+        { "type": "minecraft:item", "name": "ad_astra:venus_cobblestone", "weight": 10,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 12 } }] },
+        { "type": "minecraft:item", "name": "ad_astra:venus_coal_ore", "weight": 4 },
+        { "type": "minecraft:item", "name": "ad_astra:venus_gold_ore", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:raw_iron", "weight": 6,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 2, "max": 6 } }] },
+        { "type": "minecraft:item", "name": "minecraft:coal", "weight": 6,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 3, "max": 10 } }] },
+        { "type": "minecraft:item", "name": "minecraft:torch", "weight": 6,
+          "functions": [{ "function": "minecraft:set_count", "count": { "min": 4, "max": 12 } }] }
+      ]
+    }
+  ]
+}

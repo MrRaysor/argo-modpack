@@ -76,7 +76,7 @@ const argoCompMemeEntite = (a, b) => !!a && !!b && String(a.uuid) === String(b.u
 const argoCompTypeDegats = source => {
   let t = ''
   try { t = String(source.typeHolder().unwrapKey().get().location()) } catch (err) { t = '' }
-  if (!t) { try { t = String(source.type) } catch (err) { t = '' } }
+  if (!t) { try { t = String(source.getType()) } catch (err) { t = '' } }
   return t
 }
 const argoCompMagique = t => t.startsWith('ars_nouveau') || t === 'minecraft:magic' || t === 'minecraft:indirect_magic'

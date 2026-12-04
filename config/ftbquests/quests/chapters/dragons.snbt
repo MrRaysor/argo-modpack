@@ -67,25 +67,25 @@
 			id: "54A27B9CA2059BCF"
 			linked_quest: "14DC2E4F2FFBB511"
 			x: 5.25d
-			y: 17.25d
+			y: 19.75d
 		}
 		{
 			id: "0A1004ED97D3D760"
 			linked_quest: "24A62D0898B74DCB"
 			x: 6.75d
-			y: 19.75d
+			y: 24.75d
 		}
 		{
 			id: "1A77BD036E0DC35B"
 			linked_quest: "205A71608C3FA21D"
 			x: 5.25d
-			y: 18.5d
+			y: 21.0d
 		}
 		{
 			id: "09F93783B0529B6F"
 			linked_quest: "19C21769DE0BA6EF"
 			x: 6.75d
-			y: 21.0d
+			y: 26.0d
 		}
 	]
 	quests: [
@@ -1205,7 +1205,7 @@
 				}
 			]
 			x: 6.75d
-			y: 14.75d
+			y: 19.75d
 		}
 		{
 			dependencies: ["14DC2E4F2FFBB511"]
@@ -1229,7 +1229,7 @@
 				}
 			]
 			x: 6.75d
-			y: 16.0d
+			y: 14.75d
 		}
 		{
 			dependencies: ["14DC2E4F2FFBB511"]
@@ -1253,7 +1253,7 @@
 				}
 			]
 			x: 6.75d
-			y: 17.25d
+			y: 16.0d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1295,7 +1295,7 @@
 				}
 			]
 			x: 5.25d
-			y: 22.25d
+			y: 27.25d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -1330,7 +1330,180 @@
 				}
 			]
 			x: 6.75d
+			y: 27.25d
+		}
+		{
+			id: "51C2510863B364D5"
+			rewards: [
+				{
+					id: "6484131B8D80DEEB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "2988B73D91E100A9"
+					item: {
+						count: 1
+						id: "dragoncare:dragon_fruit"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 27.25d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			icon: {
+				id: "dragoncare:dragon_brush"
+			}
+			id: "79A83130593EC827"
+			rewards: [
+				{
+					id: "410553B6C72B323C"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragoncare:fresh_look"
+					criterion: ""
+					id: "472160AF2C7356AC"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 17.25d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			id: "430E13EBEE6C4D4E"
+			rewards: [
+				{
+					id: "27C6D1B60C4012D8"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "0F33512C1FF9E88A"
+					item: {
+						count: 1
+						id: "dragoncare:dragon_blood_syringe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 18.5d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			id: "4CE0A0370E59BBEC"
+			rewards: [
+				{
+					id: "5B1B3E15B450A2D0"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "4D1A2B9068110970"
+					item: {
+						count: 1
+						id: "dragoncare:scale_shears"
+					}
+					type: "item"
+				}
+				{
+					id: "5F9C8A09FC777A23"
+					item: {
+						count: 1
+						id: "dragoncare:dragon_painkiller"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 21.0d
+		}
+		{
+			dependencies: ["3AD78EEE0A3CE78B", "136523592C3D5EA6"]
+			icon: {
+				id: "dragoncare:exceptional_dragon_meal"
+			}
+			id: "3992D0D134257E17"
+			rewards: [
+				{
+					id: "0574F27EFBD7D43D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					advancement: "dragoncare:taming_started"
+					criterion: ""
+					id: "7A0CDA6ED96CF8DC"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 20.375d
+		}
+		{
+			dependencies: ["14DC2E4F2FFBB511"]
+			id: "6681D80BF0AAC498"
+			rewards: [
+				{
+					id: "15AAC03DFEFD182E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "14CCFADAFCE65CB9"
+					item: {
+						count: 1
+						id: "dragoncare:dragon_phone"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
 			y: 22.25d
+		}
+		{
+			dependencies: ["3992D0D134257E17"]
+			icon: {
+				id: "iceandfire:dragon_skull_lightning"
+			}
+			id: "444838DF639A83BA"
+			optional: true
+			rewards: [
+				{
+					id: "68F8E48C6B50282B"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "dragoncare:tamed_three_elements"
+					criterion: ""
+					id: "2A33888C7C6D3E61"
+					type: "advancement"
+				}
+			]
+			x: 9.75d
+			y: 20.375d
 		}
 		{
 			dependencies: ["205A71608C3FA21D"]
@@ -1356,7 +1529,7 @@
 				}
 			]
 			x: 6.75d
-			y: 18.5d
+			y: 23.5d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1387,8 +1560,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.25d
-			y: 22.25d
+			x: 9.75d
+			y: 27.25d
 		}
 	]
 }

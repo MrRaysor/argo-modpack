@@ -1006,6 +1006,52 @@
 			y: 12.75d
 		}
 		{
+			dependencies: ["62D6B77782412B87"]
+			id: "4082C29C574D0FE1"
+			rewards: [
+				{
+					id: "2D54D630D94CF20D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4725763B0851E378"
+					item: {
+						count: 1
+						id: "refinedstorage_quartz_arsenal:wireless_crafting_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 10.875d
+		}
+		{
+			dependencies: ["4082C29C574D0FE1"]
+			id: "4CA61AF4EFE32116"
+			rewards: [
+				{
+					id: "2FEED36528D0949C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "21DA2EB7AE0F5760"
+					item: {
+						count: 1
+						id: "universalgrid:wireless_universal_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 10.875d
+		}
+		{
 			dependencies: ["16A6D99E714D7725"]
 			hide_dependency_lines: true
 			id: "0A26EFD0A39478D4"
