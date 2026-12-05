@@ -37,6 +37,10 @@ file = "config/block_factorys_bosses-client.toml"
 hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
+file = "config/colonypathingedition-common.toml"
+hash = "54d8b00152eb4e684f90a5855f8f9606797d6901a3e9d90d5992872ef8672202"
+
+[[files]]
 file = "config/cwb.json"
 hash = "1cb37ba6999e772bb7561b59b2d53a09f6d078898f220157bf256c0863878fc6"
 
@@ -202,11 +206,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e368e3995f2ad1d31bafcdd71c4c732522dd37121793addda8ddb88018daf721"
+hash = "b11bd926ab01ad264f8cbd2c18faf332dddf8ea33728aa44ce8e490c0bce37a6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "e368e3995f2ad1d31bafcdd71c4c732522dd37121793addda8ddb88018daf721"
+hash = "b11bd926ab01ad264f8cbd2c18faf332dddf8ea33728aa44ce8e490c0bce37a6"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -455,6 +459,10 @@ hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
 [[files]]
 file = "kubejs/assets/artifacts/lang/fr_fr.json"
 hash = "e0ed0de92ee0cc4c7d2b63b94d963451d409da9758ed5588ecf3e6b977876f80"
+
+[[files]]
+file = "kubejs/assets/colonypathingedition/lang/fr_fr.json"
+hash = "5108a75523fd5ae33882a6c42091fd77bf951565a92841f44823fb75b9a95573"
 
 [[files]]
 file = "kubejs/assets/cwb/lang/fr_fr.json"
@@ -2417,6 +2425,10 @@ file = "kubejs/server_scripts/difficulte.js"
 hash = "21db73d5559f784f6459badc723847a7400d847067053e9d4cb87ecb61965cce"
 
 [[files]]
+file = "kubejs/server_scripts/difficulte_machines.js"
+hash = "c5ced0e041ba19e29f4e8b32586ec7da57d01e3c08e47d59461e125e1d5f9c82"
+
+[[files]]
 file = "kubejs/server_scripts/dimensions.js"
 hash = "6cea19018d9650038d76b6088ca3e1f58d5719e0b535f2af86e2a3cbddbbe85c"
 
@@ -2486,7 +2498,7 @@ hash = "c39bb1d038cf08a0e059312d94a98484c8a5049115e80995724d795bc614585b"
 
 [[files]]
 file = "kubejs/server_scripts/mutants.js"
-hash = "3937faef01325b4f591d9ffb7af87173414e0039c000632fd79ec2d7d25d0198"
+hash = "364018178f6acd81414cc6fb95bed795c9a09485bf140d7c15d915c8f88d6103"
 
 [[files]]
 file = "kubejs/server_scripts/mystical.js"
@@ -3355,6 +3367,11 @@ metafile = true
 [[files]]
 file = "mods/patchouli.pw.toml"
 hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
+metafile = true
+
+[[files]]
+file = "mods/pathfinding-edition-for-minecolonies.pw.toml"
+hash = "2141fdad09c66a4765f895be38efaaccd69cd201ae588572cb1d5ab5cf39c462"
 metafile = true
 
 [[files]]

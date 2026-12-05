@@ -138,6 +138,11 @@ const argoMutAfficher = serveur => Object.keys(argoMutBarres).forEach(cle => {
     return
   }
   barre.setProgress(Math.max(0, Math.min(1, mob.health / mob.maxHealth)))
+  // Ancien objet d'un joueur mort (le jeu en crée un neuf à la réapparition) : retiré, sinon la barre le garde en mémoire tant que le mutant
+  // vit (AllTheLeaks : une douzaine de joueurs retenus le 2026-12-05, à peu près un par mort)
+  let anciens = []
+  barre.getPlayers().forEach(p => { if (p.isRemoved()) anciens.push(p) })
+  anciens.forEach(p => barre.removePlayer(p))
   serveur.players.forEach(j => {
     let pres = String(j.level.dimension) === String(mob.level.dimension) && j.distanceToSqr(mob.x, mob.y, mob.z) <= 2304
     if (pres) barre.addPlayer(j)

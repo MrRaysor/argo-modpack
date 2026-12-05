@@ -1,0 +1,13 @@
+name = "Pathfinding Edition For MineColonies -  MineColonies Worker Behavior Optimization"
+filename = "colonypathingedition-1.21.1-1.0.6-BETA-1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd42024e21ebb17f71e5913c3268269a9bfd39f2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9932510
+project-id = 1278014
