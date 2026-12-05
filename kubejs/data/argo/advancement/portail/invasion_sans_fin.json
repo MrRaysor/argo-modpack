@@ -1,0 +1,7 @@
+{
+ "criteria": {
+  "fini": {
+   "trigger": "minecraft:impossible"
+  }
+ }
+}

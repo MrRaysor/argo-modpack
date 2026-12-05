@@ -1,0 +1,25 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "ad_astra:ostrum_ingot"
+  },
+  "B": {
+   "item": "minecraft:black_wool"
+  },
+  "P": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/cauchemars_de_vethea"
+}

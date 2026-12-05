@@ -1,0 +1,25 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:crimson_fungus"
+  },
+  "B": {
+   "item": "minecraft:porkchop"
+  },
+  "P": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/porcherie_infernale"
+}

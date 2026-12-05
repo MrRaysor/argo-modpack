@@ -1,0 +1,31 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:blue_ice"
+  },
+  "B": {
+   "item": "iceandfire:dread_shard"
+  },
+  "P": {
+   "type": "neoforge:components",
+   "items": [
+    "gateways:gate_pearl"
+   ],
+   "components": {
+    "gateways:gateway": "argo:portail/liche_de_l_effroi"
+   }
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/hiver_sans_fin"
+}

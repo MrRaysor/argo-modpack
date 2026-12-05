@@ -1,0 +1,235 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#FF3B00",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:magma_cube",
+     "count": 5,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:scorcher",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.399
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.08
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:magma_cube",
+     "rolls": 5,
+     "nbt": {
+      "Size": 1
+     }
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:scorcher",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:magma_cube",
+     "count": 6,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:scorcher",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.542
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.108
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:magma_cube",
+     "rolls": 6,
+     "nbt": {
+      "Size": 1
+     }
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:scorcher",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:magma_cube",
+     "count": 7,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:scorcher",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.465
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.093
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:magma_cube",
+     "rolls": 7,
+     "nbt": {
+      "Size": 1
+     }
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:scorcher",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:magma_cube",
+     "count": 8,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:scorcher",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.559
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.112
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:magma_cube",
+     "rolls": 8,
+     "nbt": {
+      "Size": 1
+     }
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:scorcher",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 600,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:magma_cube",
+   "rolls": 26,
+   "nbt": {
+    "Size": 1
+   }
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:scorcher",
+   "rolls": 6
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

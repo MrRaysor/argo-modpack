@@ -1,0 +1,93 @@
+{
+ "type": "gateways:endless",
+ "size": "large",
+ "color": "#8E44AD",
+ "base_wave": {
+  "entities": [
+   {
+    "type": "gateways:standard",
+    "entity": "divinerpg:enchanted_warrior",
+    "count": 2
+   },
+   {
+    "type": "gateways:standard",
+    "entity": "divinerpg:dungeon_prisoner",
+    "count": 1
+   }
+  ],
+  "max_wave_time": 1200,
+  "setup_time": 100,
+  "rewards": [
+   {
+    "type": "gateways:experience",
+    "experience": 195,
+    "orb_size": 25
+   }
+  ]
+ },
+ "modifiers": [
+  {
+   "application_mode": {
+    "type": "gateways:after_every_n_waves",
+    "waves": 2,
+    "max": 8
+   },
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:enchanted_warrior",
+     "count": 1
+    }
+   ]
+  },
+  {
+   "application_mode": {
+    "type": "gateways:after_every_n_waves",
+    "waves": 3,
+    "max": 40
+   },
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.12
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.06
+    }
+   ]
+  },
+  {
+   "application_mode": {
+    "type": "gateways:only_on_every_n_waves",
+    "waves": 5
+   },
+   "rewards": [
+    {
+     "type": "gateways:loot_table",
+     "loot_table": "argo:portails/acte4/commun",
+     "rolls": 2,
+     "desc": "argo.portail.coffre.acte4"
+    },
+    {
+     "type": "gateways:experience",
+     "experience": 520,
+     "orb_size": 50
+    }
+   ]
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ },
+ "rules": {
+  "player_damage_only": true,
+  "requires_nearby_player": true,
+  "lives": 3
+ }
+}

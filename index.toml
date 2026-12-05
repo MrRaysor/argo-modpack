@@ -13,6 +13,10 @@ file = "config/adorablehamsterpets/ui.toml"
 hash = "a942339173963985fea35e774da971a2aefdf3d4219f2a93818f480f10238d5b"
 
 [[files]]
+file = "config/ali/ali_common.json"
+hash = "e6c098ff87a66b68e67e5e89251fd0b47440741a8e3dea1a05b757be71d95403"
+
+[[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
 hash = "8904695855c7657a90642c95843e16465f4ecd6f03b0d3190afe8fb048804f1d"
 
@@ -55,6 +59,10 @@ hash = "d27bc2982c0502bbf90b19e401b1eefbf55a124dc33ad0d41ff954013a223301"
 [[files]]
 file = "config/explorerscompass-common.toml"
 hash = "4b4acbc476dbb84236c6fbf10122f8f710ed25c9e3a7016a73a2da659d186ce7"
+
+[[files]]
+file = "config/farmingforblockheads-common.toml"
+hash = "2050dd842008dbc164c51e6c7e133a986bbe5f24191358d1007065b3aa197034"
 
 [[files]]
 file = "config/fml.toml"
@@ -118,7 +126,7 @@ hash = "0fb16581501acc4e9f6fa2f7d16b35ebf46370dcce61e8cbde27f34ebdb37cf1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "39311582d2563b25c0aabad75b506c098d573c361449d7c629b238e3bb35e1dc"
+hash = "4730afe7ca28926794126ff16bb8e175569c5f45044a9dc2de293e7a58f2ba16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/divinerpg.snbt"
@@ -173,6 +181,10 @@ file = "config/ftbquests/quests/chapters/outils.snbt"
 hash = "557c1b09a704903e3b66b9a44750bc75db374aee677ab63979aa00b7239df0d7"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/portails.snbt"
+hash = "fd2a62c16d25db0272b6cf0977b375440ce6ddff4f4ddaef5ded47dbdc290a65"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/sift.snbt"
 hash = "23a58bfffbc74ad771d87fd781bc6f157cc4afb8b59dbef7fc6a835ba4e932ed"
 
@@ -190,11 +202,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa15b889a5342ef61e7ca905ef4e44fcd4c24456e9944e56cb14c7d7524a3d9f"
+hash = "e368e3995f2ad1d31bafcdd71c4c732522dd37121793addda8ddb88018daf721"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "aa15b889a5342ef61e7ca905ef4e44fcd4c24456e9944e56cb14c7d7524a3d9f"
+hash = "e368e3995f2ad1d31bafcdd71c4c732522dd37121793addda8ddb88018daf721"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -202,7 +214,7 @@ hash = "420149b5375678438bba9470d3b49ef0296a4afa798c1791d8d17d7662d3bea2"
 
 [[files]]
 file = "config/hordes-common.toml"
-hash = "a318ba5bd10f81bf7b8bfcdd8b47872b539150003ae27ce5d7305f58ba0c23dd"
+hash = "63e0be6a5476abe9ff9e99c18e19e2c3138d7af5ffde477ac1cd7802981b5c8c"
 
 [[files]]
 file = "config/hostilenetworks.cfg"
@@ -219,6 +231,10 @@ hash = "7c28e695720321d6c749a24f5ddd34ac283548e1ef7ea6ec094c60cb8f9f1eaf"
 [[files]]
 file = "config/inventorypets-common.toml"
 hash = "2f81580b5944df3e22ad8450d69d5ede70bfb667fb23b974174ef2e33d819414"
+
+[[files]]
+file = "config/jeresources-common.toml"
+hash = "97cd55d8a6e6ead5a6bcb4e1c650e99c9a483eace4bdefffe7aef46905c7ab1b"
 
 [[files]]
 file = "config/jupiter.json"
@@ -246,11 +262,11 @@ hash = "8b92379f0764ca380a2845851fdce577c6518155bf2a643d9abeb8665871c1ea"
 
 [[files]]
 file = "config/minecolonies-server.toml"
-hash = "d4df05d32155578f707588ea04a2f6efba4b086bb90b316db00cb5d081503cc6"
+hash = "f61838fc645767343f0bf57df88caa9db00131fa64188fb5c7d21547869623ed"
 
 [[files]]
 file = "config/minecolonies_tweaks-server.toml"
-hash = "ba6707f9131378dfe711ebe32a056e85e3bbc001188013f6cda690a2ddd4a24b"
+hash = "12321946c25bb39363b9b4551db49db370f0839b8c96ca7d7baeef47327bc1d1"
 
 [[files]]
 file = "config/mysticalagriculture-common.toml"
@@ -270,7 +286,7 @@ hash = "31bc4509790d7a8e869da276f1ef6bce3ce332e22ae4fa706eb52201dd004f2e"
 
 [[files]]
 file = "config/pylons-server.toml"
-hash = "3abf1b347f3cf1c9cf047fbc8580b7564dce9f661138a49297a43c3edbe7e447"
+hash = "c018efa139d4ae618bfc4eb8920e57618751766a83fd8dcc0a2d7d037097d9df"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -314,11 +330,11 @@ hash = "40451ee889c6796ea870097dc73f6bec4be1a67955eaab2a7a34f6ad45cdf6e7"
 
 [[files]]
 file = "kubejs/assets/argo/lang/en_us.json"
-hash = "75547a8081d42d04d745b0bddf88345f7cd02dcfb9f31d6e02b602cc1a6d5e4e"
+hash = "e0bb6b7c7022f4f0a3845d001a2af544b7f19c0584fafe451ce0e58dacb27c7c"
 
 [[files]]
 file = "kubejs/assets/argo/lang/fr_fr.json"
-hash = "00f0d64c6753d0abe93bd05f46dab158773809a5fa67b5a247a2464d08b8754a"
+hash = "e533f3d5691309042c41e35dcf1b16da795ca9186a4ab2ba2f7dc79398b44e04"
 
 [[files]]
 file = "kubejs/assets/argo/models/block/oeuvre_socle.json"
@@ -455,6 +471,10 @@ hash = "320856bd02c4a45f7dda61fbe64aa7be6181334920c1c4574c88369411b35d33"
 [[files]]
 file = "kubejs/assets/eternalnether/lang/fr_fr.json"
 hash = "95ed19eeaf5c0e34891ab0f49847e0033704fda2d2848ea0f9824fd8133cb27e"
+
+[[files]]
+file = "kubejs/assets/farmingforblockheads/lang/fr_fr.json"
+hash = "ff8da04af95e3cfd767739130c6e8fd91cf97802c4a4806d6ff69e105c5639fc"
 
 [[files]]
 file = "kubejs/assets/golemdungeons/lang/fr_fr.json"
@@ -617,12 +637,436 @@ file = "kubejs/data/argo/advancement/oeuvre/dragon_adulte.json"
 hash = "928f10cae219c1e6cd8e6f431a9b542f040fdcdadc13860214864939ab8bcd80"
 
 [[files]]
+file = "kubejs/data/argo/advancement/portail/ames_errantes.json"
+hash = "8c8881f266973e452dbe49e4a590d5ae07429d824e412c68a0f2fd449ab346f1"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/basilic.json"
+hash = "b2d111a2c51eefe6f315cfcab888be588544f76cd3d0470f1f44c2f7a9d1941a"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/blizzard.json"
+hash = "0ace0146284d03df77db27ebc6c2a94057aa6fce616b7a4be0572f8d04ad6bf6"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/bois_profonds.json"
+hash = "743334836d2bde0e74a73e41dce08d98a78f7b801a01291fd27e15834edfdca2"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/brasier_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/camp_des_pillards.json"
+hash = "40b0f4e370e4d7ad846f7c4febc7f1a6cc269e32d9d396fbae1c75b5271b5401"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/cauchemars_de_vethea.json"
+hash = "724b317c0349a6f7799c11290b6779d4b20e86a3da9163674374c5378c0daa1a"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/cercle_des_mages.json"
+hash = "33a014771e2d396ce341ad4abfc2eae5aa0393c145672a022d04c962fb6acd7b"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/cour_des_spectres.json"
+hash = "9e2688ba3d92e89785dd3a4dfdcbb438ff1da1de5b6a4d8a70a1948c12e4a42e"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/cratere_lunaire.json"
+hash = "09b643626810e80ab894092c429ca99107394faa1c88969c5224d83434396972"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/cuisine_maudite.json"
+hash = "e85f6f51551dd56997c360625d0797921b8ccc8acf2ef781fdf974b1d35e5ed5"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/demons_des_cimes.json"
+hash = "4ddfe2789d615aad4c05820154e1d178e02e84b152f6636acc78e8d20c23c1d4"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/echos_du_sift.json"
+hash = "bd32a54fdc98d9c00939ce250922f93c86ad5c672851eea0cc49cff5d1d012c5"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/essaim_du_vide.json"
+hash = "75c61dc1c05af995fd864b43bfdcbd6c6c2b4e85e45bcfd6306d4b3c913d58ca"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/etoiles_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/faucheur_du_vide.json"
+hash = "4f7ed6370bf79db202e2c34777633d3c9051062d92d74655ba050afed47129ba"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/foret_biscornue.json"
+hash = "bde69629cadb3576ed1019b0fde7a23aa94ee0aad26d73db2f6a708aa01f5ab9"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/galeries_perdues.json"
+hash = "234f54928e93bb5aae5cc9d16a07e708b9829866f7948bbf7893ae11fb63ba1b"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/garde_de_l_effroi.json"
+hash = "e913477d4d1a96712d382710bbc5edd8afeb2a39a1fc1db70183bf78ba7470e0"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/garde_enflammee.json"
+hash = "9184f1873083aabfd38a3b0dad7fcd605fc7346c260f73809a927b51449e32d3"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/grande_chasse.json"
+hash = "dac7c65ea2f66816ec4122eba11ef9e715a7b50e013c99ebc5783f3c494300c3"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/grenier_hante.json"
+hash = "1d3850716d667ab3392e4cc08e5b9d341c383600f483f8bbc1b84082d8d1092a"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/hiver_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/invasion_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/jardin_d_eden.json"
+hash = "4a73daa391d14b26c801f5d1d010c15da6b3dbfc22ccc92c8eea222e37e01df6"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/jardin_de_chorus.json"
+hash = "92fb98dacd6c37f5d889a3fff51ecf7b74719642308907146ef7443434a55afb"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/lac_de_magma.json"
+hash = "3d5d6661bb27c1fd9ce15e558e41638e8c94d7c0ae54f6993da0625ae2cdb2fc"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/legion_enchantee.json"
+hash = "1a893cc5b75558fe10d0536d2575cee3d28bcd3e681a548f24c58a6030398454"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/liche_de_l_effroi.json"
+hash = "e0de81dcc3afd58f02c4f1a4838223281127b6eb344a3add91cb782b3b7bfb10"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/maitre_des_forges.json"
+hash = "7d033a143534545a7f1380c851bf6db61163224e0c40b0f4e971547db8dc9a32"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/marche_des_morts.json"
+hash = "e2140a8757cb696d2e6ac8d49cedcb6708d0972d9b51f70bcaa860fa62309f8f"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/meute_de_braise.json"
+hash = "6922abf997cef487a7beb8147151da9ec243f8ee77862291d93a8afc0a6b9f44"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/neiges_hurlantes.json"
+hash = "6d6a4ca4ae1aabc36d1cbeba1c5099b7690b73fbc0bbfbd9af0f384cfae2fab3"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/nid_d_araignees.json"
+hash = "a98f3ac1644296947127fd4c3656e027059e3f6f77ca0d799977a0eff6205d8f"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/nuages_de_venus.json"
+hash = "30f128fe2ee13b8e0455b1478334422aff836c9740304d8bfbd81aa507f68283"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/nuit_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/ombres_de_mortum.json"
+hash = "3c54cb9e62e3dee054100812a66ea980a8271d3cdbe58476175142ee99c13ce0"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/ossuaire.json"
+hash = "f5ac6ab0f105fa4f2ccb112a77b7d436d692548120caf9309eb41b21877a2733"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/oubliettes.json"
+hash = "2a6820b988e0086b904440bb000c75227785e6e233a66053f718a59d4c493ae5"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/pluie_de_fleches.json"
+hash = "2dbd3850fd3bbe67798a01796fe3fb1d02baca36c0114b032e118ff63eb48f24"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/porcherie_infernale.json"
+hash = "a77de6684c95178b6e27dfffa53c7d5f3cee9ff002523ed289f4396ba21e1e3b"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/poudriere.json"
+hash = "95b16ae9f22cdae0a0bd68e213e6138d3e22f367994d2d36a3e2daeae06c3851"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/rapaces_de_mars.json"
+hash = "42cb5ada06de8c8f82dd0f9139085836ce97e954eb2b50922aff02028108ca95"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/roi_des_etoiles.json"
+hash = "9b753691f759ffaf52b0ec7b217444b05faa53899964cc09e1a213d947d852cc"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/sabbat.json"
+hash = "8f7a39770e53e499d71248a80b7ee3ee725cd67de494ac3bb025a9450b39ffcf"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/sylve_sauvage.json"
+hash = "ee976dea10187d49346d5bdcd5790423ebdd91f6974e1b6fa49974c2ec7b98df"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/terriers_de_mercure.json"
+hash = "4f72917f98bebde31735b5aced8846a93bead1c26328819786766ce47e055562"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/toiles_de_cendre.json"
+hash = "a0811d9997fc12312a61eb76da655168a8a8aa9d09378222d0b0efb7c37e755c"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/tour_fletrie.json"
+hash = "c97cf2abc334463b5a12efddd9e8224ea5a29961e8f4fafc2b1ec20767cee65d"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/tresor_du_bastion.json"
+hash = "03cef0db8439615821b83b42eb0b5bbf0279e9dbeee764394b1c4d3b652ed01f"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/vents_de_sable.json"
+hash = "6d2e438468089999aa22fd9fe0c32941679bc090c3909bf626f37c99c52e9e6c"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/vide_sans_fin.json"
+hash = "0b06b4d9294b079fc2c17a73c57af0e64f361f15f3a9289b66160267e9964cda"
+
+[[files]]
+file = "kubejs/data/argo/advancement/portail/vieux_cyclope.json"
+hash = "fe2340e48f8292b986755f4b5ef0cd9bbde4fb0f5d01109c81b110e85a2c6ce5"
+
+[[files]]
 file = "kubejs/data/argo/crafterrecipes/verrous/tamis_diamant_sable_ames.json"
 hash = "d187e90a27ade6fddd9210325930d8196177b82a9a4018b4e7a6c9a4fd21e17b"
 
 [[files]]
 file = "kubejs/data/argo/crafterrecipes/verrous/tamis_fer_sable_ames.json"
 hash = "88082c6b6effdc965c671eaab7c2d5245dd10485c8f0e4c110d5d24400374e55"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/ames_errantes.json"
+hash = "c519f75fbc630e7e06d8c8a1f3a2cb68a6e4dfa38b9bd029b1bed90677f4d104"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/basilic.json"
+hash = "95c3b2586ccfac4df6e952d77079adf38f2abcb9a5a0239d142d099f22ca6569"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/blizzard.json"
+hash = "4c0b945a43725547e3c1670f7d944265f662025ecfd43ef7ae2d3feecae5fa6b"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/bois_profonds.json"
+hash = "e0d116bd00cd132ae51f490b6c4873442ce58cb241d20e69d4e245b49dbb47b5"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/brasier_sans_fin.json"
+hash = "e895c695f1aac186082d069addf4d4a7791253c592edf9afd7fe36054c5da963"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/camp_des_pillards.json"
+hash = "378ead14b96111db19b85fdadeba5a9569a69ada78a1dd15f7170fb73c032960"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/cauchemars_de_vethea.json"
+hash = "98d88d2261b5f35c00f2db8d16975d4a815a00e1c3f405857b47051851d0dd25"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/cercle_des_mages.json"
+hash = "85491cb25e98c9e29aa3a5e2ce50bdc6bfb2e05841d0019a11f45006304d137b"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/cour_des_spectres.json"
+hash = "1f40e13a308a6ac4908857bcc880ccd6c151edfec39260e426178ddb897c59a1"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/cratere_lunaire.json"
+hash = "0862861f92ea5e4e079b2069b0f67274b2778c4c251dbb9d0a3ec2168f15a6f1"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/cuisine_maudite.json"
+hash = "89c650c6f8c37ac6c2d326265736b0d9d50612761e71232f9f677f96f4e52e46"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/demons_des_cimes.json"
+hash = "e8a0ec8fbb731d90551ad5a7b4bdc6b7a7ad18ee09aef9f3b7d8271a0ad55997"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/echos_du_sift.json"
+hash = "8f5ba43f2643c16017b41c046793642e78dee2750080c96c7cfadfcfee52c1a7"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/essaim_du_vide.json"
+hash = "376127e4ffcd0eea30fd81fa48a35dcd6d844d5cc515c248fd148d9be07558c1"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/etoiles_sans_fin.json"
+hash = "dd8cf1d7987d0ee79c1e71df933b169267100e511cbb1a08d95d1da1ee615b1c"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/faucheur_du_vide.json"
+hash = "9366603559148045185b53c660ca79160d3a4fec8b2ba9ef6b6025f2413a6406"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/foret_biscornue.json"
+hash = "a27b07001eccf761e753bca10c254f468599330867527b66705f4f3b9f25b5ea"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/galeries_perdues.json"
+hash = "058ae97ff1dabb150fdda6fbe46a051bc0ac47ac02b81b78b1b891a44a5ff54b"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/garde_de_l_effroi.json"
+hash = "e71a3fc7c4df59041021e97c50ca2031f44fc3d26000eb5865ccfe799fe19d6a"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/garde_enflammee.json"
+hash = "a3ef7347b1c6f7a03b5c04ad11ab30e34e74691c1576f4d0fb2e17ef21242649"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/grande_chasse.json"
+hash = "5e4e6f7f6f5af9f4c68fa74781fb9d690cd5dd4648189796af59b33dfd7d72ff"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/grenier_hante.json"
+hash = "e7b4ac70404ac9e762e3b5873fbbe929d53496d61505ebfa4b13e9d34a0deac1"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/hiver_sans_fin.json"
+hash = "74e391e1b7ccd0757c2cd501b6728772592cca3121ef610d80a8cd4c6d02d374"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/invasion_sans_fin.json"
+hash = "3ec782058efc562544be0775a746b5eda58524501f0529cbf03b90acc5bc1db0"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/jardin_d_eden.json"
+hash = "e501a2eef8f4cce5a2bd74eb5d7b3a8176978b452d6b427298d25cfc350f6683"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/jardin_de_chorus.json"
+hash = "c7c9ca27466fcb61b58d43281c5884bf0b77322e4ac8781f5b62a8fa048ecf05"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/lac_de_magma.json"
+hash = "f16d99abdc623060135b1ca390c3734e012471685165e1cb4827d116666b6d88"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/legion_enchantee.json"
+hash = "58a816159591fb265aace6053382376f0379ca027f0726ae14cd6bc359da706b"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/liche_de_l_effroi.json"
+hash = "144a3111161529248442739bb0f266f415dedbc964ef9f452fe2d377759b074c"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/maitre_des_forges.json"
+hash = "25663de61083eb936eb4a85fecc6854ded48df09afe46f1ced606cfe80361127"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/marche_des_morts.json"
+hash = "5eff390c3c3c8a6077dcd869402c32d893cc9527733aee1727f45932a379786a"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/meute_de_braise.json"
+hash = "f33b6fa44580c79bb447cbaea189a9f90b79f717af1bba8fd6df2560c2b4ac6c"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/neiges_hurlantes.json"
+hash = "1dd34e5c61deefba1349598607cad49f2e19fc400c1c17478082a2e02fe4ee2e"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/nid_d_araignees.json"
+hash = "da1b23f0df2d6ce066ac130d025b1947186a79ac0229824af960653f1050e7f3"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/nuages_de_venus.json"
+hash = "df797291a7e8ad1ebac373ed7363923d72ed933b5579838586fd23c720404481"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/nuit_sans_fin.json"
+hash = "1f7a3b97df144ff0fa11a201913d01a18b1260c3ab04815bb2ca8ef2d5227e70"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/ombres_de_mortum.json"
+hash = "08d68f50b1aa59dab57038f4a8004791d071db746fbecc43295b13e9084d2ada"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/ossuaire.json"
+hash = "a434fc3ae7e763446f565f83fe358c20229b577b8820d22dbe639ae901720f41"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/oubliettes.json"
+hash = "03a45d103a30bc106ca1045534f4d7fc3125ed22c397b87ee3fc2b4747989dfc"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/pluie_de_fleches.json"
+hash = "050e2f26dae23f2d4018d93f77790572eed6d717e7684adeda823ca49f2672c6"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/porcherie_infernale.json"
+hash = "a00677a548b4e7869fc564406f3dcdfa9324c01c808aa15f79b2ba2880d8da96"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/poudriere.json"
+hash = "4b46fc56679d9633ffae37a5461223d0ddbee7ea3a40683317b5f8e3fbd90fa2"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/rapaces_de_mars.json"
+hash = "7f4cd61c45404f69596c4cd25eb2e1b007a7472ddb79d3200eb6ca8dafd79b62"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/roi_des_etoiles.json"
+hash = "96f333fb779939a9fad6af3d015070e9a033c2f30e32fcd6811ab16d6024c4cd"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/sabbat.json"
+hash = "bfdd7c5ea4d26fa8bde2554a28f4bcfee559a4fa7e8aac2fe807dfaaf98a5a98"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/sylve_sauvage.json"
+hash = "891a574e18629ffe8d49b290efa899b682e82d2dcd15d64525a77af98ed88304"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/terriers_de_mercure.json"
+hash = "0493b58298d3ffee1b8bf9e41f2203096f19d950e6caa7ca0ee659a5025ab572"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/toiles_de_cendre.json"
+hash = "4d783fa645a7b07cbe80db1ba6215a1aa5d9cbe896f77623d03400f1e890dd76"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/tour_fletrie.json"
+hash = "03f75d36216b78a81957d2a06ee5f9fce4d812288f3b6df56b8a0f5c008a62fe"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/tresor_du_bastion.json"
+hash = "f290bdc522368238e4cd362659c2cce3689740d003c25c1cc5ad2328499dc513"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/vents_de_sable.json"
+hash = "c64407df271de4898bc149c1ffabac1a6bef6044a00276a6e71f487ca97221da"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/vide_sans_fin.json"
+hash = "c7596cd45d95d90f3c9353bbb2734cc2607eb932841cd7ba393dacd185b9162d"
+
+[[files]]
+file = "kubejs/data/argo/gateways/portail/vieux_cyclope.json"
+hash = "62c154f9a9408703b3d76b5d254be5ff784602a9ff7b9d08dda7dab8a2399482"
 
 [[files]]
 file = "kubejs/data/argo/horde_data/tables/acte2.json"
@@ -645,6 +1089,10 @@ file = "kubejs/data/argo/horde_data/tables/acte6.json"
 hash = "f9799533668fcb814baf4fdd0a53b9172f3427bbe64e34f3e087e35249666236"
 
 [[files]]
+file = "kubejs/data/argo/l2hostility_config/entity/portails.json"
+hash = "d57f680f1410daf586d4becfb70813d0d4aaa60bcd37234175fb43963070dc2b"
+
+[[files]]
 file = "kubejs/data/argo/loot_table/hordes/acte2.json"
 hash = "75b8ae025de0d1156ed30db060c6ff9b25517596f55cb28e7f45766466ced6fa"
 
@@ -663,6 +1111,158 @@ hash = "7ce037e985c91724b779a76b6f2f7a5cd822aebdb6d38f501d6c32069620d6da"
 [[files]]
 file = "kubejs/data/argo/loot_table/hordes/acte6.json"
 hash = "502bdbbaadd7eaea328198e37c63b3861f89aac84b685298d44bba208bf79875"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/camp_des_pillards.json"
+hash = "149767b52f6020c99f97f1d6ecbf33482696cfe2f8500dbf786cb3b39b3a1dfc"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/commun.json"
+hash = "6cba144e616d4555190b0259e52e68bc671ecb9e1ff3505531f69a2a0010a958"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/cour_des_spectres.json"
+hash = "62af884869377144fcb264a237d6514bcc79a50a052b558b924c9f73bed88ef6"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/cuisine_maudite.json"
+hash = "a0ae271522cd013db835ca32e32fcd215bbb22885d7b27d1dc1626b767670444"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/galeries_perdues.json"
+hash = "462240eed82142f345e774bdd3d39ce0e25fa05092a8fe5cf4706ec4f2610114"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/grenier_hante.json"
+hash = "d9729f86a8587860ae033b3b75ebed6ee0e532d3433d2c2020c759a5c2643ac4"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/livre.json"
+hash = "f4a1baf35e26dae068e6e8d702bf6890f9c0bd3db60d3c56d023ef843665efb8"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/vents_de_sable.json"
+hash = "6b176e2dbbb94b4eb9fc558f4535f76d5249d7ecf6a5db5743ac501edf1ff76f"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte1/vieux_cyclope.json"
+hash = "0556df6bf708a9b9412908d217856f177c7756d1ebc4366cd166d2518a5b0987"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/ames_errantes.json"
+hash = "3e989efc94078e4707b126f29d6baa64d89a27377692f089ea53da18c609de39"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/commun.json"
+hash = "b214e5e68fae5d5d9ce07d58972c3352c0a3f6eab53272b2590405df058b809a"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/livre.json"
+hash = "89c4d01330cd051abd77c634cef36f159a5eb3fbf18cf2b471ea098cbef9271f"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/maitre_des_forges.json"
+hash = "1719070e74f842f2d8ac5260bd44e29f38714d5aa37ed8c48331e44c516accad"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/tour_fletrie.json"
+hash = "188a1315ccbc5c733f244c2cc44348a4bb07d9701b76c40ce6485d488c2efb27"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte2/tresor_du_bastion.json"
+hash = "58708a2a4edb77c94d9b8503cf0d7f1281a2eb511cf91bba6c82d7786b3ac23d"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/bois_profonds.json"
+hash = "f7b58f527d18065af47ad0d3a22f0f4adbbfe1a960e345b192cad0df19a7948d"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/commun.json"
+hash = "2b4ccf19ea03d52dee29ad2871b42d875a5690df2138707ddad649accceb6c46"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/garde_de_l_effroi.json"
+hash = "01d91e36784edd035329e3915b61d38bec5124116eb2d6df869f6a60d702a4c9"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/grande_chasse.json"
+hash = "b591b6f208cb95fe61cebeb76ae70df05fd14a61a8e7b9a878e82a7a2c29634b"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/liche_de_l_effroi.json"
+hash = "e206ac8b3c6e710da46e1e455c30c75fae9200c86a7bcb0c606456a622bed6ae"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte3/livre.json"
+hash = "c24842ce0498186518afe95a52581eba95419fbb698aeb41b023ebd6f65c7e64"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/basilic.json"
+hash = "0d92edd888526a05a0237b0a94096d8a91a38efeaa081e72643b1e20118a0e60"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/cercle_des_mages.json"
+hash = "47c42bf8088b2f9666ecc2e3074403bddf271f320c952616d6d71671b1f5d8dd"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/commun.json"
+hash = "47640e6e78c6ff4127646c64e0160840580c314777ebdfcae09fc6b9f07a7392"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/legion_enchantee.json"
+hash = "8c5331a8add518c9e5b0f7e7e9a6da76d5590643a22dcc13cc3e0272e48fb9c3"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/livre.json"
+hash = "a7f1f540019217da45c52bb5d36b49298e6b0b8b7dc68e6fb72c780f57702499"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte4/oubliettes.json"
+hash = "09f76b8fbcb29d1c6f79158a52f78425fadb8e02076923767caf78049eb25ef8"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte5/commun.json"
+hash = "f8bfa607fc898e607f7354aac24f8d0394fba3c6089a7e35aa442f9c4b63386f"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte5/faucheur_du_vide.json"
+hash = "300b3c3300cd9d675b1398e2fdab3dc5e1ec627ebe1637f08953dfdc85033475"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte5/garde_enflammee.json"
+hash = "cd9e4ee0cee9f0f10fec230aeafd36ed912ecfaa4a38014e51aa236c52c32672"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte5/jardin_de_chorus.json"
+hash = "9220f42ffa53ef9d6c69fa082a7cd4938dead10ff9f13fef57761b70884130d0"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte5/livre.json"
+hash = "72542d9d3a3e4b88496f89cd9ea3444aa2e53892b370332d1bc693f6e8c2e895"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/cauchemars_de_vethea.json"
+hash = "66c77cdde393b50f49c90146ced23e73a85ec69f00e8967d3939a225ba21f0fb"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/commun.json"
+hash = "44043dd9a4ded382e29b7d8f2906b80911ab441667812f5cadbcd769d6d9b8fe"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/cratere_lunaire.json"
+hash = "146df219ca90e0ee255f92cdc4413b73bed6234302fb2e06dfe5bffaf5beb6fb"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/livre.json"
+hash = "c647429d8dbfbf4a0feae9c5d265de6868c84c09eac0366b1cc7381440a96368"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/nuages_de_venus.json"
+hash = "8fb6929ac8c94b23dda8a5a0c768d83d6677bae01cefdc5efa4e26d9431a11fc"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/portails/acte6/roi_des_etoiles.json"
+hash = "b50aabf78dfc8d396c633ec449e6c53b136d7ad6029a4c3697405a83d7ba14e1"
 
 [[files]]
 file = "kubejs/data/argo/puffish_skills/categories/agriculture/category.json"
@@ -887,6 +1487,218 @@ hash = "5aa0219ecf6980fa285cb0574e17f30b788b39c9c9e2e870a19cada40313e511"
 [[files]]
 file = "kubejs/data/argo/puffish_skills/config.json"
 hash = "c8ce15590fd5dd4ba9a303d07ae58efefb4070ba6f0fbcf060c1d8c5627abe7f"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/ames_errantes.json"
+hash = "769e305faaaaee6a59002ba379e7b8d36bebaec61c0ab613535a7c4801742486"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/basilic.json"
+hash = "ef136ed8b5503923d6085cb4d5af5d090fba8b40ea1d8effc7d15b36fcc8d2ae"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/blizzard.json"
+hash = "c86e6a26358f647f757ed057f6d681c401f2222eb245d8171b52feeccb0171cf"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/bois_profonds.json"
+hash = "f863ee7aeb85e2e9043e1c8fd0ac68930c2833862b8efd2ec49c1fb0f9eaf536"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/brasier_sans_fin.json"
+hash = "ea985d0acae46f49e4b4b0324c738c5ac04f249b5edf903517c182c257f9a56d"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/camp_des_pillards.json"
+hash = "da0a0c8c9ce59947b0177b350ccaa497cef4390d342d26f4faba93af56775561"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/cauchemars_de_vethea.json"
+hash = "0df9eacad2b2ea6058eb2538c1ff12a77da679de65901d1cc15ffc601bcb8fbf"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/cercle_des_mages.json"
+hash = "e82ab94a8cbbacabfb23cc8f98db401b3d63295ca7b54de3fdb12186c5d35641"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/cour_des_spectres.json"
+hash = "c36020fa2f62e1da58dc8986d34a0e30429b9fecddafe3b61d77a351a0443558"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/cratere_lunaire.json"
+hash = "980b5f113c1818375884f01bfad81332bd99235d2fdc2513ebfbaabcf7b515ba"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/cuisine_maudite.json"
+hash = "322df9bde4424b072c04576b7406419915f399c5bfd20e4085b275e964ca09df"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/demons_des_cimes.json"
+hash = "67d06bba0b2210ef2e5e33347aff4404ba7a74e6075eb151be3025fd971acd0b"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/echos_du_sift.json"
+hash = "166bcaa338ed5eb8dcc02ccc07669dbbaad5bf55fa638a6efb979c0d754e2a40"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/essaim_du_vide.json"
+hash = "2f863d3923c9ab031ed621a7d3fff47430512a321b7d58b95f738a82c4d3b265"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/etoiles_sans_fin.json"
+hash = "b4275ffbddc13e80699779cc827076a8959e2511555de895179864ae5d83a977"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/faucheur_du_vide.json"
+hash = "d083f9810d93fedb5863884759cb67d35939e05b0db0682a098f1a59c0c68d92"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/foret_biscornue.json"
+hash = "cc74579c73bc38bb5bb3aace30a1f6769d95f1ac9391e8aade5e6bfeb296e3eb"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/galeries_perdues.json"
+hash = "702e84dfcb5862589b18cb9ee9dd571f7af8efbe530bb6af136df52ff21bbdfb"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/garde_de_l_effroi.json"
+hash = "8965ac73f8de96ad9053ca3b4b1838eca6e229cf1bdb209eed3d46a0f18220e1"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/garde_enflammee.json"
+hash = "b3e73c89a1a35611af19edd1b93471deadf7721a26d6dc84ff79fe1e91751958"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/grande_chasse.json"
+hash = "327c8658f5f4d9b600e9672ce8ba4b25bb6c52e47e2b8c532890bea2f1996ce0"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/grenier_hante.json"
+hash = "fb7eed4e7497b2531b695b5c7dffe665724e4a6d768e0f31c48b5922452132f6"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/hiver_sans_fin.json"
+hash = "45cb4be89465955aa568ceff902e4ba827cfabae3535581d67f18c2a07c1ec04"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/invasion_sans_fin.json"
+hash = "2d68e41aafda5a73618bae0b471abaf5e966c9b7f04664d824de261749a0db8b"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/jardin_d_eden.json"
+hash = "1b52a7645597815cd4cce852a1ae1347c8dd7ae9029ed77bcabff3e89ae2c567"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/jardin_de_chorus.json"
+hash = "1b7f1ab0cbf740f297387317c2b9b36d68ef629024067f53ff478acd16187278"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/lac_de_magma.json"
+hash = "80d1894fd72808d545fb4ccd4cc461f9d517a1332050c6d4f3c7ae48ede79b9b"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/legion_enchantee.json"
+hash = "fb30b89f68d68e0377c9afaa9deb7c167b2efeda38900bf2a218d9e0e9c53497"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/liche_de_l_effroi.json"
+hash = "312a71781ba14610e05a9cd27c80bf822c7eac88790db7fd8f4be75a5f6f7c6b"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/maitre_des_forges.json"
+hash = "d4c0ccb430165beb832daf1b9291a1d3ba4c5fdafd876fb266ddaedb91a069df"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/marche_des_morts.json"
+hash = "e7dbf338c752c8b875c5844c1a7ba74f1037667486fd44247ba80da152ec8e30"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/meute_de_braise.json"
+hash = "71f9e959558bc49cd9feb55ab0563752bc4ae7611dda8e6c487cf15dc07a268e"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/neiges_hurlantes.json"
+hash = "289cf125e17cf68dbdbd2a00136de9e94aa70a4e2e31a74585ae10a12cdc47a2"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/nid_d_araignees.json"
+hash = "7eaad9e6413b11efd01c3d7d1aa633a3a46c3cc4681d624afb3b1cf6dd3c794a"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/nuages_de_venus.json"
+hash = "14c9eab36aa37b939fe2b876efb88ae5a077e4e6ec94faf8f89bc84f5d44ccf0"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/nuit_sans_fin.json"
+hash = "ee885f299cfddfd125dcf124906cab2fb433f7d36553de92429d3f2d43789788"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/ombres_de_mortum.json"
+hash = "b3487861e7ac4cfc64c0accf3443d70a179abea44d8b8694742ba8c2f7beeec1"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/ossuaire.json"
+hash = "ec23cc8d573b1c02c20bc03cbe61ce5916c4ffb16849a757174374dd05fe1d76"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/oubliettes.json"
+hash = "342878d87acec3962cf96fb7c910ffa639364808479d2b438b5a8e8f46c44d29"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/pluie_de_fleches.json"
+hash = "7c0ee18fc6bf503f267817e8c829f3a65607c29b6bc2fe5436b3f61956f99b15"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/porcherie_infernale.json"
+hash = "804c1f0fdec267e2313dcad7078081ee81b5f071402fa84ec90cba127202e4fb"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/poudriere.json"
+hash = "fbd7244d3b845976d1b4072c06d71231b62cfdf518e7e7bb22dbd9a572e4d543"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/rapaces_de_mars.json"
+hash = "434c0d5f95024d45e3b5ce5f5cd73478c562997554335da3b0219782a4bfedf5"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/roi_des_etoiles.json"
+hash = "2dcee4e3c9e2c6e99965fca8fde0fa167f8b62cbffd5c92736aa4be4f6f1780c"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/sabbat.json"
+hash = "027a151ff75bddf98b4d5073a6b177dc9db358c477db60fd841ad67f102f3cfc"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/sylve_sauvage.json"
+hash = "8753eb273ff41834171d2626a3ba62b8d9dd21968892ce2bad86ba9e30678f19"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/terriers_de_mercure.json"
+hash = "500fb5933a21993c71c7c111761e7c0e42b218fbdb489bf7debdf67309db69d2"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/toiles_de_cendre.json"
+hash = "d24fac1c26f14e12fec3258dc1d514236d303dd3fdcc6bb6956539d2e9237700"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/tour_fletrie.json"
+hash = "0569b9f48e5598674d20ce234345e25f370de5588447e5828ed5acb80b9c2fc5"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/tresor_du_bastion.json"
+hash = "c3ce1951a37ffc9171eba873b1604b621cc3b5591ee6ec9226c768ee83fcf227"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/vents_de_sable.json"
+hash = "0acb974bb7d7a734a62ca329b4e7215f83eecc11842db81c2c1ccf81c8fd8904"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/vide_sans_fin.json"
+hash = "8448cb10e60dfdfb0c42bc0cf00a07dd5e02f9223cc926680ed71309f17b67f8"
+
+[[files]]
+file = "kubejs/data/argo/recipe/portail/vieux_cyclope.json"
+hash = "8d9fe177e4913ffdbbcb5b7b48586c7da949634838c0f65afa89e642cabaa89a"
 
 [[files]]
 file = "kubejs/data/argo/trofers/trophies/boss/bete_coquille.json"
@@ -1191,6 +2003,34 @@ hash = "b49f2ff2f6a9239d0f720a60ae4eaede411c369e39ba48f8d7b692170d40f767"
 [[files]]
 file = "kubejs/data/eternalnether/worldgen/structure_set/piglin_manor.json"
 hash = "e1350011c93224e5672354fa80bbb93c3f7d7010706010814a6ed1d5e5af0c1a"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/blaze.json"
+hash = "1f488b90b65913274ef385f13a031f714eecbb2f7690620d4333f2910d32ae67"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/enderman.json"
+hash = "99aecf84211dd5a141b601ece35e083c90eb8593d541e754ec0c8be9d0784585"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/basic/slime.json"
+hash = "8908f105a91b360355d935f37c65dee15bc290eabf65c813c556cf503d56792e"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/emerald_grove.json"
+hash = "52a400e0515f5f72100ca2da1907a427b58290cf16247ab807f85b89a56aaae6"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/endless/blaze.json"
+hash = "c962cb56fa5abf354148d965428beaf7b54f63e603f14f69f86e24a1d5498529"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/hellish_fortress.json"
+hash = "81175769bcb83c687e949a51b8dd171e14353f33a17030be6e755e363207c0d2"
+
+[[files]]
+file = "kubejs/data/gateways/gateways/overworldian_nights.json"
+hash = "8b9670ec5396456a2953c916a76d9588f50031d7b07ec3f943f4f5d1b55488ab"
 
 [[files]]
 file = "kubejs/data/golemdungeons/loot_table/trial_reward/stronghold_defender.json"
@@ -1510,7 +2350,7 @@ hash = "e4b845cd4ff5bc443da0a680a7c5144f05cee6e609db0e18a719f8f8998465fd"
 
 [[files]]
 file = "kubejs/server_scripts/animaux.js"
-hash = "1770c02a97b846def576b172c0e25486d5bb99b4c0f9c03e01ac6d628d62f663"
+hash = "2b781bfc3f029294f115200cafc4c94a22f99e13dd4ca3fcd4fa5cfbf389073a"
 
 [[files]]
 file = "kubejs/server_scripts/armes_distance.js"
@@ -1549,12 +2389,16 @@ file = "kubejs/server_scripts/cles.js"
 hash = "93606d9eacd9958b390f9693546a5e809632a9deb1b74eb2ddf1464ee4de39b7"
 
 [[files]]
+file = "kubejs/server_scripts/colonie_batisseur.js"
+hash = "31927d43a711d01d67c97459547b8d4c1790fa7ca3afdd11c94ac7214a05532d"
+
+[[files]]
 file = "kubejs/server_scripts/colonie_golems.js"
 hash = "e8b0209b122b71052033973fd2b63e402dd4cea09193c7f815ad2b1de41b609e"
 
 [[files]]
 file = "kubejs/server_scripts/colonie_refined.js"
-hash = "bc56ae1860334bcca065bbb4406a6672f2db50576e95654a304d853680898b7f"
+hash = "e86d247abef25618f8fec86204a7cc9e1a70e3970cb4238fbd1dd047edf56337"
 
 [[files]]
 file = "kubejs/server_scripts/colonie_stockage.js"
@@ -1614,7 +2458,11 @@ hash = "727cc2cff4f0218b1833468c4d5b07a7aba403ffcd77608fdc5844f7bc52a61b"
 
 [[files]]
 file = "kubejs/server_scripts/hordes_acte1.js"
-hash = "2e2ffa6f9ed66707c977df676e04442e8e2f1df7503e9b54bd6f48556ea3b405"
+hash = "2365a9260248ab58cdd3d5bf59c44d86dcf47957d4f86f5da01914408b4a8acd"
+
+[[files]]
+file = "kubejs/server_scripts/hordes_calendrier.js"
+hash = "5e1e683fbe8efbec6a05f1bc5730ce864df8f6bb3b354b3085018d5ebf32b239"
 
 [[files]]
 file = "kubejs/server_scripts/hordes_connexion.js"
@@ -1622,7 +2470,7 @@ hash = "5858ebafaa1ccfb0076355ac106e0b6569d52d02beb3f7182009bbaac615f764"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
-hash = "57eb2e4ba0ffc6ea27faaf5959cec10108b3cc63c1a7488c9c97fab42187bcba"
+hash = "1ab7a1d92fc7e774fe933b3eae1918b884e9a7457ec34736a94713d8e443dd9b"
 
 [[files]]
 file = "kubejs/server_scripts/legendary.js"
@@ -1653,6 +2501,10 @@ file = "kubejs/server_scripts/oritech.js"
 hash = "2a4b66fb46fffa94982e42d62149ae423372bd860e55ed6b0b5d633f1ad2e438"
 
 [[files]]
+file = "kubejs/server_scripts/portails.js"
+hash = "9db4e95247f492de4f4254f6dab516ec45a48eacbb09f9fb766a38a507dc603e"
+
+[[files]]
 file = "kubejs/server_scripts/protection.js"
 hash = "d477d136ab761c604b989129e5773e9d3d9a206f80f81b4bbd81dc3191e9be6c"
 
@@ -1662,7 +2514,7 @@ hash = "8f7fcafd9767f6e9d0f6276ca0495921d24c6abd8b40b05550041b362fa8125d"
 
 [[files]]
 file = "kubejs/server_scripts/reapparition.js"
-hash = "a814359e94892672af36dbd9c62bc68ead1ba2a77b611f9f2b1d3846782f0007"
+hash = "b0bb28fb69b6e61f534845c8776e99a6fa809f026912f403f836cce63a0bf513"
 
 [[files]]
 file = "kubejs/server_scripts/recolte.js"
@@ -1670,7 +2522,7 @@ hash = "31f17b0ae56fd54a804fab3e430a8d3781035f08b8524ad6e132ad279f89b827"
 
 [[files]]
 file = "kubejs/server_scripts/recolte_donnees.js"
-hash = "401b9a98fd0810e5356edaaf3dc11b6c74520c5534e0841b4575f3b58bd7eace"
+hash = "2e6c68c9ea3cc6134849e161195c6ac7eee8621c7c8d161a00a948e0dbe51e5f"
 
 [[files]]
 file = "kubejs/server_scripts/sift.js"
@@ -1690,7 +2542,7 @@ hash = "9242643be721c9dc724290425a44f1cfbfb262ef1aab2080000ecf24f2c7699a"
 
 [[files]]
 file = "kubejs/server_scripts/tombstone_allege.js"
-hash = "e237a377f3dbb0a78189755ef132b8f4c42793499133e1b9676d46123e76e415"
+hash = "32bd63829c3afc31bff81a9f16761e162312bdb4c625fd7b95a5abcd9c3b43f2"
 
 [[files]]
 file = "kubejs/server_scripts/tourelles.js"
@@ -1702,7 +2554,7 @@ hash = "27399ed3f685df6c779718daa67b3febeeeb8c75395f2f07fe063659f361b3d7"
 
 [[files]]
 file = "kubejs/server_scripts/verrous.js"
-hash = "c5993217166ba13edafda5ed0fc2196afa4ef5cbf43a737c060c5d90e6bc5774"
+hash = "d79adf2da745e404fbe00e6e5e4875c3bac05a7865175a8a014a8bb3618db1db"
 
 [[files]]
 file = "kubejs/startup_scripts/cles.js"
@@ -1753,6 +2605,16 @@ metafile = true
 [[files]]
 file = "mods/adorable-hamster-pets.pw.toml"
 hash = "1ba18ca7f29d6dbb819d58e272cf44044bc5d63532032f3c48bdf785ab800848"
+metafile = true
+
+[[files]]
+file = "mods/advanced-core-info.pw.toml"
+hash = "f33400a5680925d19243bdf1d4a384d400b6e82d12c44c9f4e8275a42d7fa04c"
+metafile = true
+
+[[files]]
+file = "mods/advanced-loot-info.pw.toml"
+hash = "b09c7ab7f444942bb3de1b8ff8ea4d83b30e19928a268c189eba9722e44059a5"
 metafile = true
 
 [[files]]
@@ -2038,6 +2900,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
+file = "mods/farming-for-blockheads.pw.toml"
+hash = "d47898356c10a7decf6d4c9aeee4f753df6a716be4c90a3609f15573c8e56345"
 metafile = true
 
 [[files]]

@@ -1,0 +1,204 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#8F7E6A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:mogler",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_mogler",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.275
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.055
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:mogler",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:zombified_mogler",
+     "rolls": 3
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:mogler",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_mogler",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.405
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.081
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:mogler",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:zombified_mogler",
+     "rolls": 3
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:mogler",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_mogler",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.335
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.067
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:mogler",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:zombified_mogler",
+     "rolls": 4
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:mogler",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_mogler",
+     "count": 5
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.42
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.084
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:mogler",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "ad_astra:zombified_mogler",
+     "rolls": 5
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 2200,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "ad_astra:mogler",
+   "rolls": 17
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "ad_astra:zombified_mogler",
+   "rolls": 15
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

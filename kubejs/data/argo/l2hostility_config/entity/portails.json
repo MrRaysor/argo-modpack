@@ -1,0 +1,3851 @@
+{
+ "list": [
+  {
+   "entities": [
+    "divinerpg:jungle_spider",
+    "minecraft:cave_spider",
+    "minecraft:spider"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/nid_d_araignees",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:bogged",
+    "minecraft:skeleton",
+    "minecraft:stray"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/ossuaire",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:drowned",
+    "minecraft:husk",
+    "minecraft:zombie"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/marche_des_morts",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:creeper"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/poudriere",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:frost",
+    "divinerpg:glacon",
+    "minecraft:stray"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/neiges_hurlantes",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:bogged",
+    "minecraft:slime",
+    "minecraft:witch"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/sabbat",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ars_nouveau:wilden_guardian",
+    "ars_nouveau:wilden_hunter",
+    "ars_nouveau:wilden_stalker"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/sylve_sauvage",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:arid_warrior"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/vents_de_sable",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:weakness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:arid_warrior",
+    "divinerpg:desert_crawler",
+    "minecraft:husk"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/vents_de_sable",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:jack_o_man"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/grenier_hante",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:fiery",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:jack_o_man",
+    "divinerpg:pumpkin_spider",
+    "minecraft:zombie"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/grenier_hante",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "dungeonsdelight:monster_yam"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cuisine_maudite",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:poison",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "dungeonsdelight:monster_yam",
+    "dungeonsdelight:zombified_dryad",
+    "minecraft:zombie"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cuisine_maudite",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:vindicator"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/camp_des_pillards",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "minecraft:pillager",
+    "minecraft:vindicator",
+    "minecraft:witch"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/camp_des_pillards",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:enthralled_dramcryx"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/galeries_perdues",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:poison",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:cave_crawler",
+    "divinerpg:caveclops",
+    "divinerpg:rotatick"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/galeries_perdues",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "legendary_monsters:haunted_knight"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cour_des_spectres",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:slowness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:protection",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "legendary_monsters:haunted_guard",
+    "legendary_monsters:haunted_knight",
+    "minecraft:skeleton"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cour_des_spectres",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:caveclops"
+   ],
+   "difficulty": {
+    "min": 12,
+    "base": 12,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/vieux_cyclope",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:cave_crawler",
+    "divinerpg:rotatick"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/vieux_cyclope",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:zombie"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/nuit_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:wildfire",
+    "minecraft:blaze",
+    "quark:foxhound"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/meute_de_braise",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:hell_pig",
+    "minecraft:hoglin",
+    "minecraft:zoglin"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/porcherie_infernale",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:scorcher",
+    "minecraft:magma_cube"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/lac_de_magma",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "eternalnether:warped_enderman",
+    "minecraft:enderman"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/foret_biscornue",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:hell_spider",
+    "minecraft:cave_spider"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/toiles_de_cendre",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "quark:wraith"
+   ],
+   "difficulty": {
+    "min": 18,
+    "base": 18,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/ames_errantes",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:wither",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "block_factorys_bosses:soul_skeleton",
+    "minecraft:skeleton",
+    "quark:wraith"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/ames_errantes",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:piglin_brute"
+   ],
+   "difficulty": {
+    "min": 18,
+    "base": 18,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/tresor_du_bastion",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:reflect",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "eternalnether:piglin_hunter",
+    "minecraft:piglin",
+    "minecraft:piglin_brute"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/tresor_du_bastion",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "eternalnether:wither_skeleton_knight"
+   ],
+   "difficulty": {
+    "min": 18,
+    "base": 18,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/tour_fletrie",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:wither",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:protection",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "eternalnether:wex",
+    "minecraft:wither_skeleton"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/tour_fletrie",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:scorcher"
+   ],
+   "difficulty": {
+    "min": 18,
+    "base": 18,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/maitre_des_forges",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:fiery",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "minecraft:blaze",
+    "minecraft:wither_skeleton",
+    "quark:foxhound"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/maitre_des_forges",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:blaze",
+    "minecraft:wither_skeleton",
+    "minecraft:zombified_piglin"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/brasier_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:frozen_flesh",
+    "divinerpg:glacide",
+    "divinerpg:rollum"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/blizzard",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:eden_tomo",
+    "divinerpg:sun_archer"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/jardin_d_eden",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:pale_archer",
+    "divinerpg:sun_archer",
+    "minecraft:stray"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/pluie_de_fleches",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "iceandfire:dread_knight"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/garde_de_l_effroi",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:freezing",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "iceandfire:dread_beast",
+    "iceandfire:dread_ghoul",
+    "iceandfire:dread_scuttler",
+    "iceandfire:dread_thrall"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/garde_de_l_effroi",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:mage"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/bois_profonds",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:slowness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:epiphite",
+    "divinerpg:verek",
+    "divinerpg:wildwood_tomo"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/bois_profonds",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:moon_wolf"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/grande_chasse",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:poison",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:mamoth",
+    "divinerpg:moon_wolf",
+    "divinerpg:sabear"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/grande_chasse",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "iceandfire:dread_lich"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/liche_de_l_effroi",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:freezing",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:protection",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "iceandfire:dread_ghoul",
+    "iceandfire:dread_thrall"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/liche_de_l_effroi",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:frozen_flesh",
+    "divinerpg:rollum",
+    "iceandfire:dread_thrall"
+   ],
+   "difficulty": {
+    "min": 16,
+    "base": 16,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/hiver_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:samek",
+    "divinerpg:skythern_archer",
+    "divinerpg:skythern_fiend"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/demons_des_cimes",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:mortum_cadillion",
+    "divinerpg:soul_stealer",
+    "divinerpg:twilight_archer"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/ombres_de_mortum",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:apalachia_tomo"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/legion_enchantee",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:reflect",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:enchanted_archer",
+    "divinerpg:enchanted_warrior"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/legion_enchantee",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:sorcerer"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cercle_des_mages",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:slowness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:weakness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:protection",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:mystic",
+    "divinerpg:spellbinder",
+    "minecraft:witch"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cercle_des_mages",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:deathcryx"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/oubliettes",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:wither",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:death_hound",
+    "divinerpg:dungeon_prisoner",
+    "divinerpg:living_statue"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/oubliettes",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:basilisk"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/basilic",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:poison",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:death_hound",
+    "divinerpg:samek"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/basilic",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:dungeon_prisoner",
+    "divinerpg:enchanted_warrior",
+    "divinerpg:samek"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/invasion_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:ender_spider",
+    "divinerpg:ender_watcher",
+    "minecraft:enderman",
+    "minecraft:endermite"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/essaim_du_vide",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "the_sift:nester",
+    "the_sift:scavenger",
+    "the_sift:slabber",
+    "the_sift:stalker"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/echos_du_sift",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "legendary_monsters:flameborn_guard"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/garde_enflammee",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:fiery",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "legendary_monsters:flame_drifter",
+    "legendary_monsters:flameborn_guard",
+    "legendary_monsters:flameborn_warrior"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/garde_enflammee",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "legendary_monsters:chorusling"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/jardin_de_chorus",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:weakness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "legendary_monsters:chorusling",
+    "legendary_monsters:wandering_eye",
+    "minecraft:enderman"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/jardin_de_chorus",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "eternalnether:warped_enderman"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/faucheur_du_vide",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:speedy",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:wither",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:ender_watcher",
+    "minecraft:enderman"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/faucheur_du_vide",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:ender_spider",
+    "minecraft:enderman",
+    "minecraft:endermite"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/vide_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:martian_raptor"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/rapaces_de_mars",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:mogler",
+    "ad_astra:zombified_mogler"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/terriers_de_mercure",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:star_crawler"
+   ],
+   "difficulty": {
+    "min": 48,
+    "base": 48,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cratere_lunaire",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:slowness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "ad_astra:corrupted_lunarian",
+    "ad_astra:star_crawler"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cratere_lunaire",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:pygro_brute"
+   ],
+   "difficulty": {
+    "min": 48,
+    "base": 48,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/nuages_de_venus",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:poison",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:fiery",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "ad_astra:pygro",
+    "ad_astra:pygro_brute",
+    "ad_astra:zombified_pygro"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/nuages_de_venus",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "divinerpg:galroid"
+   ],
+   "difficulty": {
+    "min": 48,
+    "base": 48,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cauchemars_de_vethea",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:weakness",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "divinerpg:bohemite",
+    "divinerpg:galroid",
+    "divinerpg:vermenous"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/cauchemars_de_vethea",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:star_crawler"
+   ],
+   "difficulty": {
+    "min": 48,
+    "base": 48,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/roi_des_etoiles",
+     "minWave": 3,
+     "maxWave": 3,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:reflect",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:regenerate",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 3,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "ad_astra:corrupted_lunarian",
+    "ad_astra:pygro"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/roi_des_etoiles",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "ad_astra:corrupted_lunarian",
+    "ad_astra:martian_raptor",
+    "ad_astra:zombified_pygro"
+   ],
+   "difficulty": {
+    "min": 40,
+    "base": 40,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/etoiles_sans_fin",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:blaze"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:basic/blaze",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:enderman"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:basic/enderman",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:slime"
+   ],
+   "difficulty": {
+    "min": 4,
+    "base": 4,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:basic/slime",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:spider",
+    "minecraft:zombie",
+    "minecraft:zombie_villager"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:emerald_grove",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:blaze"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:endless/blaze",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:blaze",
+    "minecraft:piglin_brute",
+    "minecraft:wither_skeleton",
+    "minecraft:zombified_piglin"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:hellish_fortress",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "minecraft:creeper",
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:witch",
+    "minecraft:zombie"
+   ],
+   "difficulty": {
+    "min": 10,
+    "base": 10,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "gateways:overworldian_nights",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "Advanced Loot Info (ALI)"
+filename = "AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d378bfb3264970841ae1691fea81724773a38954"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9817268
+project-id = 1205426

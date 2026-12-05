@@ -1,0 +1,25 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:warped_fungus"
+  },
+  "B": {
+   "item": "minecraft:obsidian"
+  },
+  "P": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/foret_biscornue"
+}

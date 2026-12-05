@@ -1,0 +1,148 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#F7E16B",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:eden_tomo",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:sun_archer",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:eden_tomo",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:sun_archer",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:eden_tomo",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:sun_archer",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:eden_tomo",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:sun_archer",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:eden_tomo",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:sun_archer",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:eden_tomo",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:sun_archer",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:eden_tomo",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:sun_archer",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:eden_tomo",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:sun_archer",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 900,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:eden_tomo",
+   "rolls": 10
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:sun_archer",
+   "rolls": 7
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

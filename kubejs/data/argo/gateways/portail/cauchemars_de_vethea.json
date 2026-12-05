@@ -1,0 +1,202 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#6A2FA8",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:bohemite",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:vermenous",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:bohemite",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:vermenous",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:bohemite",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:vermenous",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:bohemite",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:vermenous",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 1,
+     "desc": "argo.portail.champion.cauchemars_de_vethea",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 3.338
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.cauchemars_de_vethea\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:bohemite",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:galroid",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:vermenous",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 2200,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte6/cauchemars_de_vethea",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte6"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte6/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

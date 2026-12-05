@@ -1,0 +1,31 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:clock"
+  },
+  "B": {
+   "item": "minecraft:gold_ingot"
+  },
+  "P": {
+   "type": "neoforge:components",
+   "items": [
+    "gateways:gate_pearl"
+   ],
+   "components": {
+    "gateways:gateway": "argo:portail/vieux_cyclope"
+   }
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/nuit_sans_fin"
+}

@@ -1,0 +1,249 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#D8D2BE",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:skeleton",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.407
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.081
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:skeleton",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:skeleton",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.551
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.11
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:skeleton",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:skeleton",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.474
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.095
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:skeleton",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:skeleton",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.568
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.114
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:skeleton",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:skeleton",
+   "rolls": 16
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:stray",
+   "rolls": 9
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:bogged",
+   "rolls": 7
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

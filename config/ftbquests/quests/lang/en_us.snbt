@@ -35,6 +35,8 @@
 	chapter.3F7A5EB1E812ED60.title: "DivineRPG"
 	chapter.40F2FDDB8571277C.chapter_subtitle: ["Des étagères jusqu'au niveau 100"]
 	chapter.40F2FDDB8571277C.title: "Enchantement"
+	chapter.45E63D984D01F858.chapter_subtitle: ["Une perle, des vagues, un trésor"]
+	chapter.45E63D984D01F858.title: "Les portails"
 	chapter.49AA3598112A0359.chapter_subtitle: ["Iceika, Eden, Wildwood"]
 	chapter.49AA3598112A0359.title: "Acte III : les royaumes de glace et de lumière"
 	chapter.52E10E94DE4850D0.chapter_subtitle: ["Chiens, hamsters, servantes et golems"]
@@ -66,6 +68,9 @@
 	quest.003B5F054CBA84C0.quest_desc: ["Forteresses du Nether. Il sent un peu le renfermé."]
 	quest.003B5F054CBA84C0.quest_subtitle: "Vos coups font flétrir"
 	quest.003B5F054CBA84C0.title: "Poignet flétri"
+	quest.004F13B5E5BFDCA3.quest_desc: ["Un festin pour dix, s'il reste quelqu'un pour le cuisiner."]
+	quest.004F13B5E5BFDCA3.quest_subtitle: "Le gibier court derrière vous"
+	quest.004F13B5E5BFDCA3.title: "La grande chasse"
 	quest.00513AC6E628E3E0.quest_desc: ["Les plantes de chorus poussent sur les îles ; leur fruit compte parmi les productions de la clé."]
 	quest.00513AC6E628E3E0.quest_subtitle: "Les plantes des îles"
 	quest.00513AC6E628E3E0.title: "Fruit de chorus"
@@ -120,6 +125,9 @@
 	quest.0240BD05CE203EC4.quest_desc: ["La nuit, dans les forêts, les montagnes et les neiges, un troll rôde parfois, un tronc ou une colonne à la main. Les flèches glissent sur sa peau : il faut frapper, reculer, frapper encore.", "", "Le soleil le change en pierre, mais une statue ne laisse ni défenses ni cuir, et son cuir fait une armure que les projectiles traversent mal."]
 	quest.0240BD05CE203EC4.quest_subtitle: "Une massue et une peau dure"
 	quest.0240BD05CE203EC4.title: "Le troll"
+	quest.02642D5A19FBF449.quest_desc: ["Il travaille encore, au fond. Il n'aime pas qu'on le dérange entre deux lames."]
+	quest.02642D5A19FBF449.quest_subtitle: "Tout fond, sauf lui"
+	quest.02642D5A19FBF449.title: "Le Maître des forges"
 	quest.0267960B7009A6FE.quest_desc: ["Elle tient en laisse et apprivoise, même ceux qui n'ont rien demandé."]
 	quest.0267960B7009A6FE.quest_subtitle: "Laisse de poche"
 	quest.0267960B7009A6FE.title: "Viens, toi"
@@ -135,6 +143,9 @@
 	quest.02A0B9C98E0F0934.quest_desc: ["Il montre d'un coup le contenu des coffres qu'on lui relie à la baguette, jusqu'à trente blocs, et permet d'y fabriquer. Le nombre de coffres dépend des Dragolivres qui le servent."]
 	quest.02A0B9C98E0F0934.quest_subtitle: "Tous les coffres en un"
 	quest.02A0B9C98E0F0934.title: "Le pupitre de rangement"
+	quest.02DDD2A83CCFF6DC.quest_desc: ["Trois écoles de magie, un seul sujet d'étude : vous."]
+	quest.02DDD2A83CCFF6DC.quest_subtitle: "Cours magistral"
+	quest.02DDD2A83CCFF6DC.title: "Le cercle des mages"
 	quest.02EEEAACE6CDD270.quest_desc: ["Quatre capsules d'expérience et de l'imperium : une culture qui rend de l'essence d'expérience, la monnaie de l'enchanteur."]
 	quest.02EEEAACE6CDD270.quest_subtitle: "Le savoir qui pousse"
 	quest.02EEEAACE6CDD270.title: "Graines d'expérience"
@@ -150,12 +161,21 @@
 	quest.037666E01ABC2BCA.quest_desc: ["Une larme de ghast qui garde une quantité presque sans limite d'un seul type d'objet."]
 	quest.037666E01ABC2BCA.quest_subtitle: "Un sac sans fond"
 	quest.037666E01ABC2BCA.title: "La larme du vide"
+	quest.037EF36D56206B6A.quest_desc: ["Les Lunariens étaient des gens charmants. Étaient."]
+	quest.037EF36D56206B6A.quest_subtitle: "Un petit pas de travers"
+	quest.037EF36D56206B6A.title: "Le cratère lunaire"
 	quest.03B0BCAE13B5E68F.quest_desc: ["Les abeilles de Productive Bees se domestiquent. Une friandise au miel aide beaucoup ; elle compte aussi parmi les productions de la clé."]
 	quest.03B0BCAE13B5E68F.quest_subtitle: "Des abeilles dociles"
 	quest.03B0BCAE13B5E68F.title: "Friandise au miel"
 	quest.03F840DDB8EAD210.quest_desc: ["Une plage n'est jamais vide. Accroupissez-vous, attendez : de petites pinces sortent du sable."]
 	quest.03F840DDB8EAD210.quest_subtitle: "Le peuple des plages"
 	quest.03F840DDB8EAD210.title: "Ça pince"
+	quest.0409CE10AA064129.quest_desc: ["Le vide a horreur du vide. Il le remplit d'insectes."]
+	quest.0409CE10AA064129.quest_subtitle: "Petits, nombreux, partout"
+	quest.0409CE10AA064129.title: "L'essaim du vide"
+	quest.040F7BD36C1D8857.quest_desc: ["Elles volent les âmes. Gardez la vôtre occupée."]
+	quest.040F7BD36C1D8857.quest_subtitle: "Même les torches hésitent"
+	quest.040F7BD36C1D8857.title: "Les ombres de Mortum"
 	quest.04109222AF755F0C.quest_desc: ["Des pierres terrestres, nées des éclats que gardent les vers des déserts."]
 	quest.04109222AF755F0C.quest_subtitle: "Le sable et la roche"
 	quest.04109222AF755F0C.title: "Armure terrestre"
@@ -243,9 +263,15 @@
 	quest.05EA6974B54ED691.quest_desc: ["Un repas varié tient mieux au corps qu'une pile de pain : la marmite de Farmer's Delight fait des plats complets."]
 	quest.05EA6974B54ED691.quest_subtitle: "Mieux que du pain"
 	quest.05EA6974B54ED691.title: "La marmite"
+	quest.061B92A9D4516AB7.quest_desc: ["Il se souvient de tous ceux qui ont creusé chez lui. Vous êtes sur sa liste."]
+	quest.061B92A9D4516AB7.quest_subtitle: "Un seul œil, une bonne mémoire"
+	quest.061B92A9D4516AB7.title: "Le Vieux Cyclope"
 	quest.063D8F9D45916BDC.quest_desc: ["Elle coule, puis elle explose. Le soufre se ramasse dans les grottes sulfureuses, sous la mer."]
 	quest.063D8F9D45916BDC.quest_subtitle: "Soufre et fer"
 	quest.063D8F9D45916BDC.title: "La charge de fond"
+	quest.0655E96CAC9AB5EB.quest_desc: ["Un regard, une morsure, et la conversation s'arrête là."]
+	quest.0655E96CAC9AB5EB.quest_subtitle: "Ne le regardez pas"
+	quest.0655E96CAC9AB5EB.title: "Le Basilic couronné"
 	quest.0668646122C75C3B.quest_desc: ["L'accordeur (or et lapis) accorde un diamant, qui garde 10 000 de mana, ou une émeraude, 5 000. Clic droit pour les remplir : les sorts y puisent d'eux-mêmes."]
 	quest.0668646122C75C3B.quest_subtitle: "Les gemmes accordées"
 	quest.0668646122C75C3B.title: "Mana en réserve"
@@ -273,6 +299,9 @@
 	quest.0734D396B59D016F.quest_desc: ["Un tentacule du Warden, du sculk et une gemme de Skythern sur chaque étagère profonde : 80 d'éterna, et un indice de plus."]
 	quest.0734D396B59D016F.quest_subtitle: "Quatre-vingts"
 	quest.0734D396B59D016F.title: "Les étagères de sculk"
+	quest.0739B63F609539D7.quest_desc: ["On n'éteint pas un brasier sans fin. On tient plus longtemps que les autres.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.0739B63F609539D7.quest_subtitle: "Plus chaud à chaque vague"
+	quest.0739B63F609539D7.title: "Le brasier sans fin"
 	quest.074DECA80FA99AD3.quest_desc: ["Acier, électrum, adamant : deux ingrédients, un métal."]
 	quest.074DECA80FA99AD3.quest_subtitle: "Fonderie"
 	quest.074DECA80FA99AD3.title: "L'art de l'alliage"
@@ -285,6 +314,9 @@
 	quest.07964019DE2C8173.quest_desc: ["Un panneau qui ne demande rien, tant que le ciel est dégagé au-dessus de lui."]
 	quest.07964019DE2C8173.quest_subtitle: "Gratuit, le jour"
 	quest.07964019DE2C8173.title: "Le soleil"
+	quest.07B55654C3EBE677.quest_desc: ["L'air y ronge l'acier. Ses habitants rongent le reste."]
+	quest.07B55654C3EBE677.quest_subtitle: "Respirez par petites doses"
+	quest.07B55654C3EBE677.title: "Les nuages de Vénus"
 	quest.07C7FF57CAC9A24D.quest_desc: ["Le nickel ne se trouve que dans les terres que personne n'avait encore foulées. Partez plus loin que d'habitude, et creusez.", "", "Un gros rocher posé sur l'herbe ? Un gisement dort dessous."]
 	quest.07C7FF57CAC9A24D.quest_subtitle: "Loin des sentiers battus"
 	quest.07C7FF57CAC9A24D.title: "Un métal nouveau"
@@ -306,6 +338,9 @@
 	quest.083471810B2A0812.quest_desc: ["Des golems qui ne sont pas les vôtres. Amenez les vôtres."]
 	quest.083471810B2A0812.quest_subtitle: "Vague après vague"
 	quest.083471810B2A0812.title: "Guerre mécanique"
+	quest.084A54090ADB5A65.quest_desc: ["Un regard de trop, et ils sont quatre."]
+	quest.084A54090ADB5A65.quest_subtitle: "Regardez vos chaussures"
+	quest.084A54090ADB5A65.title: "La forêt biscornue"
 	quest.084B321FD6AB39C8.quest_desc: ["Asseyez-vous, n'ayez pas peur. Les postes de recherche se posent dans ses emplacements ; chaque découverte s'installe en vous, pour de bon."]
 	quest.084B321FD6AB39C8.quest_subtitle: "Centre d'augmentation"
 	quest.084B321FD6AB39C8.title: "Améliorer l'humain"
@@ -318,6 +353,9 @@
 	quest.085FD34F8206D318.quest_desc: ["Dans le froid poussent des baies que rien ne gâte. Elles comptent parmi les productions de la clé."]
 	quest.085FD34F8206D318.quest_subtitle: "Un fruit qui gèle"
 	quest.085FD34F8206D318.title: "Baie d'hiver"
+	quest.08612338243B168E.quest_desc: ["Haches, arbalètes et une sorcière qui soigne tout le monde. Commencez par elle."]
+	quest.08612338243B168E.quest_subtitle: "Reprenez ce qu'ils ont pris"
+	quest.08612338243B168E.title: "Le camp des pillards"
 	quest.0878C79406C15C8B.quest_desc: ["Obsidienne, crème de magma, netherite : le Nether fournit les paliers suivants."]
 	quest.0878C79406C15C8B.quest_subtitle: "Forgé au Nether"
 	quest.0878C79406C15C8B.title: "Le fourneau de netherite"
@@ -444,6 +482,9 @@
 	quest.0CA261969D04501F.quest_desc: ["Une forge de dragon (briques d'écailles, un cœur de forge) s'allume au souffle d'un dragon, apprivoisé ou non. Sang de dragon et fer y deviennent acier de dragon : le meilleur métal de l'acte."]
 	quest.0CA261969D04501F.quest_subtitle: "Facultatif"
 	quest.0CA261969D04501F.title: "Forgé dans la flamme"
+	quest.0CB4978E859910FD.quest_desc: ["L'air de Skythern est rare. Ce portail en laisse passer un peu, et ce qui le respire."]
+	quest.0CB4978E859910FD.quest_subtitle: "Ils tombent du ciel"
+	quest.0CB4978E859910FD.title: "Les démons des cimes"
 	quest.0CC762FBA44EEBB9.quest_desc: ["Les évocateurs le gardent sur eux. Tenu en main, il vous retient au seuil de la mort ; le grimoire d'archimage, bien plus tard, en réclame un."]
 	quest.0CC762FBA44EEBB9.quest_subtitle: "Une seconde chance"
 	quest.0CC762FBA44EEBB9.title: "Le totem d'immortalité"
@@ -537,7 +578,7 @@
 	quest.0F6100CF9F461649.quest_desc: ["Une pierre de passage retient le lieu où elle se dresse ; une fois connue, elle vous y ramène."]
 	quest.0F6100CF9F461649.quest_subtitle: "Retenir un lieu"
 	quest.0F6100CF9F461649.title: "Pierres de passage"
-	quest.0F70ABA1210A046C.quest_desc: ["Un bloc d'ombre jeté dans le feu infernal devient pierre d'ombre ; la masse l'écrase en éclat de roche-mère."]
+	quest.0F70ABA1210A046C.quest_desc: ["Un bloc d'ombre jeté dans le feu infernal devient pierre d'ombre. Jetée ensuite sur la bedrock, au fond du monde, la masse l'écrase en éclat de roche-mère."]
 	quest.0F70ABA1210A046C.quest_subtitle: "Briser l'impossible"
 	quest.0F70ABA1210A046C.title: "Un éclat de roche-mère"
 	quest.0F7D207FD707C996.quest_desc: ["Un couteau de diamant et un lingot entier de netherite à la table de forge : le plus solide des couteaux, pour qui ne craint pas la dépense."]
@@ -555,6 +596,9 @@
 	quest.0F9D9BECE6B7CF05.quest_desc: ["Sous le soleil, l'essence répare votre armure et vous comble de bienfaits."]
 	quest.0F9D9BECE6B7CF05.quest_subtitle: "Le sanctuaire jaune"
 	quest.0F9D9BECE6B7CF05.title: "L'essence d'éclat"
+	quest.0FA41FD3635B9B6F.quest_desc: ["Le froid d'abord, les flèches ensuite."]
+	quest.0FA41FD3635B9B6F.quest_subtitle: "Couvrez-vous"
+	quest.0FA41FD3635B9B6F.title: "Les neiges hurlantes"
 	quest.0FB63A70EFDB3523.quest_desc: ["Certaines plages cachent du sable suspect. Au pinceau, il rend des pinces, des caisses, et parfois le modèle qui améliore une tenue de plongée."]
 	quest.0FB63A70EFDB3523.quest_subtitle: "Le sable suspect"
 	quest.0FB63A70EFDB3523.title: "Ramasseur d'épaves"
@@ -750,6 +794,9 @@
 	quest.15A04E3507A9528D.quest_desc: ["Sa force suit votre capacité de mana, et elle emporte vos maux pour les répandre là où elle frappe. Abattez une créature avec."]
 	quest.15A04E3507A9528D.quest_subtitle: "La malédiction première"
 	quest.15A04E3507A9528D.title: "Gandr"
+	quest.15CE503E19B49F96.quest_desc: ["Du bon os, et des archers pour le garder. Un mur ou un bouclier vaut mieux qu'une course."]
+	quest.15CE503E19B49F96.quest_subtitle: "Une pluie de flèches"
+	quest.15CE503E19B49F96.title: "L'ossuaire"
 	quest.15D903B52E6E2912.quest_desc: ["Elle change les créatures de sa zone en viande liquide et en boue rose. Choisissez bien qui y entre."]
 	quest.15D903B52E6E2912.quest_subtitle: "Rien ne se perd"
 	quest.15D903B52E6E2912.title: "Usine d'abattage"
@@ -768,6 +815,9 @@
 	quest.1665A951965DAB57.quest_desc: ["Énergie ou carburant, au choix. Le casque n'est pas fourni."]
 	quest.1665A951965DAB57.quest_subtitle: "Réacteur dorsal"
 	quest.1665A951965DAB57.title: "Décollage"
+	quest.16817C6D35AF8BAA.quest_desc: ["Chaque perle appelle un portail, et chaque portail ses monstres, vague après vague. Tenez jusqu'au bout, dans le temps donné.", "", "Les recettes sont dans JEI : il y en a pour chaque acte. Plus vous êtes nombreux, plus les monstres tiennent."]
+	quest.16817C6D35AF8BAA.quest_subtitle: "Posez-la sur le sol"
+	quest.16817C6D35AF8BAA.title: "Une perle de portail"
 	quest.1682741E53EED836.quest_desc: ["L'extracteur tire les enchantements d'un objet pour en faire des livres ; l'applicateur les pose sur un autre, contre de l'essence."]
 	quest.1682741E53EED836.quest_subtitle: "Extraire et appliquer"
 	quest.1682741E53EED836.title: "Enchantements en série"
@@ -789,7 +839,7 @@
 	quest.16D9EAF413874EF1.quest_desc: ["Les shulkers des cités gardent leur carapace sur le dos. Elle compte parmi les productions de la clé, et ouvre l'antimatière de Mekanism et le dernier palier des cultures."]
 	quest.16D9EAF413874EF1.quest_subtitle: "Une coquille qui garde tout"
 	quest.16D9EAF413874EF1.title: "Carapace de shulker"
-	quest.16F511153ADD22A0.quest_desc: ["Posé dans l'eau du champ ou au ras des cultures, il récolte jusqu'à neuf blocs de côté et range tout dans le coffre posé dessus. Il use la houe qu'on lui confie."]
+	quest.16F511153ADD22A0.quest_desc: ["Posé dans l'eau du champ ou au ras des cultures, il récolte jusqu'à neuf blocs de côté et range tout dans le coffre posé dessus. Il use la houe qu'on lui confie ; la Bedrock Hoe de DivineRPG, elle, ne s'use jamais."]
 	quest.16F511153ADD22A0.quest_subtitle: "Une houe et de la patience"
 	quest.16F511153ADD22A0.title: "Pylône de récolte"
 	quest.16F8B6512CD18310.quest_desc: ["Posé sur l'eau, il pêche sans relâche, nuit et jour."]
@@ -960,9 +1010,15 @@
 	quest.1B52FB8B2F385557.quest_desc: ["Les créatures du royaume du soir en lâchent une chacune. Trois des cristaux d'appel de Mortum en demandent."]
 	quest.1B52FB8B2F385557.quest_subtitle: "Pour les cristaux"
 	quest.1B52FB8B2F385557.title: "Âmes d'Apalachia"
+	quest.1B6556099C23CECB.quest_desc: ["Rien que des archers. Le plus court chemin est rarement le bon."]
+	quest.1B6556099C23CECB.quest_subtitle: "Un toit ne serait pas du luxe"
+	quest.1B6556099C23CECB.title: "Pluie de flèches"
 	quest.1B6992FEB407B395.quest_desc: ["Le grimoire du novice était modeste. Celui de l'apprenti accepte des sorts plus longs, et plus dangereux."]
 	quest.1B6992FEB407B395.quest_subtitle: "Des sorts plus longs"
 	quest.1B6992FEB407B395.title: "Le grimoire de l'apprenti"
+	quest.1B75F587BF3F7810.quest_desc: ["Un marchand tombe du ciel, à sa façon. Graines et pousses, une émeraude pièce."]
+	quest.1B75F587BF3F7810.quest_subtitle: "Une émeraude la graine"
+	quest.1B75F587BF3F7810.title: "Le marché"
 	quest.1B8196549D85B068.quest_desc: ["De l'osmium imprégné de redstone. Chaque circuit suivant se fait du précédent et d'un alliage de plus."]
 	quest.1B8196549D85B068.quest_subtitle: "Le cerveau des machines"
 	quest.1B8196549D85B068.title: "Circuit de contrôle"
@@ -1032,6 +1088,9 @@
 	quest.1D03008CED27A1B2.quest_desc: ["Les marins n'exagéraient pas."]
 	quest.1D03008CED27A1B2.quest_subtitle: "Calmar géant"
 	quest.1D03008CED27A1B2.title: "Les bras de la nuit"
+	quest.1D05CB1D4DF7B45B.quest_desc: ["Frappez ce que vous entendez. Ce que vous voyez est déjà passé."]
+	quest.1D05CB1D4DF7B45B.quest_subtitle: "Le vent de la vallée a des voix"
+	quest.1D05CB1D4DF7B45B.title: "Les âmes errantes"
 	quest.1D1A607FB00A0777.quest_desc: ["Bâties à l'intérieur de la caserne, elles logent ses gardes. Toutes les tours au plus haut font partie de la cité, la merveille de la colonie."]
 	quest.1D1A607FB00A0777.quest_subtitle: "Les tours de la caserne"
 	quest.1D1A607FB00A0777.title: "Un premier régiment"
@@ -1104,6 +1163,9 @@
 	quest.1F4017D5A8102DE8.quest_desc: ["Tout ce qui vit à Skythern en lâche une. Le cristal d'appel de base en prend cinq, et trois des six cristaux des maîtres une de plus."]
 	quest.1F4017D5A8102DE8.quest_subtitle: "La matière des cristaux"
 	quest.1F4017D5A8102DE8.title: "Âmes de Skythern"
+	quest.1F4E91B1F283A35B.quest_desc: ["Ils marchent depuis la dernière glaciation. Le rang se referme dès qu'un homme tombe."]
+	quest.1F4E91B1F283A35B.quest_subtitle: "Une armée qui ne dort plus"
+	quest.1F4E91B1F283A35B.title: "La garde de l'Effroi"
 	quest.1F5D745A1C2BA695.quest_desc: ["Le grimoire d'apprenti, une étoile du Nether, un totem d'immortalité, deux gemmes d'Eden et l'hommage de la Chimère : le dernier grimoire ouvre les glyphes du troisième cercle et la plus grande réserve de mana. Tous vos sorts y passent avec lui."]
 	quest.1F5D745A1C2BA695.quest_subtitle: "Le troisième cercle"
 	quest.1F5D745A1C2BA695.title: "Le grimoire de l'archimage"
@@ -1419,6 +1481,9 @@
 	quest.26A98A8F3B4CDFA9.quest_desc: ["Vingt-quatre repas d'eau sucrée ou de miel donnés aux abeilles, huit petits nés, quatre endermites écrasées."]
 	quest.26A98A8F3B4CDFA9.quest_subtitle: "Nourrir, élever, chasser"
 	quest.26A98A8F3B4CDFA9.title: "Vœux de la couvée"
+	quest.26C81DAA1E9AA954.quest_desc: ["Elles sortent toutes en même temps. Le feu aide, la panique non."]
+	quest.26C81DAA1E9AA954.quest_subtitle: "Huit pattes, dix fois"
+	quest.26C81DAA1E9AA954.title: "Nid d'araignées"
 	quest.2701F90E11001D56.quest_desc: ["Les animaux autour du brasero se reproduisent d'eux-mêmes, tant qu'ils restent moins de vingt. Sa tablette s'ouvre avec le Nether."]
 	quest.2701F90E11001D56.quest_subtitle: "Le troupeau grandit seul"
 	quest.2701F90E11001D56.title: "Le rituel de fertilité"
@@ -1485,6 +1550,9 @@
 	quest.2895191C4FE543BB.quest_desc: ["Des villages ont poussé sur la Lune. Leurs habitants font commerce, à leur façon."]
 	quest.2895191C4FE543BB.quest_subtitle: "Facultatif"
 	quest.2895191C4FE543BB.title: "Les Lunariens"
+	quest.28BF38D65C5EE45B.quest_desc: ["Les œufs pondus à huit blocs s'y rangent tout seuls."]
+	quest.28BF38D65C5EE45B.quest_subtitle: "Plus d'œufs perdus"
+	quest.28BF38D65C5EE45B.title: "Le nid à poules"
 	quest.28DCA76D059CF495.quest_desc: ["La pyramide des Amazones dans la jungle, le camp des momies dans le désert, le navire des pillards en mer, le camp barbare : voir de ses yeux chaque repaire de ceux qui menacent la ville."]
 	quest.28DCA76D059CF495.quest_subtitle: "Défi : tous les camps de pillards"
 	quest.28DCA76D059CF495.title: "Les quatre repaires"
@@ -1497,6 +1565,9 @@
 	quest.2937B6ABDAAC767F.quest_desc: ["Planches et cuir : un coup de tambour, et toutes les bêtes alentour changent d'ordre ensemble."]
 	quest.2937B6ABDAAC767F.quest_subtitle: "Suivre, rester, errer"
 	quest.2937B6ABDAAC767F.title: "Le tambour de commandement"
+	quest.29549C1C045F61AA.quest_desc: ["Des bêtes qui n'ont jamais vu le soleil, et la part de minerai qu'elles couvaient."]
+	quest.29549C1C045F61AA.quest_subtitle: "Le minerai avait des gardiens"
+	quest.29549C1C045F61AA.title: "Les galeries perdues"
 	quest.296C14407A0D7411.quest_desc: ["Remplissez-la de leurs plats préférés : ils se servent tout seuls."]
 	quest.296C14407A0D7411.quest_subtitle: "À table !"
 	quest.296C14407A0D7411.title: "La musette"
@@ -1554,12 +1625,18 @@
 	quest.2B8F4D3FFF5B6056.quest_desc: ["Trois bâtons et du papier. C'est lui qui éveille un sanctuaire."]
 	quest.2B8F4D3FFF5B6056.quest_subtitle: "Un bâton de papier"
 	quest.2B8F4D3FFF5B6056.title: "Le gohei"
+	quest.2BA44F3CD3500538.quest_desc: ["Leur roi est mort depuis des siècles. Personne n'a osé le leur dire."]
+	quest.2BA44F3CD3500538.quest_subtitle: "Ils montent encore la garde"
+	quest.2BA44F3CD3500538.title: "La cour des spectres"
 	quest.2BDCE958077A10E8.quest_desc: ["De la place, de la nourriture, et la colonie grandit d'elle-même. Un enfant bien nourri qui dort bien finit par devenir un ouvrier de plus."]
 	quest.2BDCE958077A10E8.quest_subtitle: "Un hameau"
 	quest.2BDCE958077A10E8.title: "Cinq habitants"
 	quest.2BEBF12B29FB1D9E.quest_desc: ["Le plus grand disque de fluides de Refined Storage seul. Il se monte comme ceux des objets, pièce après pièce."]
 	quest.2BEBF12B29FB1D9E.quest_subtitle: "Un lac en disque"
 	quest.2BEBF12B29FB1D9E.title: "Fluides : 4096 seaux"
+	quest.2C045262539C0CE7.quest_desc: ["On ne le voit arriver qu'une fois."]
+	quest.2C045262539C0CE7.quest_subtitle: "Il est déjà derrière vous"
+	quest.2C045262539C0CE7.title: "Le Faucheur du vide"
 	quest.2C18BCFF283B2128.quest_desc: ["Un livre relié avec une pousse divine (les arbres divins poussent à la surface) devient le guide de DivineRPG : failles et portails des royaumes, gardiens, marchands.", "", "Il répond à presque toutes les questions des actes III et IV."]
 	quest.2C18BCFF283B2128.quest_subtitle: "Un livre et une pousse divine"
 	quest.2C18BCFF283B2128.title: "Le guide des royaumes"
@@ -1569,6 +1646,9 @@
 	quest.2C2413FB51004C2C.quest_desc: ["Argile, fer et améthyste font une amélioration vide, que l'on spécialise : nage, vitesse, ramassage, immunités... Chaque golem n'a que quelques emplacements : choisissez bien."]
 	quest.2C2413FB51004C2C.quest_subtitle: "Le golem grandit"
 	quest.2C2413FB51004C2C.title: "Une amélioration"
+	quest.2C2F2677C87CA798.quest_desc: ["Le cuisinier sera content. Le forgeron d'armures aussi, après."]
+	quest.2C2F2677C87CA798.quest_subtitle: "Du cuir, du lard, des défenses"
+	quest.2C2F2677C87CA798.title: "La porcherie infernale"
 	quest.2C3F0D029B14D73A.quest_desc: ["Trois lasers, trois atomes, une pièce. Vos lingots s'y multiplient, et les machines y apprennent à penser."]
 	quest.2C3F0D029B14D73A.quest_subtitle: "Une gemme d'Eden au cœur"
 	quest.2C3F0D029B14D73A.title: "La forge atomique"
@@ -1599,6 +1679,9 @@
 	quest.2D494773C8C768D9.quest_desc: ["Le mineur creuse un puits, puis des galeries de niveau en niveau, et rapporte pierre et minerais. Au niveau 3, sa mine ouvre la recherche de la forge."]
 	quest.2D494773C8C768D9.quest_subtitle: "Pierre et minerais"
 	quest.2D494773C8C768D9.title: "La mine"
+	quest.2D78E49536D1FF0B.quest_desc: ["Une armée ne sert à rien tant que sa Liche respire. Façon de parler."]
+	quest.2D78E49536D1FF0B.quest_subtitle: "Elle relève ce que vous abattez"
+	quest.2D78E49536D1FF0B.title: "La Liche de l'Effroi"
 	quest.2D9ED364A22BD14D.quest_desc: ["Dans ses tronçons, il vous empêche, vous, de casser les blocs et de blesser les bêtes que ses filtres désignent. Fini le coup d'épée malheureux dans l'enclos."]
 	quest.2D9ED364A22BD14D.quest_subtitle: "À l'abri de vous-même"
 	quest.2D9ED364A22BD14D.title: "Pylône de protection"
@@ -1653,6 +1736,9 @@
 	quest.2EE32A59930A5E4E.quest_desc: ["L'établi de la NASA assemble les fusées ; celle du premier palier, en acier, mène à l'orbite de la Terre et à la Lune. Elle se remplit de carburant, raffiné du pétrole des puits de la surface."]
 	quest.2EE32A59930A5E4E.quest_subtitle: "Premier palier"
 	quest.2EE32A59930A5E4E.title: "Une fusée"
+	quest.2EEDBB8B0BF20B51.quest_desc: ["Le dernier portail. Après lui, il n'y a plus grand-chose à ouvrir."]
+	quest.2EEDBB8B0BF20B51.quest_subtitle: "Sa cour est une constellation"
+	quest.2EEDBB8B0BF20B51.title: "Le Roi des étoiles"
 	quest.2EF2AE967A0AD87B.quest_desc: ["Il imprègne un métal d'une matière : carbone, redstone, diamant... et en tire alliages et métaux enrichis. Tout Mekanism part de là.", "", "Il lui faut de l'énergie : un générateur de chaleur suffit pour commencer."]
 	quest.2EF2AE967A0AD87B.quest_subtitle: "La première machine"
 	quest.2EF2AE967A0AD87B.title: "L'infuseur métallurgique"
@@ -1695,6 +1781,9 @@
 	quest.30238DB4E85D295B.quest_desc: ["Pierre infernale, pierres de l'Ender et un œil de l'Ender. On ne peut en sonner que dans l'End."]
 	quest.30238DB4E85D295B.quest_subtitle: "Un souffle sur l'End"
 	quest.30238DB4E85D295B.title: "Le cor de la horde"
+	quest.306032D72EF9D248.quest_desc: ["Remplie de leur nourriture, elle s'occupe des bêtes alentour. Comptez-les de temps en temps."]
+	quest.306032D72EF9D248.quest_subtitle: "L'élevage tout seul"
+	quest.306032D72EF9D248.title: "La mangeoire"
 	quest.3065E7133F4D0EDB.quest_desc: ["Le livre de démantèlement, infusé deux fois, apprend la douceur : il tire tous les enchantements d'un objet sans le détruire."]
 	quest.3065E7133F4D0EDB.quest_subtitle: "Sans rien briser"
 	quest.3065E7133F4D0EDB.title: "Livre d'extraction"
@@ -1770,6 +1859,9 @@
 	quest.32B75BBDABFF1039.quest_desc: ["Une épée mythique, d'une origine vraiment inconnue."]
 	quest.32B75BBDABFF1039.quest_subtitle: "Facultatif"
 	quest.32B75BBDABFF1039.title: "Lame du dragon"
+	quest.32B8EAF402B992E9.quest_desc: ["Plus besoin de traverser la banquise pour des éclats de glace. Elle fait le trajet."]
+	quest.32B8EAF402B992E9.quest_subtitle: "Iceika vient à vous"
+	quest.32B8EAF402B992E9.title: "Le blizzard"
 	quest.32CC33724E2E6C07.quest_desc: ["Plus besoin de pioche pour la pierre. Forges de village et mines abandonnées."]
 	quest.32CC33724E2E6C07.quest_subtitle: "Griffes de mineur"
 	quest.32CC33724E2E6C07.title: "Comme une taupe"
@@ -1887,6 +1979,9 @@
 	quest.361CB131238ADEC1.quest_desc: ["Il bondit pour exploser, et explose encore en mourant : dès qu'il s'effondre, reculez de vingt pas.", "", "L'œuf qu'il laisse est plus gentil que lui."]
 	quest.361CB131238ADEC1.quest_subtitle: "Creeper mutant"
 	quest.361CB131238ADEC1.title: "La bombe vivante"
+	quest.36498EE835AAA5F3.quest_desc: ["Des armures vides qui savent très bien se battre. Ne cherchez pas le point faible : cherchez le bruit."]
+	quest.36498EE835AAA5F3.quest_subtitle: "Au pas, et en silence"
+	quest.36498EE835AAA5F3.title: "La légion enchantée"
 	quest.3664800CD0EE3141.quest_desc: ["La table dépasse ici le niveau 30 du jeu, et certains enchantements ne se montrent qu'au-delà.", "", "Sa force suit l'acte : 45 sur la Terre, 65 au Nether, 75 dans les royaumes, 80 dans les royaumes profonds, 100 dans l'End."]
 	quest.3664800CD0EE3141.quest_subtitle: "Une table sans plafond"
 	quest.3664800CD0EE3141.title: "Au-delà de trente"
@@ -2241,6 +2336,9 @@
 	quest.3FE95EA26855BB98.quest_desc: ["Sous certaines dunes, le sable remue tout seul. Mieux vaut ne pas rester immobile."]
 	quest.3FE95EA26855BB98.quest_subtitle: "Facultatif"
 	quest.3FE95EA26855BB98.title: "Le Ver des sables"
+	quest.3FF1C07F3B550E96.quest_desc: ["Ils ont eu très longtemps pour y penser."]
+	quest.3FF1C07F3B550E96.quest_subtitle: "Personne ne devait les rouvrir"
+	quest.3FF1C07F3B550E96.title: "Les oubliettes"
 	quest.4031188BD24CDFAD.quest_desc: ["Des chaînes, et des murets d'os de dragon pour les attacher : un dragon sauvage, enchaîné devant l'ouverture d'une forge, la souffle comme un dragon apprivoisé. Un muret de pierre ne le retiendrait pas."]
 	quest.4031188BD24CDFAD.quest_subtitle: "Une forge sans dragon à soi"
 	quest.4031188BD24CDFAD.title: "Enchaîner un dragon"
@@ -2256,6 +2354,9 @@
 	quest.405C6C0BB3DEC7FA.quest_desc: ["Une amélioration d'essence fait travailler plus vite le four, le récolteur et les autres machines du mod. Plus le palier est haut, plus elles vont vite, et plus elles brûlent."]
 	quest.405C6C0BB3DEC7FA.quest_subtitle: "Un palier de plus"
 	quest.405C6C0BB3DEC7FA.title: "Amélioration de machine"
+	quest.4063BAF34B021BC2.quest_desc: ["Les Wilden chassent en meute, et leurs dépouilles servent aux mages. Pratique, pour qui n'aime pas les chercher la nuit."]
+	quest.4063BAF34B021BC2.quest_subtitle: "Cornes, épines et ailes"
+	quest.4063BAF34B021BC2.title: "La sylve sauvage"
 	quest.406667A5A682FDC0.quest_desc: ["Le creeper n'a pas protesté. Il n'a pas eu le temps."]
 	quest.406667A5A682FDC0.quest_subtitle: "Selle de poche"
 	quest.406667A5A682FDC0.title: "En selle, n'importe qui"
@@ -2331,6 +2432,9 @@
 	quest.42588FD80EB1310A.quest_desc: ["Des navires se sont échoués sur les îles, bien loin de toute mer. Leur cale n'a pas toujours été vidée."]
 	quest.42588FD80EB1310A.quest_subtitle: "Loin de toute mer"
 	quest.42588FD80EB1310A.title: "Une épave"
+	quest.425A47682B0E81F5.quest_desc: ["La lumière y est douce. Pas ses archers."]
+	quest.425A47682B0E81F5.quest_subtitle: "On n'y est plus les bienvenus"
+	quest.425A47682B0E81F5.title: "Le jardin d'Eden"
 	quest.4289909B58FA613E.quest_desc: ["Autour de vous, le temps traîne. Les boss, eux, ont rendez-vous."]
 	quest.4289909B58FA613E.quest_subtitle: "Trou noir de poche"
 	quest.4289909B58FA613E.title: "Tout finit par y tomber"
@@ -2388,6 +2492,9 @@
 	quest.43A710DA7BADCFAE.quest_desc: ["Une forteresse dans la forêt sombre ou la taïga. Certains rochers y respirent."]
 	quest.43A710DA7BADCFAE.quest_subtitle: "Le bastion antique"
 	quest.43A710DA7BADCFAE.title: "Des spéléothèmes partout"
+	quest.43D14E5F59DFBF02.quest_desc: ["Vous les entendez parce qu'ils vous ont entendus."]
+	quest.43D14E5F59DFBF02.quest_subtitle: "Chut"
+	quest.43D14E5F59DFBF02.title: "Les échos du Sift"
 	quest.440597DF71B3E666.quest_desc: ["Un entonnoir sous le pot : la récolte part seule dans le coffre d'en dessous. Une terre fertile, ou un outil d'Efficacité posé dans le pot, fait pousser plus vite."]
 	quest.440597DF71B3E666.quest_subtitle: "Des pots à entonnoir"
 	quest.440597DF71B3E666.title: "Le potager qui se récolte"
@@ -2448,6 +2555,9 @@
 	quest.464B5B7D4F0C6335.quest_desc: ["Quand un géant meurt, tout un peuple vient vivre dans ses os. Cherchez au fond des océans profonds."]
 	quest.464B5B7D4F0C6335.quest_subtitle: "Un squelette au fond"
 	quest.464B5B7D4F0C6335.title: "La baleine tombée"
+	quest.465589639B6CDFB0.quest_desc: ["Les fleurs vous suivent des yeux. C'est le verbe qui inquiète."]
+	quest.465589639B6CDFB0.quest_subtitle: "Ne cueillez rien"
+	quest.465589639B6CDFB0.title: "Le jardin de chorus"
 	quest.4667F6B8502C0E23.quest_desc: ["De l'alliage appliqué sur du bois écorcé : le boîtier qui abrite presses, mixeurs et ventilateurs."]
 	quest.4667F6B8502C0E23.quest_subtitle: "La première carcasse"
 	quest.4667F6B8502C0E23.title: "Le boîtier d'andésite"
@@ -2580,6 +2690,9 @@
 	quest.49AB1787AD78B282.quest_desc: ["Un clic droit sur une abeille, et elle voyage avec vous. Gardez-en toujours quelques-unes sur vous : une abeille rare n'attend pas.", "", "Relâchée en vous baissant sur une ruche, elle en fait sa maison."]
 	quest.49AB1787AD78B282.quest_subtitle: "Une abeille dans la poche"
 	quest.49AB1787AD78B282.title: "La cage à abeille"
+	quest.49B169B9A3F27B93.quest_desc: ["Chaque vague est un peu plus froide que la précédente.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.49B169B9A3F27B93.quest_subtitle: "Le printemps ne viendra pas"
+	quest.49B169B9A3F27B93.title: "L'hiver sans fin"
 	quest.49CA16D09AE47EA0.quest_desc: ["Certains vers dépassent vingt blocs de long et soulèvent le sol sous leurs proies. Leur œuf, rare, est géant comme eux."]
 	quest.49CA16D09AE47EA0.quest_subtitle: "Défi : un œuf géant"
 	quest.49CA16D09AE47EA0.title: "Le ver géant"
@@ -2619,6 +2732,9 @@
 	quest.4AD5A547602BD810.quest_desc: ["Trois crocs du serpent de mer, ses écailles, un diamant et un os de dragon : un trident qui transperce plusieurs ennemis d'un seul jet."]
 	quest.4AD5A547602BD810.quest_subtitle: "Arme d'un dieu des mers"
 	quest.4AD5A547602BD810.title: "Le trident de marée"
+	quest.4AE25C987FBD843B.quest_desc: ["Personne ne sait ce qu'ils gardaient. Ils ne le savent plus non plus."]
+	quest.4AE25C987FBD843B.quest_subtitle: "Un feu qui vient de loin"
+	quest.4AE25C987FBD843B.title: "La garde enflammée"
 	quest.4AF76606AFB9B5F6.quest_desc: ["La même, nourrie d'énergie : bien plus rapide. Sa recette demande deux circuits de contrôle de Mekanism."]
 	quest.4AF76606AFB9B5F6.quest_subtitle: "Plus vite, à l'énergie"
 	quest.4AF76606AFB9B5F6.title: "Centrifugeuse motorisée"
@@ -2709,6 +2825,9 @@
 	quest.4D1D2EE1F1789D25.quest_desc: ["Dix bouches à nourrir, et un colon qui n'a pas mangé ne travaille pas. Une ferme et une salle à manger ne seront pas de trop."]
 	quest.4D1D2EE1F1789D25.quest_subtitle: "Un village"
 	quest.4D1D2EE1F1789D25.title: "Dix habitants"
+	quest.4D391550EF5FEDC5.quest_desc: ["Ils se rappellent chaque hache. Comptez les vôtres."]
+	quest.4D391550EF5FEDC5.quest_subtitle: "Les arbres ont de bons souvenirs de vous"
+	quest.4D391550EF5FEDC5.title: "Les bois profonds"
 	quest.4D4A094664337AC8.quest_desc: ["Une tour creuse de quatre blocs de côté, chauffée par le soleil ou par vos soins : l'eau y devient saumure, la saumure lithium. Plus elle est haute, plus elle rend."]
 	quest.4D4A094664337AC8.quest_subtitle: "Le sel de la mer"
 	quest.4D4A094664337AC8.title: "Évaporation thermique"
@@ -2838,6 +2957,9 @@
 	quest.50E1EF2337C2960C.quest_desc: ["Un éclat de couleurs dans le noir des grottes, rare et vif. Il vaut le détour."]
 	quest.50E1EF2337C2960C.quest_subtitle: "Des couleurs sous terre"
 	quest.50E1EF2337C2960C.title: "Le rainbour"
+	quest.50EBEA071C6D10D0.quest_desc: ["Aujourd'hui, c'est le légume qui tient le couteau."]
+	quest.50EBEA071C6D10D0.quest_subtitle: "Le dîner se rebelle"
+	quest.50EBEA071C6D10D0.title: "La cuisine maudite"
 	quest.510498A8F42592FB.quest_desc: ["Perle, perle, œil : jetez sur le cercle une étiquette nommée, et la créature ou le joueur qui porte ce nom apparaît un moment, avec ce qui l'entoure."]
 	quest.510498A8F42592FB.quest_subtitle: "Le cercle de divination"
 	quest.510498A8F42592FB.title: "Vision lointaine"
@@ -3108,6 +3230,9 @@
 	quest.57F72E02B40E9290.quest_desc: ["De la cire, une ficelle, un clic. Allumez-la : elle crache des flammes sur vos ennemis."]
 	quest.57F72E02B40E9290.quest_subtitle: "Golem bougie"
 	quest.57F72E02B40E9290.title: "Une bougie qui marche"
+	quest.58084EDA18475F48.quest_desc: ["Rien que des creepers. La poudre qu'ils laissent nourrit très bien un canon à schémas."]
+	quest.58084EDA18475F48.quest_subtitle: "Ne l'ouvrez pas dans le salon"
+	quest.58084EDA18475F48.title: "La poudrière"
 	quest.5816009FE93C7E09.quest_desc: ["Œil, œil, fer : vos yeux recueillent les âmes des morts qu'ils voient ; assez d'âmes, et votre propre mort est refusée. Chaque âme gardée pèse sur votre mana."]
 	quest.5816009FE93C7E09.quest_subtitle: "Les âmes en réserve"
 	quest.5816009FE93C7E09.title: "La collection de morts"
@@ -3186,6 +3311,9 @@
 	quest.59E7A8F865E462EF.quest_desc: ["Les étoiles sont conquises. Rendez six éclats, une étoile du Nether et un bloc de calorite : l'Œuvre naîtra.", "", "Posez-la au sol, sous trois blocs de haut libres : sur son socle de nuit et d'or, la nef Argo vogue dans sa sphère d'étoiles, couronnée des six éclats, et l'inscription garde le nom de l'équipage. Un clic droit sur le socle annonce au serveur entier que le voyage est accompli."]
 	quest.59E7A8F865E462EF.quest_subtitle: "Fin du voyage"
 	quest.59E7A8F865E462EF.title: "L'Œuvre"
+	quest.59ECA790C516F9C4.quest_desc: ["Ils chassent en cercle. Vous êtes le centre."]
+	quest.59ECA790C516F9C4.quest_subtitle: "La planète rouge, côté plumes"
+	quest.59ECA790C516F9C4.title: "Les rapaces de Mars"
 	quest.5A2B6E7C48F6AA32.quest_desc: ["Quatre blocs de netherite et une citrouille sculptée. Il se chevauche, et il appelle du renfort."]
 	quest.5A2B6E7C48F6AA32.quest_subtitle: "Défi : quatre blocs de netherite"
 	quest.5A2B6E7C48F6AA32.title: "Le colosse"
@@ -3402,6 +3530,9 @@
 	quest.6110C6136FA7C802.quest_desc: ["Accroupi, un clic change l'ordre : au pied, pas bouger, derrière moi, au panier... Toute la meute obéit d'un souffle."]
 	quest.6110C6136FA7C802.quest_subtitle: "Au pied !"
 	quest.6110C6136FA7C802.title: "Le sifflet"
+	quest.61122291DC4BB911.quest_desc: ["Elles se soignent entre elles. Choisissez une cible et n'en changez pas."]
+	quest.61122291DC4BB911.quest_subtitle: "Redstone, sucre et mauvaises intentions"
+	quest.61122291DC4BB911.title: "Le sabbat"
 	quest.612A9A40D8B5C079.quest_desc: ["Elle s'éveille à l'horloge de lune. Son trophée se réclame une fois réveillé : ce que l'on reçoit en rêve reste au rêve."]
 	quest.612A9A40D8B5C079.quest_subtitle: "Dame du rêve"
 	quest.612A9A40D8B5C079.title: "Lady Luna"
@@ -3420,6 +3551,9 @@
 	quest.6188B21E73378C7F.quest_desc: ["Il brûle du combustible comme un autre, mais il accepte les améliorations de machine."]
 	quest.6188B21E73378C7F.quest_subtitle: "Un four qui s'améliore"
 	quest.6188B21E73378C7F.title: "Le four du mod"
+	quest.6194D6540262242F.quest_desc: ["De la poudre d'os et du rouge. Les cultures poussent à peu près deux fois plus vite."]
+	quest.6194D6540262242F.quest_subtitle: "Pressé de récolter"
+	quest.6194D6540262242F.title: "L'engrais rouge"
 	quest.61C0C028D051BCF1.quest_desc: ["Dans l'ossuaire d'Iceika, de grands crânes de baleines dépassent de la neige. Les vivantes nagent encore dans les mers gelées, avec pire qu'elles."]
 	quest.61C0C028D051BCF1.quest_subtitle: "Des os sous la neige"
 	quest.61C0C028D051BCF1.title: "Le cimetière des baleines"
@@ -3459,6 +3593,9 @@
 	quest.6292472836BDF6B4.quest_desc: ["Quatre objets par seconde sans amélioration. La clé à tuyau règle chaque sortie : filtres, ordre de distribution, redstone. Fluides, énergie et gaz ont les leurs ; l'universel porte objets, fluides et énergie ensemble."]
 	quest.6292472836BDF6B4.quest_subtitle: "Pipez"
 	quest.6292472836BDF6B4.title: "Les tuyaux"
+	quest.62B491A9F625A75D.quest_desc: ["Il n'y a pas d'ombre. Il y a des Moglers."]
+	quest.62B491A9F625A75D.quest_subtitle: "Quatre cents degrés à l'ombre"
+	quest.62B491A9F625A75D.title: "Les terriers de Mercure"
 	quest.62D4F5467FE1949A.quest_desc: ["Il remplace des blocs par d'autres, sur toute une surface. Refaire un sol ne prend plus qu'un instant."]
 	quest.62D4F5467FE1949A.quest_subtitle: "Changer de matériau"
 	quest.62D4F5467FE1949A.title: "L'outil d'échange"
@@ -3534,6 +3671,9 @@
 	quest.648897156CE63A56.quest_desc: ["Il garde votre expérience et vous la rend niveau par niveau, quand l'enchanteur en a besoin."]
 	quest.648897156CE63A56.quest_subtitle: "L'expérience en lieu sûr"
 	quest.648897156CE63A56.title: "Le médaillon du héros"
+	quest.64A297B39018D31D.quest_desc: ["Elle ne s'arrête que quand vous tombez. Le serveur retient votre record.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.64A297B39018D31D.quest_subtitle: "Combien de vagues ?"
+	quest.64A297B39018D31D.title: "La nuit sans fin"
 	quest.64D476318B0ABC64.quest_desc: ["L'étagère à abeilles déchaîne le hasard (le quanta), au prix d'une grosse part d'éterna ; celle à melons le calme un peu. De quoi régler la table au lieu de la subir."]
 	quest.64D476318B0ABC64.quest_subtitle: "Le chaos et son remède"
 	quest.64D476318B0ABC64.title: "Abeilles et melons"
@@ -3633,9 +3773,15 @@
 	quest.6794E84598BD21BD.quest_desc: ["Os, chair, poudre à canon : il en tire des âmes pour vos bocaux. Moins efficace que la dague, mais il travaille pendant que vous dormez."]
 	quest.6794E84598BD21BD.quest_subtitle: "Les restes de la chasse"
 	quest.6794E84598BD21BD.title: "Extracteur d'âmes"
+	quest.67B642711350EAF3.quest_desc: ["Du lait, un bouclier et de la patience. Le crâne, c'est pour les chanceux."]
+	quest.67B642711350EAF3.quest_subtitle: "Ce qu'il reste d'une garde royale"
+	quest.67B642711350EAF3.title: "La tour flétrie"
 	quest.67BF4FE3F7F72DD9.quest_desc: ["Les machines ont des emplacements autour d'elles. Remplissez-les : vitesse, efficacité, rendement..."]
 	quest.67BF4FE3F7F72DD9.quest_subtitle: "Module de vitesse"
 	quest.67BF4FE3F7F72DD9.title: "Plus vite !"
+	quest.67BF77C19E65BFFE.quest_desc: ["Ils ne courent pas. Ils n'en ont pas besoin."]
+	quest.67BF77C19E65BFFE.quest_subtitle: "Lents, mais nombreux"
+	quest.67BF77C19E65BFFE.title: "La marche des morts"
 	quest.67DA8C4C01AD559E.quest_desc: ["Dans la vallée des dunes d'Arcana campe Lord Vatticus. Il vend le livre du sorcier, qui réveille les gardiens du dédale."]
 	quest.67DA8C4C01AD559E.quest_subtitle: "Dans la vallée des dunes"
 	quest.67DA8C4C01AD559E.title: "La caravane de Vatticus"
@@ -3714,6 +3860,9 @@
 	quest.6994FD9BC30DC6B9.quest_desc: ["L'hommage de la Chimère et ses trois trophées, sur l'appareil : vos créatures invoquées durent plus longtemps, frappent plus fort, et reçoivent les sorts que vous vous lancez."]
 	quest.6994FD9BC30DC6B9.quest_subtitle: "Des serviteurs plus forts"
 	quest.6994FD9BC30DC6B9.title: "Le focus d'invocation"
+	quest.69A509F7E5C638AC.quest_desc: ["Potion de résistance au feu conseillée. Très conseillée."]
+	quest.69A509F7E5C638AC.quest_subtitle: "Ils vous connaissent déjà"
+	quest.69A509F7E5C638AC.title: "La meute de braise"
 	quest.69A89190E00827AF.quest_desc: ["Il cueille les cultures mûres autour du brasero, et range la récolte dans le coffre qui le touche. Une ferme qui ne demande plus qu'un peu de source."]
 	quest.69A89190E00827AF.quest_subtitle: "Le champ se cueille seul"
 	quest.69A89190E00827AF.title: "Le rituel de récolte"
@@ -3999,6 +4148,9 @@
 	quest.71EC86375593D4E6.quest_desc: ["Elle aplatit les lingots en plaques et, au-dessus d'un bassin, tasse plusieurs objets en un seul. Plaques de fer, d'or et de cuivre servent partout dans Create."]
 	quest.71EC86375593D4E6.quest_subtitle: "Des plaques à la chaîne"
 	quest.71EC86375593D4E6.title: "La presse mécanique"
+	quest.71EFDA50E9A87222.quest_desc: ["Ils sont nés dans votre sommeil. Ils aimeraient y retourner, avec vous."]
+	quest.71EFDA50E9A87222.quest_subtitle: "Vous rêvez les yeux ouverts"
+	quest.71EFDA50E9A87222.title: "Les cauchemars de Vethea"
 	quest.71FF0D71DCE95C65.quest_desc: ["Une station au bord de la voie, des bogies faits de boîtiers de train posés sur le rail, des contrôles à l'avant : assemblez, et le convoi s'ébranle. D'une base à l'autre, rien ne va plus vite au sol."]
 	quest.71FF0D71DCE95C65.quest_subtitle: "En voiture"
 	quest.71FF0D71DCE95C65.title: "Le premier train"
@@ -4029,6 +4181,9 @@
 	quest.72E956A7ECDE875F.quest_desc: ["Des cases tampons entre le réseau et le monde : elle garde prêt ce que vous lui demandez, et ce qu'on y dépose rentre au stock. Aux machines voisines d'y puiser."]
 	quest.72E956A7ECDE875F.quest_subtitle: "Entrer et sortir"
 	quest.72E956A7ECDE875F.title: "L'interface"
+	quest.72F49FAFADF20E80.quest_desc: ["Ils ont tout compté. Ils recompteront si vous partez avec."]
+	quest.72F49FAFADF20E80.quest_subtitle: "L'or ne se prête pas"
+	quest.72F49FAFADF20E80.title: "Le trésor du bastion"
 	quest.73041D78F4B8FA20.quest_desc: ["Déposez-y vos livres : elle garde chaque enchantement en points et vous en rend un niveau à la fois, jamais plus haut que le plus haut niveau déposé."]
 	quest.73041D78F4B8FA20.quest_subtitle: "Des livres en points"
 	quest.73041D78F4B8FA20.title: "La bibliothèque"
@@ -4110,6 +4265,9 @@
 	quest.75D04F249DD24373.quest_desc: ["Un cœur de l'End, énergisé d'un œil de l'Ender, relie vos cellules sur un même canal : l'énergie rangée ici se reprend là-bas, par une porte de l'End."]
 	quest.75D04F249DD24373.quest_subtitle: "L'énergie partout"
 	quest.75D04F249DD24373.title: "Cellule de l'End"
+	quest.75D2E16383CCF554.quest_desc: ["Une vague par étoile. Vous tomberez avant elles.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.75D2E16383CCF554.quest_subtitle: "Comptez-les"
+	quest.75D2E16383CCF554.title: "Les étoiles sans fin"
 	quest.75EF98E589DDDC21.quest_desc: ["On parle d'un roi né des flammes, qui ne vient qu'à ceux qui l'appellent."]
 	quest.75EF98E589DDDC21.quest_subtitle: "Facultatif"
 	quest.75EF98E589DDDC21.title: "Le Roi des Brûleurs"
@@ -4146,6 +4304,9 @@
 	quest.76CC6A7794AF1AD8.quest_desc: ["On ne le trouve que dans le froid : lent, lourd, et il frappe aussi de loin. Sa pointe compte pour appeler la Chimère."]
 	quest.76CC6A7794AF1AD8.quest_subtitle: "Le colosse des neiges"
 	quest.76CC6A7794AF1AD8.title: "Le défenseur Wilden"
+	quest.76D8A03C28EA5FBF.quest_desc: ["Le même nid qu'à la surface, en plus chaud et en plus susceptible."]
+	quest.76D8A03C28EA5FBF.quest_subtitle: "Elles filent la braise"
+	quest.76D8A03C28EA5FBF.title: "Les toiles de cendre"
 	quest.76F284C4B48DAEB6.quest_desc: ["Le lingot uni à une épée en os de dragon : la lame lance un spectre d'épée tournoyant qui passe à travers les murs."]
 	quest.76F284C4B48DAEB6.quest_subtitle: "Elle traverse tout"
 	quest.76F284C4B48DAEB6.title: "La lame fantasmatique"
@@ -4188,6 +4349,12 @@
 	quest.77E5A15271014D7E.quest_desc: ["Une fleur de chorus plantée sur la Terre, dans le Nether et dans l'End. Emportez de la pierre de l'End : la fleur n'accepte rien d'autre sous ses racines."]
 	quest.77E5A15271014D7E.quest_subtitle: "Facultatif : la Terre, le Nether, l'End"
 	quest.77E5A15271014D7E.title: "Un chorus par monde"
+	quest.77FEFCE6A76A6587.quest_desc: ["Quelqu'un a laissé les citrouilles dehors une nuit de trop. Le grenier, lui, est plein."]
+	quest.77FEFCE6A76A6587.quest_subtitle: "Une bonne récolte se défend"
+	quest.77FEFCE6A76A6587.title: "Le grenier hanté"
+	quest.780DEECE75C2097D.quest_desc: ["Du colorant, du blé, une pépite. Étalez-le sur la terre labourée : une récolte sur quatre en donne davantage."]
+	quest.780DEECE75C2097D.quest_subtitle: "Un panier plus rempli"
+	quest.780DEECE75C2097D.title: "L'engrais vert"
 	quest.7855CB356FC4F0C4.quest_desc: ["La lave devient un trottoir. N'y posez pas vos affaires."]
 	quest.7855CB356FC4F0C4.quest_subtitle: "Cube de magma de poche"
 	quest.7855CB356FC4F0C4.title: "Un bain chaud"
@@ -4290,6 +4457,9 @@
 	quest.7AE3C6C3C1D1416A.quest_desc: ["L'essence soigne vos alliés et vos bêtes, et fait pousser les cultures autour de vous. Un trésor pour qui tient les champs."]
 	quest.7AE3C6C3C1D1416A.quest_subtitle: "Le sanctuaire vert"
 	quest.7AE3C6C3C1D1416A.title: "L'essence de vie"
+	quest.7AE4803E1D085476.quest_desc: ["La terre tient bon sous les bottes. Il se mêle à l'un des deux autres."]
+	quest.7AE4803E1D085476.quest_subtitle: "Sautez dessus"
+	quest.7AE4803E1D085476.title: "L'engrais jaune"
 	quest.7AF2B377A0E62C65.quest_desc: ["Powah monte d'un palier. Le condensateur niotic compte parmi les composants de la clé."]
 	quest.7AF2B377A0E62C65.quest_subtitle: "Facultatif : Powah"
 	quest.7AF2B377A0E62C65.title: "Condensateur niotic"
@@ -4347,6 +4517,9 @@
 	quest.7C4D96AE7CD35A45.quest_desc: ["Des seaux de miel l'apprivoisent, une selle en fait une monture volante. Il se laissera monter quand la clé de l'acte II aura ouvert les royaumes."]
 	quest.7C4D96AE7CD35A45.quest_subtitle: "Une abeille de trois mètres"
 	quest.7C4D96AE7CD35A45.title: "Le béhémoth"
+	quest.7C6E14F4A93B0978.quest_desc: ["Trois royaumes envoient leurs renforts. Vous, vous avez deux amis.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.7C6E14F4A93B0978.quest_subtitle: "Tenez la ligne"
+	quest.7C6E14F4A93B0978.title: "L'invasion sans fin"
 	quest.7C737456B6240654.quest_desc: ["La zone étend un sort aux blocs voisins de sa cible ; le perçage laisse un projectile traverser ce qu'il touche pour frapper derrière. Deux glyphes du deuxième cercle : le grimoire d'apprenti les attend."]
 	quest.7C737456B6240654.quest_subtitle: "Zone et perçage"
 	quest.7C737456B6240654.title: "Plus large, plus loin"
@@ -4368,6 +4541,9 @@
 	quest.7CD8C1D32D67998C.quest_desc: ["Du fer et des barres de pâte : chaque générateur, chaque cellule de Powah naît dans ce boîtier. Faites-en une pile."]
 	quest.7CD8C1D32D67998C.quest_subtitle: "La carcasse des machines"
 	quest.7CD8C1D32D67998C.title: "Boîtier diélectrique"
+	quest.7CE8BF86C62D7752.quest_desc: ["Coupez-les en deux, puis en quatre. Puis courez."]
+	quest.7CE8BF86C62D7752.quest_subtitle: "Ça rebondit, et ça brûle"
+	quest.7CE8BF86C62D7752.title: "Le lac de magma"
 	quest.7CF502C24E132E1F.quest_desc: ["Le golem des nuages se moque de vos flèches. Venez à plusieurs, et regardez où tombent les ombres."]
 	quest.7CF502C24E132E1F.quest_subtitle: "Avis de tempête"
 	quest.7CF502C24E132E1F.title: "Cumulonimbus"
@@ -4401,6 +4577,9 @@
 	quest.7DC7C19BE11BC9BC.quest_desc: ["On raconte que les nids d'abeilles cachent un monde entier, pour qui sait y entrer. Une perle bien lancée, dit-on."]
 	quest.7DC7C19BE11BC9BC.quest_subtitle: "Derrière les rayons"
 	quest.7DC7C19BE11BC9BC.title: "Le monde des abeilles"
+	quest.7DD6422D242B2C38.quest_desc: ["Ce que les dunes avaient avalé ressort avec elles, trésors compris."]
+	quest.7DD6422D242B2C38.quest_subtitle: "Le désert a de la mémoire"
+	quest.7DD6422D242B2C38.title: "Vents de sable"
 	quest.7DE8AFFB80E68906.quest_desc: ["Il ne se forme que sous y=7, plus volontiers au-dessus de y=-20. Plus on descend, plus il se fait rare."]
 	quest.7DE8AFFB80E68906.quest_subtitle: "Un métal des profondeurs"
 	quest.7DE8AFFB80E68906.title: "L'arlemite"
@@ -4425,6 +4604,9 @@
 	quest.7E8D4AB2E1200C11.quest_desc: ["Mangé, il ajoute un cœur pour de bon. Ici, pas plus de vingt cœurs en tout : les suivants ne servent à rien."]
 	quest.7E8D4AB2E1200C11.quest_subtitle: "Un cœur pour toujours"
 	quest.7E8D4AB2E1200C11.title: "Le conteneur de cœur"
+	quest.7E9AAC60E18D762F.quest_desc: ["Le vide n'a pas de fond. Votre record, si.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.7E9AAC60E18D762F.quest_subtitle: "Il regarde aussi en vous"
+	quest.7E9AAC60E18D762F.title: "Le vide sans fin"
 	quest.7E9EDA7532DCAA7A.quest_desc: ["Trois apports forgent la clé, avec deux blocs de pierre de l'End : - le butin d'un boss : cœur d'obsidienne ou souffle du dragon ; - un composant : pastille d'antimatière ou condensateur nitro ; - deux productions : essence d'insanium, fruit de chorus ou carapace de shulker.", "", "Tournée d'un clic droit, elle ouvre le dernier acte à tout le serveur, joueurs absents compris : Vethea, le monde des rêves, d'abord."]
 	quest.7E9EDA7532DCAA7A.quest_subtitle: "Fin de l'acte V"
 	quest.7E9EDA7532DCAA7A.title: "La Clé des Rêves"

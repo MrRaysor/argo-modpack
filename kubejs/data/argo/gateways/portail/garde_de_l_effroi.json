@@ -1,0 +1,273 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#4A78B5",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.598
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.12
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 135,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_scuttler",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.761
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.152
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 135,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_scuttler",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.674
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.135
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 135,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_scuttler",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.781
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.156
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 135,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_knight",
+     "count": 1,
+     "desc": "argo.portail.champion.garde_de_l_effroi",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 6.386
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.garde_de_l_effroi\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_beast",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 135,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 900,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte3/garde_de_l_effroi",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte3"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte3/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

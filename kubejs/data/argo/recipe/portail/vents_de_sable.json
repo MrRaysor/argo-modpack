@@ -1,0 +1,25 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:sandstone"
+  },
+  "B": {
+   "item": "minecraft:cactus"
+  },
+  "P": {
+   "tag": "c:ender_pearls"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/vents_de_sable"
+}

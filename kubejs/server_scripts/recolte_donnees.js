@@ -1512,6 +1512,7 @@ const ARGO_OBJETS_ACTE = {
   "eternalnether:withered_basalt": "argo_acte2",
   "eternalnether:withered_blackstone": "argo_acte2",
   "eternalnether:withered_blackstone_stairs": "argo_acte2",
+  "eternalnether:withered_bone": "argo_acte2",
   "eternalnether:withered_coal_block": "argo_acte2",
   "eternalnether:withered_debris": "argo_acte2",
   "eternalnether:withered_quartz_block": "argo_acte2",

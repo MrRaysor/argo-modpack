@@ -1,0 +1,280 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#8A2BE2",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:slime",
+     "count": 2,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.383
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.077
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:witch",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:slime",
+     "rolls": 2,
+     "nbt": {
+      "Size": 0
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:slime",
+     "count": 2,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.524
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.105
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:witch",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:slime",
+     "rolls": 2,
+     "nbt": {
+      "Size": 0
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:slime",
+     "count": 3,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.449
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.09
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:witch",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:slime",
+     "rolls": 3,
+     "nbt": {
+      "Size": 0
+     }
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:bogged",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:slime",
+     "count": 3,
+     "nbt": {
+      "Size": 3
+     },
+     "finalize_spawn": false
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.541
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.108
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:witch",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:bogged",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:slime",
+     "rolls": 3,
+     "nbt": {
+      "Size": 0
+     }
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:witch",
+   "rolls": 12
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:bogged",
+   "rolls": 10
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:slime",
+   "rolls": 10,
+   "nbt": {
+    "Size": 0
+   }
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

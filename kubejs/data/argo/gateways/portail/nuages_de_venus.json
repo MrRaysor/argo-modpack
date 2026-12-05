@@ -1,0 +1,258 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#E6C35C",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_pygro",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.831
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.166
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_pygro",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.017
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.203
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_pygro",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.918
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.184
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_pygro",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.04
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.208
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 1,
+     "desc": "argo.portail.champion.nuages_de_venus",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 6.23
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.nuages_de_venus\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:zombified_pygro",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "ad_astra:pygro_brute",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 330,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 2200,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte6/nuages_de_venus",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte6"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte6/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

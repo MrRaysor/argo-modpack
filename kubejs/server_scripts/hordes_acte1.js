@@ -3,9 +3,9 @@
 // passée et retente à chaque tick, toute la nuit ; le joueur reste « jour de horde » : lit refusé (« A feeling of
 // impending dread... »), ciel rougi (serveur de l'hôte, jour 12, 2026-12-02). Ici, toutes les dix secondes, la
 // prochaine horde d'un joueur de l'acte I est repoussée à dix jours : il n'a jamais de jour de horde. Une fois l'acte II
-// ouvert, plus rien n'est repoussé : la première horde vient dans les dix jours.
+// ouvert, hordes_calendrier.js donne à chacun la date commune de l'équipe.
 const ArgoHordes1Donnees = Java.loadClass('net.smileycorp.hordes.hordeevent.capability.HordeSavedData')
-const ARGO_HORDES1_ECART = 10  // hordeSpawnDays de config/hordes-common.toml
+const ARGO_HORDES1_ECART = 10  // jours
 
 const argoHordes1Repousser = (serveur, joueur) => {
   if (joueur.stages.has('argo_acte2') || joueur.stages.has('argo_acte3') || joueur.stages.has('argo_acte4')

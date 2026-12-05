@@ -1,5 +1,6 @@
 // Le bâtisseur de MineColonies se sert dans Refined Storage (demande de l'hôte, 2026-12-03 : faciliter ses demandes de
-// blocs). Ni entrepôt ni coursier : un contrôleur de Refined Storage alimenté, dans les limites de la colonie, suffit.
+// blocs). Ni entrepôt ni coursier : un contrôleur de Refined Storage alimenté, dans les limites de la colonie, suffit ; à défaut, un récepteur de réseau
+// (Network Receiver) relié à un contrôleur placé ailleurs (question de l'hôte, 2026-12-05).
 // Toutes les cinq secondes, les blocs demandés par un bâtisseur sont pris dans le réseau et remis comme par un joueur (même
 // appel que la fenêtre de MineColonies). Ce qui manque est commandé à la fabrication automatique si le réseau a le modèle.
 // Blocs décoratifs de Domum Ornamentum (colombages, bardeaux...) : taillés dans leurs matières, prises dans le réseau, au
@@ -18,6 +19,7 @@ const ArgoBRPiles = Java.loadClass('com.minecolonies.api.util.InventoryUtils')
 const ArgoBRMatieres = Java.loadClass('com.ldtteam.domumornamentum.client.model.data.MaterialTextureData')
 const ArgoBRScie = Java.loadClass('com.ldtteam.domumornamentum.recipe.architectscutter.ArchitectsCutterRecipe')
 const ArgoBRControleur = Java.loadClass('com.refinedmods.refinedstorage.common.controller.ControllerBlockEntity')
+const ArgoBRRecepteur = Java.loadClass('com.refinedmods.refinedstorage.common.networking.NetworkReceiverBlockEntity')
 const ArgoBRStockage = Java.loadClass('com.refinedmods.refinedstorage.api.network.storage.StorageNetworkComponent')
 const ArgoBREnergie = Java.loadClass('com.refinedmods.refinedstorage.api.network.energy.EnergyNetworkComponent')
 const ArgoBRFabrique = Java.loadClass('com.refinedmods.refinedstorage.api.network.autocrafting.AutocraftingNetworkComponent')
@@ -41,7 +43,7 @@ const argoBRReseau = (colonie, t) => {
   let cle = String(colonie.getID())
   let lire = pos => {
     let be = niveau.isLoaded(pos) ? niveau.getBlockEntity(pos) : null
-    if (!be || !(be instanceof ArgoBRControleur)) return null
+    if (!be || !(be instanceof ArgoBRControleur || be instanceof ArgoBRRecepteur)) return null
     let reseau = be.getNetworkForItem()
     return reseau && reseau.getComponent(ArgoBREnergie).getStored() > 0 ? reseau : null
   }

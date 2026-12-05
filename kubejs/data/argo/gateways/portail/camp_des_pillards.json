@@ -1,0 +1,258 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#7D8A8C",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:pillager",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.101
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.02
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 45,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:pillager",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.213
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.043
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 45,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:pillager",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.153
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.031
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 45,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:pillager",
+     "count": 6
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.227
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.045
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 45,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 1,
+     "desc": "argo.portail.champion.camp_des_pillards",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 6.161
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.camp_des_pillards\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:pillager",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:vindicator",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:witch",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 45,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte1/camp_des_pillards",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte1"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte1/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#C0504D",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:hoglin",
+     "count": 2,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zoglin",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_pig",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:hoglin",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zoglin",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_pig",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:hoglin",
+     "count": 4,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zoglin",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_pig",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:hoglin",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zoglin",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_pig",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:hoglin",
+     "count": 4,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zoglin",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_pig",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:hoglin",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zoglin",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_pig",
+     "rolls": 3
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:hoglin",
+     "count": 5,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zoglin",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_pig",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:hoglin",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zoglin",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_pig",
+     "rolls": 3
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 600,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:hoglin",
+   "rolls": 15
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:zoglin",
+   "rolls": 5
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:hell_pig",
+   "rolls": 10
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

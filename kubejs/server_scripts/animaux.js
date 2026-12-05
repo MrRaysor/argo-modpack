@@ -7,6 +7,7 @@
 // 4. Trou noir : il figeait les boss ; la lenteur extrême ne prend plus sur eux.
 // 5. Lit : il passait la nuit d'un clic, même une nuit de horde ou de lune de sang ; mêmes refus que pour un vrai lit.
 // 6. Épée du solstice (cadeau du 25 décembre) : ses dégâts s'ajoutaient sans limite à chaque coup enchaîné ; bornés selon l'acte.
+// 7. Enclume : elle répare l'inventaire et l'armure, mais le mod oublie la main gauche ; ajoutée au même rythme.
 const ARGO_IP_ACTES = {
   2: ['blaze', 'ghast', 'magma_cube', 'nether_portal', 'enderman', 'ender_chest', 'house', 'ocelot', 'spider', 'pig', 'anvil', 'pixie'],
   3: ['iron_golem', 'lead', 'qcm', 'creeper', 'siamese', 'flying_saddle', 'heart', 'shield', 'pufferfish', 'sun', 'moon', 'dubstep', 'biome'],
@@ -179,4 +180,32 @@ NativeEvents.onEvent(ArgoIPPriorite.HIGHEST, ArgoIPCoup, event => {
   } catch (err) {
     console.error('animaux (solstice) : ' + err)
   }
+})
+
+// Enclume : avant chaque repas (toutes les 3 à 6 minutes), le mod rend 300 points aux 36 cases et à l'armure, jamais à la main gauche (bouclier de l'hôte,
+// 2026-12-04). Même effet ici, au rythme moyen, avec ses conditions : animal nourri dans la barre, objet réparable.
+const ARGO_IP_REPARATION = { ticks: 5400, points: 300 }
+
+const argoIPReparerMain = joueur => {
+  let pile = joueur.offHandItem
+  if (pile.isEmpty() || !pile.isDamaged() || !pile.isRepairable() || /pet_|_canteen|chisel/.test(String(pile.getDescriptionId()))) return false
+  let nourrie = false
+  for (let i = 0; i < 9; i++) {
+    let animal = joueur.inventory.getItem(i)
+    if (String(animal.id) === 'inventorypets:pet_anvil' && animal.getDamageValue() === 0) nourrie = true
+  }
+  if (!nourrie) return false
+  pile.setDamageValue(Math.max(0, pile.getDamageValue() - ARGO_IP_REPARATION.points))
+  return true
+}
+
+ServerEvents.tick(event => {
+  if (event.server.tickCount % ARGO_IP_REPARATION.ticks !== 0) return
+  event.server.players.forEach(joueur => {
+    try {
+      argoIPReparerMain(joueur)
+    } catch (err) {
+      console.error('animaux (enclume) : ' + err)
+    }
+  })
 })

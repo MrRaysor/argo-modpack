@@ -1,0 +1,221 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#BFE6F5",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frost",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacon",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frost",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacon",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frost",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacon",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.146
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.029
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frost",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacon",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frost",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacon",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frost",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacon",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:stray",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frost",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacon",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.159
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.032
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:stray",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frost",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacon",
+     "rolls": 3
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:stray",
+   "rolls": 13
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:frost",
+   "rolls": 10
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:glacon",
+   "rolls": 9
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

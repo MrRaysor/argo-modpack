@@ -115,3 +115,41 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
     if (event.entity.isPlayer()) return
     event.drops.removeIf(e => tombstoneCoupe(String(e.item.id)))
   })
+
+// Familier trouvé tout fait dans un réceptacle (tombes abandonnées, coffres, boss morts-vivants) : le mod y met au hasard
+// n'importe quelle créature apprivoisable ou mort-vivante du pack, dragons compris. Celles d'un acte fermé se raniment
+// avec leur acte ; d'ici là, le réceptacle se garde. Liste : celles, hors boss, qui vivent à l'acte III ou après (classes
+// des mods et run/resultats/monde/monde_calcule.json, 2026-12-05 ; les autres se trouvent ou s'achètent avant).
+const TOMBSTONE_FAMILIERS_ACTE = {
+  'iceandfire:fire_dragon': 3, 'iceandfire:ice_dragon': 3, 'iceandfire:lightning_dragon': 3,
+  'iceandfire:dread_beast': 3, 'iceandfire:dread_ghoul': 3, 'iceandfire:dread_horse': 3, 'iceandfire:dread_knight': 3,
+  'iceandfire:dread_lich': 3, 'iceandfire:dread_thrall': 3, 'divinerpg:dolossal': 3, 'divinerpg:frozen_flesh': 3,
+  'divinerpg:glinthop': 3, 'divinerpg:moon_wolf': 3, 'divinerpg:pale_archer': 3, 'the_sift:blub': 5,
+  'ad_astra:corrupted_lunarian': 6, 'ad_astra:martian_raptor': 6
+}
+const TOMBSTONE_CLES = { 3: 'II', 4: 'III', 5: 'IV', 6: 'V' }
+const TombstoneComposants = Java.loadClass('ovh.corail.tombstone.registry.ModDataComponents')
+// Vrai pendant le tick où un dragon trouvé se ranime : iceandfire.js le fait naître bébé (le mod lui donne de 1 à 80 jours,
+// donc parfois un adulte à monter aussitôt, merveille « Le dragon » comprise)
+let argoDragonTrouve = false
+
+BlockEvents.rightClicked(event => {
+  let acte = 0
+  try {
+    if (String(event.block.id).indexOf('tombstone:decorative_') !== 0) return
+    ;[event.player.mainHandItem, event.player.offHandItem].forEach(pile => {
+      if (String(pile.id) !== 'tombstone:receptacle_of_familiar') return
+      let type = String(pile.get(TombstoneComposants.ENTITY_TYPE))
+      acte = Math.max(acte, TOMBSTONE_FAMILIERS_ACTE[type] || 0)
+      if (/^iceandfire:\w+_dragon$/.test(type) && String(pile.get(TombstoneComposants.IS_LOOT_NO_SYNC)) === 'true') {
+        argoDragonTrouve = true
+        event.server.scheduleInTicks(1, () => { argoDragonTrouve = false })
+      }
+    })
+  } catch (err) {
+    console.error('tombstone_allege : réceptacle : ' + err)
+  }
+  if (acte <= ARGO_ACTE_OUVERT) return
+  event.player.setStatusMessage(Text.gold("Cette créature se ranimera avec la clé de l'acte " + TOMBSTONE_CLES[acte] + ' : garde son réceptacle.'))
+  event.cancel()
+})

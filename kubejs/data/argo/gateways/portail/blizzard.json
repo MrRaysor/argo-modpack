@@ -1,0 +1,193 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#CFEFFF",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frozen_flesh",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rollum",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacide",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frozen_flesh",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rollum",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacide",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frozen_flesh",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rollum",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacide",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frozen_flesh",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rollum",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacide",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frozen_flesh",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rollum",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacide",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frozen_flesh",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rollum",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacide",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:frozen_flesh",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rollum",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:glacide",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:frozen_flesh",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rollum",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:glacide",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 900,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:frozen_flesh",
+   "rolls": 15
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:rollum",
+   "rolls": 8
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:glacide",
+   "rolls": 7
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

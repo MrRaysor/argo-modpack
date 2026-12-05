@@ -1,0 +1,31 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:glowstone"
+  },
+  "B": {
+   "item": "minecraft:blaze_rod"
+  },
+  "P": {
+   "type": "neoforge:components",
+   "items": [
+    "gateways:gate_pearl"
+   ],
+   "components": {
+    "gateways:gateway": "argo:portail/maitre_des_forges"
+   }
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/brasier_sans_fin"
+}

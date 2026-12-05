@@ -16,7 +16,7 @@
 	blockMiningDelay = 167
 	# Default: 15
 	# Range: > 0
-	blockBuildingDelay = 5
+	blockBuildingDelay = 1
 	#for restaurant, netherworker
 	# Default: 5
 	# Range: > 0

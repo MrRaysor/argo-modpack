@@ -1,0 +1,193 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#3A3A4A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:soul_stealer",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:twilight_archer",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:mortum_cadillion",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:soul_stealer",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:twilight_archer",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:mortum_cadillion",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:soul_stealer",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:twilight_archer",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:mortum_cadillion",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:soul_stealer",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:twilight_archer",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:mortum_cadillion",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:soul_stealer",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:twilight_archer",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:mortum_cadillion",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:soul_stealer",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:twilight_archer",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:mortum_cadillion",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:soul_stealer",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:twilight_archer",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:mortum_cadillion",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:soul_stealer",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:twilight_archer",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:mortum_cadillion",
+     "rolls": 1
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:soul_stealer",
+   "rolls": 6
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:twilight_archer",
+   "rolls": 5
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:mortum_cadillion",
+   "rolls": 4
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

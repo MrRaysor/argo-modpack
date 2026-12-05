@@ -65,7 +65,7 @@
 	harvesterRequiresTool = true
 	#Whether the harvester can have tools piped in to automate it.
 	#By default, unbreakable tools are required for full automation.
-	harvesterCanBeAutomated = false
+	harvesterCanBeAutomated = true
 	#Whether the harvester requires power to work.
 	#If enabled, it will disable the tool requirement and instead have an RF cost per block.
 	harvesterRequiresPower = false

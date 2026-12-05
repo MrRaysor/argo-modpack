@@ -1,0 +1,216 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#2C4F8C",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.857
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.171
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_thrall",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_ghoul",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.063
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.213
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_thrall",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_ghoul",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.211
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.242
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_thrall",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_ghoul",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_lich",
+     "count": 1,
+     "desc": "argo.portail.champion.liche_de_l_effroi",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 9.636
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.liche_de_l_effroi\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_thrall",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "iceandfire:dread_ghoul",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 3500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_thrall",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "iceandfire:dread_ghoul",
+     "rolls": 1
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 2700,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte3/liche_de_l_effroi",
+   "rolls": 8,
+   "desc": "argo.portail.coffre.acte3"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte3/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": true
+ }
+}

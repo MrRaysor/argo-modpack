@@ -1,0 +1,1337 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "portails"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "gateways:gate_pearl"
+	}
+	id: "45E63D984D01F858"
+	order_index: 29
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "gateways:gate_pearl"
+			}
+			id: "16817C6D35AF8BAA"
+			rewards: [
+				{
+					id: "247FAF1D4E1EBF5F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "317103C9E023518A"
+					item: {
+						count: 1
+						id: "gateways:gate_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:string"
+			}
+			id: "26C81DAA1E9AA954"
+			rewards: [
+				{
+					id: "7306D6EA9CEFF44C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/nid_d_araignees"
+					criterion: ""
+					id: "698F8CF9ED38ED7E"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bone"
+			}
+			id: "15CE503E19B49F96"
+			rewards: [
+				{
+					id: "38E73B4F27959EFC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/ossuaire"
+					criterion: ""
+					id: "2D9BC5A54DBE4F25"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:rotten_flesh"
+			}
+			id: "67BF77C19E65BFFE"
+			rewards: [
+				{
+					id: "7AF921A2A363AC2A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/marche_des_morts"
+					criterion: ""
+					id: "6332BA12DE26C554"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gunpowder"
+			}
+			id: "58084EDA18475F48"
+			rewards: [
+				{
+					id: "508F21975C66982F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/poudriere"
+					criterion: ""
+					id: "5FECCDA0F66C6349"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:packed_ice"
+			}
+			id: "0FA41FD3635B9B6F"
+			rewards: [
+				{
+					id: "4B850BDE632465F5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/neiges_hurlantes"
+					criterion: ""
+					id: "48A84B4B36BFFA76"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 2.5d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "61122291DC4BB911"
+			rewards: [
+				{
+					id: "08DD58DE0F047258"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/sabbat"
+					criterion: ""
+					id: "01A71B6325839AB4"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "ars_nouveau:source_gem"
+			}
+			id: "4063BAF34B021BC2"
+			rewards: [
+				{
+					id: "1199D163ED2EE2A9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/sylve_sauvage"
+					criterion: ""
+					id: "7346BD4EF1EB4E44"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sandstone"
+			}
+			id: "7DD6422D242B2C38"
+			rewards: [
+				{
+					id: "5CDFEFFEEFAF2BBE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/vents_de_sable"
+					criterion: ""
+					id: "6C0ADBC41D7CE8EC"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:carved_pumpkin"
+			}
+			id: "77FEFCE6A76A6587"
+			rewards: [
+				{
+					id: "4321FB23B427D90B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/grenier_hante"
+					criterion: ""
+					id: "20DA3FBFCE6C8D6C"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bowl"
+			}
+			id: "50EBEA071C6D10D0"
+			rewards: [
+				{
+					id: "06B84D1C0316DB82"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/cuisine_maudite"
+					criterion: ""
+					id: "6F08D00B8BF2E97D"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "08612338243B168E"
+			rewards: [
+				{
+					id: "0EF5FC8D320AAE8A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/camp_des_pillards"
+					criterion: ""
+					id: "662F81C21CFBA815"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cobbled_deepslate"
+			}
+			id: "29549C1C045F61AA"
+			rewards: [
+				{
+					id: "7E2033F958BC0880"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/galeries_perdues"
+					criterion: ""
+					id: "42B54AC13E32D3E4"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cracked_stone_bricks"
+			}
+			id: "2BA44F3CD3500538"
+			rewards: [
+				{
+					id: "5C39920C8D40A790"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/cour_des_spectres"
+					criterion: ""
+					id: "618543A57A74A8A3"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 6.25d
+		}
+		{
+			dependencies: ["16817C6D35AF8BAA"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "061B92A9D4516AB7"
+			rewards: [
+				{
+					id: "3D891E2CBFFC5BC1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/vieux_cyclope"
+					criterion: ""
+					id: "4B45B71C41832E9C"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["061B92A9D4516AB7"]
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "64A297B39018D31D"
+			rewards: [
+				{
+					id: "479C29AECF3F00C2"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/nuit_sans_fin"
+					criterion: ""
+					id: "4C77605CDA9B1E43"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "69A509F7E5C638AC"
+			rewards: [
+				{
+					id: "7974856AD8B70CC5"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/meute_de_braise"
+					criterion: ""
+					id: "1670D232E456D642"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:crimson_fungus"
+			}
+			id: "2C2F2677C87CA798"
+			rewards: [
+				{
+					id: "7DBCA89A30FF4D0F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/porcherie_infernale"
+					criterion: ""
+					id: "0916F13819CC0182"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:magma_cream"
+			}
+			id: "7CE8BF86C62D7752"
+			rewards: [
+				{
+					id: "2C51686BEE066E21"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/lac_de_magma"
+					criterion: ""
+					id: "4AC5092F1B572A48"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:warped_fungus"
+			}
+			id: "084A54090ADB5A65"
+			rewards: [
+				{
+					id: "3E70BF20352FDFD9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/foret_biscornue"
+					criterion: ""
+					id: "4D61D259DA09F8DB"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
+			id: "76D8A03C28EA5FBF"
+			rewards: [
+				{
+					id: "10494C0258274CAA"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/toiles_de_cendre"
+					criterion: ""
+					id: "42BB05C959EEC0D2"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:soul_soil"
+			}
+			id: "1D05CB1D4DF7B45B"
+			rewards: [
+				{
+					id: "45C4ABBD735354AE"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/ames_errantes"
+					criterion: ""
+					id: "2EB2ABF3D0ED8580"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "72F49FAFADF20E80"
+			rewards: [
+				{
+					id: "64E3A186DB4D2100"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/tresor_du_bastion"
+					criterion: ""
+					id: "0AADF95DD865D07C"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:coal_block"
+			}
+			id: "67B642711350EAF3"
+			rewards: [
+				{
+					id: "60F6C7E572FB6A2E"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/tour_fletrie"
+					criterion: ""
+					id: "286ADCC4A9C0ED64"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "02642D5A19FBF449"
+			rewards: [
+				{
+					id: "396D44C8ACEC1F06"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/maitre_des_forges"
+					criterion: ""
+					id: "70953C1E3EFFCE68"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["02642D5A19FBF449"]
+			icon: {
+				id: "minecraft:glowstone"
+			}
+			id: "0739B63F609539D7"
+			rewards: [
+				{
+					id: "6F5E96D2B7924072"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/brasier_sans_fin"
+					criterion: ""
+					id: "70FD66834CF6F2A9"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "divinerpg:ice_shards"
+			}
+			id: "32B8EAF402B992E9"
+			rewards: [
+				{
+					id: "38D08C038CF0638C"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/blizzard"
+					criterion: ""
+					id: "23FA9A4E3C306E32"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "divinerpg:eden_fragments"
+			}
+			id: "425A47682B0E81F5"
+			rewards: [
+				{
+					id: "4038740A9AAF630A"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/jardin_d_eden"
+					criterion: ""
+					id: "38919BCB14F4D771"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "minecraft:spectral_arrow"
+			}
+			id: "1B6556099C23CECB"
+			rewards: [
+				{
+					id: "12BA02CDA5817B15"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/pluie_de_fleches"
+					criterion: ""
+					id: "3B831E7BD01C0738"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:dread_shard"
+			}
+			id: "1F4E91B1F283A35B"
+			rewards: [
+				{
+					id: "54790789BD50235A"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/garde_de_l_effroi"
+					criterion: ""
+					id: "224D15DF6EC00D28"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "divinerpg:wildwood_fragments"
+			}
+			id: "4D391550EF5FEDC5"
+			rewards: [
+				{
+					id: "6769632A64E017D8"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/bois_profonds"
+					criterion: ""
+					id: "14B49FCCDCF4D2F1"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "minecraft:cooked_mutton"
+			}
+			id: "004F13B5E5BFDCA3"
+			rewards: [
+				{
+					id: "6F2ECF68102DDE2C"
+					type: "xp"
+					xp: 450
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/grande_chasse"
+					criterion: ""
+					id: "1CB3D19E6EF29585"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 10.25d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			icon: {
+				id: "iceandfire:dragonbone"
+			}
+			id: "2D78E49536D1FF0B"
+			rewards: [
+				{
+					id: "4BA33F70D62447D5"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/liche_de_l_effroi"
+					criterion: ""
+					id: "660B1AF6A65B4504"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["2D78E49536D1FF0B"]
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "49B169B9A3F27B93"
+			rewards: [
+				{
+					id: "2C8BD2CE11121AC7"
+					type: "xp"
+					xp: 900
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/hiver_sans_fin"
+					criterion: ""
+					id: "6AE31DAB9BE3395F"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 7.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "divinerpg:skythern_fragments"
+			}
+			id: "0CB4978E859910FD"
+			rewards: [
+				{
+					id: "2ED72D1D01DBD973"
+					type: "xp"
+					xp: 650
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/demons_des_cimes"
+					criterion: ""
+					id: "2DEE5F8C49C12C87"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "divinerpg:mortum_fragments"
+			}
+			id: "040F7BD36C1D8857"
+			rewards: [
+				{
+					id: "5BA46D33E8123B0A"
+					type: "xp"
+					xp: 650
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/ombres_de_mortum"
+					criterion: ""
+					id: "70BC74641B3ECDD5"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "divinerpg:apalachia_fragments"
+			}
+			id: "36498EE835AAA5F3"
+			rewards: [
+				{
+					id: "2F4FB66B076173CF"
+					type: "xp"
+					xp: 650
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/legion_enchantee"
+					criterion: ""
+					id: "022B6679CAA42C6A"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "minecraft:lapis_block"
+			}
+			id: "02DDD2A83CCFF6DC"
+			rewards: [
+				{
+					id: "233FFCBCF37547A6"
+					type: "xp"
+					xp: 650
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/cercle_des_mages"
+					criterion: ""
+					id: "54CAF682DB29342F"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 10.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "3FF1C07F3B550E96"
+			rewards: [
+				{
+					id: "14B667ABECDA1817"
+					type: "xp"
+					xp: 650
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/oubliettes"
+					criterion: ""
+					id: "344B78D35648C9FE"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 10.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			icon: {
+				id: "divinerpg:skythern_fragments"
+			}
+			id: "0655E96CAC9AB5EB"
+			rewards: [
+				{
+					id: "405E45208F2AB266"
+					type: "xp"
+					xp: 1300
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/basilic"
+					criterion: ""
+					id: "1CB9B2CF4E9AB922"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["0655E96CAC9AB5EB"]
+			icon: {
+				id: "divinerpg:apalachia_fragments"
+			}
+			id: "7C6E14F4A93B0978"
+			rewards: [
+				{
+					id: "2BDC9535A07DAB91"
+					type: "xp"
+					xp: 1300
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/invasion_sans_fin"
+					criterion: ""
+					id: "3EBABCCC862632F7"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "divinerpg:ender_shards"
+			}
+			id: "0409CE10AA064129"
+			rewards: [
+				{
+					id: "36C4A8F1D3076FFC"
+					type: "xp"
+					xp: 850
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/essaim_du_vide"
+					criterion: ""
+					id: "12A2DB7506579BA7"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "43D14E5F59DFBF02"
+			rewards: [
+				{
+					id: "2A9CB1189D00BB4B"
+					type: "xp"
+					xp: 850
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/echos_du_sift"
+					criterion: ""
+					id: "7780B450D5BFF1DA"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:chorus_fruit"
+			}
+			id: "4AE25C987FBD843B"
+			rewards: [
+				{
+					id: "7337CFF5A9CB7C08"
+					type: "xp"
+					xp: 850
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/garde_enflammee"
+					criterion: ""
+					id: "63C0B5FDFC8CA350"
+					type: "advancement"
+				}
+			]
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:popped_chorus_fruit"
+			}
+			id: "465589639B6CDFB0"
+			rewards: [
+				{
+					id: "0BD9D57C34313B9C"
+					type: "xp"
+					xp: 850
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/jardin_de_chorus"
+					criterion: ""
+					id: "555A1596A463074C"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "2C045262539C0CE7"
+			rewards: [
+				{
+					id: "7FAEEBD2E16BD602"
+					type: "xp"
+					xp: 1700
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/faucheur_du_vide"
+					criterion: ""
+					id: "38942A3BA78EAF85"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 12.25d
+		}
+		{
+			dependencies: ["2C045262539C0CE7"]
+			icon: {
+				id: "minecraft:end_rod"
+			}
+			id: "7E9AAC60E18D762F"
+			rewards: [
+				{
+					id: "5EA483FC312EC357"
+					type: "xp"
+					xp: 1700
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/vide_sans_fin"
+					criterion: ""
+					id: "509CA98BFC8083BA"
+					type: "advancement"
+				}
+			]
+			x: 1.5d
+			y: 12.25d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+			}
+			id: "59ECA790C516F9C4"
+			rewards: [
+				{
+					id: "0EC8F1742D033A84"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/rapaces_de_mars"
+					criterion: ""
+					id: "358A0075AC4A0F50"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			id: "62B491A9F625A75D"
+			rewards: [
+				{
+					id: "1F2CC4806EAC62F1"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/terriers_de_mercure"
+					criterion: ""
+					id: "1830EB044D10833D"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
+			id: "037EF36D56206B6A"
+			rewards: [
+				{
+					id: "7F71A80CFF169179"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/cratere_lunaire"
+					criterion: ""
+					id: "455116A802CE2CF0"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			id: "07B55654C3EBE677"
+			rewards: [
+				{
+					id: "7855A5709CA731A1"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/nuages_de_venus"
+					criterion: ""
+					id: "3830B7EF9B38510F"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:ostrum_ingot"
+			}
+			id: "71EFDA50E9A87222"
+			rewards: [
+				{
+					id: "61E7938A1377E6CF"
+					type: "xp"
+					xp: 1100
+				}
+			]
+			tasks: [
+				{
+					advancement: "argo:portail/cauchemars_de_vethea"
+					criterion: ""
+					id: "6E3F44527754BC1C"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 15.25d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			icon: {
+				id: "ad_astra:calorite_ingot"
+			}
+			id: "2EEDBB8B0BF20B51"
+			rewards: [
+				{
+					id: "3C85A5BA1386AECF"
+					type: "xp"
+					xp: 2200
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/roi_des_etoiles"
+					criterion: ""
+					id: "0BB3A55C6E23405F"
+					type: "advancement"
+				}
+			]
+			x: 5.25d
+			y: 12.75d
+		}
+		{
+			dependencies: ["2EEDBB8B0BF20B51"]
+			icon: {
+				id: "ad_astra:desh_ingot"
+			}
+			id: "75D2E16383CCF554"
+			rewards: [
+				{
+					id: "125486469D0F076E"
+					type: "xp"
+					xp: 2200
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					advancement: "argo:portail/etoiles_sans_fin"
+					criterion: ""
+					id: "26514282E932451B"
+					type: "advancement"
+				}
+			]
+			x: 6.75d
+			y: 12.75d
+		}
+	]
+}

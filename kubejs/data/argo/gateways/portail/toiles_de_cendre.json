@@ -1,0 +1,204 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#8B2E1C",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_spider",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:cave_spider",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.43
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.086
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_spider",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:cave_spider",
+     "rolls": 4
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_spider",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:cave_spider",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.576
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.115
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_spider",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:cave_spider",
+     "rolls": 4
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_spider",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:cave_spider",
+     "count": 5
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.498
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.1
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_spider",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:cave_spider",
+     "rolls": 5
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:hell_spider",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:cave_spider",
+     "count": 6
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.593
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.119
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:hell_spider",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:cave_spider",
+     "rolls": 6
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 600,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "divinerpg:hell_spider",
+   "rolls": 13
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:cave_spider",
+   "rolls": 19
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

@@ -1,7 +1,7 @@
 #Réglages d'Argo (docs/etudes/hordes.md) : jeu de base rendu (soleil, guérison des villageois zombies, conversions,
 #comportements ajoutés coupés) ; infection et joueurs zombies coupés ; nuits de horde partagées par l'équipe (jours du
-#monde), tous les 10 jours avec 0 à 2 jours de retard ; la table, la taille des vagues et la récompense de chaque acte
-#viennent de kubejs/server_scripts/hordes.js.
+#monde), toutes les 40 à 48 nuits (hordes_calendrier.js pose la même date à tous) ; la table, la taille des vagues et la récompense de chaque
+#acte viennent de kubejs/server_scripts/hordes.js.
 [Misc]
 	#Whether zombies and drowned burn in sunlight.
 	zombiesBurn = true
@@ -49,9 +49,9 @@
 	hordeStartTime = 18000
 	#Amount of days between horde spawns.
 	#Range: 1 ~ 2147483647
-	hordeSpawnDays = 10
+	hordeSpawnDays = 40
 	#Amount of days a horde event can be randomly delayed by
-	hordeSpawnVariation = 2
+	hordeSpawnVariation = 8
 	#Max cap for the number of entities that can exist from the horde at once.
 	hordeSpawnMax = 100
 	#Length of a day (use only if you have another day that changes the length of the day/night cycle) Default is 24000

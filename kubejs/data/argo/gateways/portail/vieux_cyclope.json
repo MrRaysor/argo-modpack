@@ -1,0 +1,174 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#A0764B",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:cave_crawler",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rotatick",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:cave_crawler",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rotatick",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:cave_crawler",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rotatick",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:cave_crawler",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rotatick",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:cave_crawler",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rotatick",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:cave_crawler",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rotatick",
+     "rolls": 3
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:caveclops",
+     "count": 1,
+     "desc": "argo.portail.champion.vieux_cyclope",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 4.156
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.vieux_cyclope\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:cave_crawler",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "divinerpg:rotatick",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 3500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:cave_crawler",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "divinerpg:rotatick",
+     "rolls": 1
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 900,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte1/vieux_cyclope",
+   "rolls": 8,
+   "desc": "argo.portail.coffre.acte1"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte1/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": true
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "criteria": {
+  "fini": {
+   "trigger": "gateways:finish_gateway",
+   "conditions": {
+    "gateway": "argo:portail/sylve_sauvage"
+   }
+  }
+ }
+}

@@ -20,6 +20,8 @@ ServerEvents.recipes(event => {
     'hostilenetworks:living_matter/extraterrestrial/chorus_fruit',
     'hostilenetworks:living_matter/extraterrestrial/end_stone'
   ].forEach(id => event.remove({ id: id }))
+  // Marché de Farming for Blockheads (graines et pousses contre une émeraude, acte I) : pas d'arbre du Nether ni de l'End
+  ;['hellbark', 'empyreal'].forEach(n => event.remove({ id: 'farmingforblockheads:market/biomesoplenty/' + n + '_sapling' }))
 
   // 2. Acte II (Nether).
   // Bourrasque déchirante de Reliquary (vol aux plumes) : un bâton de blaze au lieu du bâton de bois.

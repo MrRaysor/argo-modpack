@@ -1,0 +1,31 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "ad_astra:desh_ingot"
+  },
+  "B": {
+   "item": "ad_astra:ostrum_ingot"
+  },
+  "P": {
+   "type": "neoforge:components",
+   "items": [
+    "gateways:gate_pearl"
+   ],
+   "components": {
+    "gateways:gateway": "argo:portail/roi_des_etoiles"
+   }
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/etoiles_sans_fin"
+}

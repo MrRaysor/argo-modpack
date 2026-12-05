@@ -1,0 +1,249 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#4F6B3A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zombie",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.337
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.067
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombie",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:husk",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zombie",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.473
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.095
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombie",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:husk",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zombie",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.08
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombie",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:husk",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zombie",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.49
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.098
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombie",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:husk",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:zombie",
+   "rolls": 16
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:husk",
+   "rolls": 9
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "minecraft:drowned",
+   "rolls": 7
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

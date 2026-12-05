@@ -97,6 +97,11 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJ
       event.setCanceled(true)
       return
     }
+    // Dragon trouvé dans un réceptacle de Tombstone (tombstone_allege.js) : il naît bébé
+    if (genre === 'dragon' && argoDragonTrouve && !event.loadedFromDisk() && e.isTame()) {
+      e.setAgeInDays(0)
+      e.refreshDirtyAttributes()
+    }
     argoIafSuivis[String(e.uuid)] = { e: e, genre: genre }
   } catch (err) {
     argoIafErreur('entrée dans le monde', err)
