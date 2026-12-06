@@ -1639,6 +1639,7 @@ const ARGO_OBJETS_ACTE = {
   "minecraft:light_gray_shulker_box": "argo_acte5",
   "minecraft:lime_shulker_box": "argo_acte5",
   "minecraft:lodestone": "argo_acte2",
+  "minecraft:mace": "argo_acte5",
   "minecraft:magenta_shulker_box": "argo_acte5",
   "minecraft:magma_cream": "argo_acte2",
   "minecraft:nether_gold_ore": "argo_acte2",

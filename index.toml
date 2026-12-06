@@ -318,7 +318,7 @@ hash = "b9e03085608dc445e6a50a2c1c00d5790a03e71633b1ebb797df14bc42a2eb7d"
 
 [[files]]
 file = "config/tombstone-common.toml"
-hash = "aa7bc243f195d0e16d491c418e0df47990157452378b9a9da36bb77f359b8243"
+hash = "abb1980218b741e5cffb6ca25beed0d5d09b0cec6c621dcca77f3a0952109bbe"
 
 [[files]]
 file = "config/tombstone-server.toml"
@@ -2546,7 +2546,7 @@ hash = "31f17b0ae56fd54a804fab3e430a8d3781035f08b8524ad6e132ad279f89b827"
 
 [[files]]
 file = "kubejs/server_scripts/recolte_donnees.js"
-hash = "2e6c68c9ea3cc6134849e161195c6ac7eee8621c7c8d161a00a948e0dbe51e5f"
+hash = "f028d5781b2cdb722ca29835286ed24514da10bad79a4359d197a008077fa749"
 
 [[files]]
 file = "kubejs/server_scripts/robinets_xp.js"
@@ -2571,6 +2571,10 @@ hash = "9242643be721c9dc724290425a44f1cfbfb262ef1aab2080000ecf24f2c7699a"
 [[files]]
 file = "kubejs/server_scripts/table_enchantement.js"
 hash = "32dffccce4dfe958c9c0e5e5b9cf27b3f6c90189bec33e9343e575ae6cac5e79"
+
+[[files]]
+file = "kubejs/server_scripts/tombes_abandonnees.js"
+hash = "65012a6f1e6d891ee02363c76709265613dc2e2d8fbba387e26d47e68631f338"
 
 [[files]]
 file = "kubejs/server_scripts/tombstone_allege.js"

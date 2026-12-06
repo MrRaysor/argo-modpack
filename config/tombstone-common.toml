@@ -204,7 +204,7 @@
 	#Denied mods for equipment drops
 	denied_modid_for_equipment = ["tombstone"]
 	#Only vanilla drops for equipment [false/true|default:false]
-	only_vanilla_for_equipment = false
+	only_vanilla_for_equipment = true
 
 #Allows to enable some features related to others mods
 [compatibility]
