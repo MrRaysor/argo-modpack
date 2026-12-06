@@ -2505,6 +2505,10 @@ file = "kubejs/server_scripts/mekanism_sans_qio.js"
 hash = "c39bb1d038cf08a0e059312d94a98484c8a5049115e80995724d795bc614585b"
 
 [[files]]
+file = "kubejs/server_scripts/memoire_fin_partie.js"
+hash = "375bb9a1815d5b20fa835d9048eb1fc31362ebe3e7c77856aa6afc03d91a01b7"
+
+[[files]]
 file = "kubejs/server_scripts/mutants.js"
 hash = "364018178f6acd81414cc6fb95bed795c9a09485bf140d7c15d915c8f88d6103"
 
