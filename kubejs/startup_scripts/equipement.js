@@ -43,6 +43,10 @@ const ARGO_RECUL = ['hybrid_aquatic:reinforced_diving_helmet', 'hybrid_aquatic:r
   'hybrid_aquatic:reinforced_diving_leggings', 'hybrid_aquatic:reinforced_diving_boots', 'hybrid_aquatic:turtle_chestplate']
 const ARGO_RECUL_PIECES = { helmet: 'HEAD', suit: 'CHEST', chestplate: 'CHEST', leggings: 'LEGS', boots: 'FEET' }
 const ARGO_PIECES_ARMURE = { helmet: 'HEAD', chestplate: 'CHEST', leggings: 'LEGS', boots: 'FEET' }
+// Seul le modificateur de base des dégâts remplacé : Mystical Agriculture ajoute ceux de ses augments au même événement,
+// qui restent. Épée en supremium éveillé (acte V) : avec l'augment Force II (+10, acte IV), 39 dégâts, 62 par seconde,
+// au-delà du plafond de 58 (revue du 2026-12-06, accord de l'hôte) ; ramenée de 29 à 27 (59 par seconde avec Force II).
+const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0 }
 
 // Variables déclarées par « let » en tête du rappel : un « const » dans un bloc d'un rappel répété a déjà fait échouer
 // un script (« redeclaration of var », docs/pieges/outils.md).
@@ -52,7 +56,14 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
   let outil = ARGO_EMERAUDE_OUTILS[id]
   let slot = null
   let cle = null
+  let base = ARGO_DEGATS_BASE[id]
   let piece = armure || outil ? null : id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
+  if (base !== undefined) {
+    cle = ArgoId.withDefaultNamespace('base_attack_damage')
+    event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_DAMAGE, cle)
+    event.addModifier(ArgoAttributs.ATTACK_DAMAGE, new ArgoModificateur(cle, base, ArgoOperation.ADD_VALUE), ArgoEmplacements.MAINHAND)
+    return
+  }
   if (ARGO_RECUL.indexOf(id) >= 0) {
     slot = ARGO_RECUL_PIECES[id.substring(id.lastIndexOf('_') + 1)]
     event.removeAllModifiersFor(ArgoAttributs.KNOCKBACK_RESISTANCE)

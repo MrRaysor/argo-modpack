@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "enchante": {
+      "trigger": "minecraft:enchanted_item",
+      "conditions": {}
+    }
+  }
+}

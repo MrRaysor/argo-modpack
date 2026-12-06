@@ -857,6 +857,10 @@ file = "kubejs/data/argo/advancement/portail/vieux_cyclope.json"
 hash = "fe2340e48f8292b986755f4b5ef0cd9bbde4fb0f5d01109c81b110e85a2c6ce5"
 
 [[files]]
+file = "kubejs/data/argo/advancement/table_enchantee.json"
+hash = "b724504aa9bdbcfd0482abed795afec43104eac03949177442f0e3b6402c9d2c"
+
+[[files]]
 file = "kubejs/data/argo/crafterrecipes/verrous/tamis_diamant_sable_ames.json"
 hash = "d187e90a27ade6fddd9210325930d8196177b82a9a4018b4e7a6c9a4fd21e17b"
 
@@ -2386,7 +2390,7 @@ hash = "1333d529502e22d5ad3f0b8718d0a9aeca3d01911ff7a36ab9e0a331571c0a56"
 
 [[files]]
 file = "kubejs/server_scripts/butin_donnees.js"
-hash = "be1553c688eba14e94d7e0b6622ca079e088bda5b38dbc7f7204850f28390cc2"
+hash = "f5aad345d1e2cf064e1ac16b023bfac0ad780c0e382f0a59e81502fab1b99fb0"
 
 [[files]]
 file = "kubejs/server_scripts/chargement.js"
@@ -2439,6 +2443,10 @@ hash = "b1054d89c98d4c56971f8d3e2e81da5369e9d053ede691551c80060b2d242244"
 [[files]]
 file = "kubejs/server_scripts/echanges.js"
 hash = "f22194f1e4815c3cc75ea2cd4dd1d6ad7c93f1bdcbff238f6e14710120e3571e"
+
+[[files]]
+file = "kubejs/server_scripts/enchantements_brides.js"
+hash = "8cb5e526bff61f9113c19b8481047e474c06b94afa15c7c897d7cb366605239a"
 
 [[files]]
 file = "kubejs/server_scripts/enclume.js"
@@ -2502,7 +2510,7 @@ hash = "364018178f6acd81414cc6fb95bed795c9a09485bf140d7c15d915c8f88d6103"
 
 [[files]]
 file = "kubejs/server_scripts/mystical.js"
-hash = "92e79028c5b2e488d893329e58f98fb5e93d213e85fba96c2d65bd9f03a42334"
+hash = "1b40d8f0ef370766a2912c4509552806a7a3a917689bfa79a914f3afaaa3c77a"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"
@@ -2537,6 +2545,10 @@ file = "kubejs/server_scripts/recolte_donnees.js"
 hash = "2e6c68c9ea3cc6134849e161195c6ac7eee8621c7c8d161a00a948e0dbe51e5f"
 
 [[files]]
+file = "kubejs/server_scripts/robinets_xp.js"
+hash = "09ff7c20f25936ace436ed6bfd95bc1850ec285282a32d67a1c3c231e447cec6"
+
+[[files]]
 file = "kubejs/server_scripts/sift.js"
 hash = "2dd0d0e05af45b99efe02eaf9cb42769948e10e0a939c5b915657ae14b48d287"
 
@@ -2551,6 +2563,10 @@ hash = "c87486ac61be260df86a9085118b5bc9fdb91ee3d50df4e385c351f9012d7f29"
 [[files]]
 file = "kubejs/server_scripts/succes_repares.js"
 hash = "9242643be721c9dc724290425a44f1cfbfb262ef1aab2080000ecf24f2c7699a"
+
+[[files]]
+file = "kubejs/server_scripts/table_enchantement.js"
+hash = "32dffccce4dfe958c9c0e5e5b9cf27b3f6c90189bec33e9343e575ae6cac5e79"
 
 [[files]]
 file = "kubejs/server_scripts/tombstone_allege.js"
@@ -2578,7 +2594,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "a0f02d7e84a05d403b05a0302c167d0eab4e2b63a872fa17a47ab0d40eb177af"
+hash = "6cf4481c962ddfe75d4896aaee05fb0353a1df4b9a5c8dd54aba9c4d52d98524"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

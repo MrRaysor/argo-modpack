@@ -1022,7 +1022,7 @@ const ARGO_ATTENDUS_ACTE = {
   "mysticalagriculture:mining_aoe_iv_augment": 4,
   "mysticalagriculture:prudentium_essence": 1,
   "mysticalagriculture:strength_i_augment": 2,
-  "mysticalagriculture:strength_ii_augment": 3,
+  "mysticalagriculture:strength_ii_augment": 4,
   "mysticalagriculture:strength_iii_augment": 6,
   "mysticalagriculture:supremium_bow": 4,
   "mysticalagriculture:supremium_chestplate": 4,
