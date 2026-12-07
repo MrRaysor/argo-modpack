@@ -2518,7 +2518,7 @@ hash = "b1054d89c98d4c56971f8d3e2e81da5369e9d053ede691551c80060b2d242244"
 
 [[files]]
 file = "kubejs/server_scripts/dragons_sauvages.js"
-hash = "5d094a807709393063be9fc903e4fbb7f2b1a5620240b72bd85b258db007fcf2"
+hash = "5a3a960e1ee8bfdb003fb5d2859b2480ab0e344e00a6f1c81879a8a57ad502e8"
 
 [[files]]
 file = "kubejs/server_scripts/echanges.js"

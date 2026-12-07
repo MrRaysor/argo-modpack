@@ -129,6 +129,16 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.tick.ServerTic
   })
 })
 
+// Genre d'un coup (« dragon_fire », « mob »...) : getMsgId est introuvable pour Rhino sur une DamageSource (2026-12-08 : bonus
+// des dragons jamais appliqué) ; clé du type de dégâts, sinon son msgId, sinon le texte « DamageSource (genre) ».
+const argoDSGenre = source => {
+  try { return String(source.getType()) } catch (err) { /* suite */ }   // nom de KubeJS (docs/pieges/outils.md)
+  try { return String(source.typeHolder().unwrapKey().get().location().getPath()) } catch (err) { /* suite */ }
+  try { return String(source.type().msgId()) } catch (err) { /* suite */ }
+  let m = /\(([^)]+)\)/.exec(String(source))
+  return m ? m[1] : ''
+}
+
 // Coups des dragons sauvages renforcés : morsure, queue, ailes, souffle, boules (la source désigne le dragon)
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
   try {
@@ -136,7 +146,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     let auteur = argoBossAuteur(source)   // boss_joueurs.js (getEntity introuvable pour Rhino sur une explosion, 2026-12-07)
     if (!auteur || !(auteur instanceof ArgoDSDragon) || auteur.isTame()) return
     if (!auteur.persistentData.getBoolean(ARGO_DS_DRAPEAU)) return
-    let facteur = ARGO_DS_SOUFFLES[String(source.getMsgId())] ? ARGO_DS_SOUFFLE : ARGO_DS_DEGATS
+    let facteur = ARGO_DS_SOUFFLES[argoDSGenre(source)] ? ARGO_DS_SOUFFLE : ARGO_DS_DEGATS
     event.setAmount(event.getAmount() * facteur)
   } catch (err) {
     argoDSErreurUne(err)
