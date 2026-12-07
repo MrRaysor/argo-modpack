@@ -1,0 +1,233 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#80DEEA",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.836
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.167
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.024
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.205
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.924
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.185
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 6
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.046
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.209
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:royal_draugr",
+     "count": 1,
+     "desc": "argo.portail.champion.prison_des_draugrs",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 12.141
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.prison_des_draugrs\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:elite_draugr",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/prison_des_draugrs",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte4"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#5C6BC0",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:nightfall_spider",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:thirst_walker",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.718
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.344
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:nightfall_spider",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:thirst_walker",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:nightfall_spider",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:thirst_walker",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.995
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.399
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:nightfall_spider",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:thirst_walker",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:nightfall_spider",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:thirst_walker",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.847
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.369
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:nightfall_spider",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:thirst_walker",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:nightfall_spider",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:thirst_walker",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:nightfall_spider",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:lonestar_skeleton",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:thirst_walker",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "eternal_starlight:nightfall_spider",
+   "rolls": 14
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "eternal_starlight:lonestar_skeleton",
+   "rolls": 12
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "eternal_starlight:thirst_walker",
+   "rolls": 6
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

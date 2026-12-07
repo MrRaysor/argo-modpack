@@ -15,7 +15,7 @@ const ARGO_IP_ACTES = {
   5: ['cheetah', 'end_portal', 'wither', 'cloud', 'slime'],
   6: ['silverfish', 'cow', 'juggernaut', 'illuminati']
 }
-const ARGO_IP_MATIERES = { 2: 'minecraft:blaze_rod', 3: 'divinerpg:eden_gem', 4: 'divinerpg:skythern_gem', 5: 'minecraft:shulker_shell', 6: 'ad_astra:calorite_ingot' }
+const ARGO_IP_MATIERES = { 2: 'minecraft:blaze_rod', 3: 'divinerpg:eden_gem', 4: '#argo:gemme_acte4', 5: 'minecraft:shulker_shell', 6: 'ad_astra:calorite_ingot' }
 // Ingrédient que la matière de l'acte remplace : le lingot d'or, sauf pour ceux-ci
 const ARGO_IP_INGREDIENTS = { anvil: 'minecraft:gold_block', pixie: 'minecraft:diamond', heart: 'minecraft:diamond', shield: 'minecraft:diamond',
   pufferfish: 'minecraft:diamond', sun: 'minecraft:diamond', moon: 'minecraft:diamond', dubstep: 'minecraft:diamond', black_hole: 'minecraft:diamond',

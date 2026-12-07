@@ -1,15 +1,12 @@
 [
- "divinerpg:enchanted_warrior-18-0-0",
- "divinerpg:apalachia_tomo-12-0-0",
- "divinerpg:enchanted_archer-10-0-0",
- "divinerpg:apalachia_cadillion-10-0-0",
- "divinerpg:samek-8-0-0",
- "divinerpg:skythern_fiend-8-0-0",
- "divinerpg:mortum_cadillion-8-0-0",
- "divinerpg:mystic-6-0-0",
- "divinerpg:soul_stealer-6-0-0",
- "divinerpg:twilight_archer-6-0-0",
- "divinerpg:basilisk-3-0-0",
- "divinerpg:demon_of_darkness-3-0-0",
- "divinerpg:megalith-2-0-0"
+ "eternal_starlight:nightfall_spider-16-0-0",
+ "eternal_starlight:lonestar_skeleton-16-0-0",
+ "eternal_starlight:thirst_walker-12-0-0",
+ "eternal_starlight:tangled-12-0-0",
+ "cataclysm:draugr-12-0-0",
+ "cataclysm:koboleton-10-0-0",
+ "cataclysm:ignited_revenant-6-0-0",
+ "cataclysm:elite_draugr-6-0-0",
+ "eternal_starlight:tangled_skull-4-0-0",
+ "cataclysm:royal_draugr-3-0-0"
 ]

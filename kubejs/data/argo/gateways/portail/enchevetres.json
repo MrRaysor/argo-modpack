@@ -1,0 +1,204 @@
+{
+ "type": "gateways:normal",
+ "size": "small",
+ "color": "#7CB342",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled_skull",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled_skull",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled_skull",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled_skull",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled",
+     "count": 7
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled_skull",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled",
+     "rolls": 7
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled_skull",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled",
+     "count": 8
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:tangled_skull",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled",
+     "rolls": 8
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:tangled_skull",
+     "rolls": 2
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "eternal_starlight:tangled",
+   "rolls": 25
+  },
+  {
+   "type": "gateways:entity_loot",
+   "entity": "eternal_starlight:tangled_skull",
+   "rolls": 7
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

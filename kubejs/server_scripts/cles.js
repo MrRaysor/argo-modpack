@@ -9,9 +9,9 @@ let ARGO_CLES = {
   'argo:cle_acte2': { etape: 'argo_acte3',
     message: "Iceika, Eden et Wildwood s'ouvrent : la clé de l'acte II a été tournée par " },
   'argo:cle_acte3': { etape: 'argo_acte4',
-    message: "Apalachia, Skythern, Mortum et Arcana s'ouvrent : la clé de l'acte III a été tournée par " },
+    message: "Starlight et les colosses de Cataclysm s'éveillent : la clé de l'acte III a été tournée par " },
   'argo:cle_acte4': { etape: 'argo_acte5', message: "L'End s'ouvre : la clé de l'acte IV a été tournée par " },
-  'argo:cle_acte5': { etape: 'argo_acte6', message: "Vethea s'ouvre : la clé de l'acte V a été tournée par " }
+  'argo:cle_acte5': { etape: 'argo_acte6', message: "Les planètes s'ouvrent : la clé de l'acte V a été tournée par " }
 }
 
 ServerEvents.tags('item', event => {
@@ -39,13 +39,26 @@ ServerEvents.tags('item', event => {
   // (moonbulb : ses graines viennent des herbes de Wildwood, d'où son passage de l'acte IV à l'acte III le 2026-11-29)
   event.add('argo:production_acte3', ['mysticalagriculture:imperium_essence', 'divinerpg:winterberry',
     'divinerpg:white_mushroom', 'divinerpg:moonbulb'])
-  // Acte IV : Eternal Archer (Apalachia), Experienced Cori (Skythern), boss de Mortum
-  event.add('argo:butin_boss_acte4', ['divinerpg:apalachia_heart', 'divinerpg:skythern_heart', 'divinerpg:mortum_heart'])
+  // Matières de l'acte IV dans les verrous du pack (verrous.js, oritech.js, legendary.js, animaux.js, mystical.js) : celles
+  // des royaumes de DivineRPG, devenus facultatifs (tour 85), ou leur équivalent de Starlight (même acte, par sa dimension) :
+  // gemmes de Skythern et de Mortum ou starlit diamond ; fragments de Skythern et d'Apalachia ou soul dew (Tangled).
+  event.add('argo:gemme_acte4', ['divinerpg:skythern_gem', 'divinerpg:mortum_gem', 'eternal_starlight:starlit_diamond'])
+  event.add('argo:fragments_acte4', ['divinerpg:skythern_fragments', 'divinerpg:apalachia_fragments', 'eternal_starlight:soul_dew'])
+  // Acte IV (refait, tour 85 ; docs/etudes/acte4.md) : butins propres aux boss, sans autre recette. Cataclysm : Ignis,
+  // Netherite Monstrosity, Harbinger, Leviathan, Ancient Remnant, Maledictus, Scylla ; Eternal Starlight : Lunar Monstrosity
+  // (Crescent Pendant), Starlight Golem (garniture Forge : garantie ; son Oxidized Alloy Furnace, unique aussi, sert à forger
+  // le golem steel et l'unrealium, à ne pas faire consommer). Restent acceptés les
+  // cœurs des royaumes de DivineRPG de l'acte IV, devenus facultatifs : Eternal Archer, Experienced Cori, boss de Mortum.
+  event.add('argo:butin_boss_acte4', ['cataclysm:ignitium_ingot', 'cataclysm:monstrous_horn', 'cataclysm:witherite_block',
+    'cataclysm:tidal_claws', 'cataclysm:sandstorm_in_a_bottle', 'cataclysm:cursium_ingot', 'cataclysm:essence_of_the_storm',
+    'eternal_starlight:crescent_pendant', 'eternal_starlight:forge_armor_trim_smithing_template',
+    'divinerpg:apalachia_heart', 'divinerpg:skythern_heart', 'divinerpg:mortum_heart'])
   event.add('argo:composant_acte4', ['mekanism:ultimate_control_circuit', 'mekanism:alloy_atomic',
     'powah:capacitor_spirited'])
-  // Productions : essence de supremium, cultures d'Apalachia (glowbone rose) et de Skythern (fleur du ciel)
+  // Productions : essence de supremium, cultures d'Apalachia (glowbone rose) et de Skythern (fleur du ciel), lunar berries,
+  // des vignes de Starlight (le millet nocturne et la crinoa, dont les graines viennent de la surface, ne verrouillent rien)
   event.add('argo:production_acte4', ['mysticalagriculture:supremium_essence', 'divinerpg:pink_glowbone',
-    'divinerpg:sky_flower'])
+    'divinerpg:sky_flower', 'eternal_starlight:lunar_berries'])
   // Acte V : Obsidilithe (BOMD), dragon de l'End
   event.add('argo:butin_boss_acte5', ['bosses_of_mass_destruction:obsidian_heart', 'minecraft:dragon_breath'])
   event.add('argo:composant_acte5', ['mekanism:pellet_antimatter', 'powah:capacitor_nitro'])

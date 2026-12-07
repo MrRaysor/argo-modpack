@@ -1,0 +1,25 @@
+{
+ "type": "gateways:gate_recipe",
+ "category": "misc",
+ "group": "gateways",
+ "pattern": [
+  "ABA",
+  "BPB",
+  "ABA"
+ ],
+ "key": {
+  "A": {
+   "item": "minecraft:chiseled_sandstone"
+  },
+  "B": {
+   "item": "eternal_starlight:starlit_diamond"
+  },
+  "P": {
+   "item": "minecraft:ender_eye"
+  }
+ },
+ "result": {
+  "id": "gateways:gate_pearl"
+ },
+ "gateway": "argo:portail/sables_maudits"
+}

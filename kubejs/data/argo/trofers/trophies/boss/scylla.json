@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.scylla",
+    "color": "#4FC3C9"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte4",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "cataclysm:scylla"
+  },
+  "display": {
+    "scale": 0.25
+  },
+  "colors": {
+    "base": "#2A2440",
+    "accent": "#4FC3C9"
+  }
+}

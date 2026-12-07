@@ -4,7 +4,7 @@
 	filename: "acte4"
 	group: "3C8E26B719BE2D22"
 	icon: {
-		id: "divinerpg:skythern_gem"
+		id: "eternal_starlight:orb_of_prophecy"
 	}
 	id: "25E96CC4CF360228"
 	order_index: 3
@@ -30,38 +30,892 @@
 				}
 			]
 			x: 0.0d
-			y: 3.125d
+			y: 0.0d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "divinerpg:wildwood_heart"
+				id: "minecraft:crying_obsidian"
 			}
-			id: "57CBF9A2818EBC0F"
+			id: "1E65D82149D69C07"
 			rewards: [
 				{
-					id: "7BC4C2F3D7CA4090"
+					id: "236D9C501AEC19D0"
+					type: "xp"
+					xp: 700
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "04CE8CC743C422B6"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "333014133D52BBD6"
+					structure: "#eternal_starlight:portal_ruins"
+					type: "structure"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E65D82149D69C07"]
+			id: "36C3883820D8F6EA"
+			rewards: [
+				{
+					id: "45281E9F50D17409"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "08D95D7BAD12BDA5"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "450029D5FF6AF789"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/gatekeeper"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:the_gatekeeper"
+					id: "66719B86B19D9751"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["36C3883820D8F6EA"]
+			id: "1EF7C5C0CCCEA405"
+			rewards: [
+				{
+					id: "1E490DB2AA03D1AA"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [
+				{
+					id: "1107CE0D052355BD"
+					item: {
+						count: 1
+						id: "eternal_starlight:orb_of_prophecy"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1EF7C5C0CCCEA405"]
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "7FF7801C6C618CC9"
+			rewards: [
+				{
+					id: "4EFE1837A1983C3D"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "1E562B54D0378BEF"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					dimension: "eternal_starlight:starlight"
+					id: "645081DCE7202F15"
+					type: "dimension"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			id: "1B112F6283C7039E"
+			rewards: [
+				{
+					id: "2D8C616B2B58BB8E"
 					type: "xp"
 					xp: 600
 				}
 			]
 			tasks: [
 				{
-					advancement: "divinerpg:twilight/magical_incineration"
+					id: "18D24014490794D4"
+					item: {
+						count: 1
+						id: "eternal_starlight:seeking_eye"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			hide_dependency_lines: true
+			id: "2FBD9E4CEF4A4023"
+			rewards: [
+				{
+					id: "721AE5454EDD1CE9"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:minage 1"
+					id: "0C7840250D579B0F"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7DDCFDF390DE3363"
+					item: {
+						count: 1
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 9.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:nightfall_spider_eye"
+			}
+			id: "57258D87B61C5516"
+			rewards: [
+				{
+					id: "3430FA9FC0CFB488"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "317943E89E85218F"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:nightfall_spider"
+					id: "2D1A50B2557852E6"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "eternal_starlight:lonestar_skeleton"
+					id: "31329452E9547EFB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "eternal_starlight:tangled"
+					id: "5D4AD7C0A8A4B9CD"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 11.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:lunar_berries"
+			}
+			id: "0C525C2628FB5C10"
+			rewards: [
+				{
+					id: "72C749720B5E4729"
+					type: "xp"
+					xp: 700
+				}
+				{
+					command: "/puffish_skills points add {p} argo:agriculture 1"
+					id: "5BDB011C9AA04202"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1B689AC462A434B6"
+					item: {
+						count: 1
+						id: "eternal_starlight:lunar_berries"
+					}
+					type: "item"
+				}
+			]
+			x: 12.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:golem_steel_ingot"
+			}
+			id: "58622E383409A0A2"
+			rewards: [
+				{
+					id: "15D95A729F86B734"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "1D676DF277ACBC22"
+					structure: "eternal_starlight:golem_forge"
+					type: "structure"
+				}
+			]
+			x: 9.75d
+			y: 0.625d
+		}
+		{
+			dependencies: ["58622E383409A0A2"]
+			id: "5E94BF95D2117D14"
+			rewards: [
+				{
+					id: "3C48209C307031A0"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "4F20C225469BFCF2"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "58A567006FCE49A5"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/starlight_golem"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:starlight_golem"
+					id: "6739FB0A2F9D301C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["58622E383409A0A2"]
+			id: "66AAB083887073DB"
+			optional: true
+			rewards: [
+				{
+					id: "09098AD357E1EED1"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "eternal_starlight:permafrost"
+					id: "38B6B3F10E22C136"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 11.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["5E94BF95D2117D14"]
+			id: "23DF75B9396263C0"
+			rewards: [
+				{
+					id: "0CBE67B8DCCFA077"
+					type: "xp"
+					xp: 900
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					id: "1FBC7B9CBEAC8BEB"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "637CFFC1CB197A06"
+					item: {
+						count: 1
+						id: "eternal_starlight:golem_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 12.75d
+			y: 1.25d
+		}
+		{
+			dependencies: ["23DF75B9396263C0"]
+			icon: {
+				id: "eternal_starlight:unrealium_ingot"
+			}
+			id: "1586F3C5250DD069"
+			optional: true
+			rewards: [
+				{
+					id: "0EC817AC7C5C4967"
+					type: "xp"
+					xp: 2500
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "eternal_starlight:full_unrealium_armor"
 					criterion: ""
-					id: "69498FFF5FCB3F05"
+					id: "0E63E6986A571F97"
 					type: "advancement"
 				}
 			]
-			x: 1.5d
+			x: 14.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7FF7801C6C618CC9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:tenacious_petal"
+			}
+			id: "26719E602E748CDF"
+			rewards: [
+				{
+					id: "0E4FA452757053E6"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "099BBFF711404A00"
+					structure: "eternal_starlight:cursed_garden"
+					type: "structure"
+				}
+			]
+			x: 9.75d
+			y: 1.875d
+		}
+		{
+			dependencies: ["26719E602E748CDF"]
+			id: "765AF3A8465D702E"
+			rewards: [
+				{
+					id: "2A0B6A6A04FD8423"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					id: "5181B423CDF8AF7B"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "16DFAD4B56998940"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/lunar_monstrosity"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:lunar_monstrosity"
+					id: "5073A1CE51ADCD57"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 11.25d
 			y: 2.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:mech_eye"
+			}
+			id: "230B325164BA4CF9"
+			rewards: [
+				{
+					id: "68DB426253EDA049"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "2645C4F4AAF610D2"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "18373411BE8EC2A1"
+			rewards: [
+				{
+					id: "4C356172C2CA578F"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "6B5F629FEF1B3B1F"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "396BB4E6C7DBA0C1"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/ignis"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "63D5018402473FB2"
+					structure: "cataclysm:burning_arena"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:ignis"
+					id: "5571CB371244FE4A"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "00D7AE15D6225CA4"
+			rewards: [
+				{
+					id: "146359CF5D92D8DC"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:defense 1"
+					id: "4B6C867AB43C7D5C"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6ADE498BCEA411BB"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/netherite_monstrosity"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F2790A6768B1124"
+					structure: "cataclysm:soul_black_smith"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "5ADD0CEB9A1E77E6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "626415F5D3693118"
+			rewards: [
+				{
+					id: "32A1A9B22EA54FA4"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:ingenierie 1"
+					id: "279379146A69AF60"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "5D4A0DA16D960FA9"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/harbinger"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "28CBFAF229CF5D33"
+					structure: "cataclysm:ancient_factory"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "12D4C9E8293B1BE7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "6F9338975E3A6AD6"
+			rewards: [
+				{
+					id: "59EF0C9DA5B1A778"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 1"
+					id: "076918BB5537FBAE"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "6ED257ECB09B7DC1"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/leviathan"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5142AC731B5A7019"
+					structure: "cataclysm:sunken_city"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "2EB4669DFCFBFC61"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 5.75d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "561AA072CFB9C6D0"
+			rewards: [
+				{
+					id: "51575FB61FA1156D"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:tir 1"
+					id: "0D19B908B6907402"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "2C52C6444CE6A04A"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/ancient_remnant"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0F1FFA5807BD9885"
+					structure: "cataclysm:cursed_pyramid"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "502D105C626D0266"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "6C67DBF6FC2830F9"
+			rewards: [
+				{
+					id: "0E0301EBB2656231"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					id: "08B795F15E4DE814"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "72BDD1DCDC89688D"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/maledictus"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6CACEE60D24D8E19"
+					structure: "cataclysm:frosted_prison"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:maledictus"
+					id: "337DEFF46B2D0A79"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 8.25d
+		}
+		{
+			dependencies: ["230B325164BA4CF9"]
+			id: "4F7C9405281B05FA"
+			rewards: [
+				{
+					id: "08C9B05C752EA272"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "2017D2B0B489D6BE"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+				{
+					id: "63DE781634D63E27"
+					item: {
+						components: {
+							"trofers:trophy": "argo:boss/scylla"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2B44BC60F0C41D5F"
+					structure: "cataclysm:acropolis"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:scylla"
+					id: "04184444CDB3DA95"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
+			icon: {
+				id: "cataclysm:ignitium_ingot"
+			}
+			id: "5F67B47C51D90487"
+			optional: true
+			rewards: [
+				{
+					id: "7EF35A9B373B19DE"
+					type: "xp"
+					xp: 12000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "05E3157CF996AC92"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					entity: "cataclysm:ignis"
+					id: "59748466DEBFCD3B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:netherite_monstrosity"
+					id: "35C31A5EBAB0012B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:the_harbinger"
+					id: "287768EC9F74E0DB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:the_leviathan"
+					id: "33FA00288B746EC8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:ancient_remnant"
+					id: "44439C75A7627E63"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:maledictus"
+					id: "599D5FE1EEAC9177"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "cataclysm:scylla"
+					id: "224521CBADBA56E2"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 3.0d
+			y: 5.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "divinerpg:apalachia_gem"
 			}
 			id: "6C54D99BB31CF72C"
+			optional: true
 			rewards: [
 				{
 					id: "591E7154CE1F913B"
@@ -77,6 +931,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					dimension: "divinerpg:apalachia"
@@ -84,12 +939,13 @@
 					type: "dimension"
 				}
 			]
-			x: 1.5d
-			y: 3.75d
+			x: 9.75d
+			y: 7.0d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
 			id: "430EED19D6BC3304"
+			optional: true
 			rewards: [
 				{
 					id: "24E8EECF9811E0CF"
@@ -105,6 +961,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "1F4319083FF7BB8D"
@@ -115,41 +972,13 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["430EED19D6BC3304"]
-			id: "56F12A54A202354B"
-			rewards: [
-				{
-					id: "144C57D8275DE736"
-					type: "xp"
-					xp: 4000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:tir 1"
-					id: "3A8D4C173DB63C8D"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:eternal_archer"
-					id: "16BB380A831E71ED"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 4.5d
-			y: 3.125d
+			x: 11.25d
+			y: 5.75d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
 			id: "2114A2DD6CB51439"
+			optional: true
 			rewards: [
 				{
 					id: "1648C0FD316DF690"
@@ -165,6 +994,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "4141370EF55A244D"
@@ -175,160 +1005,16 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 0.0d
+			x: 11.25d
+			y: 7.0d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
-			id: "1B52FB8B2F385557"
-			rewards: [
-				{
-					id: "53BF7BCDBABD6606"
-					type: "xp"
-					xp: 500
-				}
-			]
-			tasks: [
-				{
-					count: 3
-					id: "10266FCB9237CB58"
-					item: {
-						count: 1
-						id: "divinerpg:apalachia_soul"
-					}
-					type: "item"
-				}
-			]
-			x: 3.0d
-			y: 1.25d
-		}
-		{
-			dependencies: ["6C54D99BB31CF72C"]
-			icon: {
-				id: "divinerpg:apalachia_soul"
-			}
-			id: "6ACB95BC2C2A3931"
-			rewards: [
-				{
-					id: "6DBE895636AB9EDA"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:enchanted_warrior"
-					id: "7170E5CF498B92B6"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:enchanted_archer"
-					id: "56492820056AB194"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:spellbinder"
-					id: "298BDA392E0A903F"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 3.0d
-			y: 3.75d
-		}
-		{
-			dependencies: ["6C54D99BB31CF72C"]
-			icon: {
-				id: "divinerpg:pink_glowbone_seeds"
-			}
-			id: "1F06D22684CD6335"
-			rewards: [
-				{
-					id: "1E174ACD5A28374C"
-					type: "xp"
-					xp: 700
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:apalachia_tomo"
-					id: "5806A659F16295C7"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:apalachia_cadillion"
-					id: "70C746E914634CE2"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:apalachia_golem"
-					id: "132654AC6F07D3DF"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 3.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["6C54D99BB31CF72C"]
-			icon: {
-				id: "divinerpg:apalachia_block"
-			}
-			id: "4C652D8F693D40E1"
-			rewards: [
-				{
-					id: "16DCF8B5448F8B71"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					id: "6A2C71043AD7A3F4"
-					structure: "divinerpg:apalachia_structures"
-					type: "structure"
-				}
-			]
-			x: 3.0d
-			y: 6.25d
-		}
-		{
-			dependencies: ["56F12A54A202354B"]
-			hide_dependency_lines: true
-			icon: {
-				id: "divinerpg:apalachia_heart"
-			}
-			id: "7B65B6DA7EE9463D"
-			rewards: [
-				{
-					id: "18A4E496BC1AED12"
-					type: "xp"
-					xp: 700
-				}
-			]
-			tasks: [
-				{
-					advancement: "divinerpg:twilight/sky_fall"
-					criterion: ""
-					id: "665B43D3C4EB47C4"
-					type: "advancement"
-				}
-			]
-			x: 6.75d
-			y: 3.125d
-		}
-		{
-			dependencies: ["56F12A54A202354B"]
-			hide_dependency_lines: true
 			icon: {
 				id: "divinerpg:skythern_gem"
 			}
 			id: "3BC14B89152E71CD"
+			optional: true
 			rewards: [
 				{
 					id: "5DD058AAC0AC5F76"
@@ -344,6 +1030,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					dimension: "divinerpg:skythern"
@@ -351,12 +1038,13 @@
 					type: "dimension"
 				}
 			]
-			x: 6.75d
-			y: 4.375d
+			x: 11.25d
+			y: 8.25d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
 			id: "74281397604196A2"
+			optional: true
 			rewards: [
 				{
 					id: "7910EC2775F1AEAE"
@@ -372,6 +1060,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "4758E94C1DBD99E5"
@@ -382,41 +1071,13 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 2.5d
-		}
-		{
-			dependencies: ["74281397604196A2"]
-			id: "44B36420BE4CD1CC"
-			rewards: [
-				{
-					id: "0A5F81042A01B34B"
-					type: "xp"
-					xp: 4500
-				}
-				{
-					command: "/puffish_skills points add {p} argo:magie 1"
-					id: "5BDDFD1094536522"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:experienced_cori"
-					id: "54BD6E05DFE66DEE"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 9.75d
-			y: 3.75d
+			x: 12.75d
+			y: 5.75d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
 			id: "6BC46335E8922B3E"
+			optional: true
 			rewards: [
 				{
 					id: "36D623DED459CC3A"
@@ -432,6 +1093,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "20F43A8F13ECA56C"
@@ -442,181 +1104,16 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 0.0d
+			x: 12.75d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
-			id: "1F4017D5A8102DE8"
-			rewards: [
-				{
-					id: "0CC6C8FEF225F52C"
-					type: "xp"
-					xp: 500
-				}
-			]
-			tasks: [
-				{
-					count: 5
-					id: "34E52EC8F7411B86"
-					item: {
-						count: 1
-						id: "divinerpg:skythern_soul"
-					}
-					type: "item"
-				}
-			]
-			x: 8.25d
-			y: 1.25d
-		}
-		{
-			dependencies: ["3BC14B89152E71CD"]
-			icon: {
-				id: "divinerpg:skythern_soul"
-			}
-			id: "669BD7D5C9479470"
-			rewards: [
-				{
-					id: "2F2D5307CC455F5F"
-					type: "xp"
-					xp: 900
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:skythern_archer"
-					id: "23780CDA0A807037"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:skythern_fiend"
-					id: "56D5FA5B1A95E5DB"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:mystic"
-					id: "177B6D9DE34FFB4E"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:samek"
-					id: "7E907B3A0ECB4E30"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 3.75d
-		}
-		{
-			dependencies: ["3BC14B89152E71CD"]
-			icon: {
-				id: "divinerpg:sky_plant_seeds"
-			}
-			id: "230B325164BA4CF9"
-			rewards: [
-				{
-					id: "68DB426253EDA049"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:megalith"
-					id: "2645C4F4AAF610D2"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:skythern_golem"
-					id: "5CE6277D05610A84"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 5.0d
-		}
-		{
-			dependencies: ["3BC14B89152E71CD"]
-			id: "2B82871E2E1D3C70"
-			rewards: [
-				{
-					id: "74A16E6D260B6A49"
-					type: "xp"
-					xp: 900
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:advanced_cori"
-					id: "46244F0B0159A8A8"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 6.25d
-		}
-		{
-			dependencies: ["3BC14B89152E71CD"]
-			icon: {
-				id: "divinerpg:skythern_block"
-			}
-			id: "373DF568B1B1E7FD"
-			rewards: [
-				{
-					id: "22412067887F2CF3"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					id: "1BE7238C70B13A60"
-					structure: "divinerpg:skythern_structures"
-					type: "structure"
-				}
-			]
-			x: 8.25d
-			y: 7.5d
-		}
-		{
-			dependencies: ["44B36420BE4CD1CC"]
-			hide_dependency_lines: true
-			icon: {
-				id: "divinerpg:skythern_heart"
-			}
-			id: "5D129C137FFA9FBF"
-			rewards: [
-				{
-					id: "40EF66D7A653A248"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					advancement: "divinerpg:twilight/glowing_death"
-					criterion: ""
-					id: "565B66AEACBDCE37"
-					type: "advancement"
-				}
-			]
-			x: 0.0d
-			y: 10.75d
-		}
-		{
-			dependencies: ["44B36420BE4CD1CC"]
-			hide_dependency_lines: true
 			icon: {
 				id: "divinerpg:mortum_gem"
 			}
 			id: "120098F12C86AC70"
+			optional: true
 			rewards: [
 				{
 					id: "4C5984ED098F2AA0"
@@ -632,6 +1129,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					dimension: "divinerpg:mortum"
@@ -639,352 +1137,8 @@
 					type: "dimension"
 				}
 			]
-			x: 0.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			id: "6AF15082E33CA161"
-			rewards: [
-				{
-					id: "71A465395FE694B5"
-					type: "xp"
-					xp: 500
-				}
-				{
-					command: "/puffish_skills points add {p} argo:magie 1"
-					id: "70B956368C75D2CD"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "537D85EB75A9DE3A"
-					item: {
-						count: 1
-						id: "divinerpg:base_spawn_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: 1.5d
-			y: 10.75d
-		}
-		{
-			dependencies: ["6AF15082E33CA161"]
-			icon: {
-				id: "divinerpg:mortum_heart"
-			}
-			id: "1923C1CCE122B499"
-			rewards: [
-				{
-					id: "3E3F47F30BCAF6B8"
-					type: "xp"
-					xp: 5000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:combat 1"
-					id: "0E47D0AECCF5F6DC"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "417FE9B6768C436A"
-					item: {
-						count: 1
-						id: "divinerpg:mortum_heart"
-					}
-					type: "item"
-				}
-			]
-			x: 3.0d
-			y: 10.75d
-		}
-		{
-			dependencies: ["1923C1CCE122B499"]
-			id: "2A80CB69C7E21890"
-			optional: true
-			rewards: [
-				{
-					id: "6E2C94400DAA07C7"
-					type: "xp"
-					xp: 8000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:defense 1"
-					id: "05DE5A13BE5E9023"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					entity: "divinerpg:densos"
-					id: "01A8EF23656CCD48"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:reyvor"
-					id: "604FEDC260E75A05"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:karot"
-					id: "55A3CE1C7C138B6E"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:soul_fiend"
-					id: "14CCB8DE9F137042"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:twilight_demon"
-					id: "04BC4618E107C979"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:vamacheron"
-					id: "4A9348640EC69E22"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 4.5d
-			y: 11.375d
-		}
-		{
-			dependencies: ["6AF15082E33CA161"]
-			icon: {
-				id: "divinerpg:vamacheron_crystal"
-			}
-			id: "1B34C310550FA5CB"
-			optional: true
-			rewards: [
-				{
-					id: "69A51A122997EAFE"
-					type: "xp"
-					xp: 2500
-				}
-				{
-					command: "/puffish_skills points add {p} argo:magie 1"
-					id: "717F673C7C9BE98B"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "4C04B34003AE8C0C"
-					item: {
-						count: 1
-						id: "divinerpg:densos_crystal"
-					}
-					type: "item"
-				}
-				{
-					id: "0967EFD3FD50ED92"
-					item: {
-						count: 1
-						id: "divinerpg:reyvor_crystal"
-					}
-					type: "item"
-				}
-				{
-					id: "301B9D8896273735"
-					item: {
-						count: 1
-						id: "divinerpg:karot_crystal"
-					}
-					type: "item"
-				}
-				{
-					id: "041EC1D955852B6E"
-					item: {
-						count: 1
-						id: "divinerpg:soul_fiend_crystal"
-					}
-					type: "item"
-				}
-				{
-					id: "0F8065175055B024"
-					item: {
-						count: 1
-						id: "divinerpg:twilight_demon_crystal"
-					}
-					type: "item"
-				}
-				{
-					id: "2D8719B1FAADF8F3"
-					item: {
-						count: 1
-						id: "divinerpg:vamacheron_crystal"
-					}
-					type: "item"
-				}
-			]
-			x: 3.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			id: "3F9CE649B1431897"
-			rewards: [
-				{
-					id: "7BF80E9CB63C0616"
-					type: "xp"
-					xp: 600
-				}
-			]
-			tasks: [
-				{
-					count: 4
-					id: "725644B08D19FC33"
-					item: {
-						count: 1
-						id: "divinerpg:mortum_soul"
-					}
-					type: "item"
-				}
-			]
-			x: 1.5d
+			x: 12.75d
 			y: 8.25d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			id: "0529F56B1E0AEEEE"
-			rewards: [
-				{
-					id: "04DB3C326760C622"
-					type: "xp"
-					xp: 700
-				}
-			]
-			tasks: [
-				{
-					id: "5FC85820F825C3A3"
-					item: {
-						count: 1
-						id: "divinerpg:mortum_gem"
-					}
-					type: "item"
-				}
-			]
-			x: 1.5d
-			y: 9.5d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			icon: {
-				id: "divinerpg:mortum_soul"
-			}
-			id: "5E93B80AFE076080"
-			rewards: [
-				{
-					id: "44E60F8D10796565"
-					type: "xp"
-					xp: 1000
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:demon_of_darkness"
-					id: "2231B70AA16E5FF2"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:soul_stealer"
-					id: "257255632E550A0B"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:sorcerer"
-					id: "0D1DE42218E23EAC"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 1.5d
-			y: 12.0d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			icon: {
-				id: "divinerpg:mortum_fragments"
-			}
-			id: "1C8A6D7DBBD8602B"
-			rewards: [
-				{
-					id: "5BA412360BB44EE5"
-					type: "xp"
-					xp: 1000
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:basilisk"
-					id: "1BDDF9399A25CC5F"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:mortum_cadillion"
-					id: "4DD72C43B3F5379C"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:twilight_archer"
-					id: "2C0CB1E33CF2673D"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 1.5d
-			y: 13.25d
-		}
-		{
-			dependencies: ["120098F12C86AC70"]
-			icon: {
-				id: "divinerpg:mortum_block"
-			}
-			id: "329ED9D645BB7BDB"
-			rewards: [
-				{
-					id: "39E861E8A584C01D"
-					type: "xp"
-					xp: 900
-				}
-			]
-			tasks: [
-				{
-					id: "207F63D9B6B2A450"
-					structure: "divinerpg:mortum_structures"
-					type: "structure"
-				}
-			]
-			x: 1.5d
-			y: 14.5d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -993,6 +1147,7 @@
 				id: "divinerpg:arcana_portal_frame"
 			}
 			id: "36FEBAC586A4C35B"
+			optional: true
 			rewards: [
 				{
 					id: "44E0EF6D879AFCF0"
@@ -1008,6 +1163,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					dimension: "divinerpg:arcana"
@@ -1015,12 +1171,13 @@
 					type: "dimension"
 				}
 			]
-			x: 6.75d
-			y: 14.5d
+			x: 9.75d
+			y: 10.25d
 		}
 		{
 			dependencies: ["36FEBAC586A4C35B"]
 			id: "2100F4579D611387"
+			optional: true
 			rewards: [
 				{
 					id: "276463858257D552"
@@ -1036,6 +1193,7 @@
 					type: "command"
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "0B64AA171230BDAD"
@@ -1046,277 +1204,11 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 9.5d
+			x: 11.25d
+			y: 10.25d
 		}
 		{
-			dependencies: ["36FEBAC586A4C35B"]
-			id: "5CD07B097ECBDF95"
-			optional: true
-			rewards: [
-				{
-					id: "310B54601E159FE9"
-					type: "xp"
-					xp: 4000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:combat 1"
-					id: "7BC5DE6F9F9C3A70"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					entity: "divinerpg:dramix"
-					id: "05AA4D9E7EF89DD1"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 10.75d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			id: "671ABCC56E035488"
-			optional: true
-			rewards: [
-				{
-					id: "717EAA08832CCA00"
-					type: "xp"
-					xp: 4000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:defense 1"
-					id: "41907BCA68FE6B32"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					entity: "divinerpg:parasecta"
-					id: "4677C0F24BD992E8"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 12.0d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			icon: {
-				id: "divinerpg:wizards_book"
-			}
-			id: "67DA8C4C01AD559E"
-			rewards: [
-				{
-					id: "1824F34A23D6A9FB"
-					type: "xp"
-					xp: 800
-				}
-				{
-					command: "/puffish_skills points add {p} argo:exploration 1"
-					id: "3AC15EB99CCE40FB"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					id: "55B28A707CE4F549"
-					structure: "divinerpg:arcana/lord_vatticus_caravan"
-					type: "structure"
-				}
-			]
-			x: 8.25d
-			y: 13.25d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			icon: {
-				id: "divinerpg:arcana_portal_frame"
-			}
-			id: "2F142AD9B6D51683"
-			rewards: [
-				{
-					id: "5B40579268B9FBFE"
-					type: "xp"
-					xp: 700
-				}
-			]
-			tasks: [
-				{
-					id: "34624253C45ABE74"
-					structure: "divinerpg:arcana/ruined_portal"
-					type: "structure"
-				}
-			]
-			x: 8.25d
-			y: 14.5d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			icon: {
-				id: "divinerpg:heat_trap"
-			}
-			id: "6019341524105818"
-			rewards: [
-				{
-					id: "3923A7D38C1D9637"
-					type: "xp"
-					xp: 600
-				}
-			]
-			tasks: [
-				{
-					advancement: "divinerpg:arcana/hotter_than_hell"
-					criterion: ""
-					id: "77EB6A263C231F99"
-					type: "advancement"
-				}
-			]
-			x: 8.25d
-			y: 17.0d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			icon: {
-				id: "divinerpg:collector_fragments"
-			}
-			id: "132982597058EA85"
-			rewards: [
-				{
-					id: "176E5F8ACD79A467"
-					type: "xp"
-					xp: 1000
-				}
-				{
-					command: "/puffish_skills points add {p} argo:combat 1"
-					id: "7B464A1AE5CBAF0C"
-					permission_level: 2
-					silent: true
-					team_reward: false
-					type: "command"
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:living_statue"
-					id: "5D9B4C7592E04414"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:roamer"
-					id: "0DA645DAC41DB057"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:razorback"
-					id: "709D4D9C97210D3C"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 18.25d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			icon: {
-				id: "divinerpg:collector_fragments"
-			}
-			id: "4697A55EF01F4C92"
-			rewards: [
-				{
-					id: "37A7C7947706FAFA"
-					type: "xp"
-					xp: 1000
-				}
-			]
-			tasks: [
-				{
-					entity: "divinerpg:dungeon_prisoner"
-					id: "2613CE5B598394F8"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:death_hound"
-					id: "1F9E972620AFC13C"
-					type: "kill"
-					value: 1L
-				}
-				{
-					entity: "divinerpg:deathcryx"
-					id: "48E160959F6AA6BE"
-					type: "kill"
-					value: 1L
-				}
-			]
-			x: 8.25d
-			y: 19.5d
-		}
-		{
-			dependencies: ["36FEBAC586A4C35B"]
-			id: "78B71F5230753425"
-			rewards: [
-				{
-					id: "174A1A724E735DF3"
-					type: "xp"
-					xp: 600
-				}
-			]
-			tasks: [
-				{
-					id: "7BC3A7869CA738B8"
-					item: {
-						count: 1
-						id: "divinerpg:collector"
-					}
-					type: "item"
-				}
-			]
-			x: 8.25d
-			y: 15.75d
-		}
-		{
-			dependencies: ["78B71F5230753425"]
-			id: "246E61091F2FA453"
-			rewards: [
-				{
-					id: "608314B1FAD7CB81"
-					type: "xp"
-					xp: 800
-				}
-			]
-			tasks: [
-				{
-					id: "773071ECD1E5FD21"
-					item: {
-						count: 1
-						id: "divinerpg:arcanium"
-					}
-					type: "item"
-				}
-			]
-			x: 9.75d
-			y: 14.5d
-		}
-		{
-			dependencies: ["3BC14B89152E71CD"]
+			dependencies: ["45F9B0BAD723D76E"]
 			hide_dependency_lines: true
 			id: "7F38E5DB58CA7458"
 			rewards: [
@@ -1345,10 +1237,10 @@
 				}
 			]
 			x: 0.0d
-			y: 19.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["3BC14B89152E71CD"]
+			dependencies: ["45F9B0BAD723D76E"]
 			hide_dependency_lines: true
 			id: "4C70FFA569F9B876"
 			rewards: [
@@ -1377,7 +1269,7 @@
 				}
 			]
 			x: 0.0d
-			y: 17.125d
+			y: 12.125d
 		}
 		{
 			dependencies: ["4C70FFA569F9B876"]
@@ -1400,7 +1292,7 @@
 				}
 			]
 			x: 1.5d
-			y: 16.5d
+			y: 11.5d
 		}
 		{
 			dependencies: ["4C70FFA569F9B876"]
@@ -1425,10 +1317,10 @@
 				}
 			]
 			x: 1.5d
-			y: 17.75d
+			y: 12.75d
 		}
 		{
-			dependencies: ["3BC14B89152E71CD"]
+			dependencies: ["45F9B0BAD723D76E"]
 			hide_dependency_lines: true
 			id: "35B8963C4D2EE019"
 			optional: true
@@ -1451,10 +1343,10 @@
 				}
 			]
 			x: 1.5d
-			y: 19.0d
+			y: 14.0d
 		}
 		{
-			dependencies: ["56F12A54A202354B", "44B36420BE4CD1CC", "1923C1CCE122B499"]
+			dependencies: ["5E94BF95D2117D14", "765AF3A8465D702E", "18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
@@ -1569,7 +1461,7 @@
 				}
 			]
 			x: 3.0d
-			y: 19.0d
+			y: 14.0d
 		}
 	]
 }

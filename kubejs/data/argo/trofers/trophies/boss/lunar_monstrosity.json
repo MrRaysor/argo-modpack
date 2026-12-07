@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.lunar_monstrosity",
+    "color": "#9DE07A"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte4",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "eternal_starlight:lunar_monstrosity"
+  },
+  "display": {
+    "scale": 0.2
+  },
+  "colors": {
+    "base": "#2A2440",
+    "accent": "#9DE07A"
+  }
+}

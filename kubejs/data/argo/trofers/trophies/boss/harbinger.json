@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.boss.harbinger",
+    "color": "#8E7CC3"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.acte4",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "cataclysm:the_harbinger"
+  },
+  "display": {
+    "scale": 0.22
+  },
+  "colors": {
+    "base": "#2A2440",
+    "accent": "#8E7CC3"
+  }
+}

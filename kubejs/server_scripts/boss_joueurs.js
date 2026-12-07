@@ -67,6 +67,9 @@ const argoBossEchelle = (boss, n) => {
   let pd = boss.persistentData
   if (n <= Math.max(pd.getInt('argo_joueurs'), 1)) return
   pd.putInt('argo_joueurs', n)
+  // Boss de Cataclysm (acte IV refait, tour 85) : leur plafond de dégâts par seconde (13 à 20, config/cataclysm-common.toml)
+  // fixe déjà la durée du combat quel que soit le nombre de joueurs ; leur vie ne monte pas, leur butin si.
+  if (String(boss.type).indexOf('cataclysm:') === 0) return
   let vie = boss.getAttribute(ArgoBossAttributs.MAX_HEALTH)
   if (!vie) return
   let part = boss.maxHealth > 0 ? boss.health / boss.maxHealth : 1

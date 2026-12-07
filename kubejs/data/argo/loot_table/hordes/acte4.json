@@ -6,7 +6,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "divinerpg:apalachia_fragments",
+     "name": "eternal_starlight:soul_dew",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -25,7 +25,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "divinerpg:skythern_fragments",
+     "name": "eternal_starlight:deepsilver_ingot",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -44,7 +44,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "divinerpg:mortum_fragments",
+     "name": "eternal_starlight:soul_dew",
      "functions": [
       {
        "function": "minecraft:set_count",
@@ -63,7 +63,7 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "divinerpg:mortum_soul"
+     "name": "eternal_starlight:starlit_diamond"
     }
    ],
    "conditions": [

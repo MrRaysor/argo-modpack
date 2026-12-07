@@ -28,6 +28,12 @@ ServerEvents.tags('worldgen/biome', event => {
   event.add('iceandfire:structure_gen/ice', ARGO_ICEIKA_TERRE.concat(ARGO_ICEIKA_RELIEF))
   event.removeAll('iceandfire:structure_gen/ice_cave')
   event.add('iceandfire:structure_gen/ice_cave', '#divinerpg:is_iceika')
+  // Antres de feu et de foudre : aucun (2026-12-07, choix de l'hôte). Ice and Fire pose un antre à hauteur fixe (bas du monde
+  // + 40 à 69, réglage commun aux trois éléments) : l'Eden et le Wildwood n'ont de terre qu'entre 112 et 160 environ, leurs
+  // antres flottaient dans le vide (docs/pieges/compatibilite.md). Les nids restent, avec des dragons adultes
+  // (dragons_sauvages.js) ; Iceika, qui a un vrai sous-sol, garde ses antres de glace.
+  event.removeAll('iceandfire:structure_gen/fire_cave')
+  event.removeAll('iceandfire:structure_gen/lightning_cave')
   // Effroi : liches (tag du mausolée, que la citadelle d'IDAS remplace) et citadelle (terrain plat exigé : plaines, forêts)
   event.removeAll('iceandfire:structure_gen/mausoleum')
   event.add('iceandfire:structure_gen/mausoleum', ARGO_ICEIKA_TERRE)

@@ -850,21 +850,21 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "divinerpg:skythern_fragments"
+				id: "eternal_starlight:nightfall_spider_eye"
 			}
-			id: "0CB4978E859910FD"
+			id: "065E8C2D36E3923F"
 			rewards: [
 				{
-					id: "2ED72D1D01DBD973"
+					id: "62DA148547FBB21C"
 					type: "xp"
 					xp: 650
 				}
 			]
 			tasks: [
 				{
-					advancement: "argo:portail/demons_des_cimes"
+					advancement: "argo:portail/rodeurs_du_crepuscule"
 					criterion: ""
-					id: "2DEE5F8C49C12C87"
+					id: "4DF718BCBC80150D"
 					type: "advancement"
 				}
 			]
@@ -874,21 +874,21 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "divinerpg:mortum_fragments"
+				id: "eternal_starlight:soul_dew"
 			}
-			id: "040F7BD36C1D8857"
+			id: "129F65333DD0D31D"
 			rewards: [
 				{
-					id: "5BA46D33E8123B0A"
+					id: "0B23A7C2D0F4828F"
 					type: "xp"
 					xp: 650
 				}
 			]
 			tasks: [
 				{
-					advancement: "argo:portail/ombres_de_mortum"
+					advancement: "argo:portail/enchevetres"
 					criterion: ""
-					id: "70BC74641B3ECDD5"
+					id: "5A4F02B4FB66DA0F"
 					type: "advancement"
 				}
 			]
@@ -898,21 +898,21 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "divinerpg:apalachia_fragments"
+				id: "minecraft:packed_ice"
 			}
-			id: "36498EE835AAA5F3"
+			id: "4391747EEA5886B3"
 			rewards: [
 				{
-					id: "2F4FB66B076173CF"
+					id: "33AD59E0C8F23258"
 					type: "xp"
 					xp: 650
 				}
 			]
 			tasks: [
 				{
-					advancement: "argo:portail/legion_enchantee"
+					advancement: "argo:portail/prison_des_draugrs"
 					criterion: ""
-					id: "022B6679CAA42C6A"
+					id: "72D6F275FD03A395"
 					type: "advancement"
 				}
 			]
@@ -922,21 +922,21 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "minecraft:lapis_block"
+				id: "minecraft:chiseled_sandstone"
 			}
-			id: "02DDD2A83CCFF6DC"
+			id: "5C690D0D826908F8"
 			rewards: [
 				{
-					id: "233FFCBCF37547A6"
+					id: "64A79B8D4EB83580"
 					type: "xp"
 					xp: 650
 				}
 			]
 			tasks: [
 				{
-					advancement: "argo:portail/cercle_des_mages"
+					advancement: "argo:portail/sables_maudits"
 					criterion: ""
-					id: "54CAF682DB29342F"
+					id: "50D54B8F01ABDA41"
 					type: "advancement"
 				}
 			]
@@ -946,21 +946,21 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "minecraft:chain"
+				id: "minecraft:magma_block"
 			}
-			id: "3FF1C07F3B550E96"
+			id: "6C6A0CABBB602E11"
 			rewards: [
 				{
-					id: "14B667ABECDA1817"
+					id: "04CDD73B955D6387"
 					type: "xp"
 					xp: 650
 				}
 			]
 			tasks: [
 				{
-					advancement: "argo:portail/oubliettes"
+					advancement: "argo:portail/revenants_ardents"
 					criterion: ""
-					id: "344B78D35648C9FE"
+					id: "276E5E8E611F10EC"
 					type: "advancement"
 				}
 			]
@@ -970,12 +970,12 @@
 		{
 			dependencies: ["45F9B0BAD723D76E"]
 			icon: {
-				id: "divinerpg:skythern_fragments"
+				id: "eternal_starlight:glacite_shard"
 			}
-			id: "0655E96CAC9AB5EB"
+			id: "16D7FEF3D07D1024"
 			rewards: [
 				{
-					id: "405E45208F2AB266"
+					id: "6EEABFA225A4800E"
 					type: "xp"
 					xp: 1300
 				}
@@ -983,9 +983,9 @@
 			shape: "gear"
 			tasks: [
 				{
-					advancement: "argo:portail/basilic"
+					advancement: "argo:portail/gardien_de_la_forge"
 					criterion: ""
-					id: "1CB9B2CF4E9AB922"
+					id: "5EA0996CDBCC7796"
 					type: "advancement"
 				}
 			]
@@ -993,9 +993,9 @@
 			y: 8.25d
 		}
 		{
-			dependencies: ["0655E96CAC9AB5EB"]
+			dependencies: ["16D7FEF3D07D1024"]
 			icon: {
-				id: "divinerpg:apalachia_fragments"
+				id: "eternal_starlight:soul_dew"
 			}
 			id: "7C6E14F4A93B0978"
 			rewards: [

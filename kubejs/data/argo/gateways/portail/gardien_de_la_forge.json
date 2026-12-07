@@ -1,0 +1,210 @@
+{
+ "type": "gateways:normal",
+ "size": "large",
+ "color": "#4FC3F7",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:freeze",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:grimstone_golem",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1200,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:freeze",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:grimstone_golem",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:freeze",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:grimstone_golem",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:freeze",
+     "rolls": 4
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:grimstone_golem",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:freeze",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:grimstone_golem",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2000,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 2.0
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.4
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:freeze",
+     "rolls": 5
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:grimstone_golem",
+     "rolls": 2
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:permafrost",
+     "count": 1,
+     "desc": "argo.portail.champion.gardien_de_la_forge",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.gardien_de_la_forge\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:freeze",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "eternal_starlight:grimstone_golem",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 3500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:freeze",
+     "rolls": 2
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:grimstone_golem",
+     "rolls": 1
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 3900,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/gardien_de_la_forge",
+   "rolls": 8,
+   "desc": "argo.portail.coffre.acte4"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": true
+ }
+}

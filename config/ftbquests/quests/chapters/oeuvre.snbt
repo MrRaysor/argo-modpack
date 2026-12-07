@@ -67,7 +67,7 @@
 					type: "advancement"
 				}
 				{
-					advancement: "divinerpg:iceika/explore_iceika"
+					advancement: "eternal_starlight:all_starlight_biomes"
 					criterion: ""
 					id: "35A61F4C4A6E2E15"
 					type: "advancement"
@@ -79,23 +79,13 @@
 					type: "advancement"
 				}
 				{
-					dimension: "divinerpg:vethea"
+					dimension: "the_bumblezone:the_bumblezone"
 					id: "5026DA6738BB8EA4"
 					type: "dimension"
 				}
 				{
-					dimension: "divinerpg:arcana"
-					id: "5AB3382498B6BF05"
-					type: "dimension"
-				}
-				{
-					dimension: "the_bumblezone:the_bumblezone"
-					id: "00E436FB9337CA09"
-					type: "dimension"
-				}
-				{
 					dimension: "ad_astra:glacio"
-					id: "48F3AFE09208889A"
+					id: "5AB3382498B6BF05"
 					type: "dimension"
 				}
 			]
@@ -105,7 +95,7 @@
 		{
 			dependencies: ["64FCB39B8870B8C4"]
 			icon: {
-				id: "divinerpg:ancient_entity_statue"
+				id: "cataclysm:ignitium_ingot"
 			}
 			id: "1AE50FC704BE1AF5"
 			optional: true
@@ -135,147 +125,159 @@
 			shape: "diamond"
 			tasks: [
 				{
-					entity: "divinerpg:ancient_entity"
+					entity: "cataclysm:ignis"
 					id: "30CF15B4B9B4A898"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:the_watcher"
+					entity: "cataclysm:netherite_monstrosity"
 					id: "18C8920163A7181B"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:king_of_scorchers"
+					entity: "cataclysm:the_harbinger"
 					id: "5BA605D1D3B8558D"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:ayeraco"
+					entity: "cataclysm:the_leviathan"
 					id: "22074A58171AEA53"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:twilight_demon"
+					entity: "cataclysm:ancient_remnant"
 					id: "30CFC4A8C347D78E"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:densos"
+					entity: "cataclysm:maledictus"
 					id: "6A5DFC2BEF58C2B9"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:reyvor"
+					entity: "cataclysm:scylla"
 					id: "41339CE614F91654"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:soul_fiend"
+					entity: "cataclysm:ender_guardian"
 					id: "26A7723C48196845"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:vamacheron"
+					entity: "eternal_starlight:the_gatekeeper"
 					id: "0F769FD6BFFE0B4B"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:kitra"
+					entity: "eternal_starlight:starlight_golem"
 					id: "7DF69F50382D0124"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:sunstorm"
+					entity: "eternal_starlight:lunar_monstrosity"
 					id: "6D2591C5320A72A3"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:termasect"
+					entity: "bosses_of_mass_destruction:lich"
 					id: "3EBF002ABDCC4F5B"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:eternal_archer"
+					entity: "bosses_of_mass_destruction:void_blossom"
 					id: "2236C581B553F7CF"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:experienced_cori"
+					entity: "bosses_of_mass_destruction:gauntlet"
 					id: "3A2BF30FC943B0CC"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:karot"
+					entity: "bosses_of_mass_destruction:obsidilith"
 					id: "5B970D99D377A88D"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:dramix"
+					entity: "block_factorys_bosses:infernal_dragon"
 					id: "4F285E1E886808D3"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:parasecta"
+					entity: "block_factorys_bosses:kraken"
 					id: "57B7F789DE166F29"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:hive_queen"
+					entity: "block_factorys_bosses:yeti"
 					id: "76A65CB4EF1DCEF2"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:karos"
+					entity: "block_factorys_bosses:sandworm"
 					id: "7DE618E3FC59543C"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:lady_luna"
+					entity: "block_factorys_bosses:underworld_knight"
 					id: "008A7F29E8907CC0"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:quadro"
+					entity: "minecraft:warden"
 					id: "15FB25E611A6DC8E"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:raglok"
+					entity: "minecraft:wither"
 					id: "664668D751547E05"
 					type: "kill"
 					value: 1L
 				}
 				{
-					entity: "divinerpg:wreck"
+					entity: "iceandfire:fire_dragon"
 					id: "295E027E69413400"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:ice_dragon"
+					id: "4664280C5D982A90"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "iceandfire:lightning_dragon"
+					id: "1A2C140AFE27881A"
 					type: "kill"
 					value: 1L
 				}
 				{
 					advancement: "stellarity:dragons_den/god_slayer"
 					criterion: ""
-					id: "4664280C5D982A90"
+					id: "29D29ED7A193EF3C"
 					type: "advancement"
 				}
 			]

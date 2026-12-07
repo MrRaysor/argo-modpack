@@ -1,0 +1,233 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#E0B85A",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:koboleton",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.363
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.273
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:koboleton",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 3
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.604
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.321
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:koboleton",
+     "count": 5
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.476
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.295
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:koboleton",
+     "count": 6
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 4
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 1.633
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.327
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:kobolediator",
+     "count": 1,
+     "desc": "argo.portail.champion.sables_maudits",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 1.19
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.sables_maudits\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:koboleton",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/sables_maudits",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte4"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

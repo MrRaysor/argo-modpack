@@ -13,8 +13,8 @@
 	chapter.1AC71021CB56D74B.title: "Stockage et logistique"
 	chapter.20723700D8375A7A.chapter_subtitle: ["Le Guide de terrain, les coffres, les boss"]
 	chapter.20723700D8375A7A.title: "Trophées d'explorateur"
-	chapter.25E96CC4CF360228.chapter_subtitle: ["Apalachia, Skythern, Mortum, Arcana"]
-	chapter.25E96CC4CF360228.title: "Acte IV : les royaumes profonds"
+	chapter.25E96CC4CF360228.chapter_subtitle: ["Starlight et Cataclysm"]
+	chapter.25E96CC4CF360228.title: "Acte IV : l'autre ciel et les colosses"
 	chapter.26FEE50F163D9080.chapter_subtitle: ["Du champ à la grande tablée"]
 	chapter.26FEE50F163D9080.title: "Cuisine et cultures"
 	chapter.298790C0D51667AA.chapter_subtitle: ["De la source à l'archimage"]
@@ -83,6 +83,9 @@
 	quest.00CAF363AB8DE8DA.quest_desc: ["Les sengs d'Iceika portent une fourrure bleue, et ne la cèdent pas de bon gré. Huit peaux pour un manteau."]
 	quest.00CAF363AB8DE8DA.quest_subtitle: "Belle à en mourir"
 	quest.00CAF363AB8DE8DA.title: "La fourrure de seng"
+	quest.00D7AE15D6225CA4.quest_desc: ["Une forge des âmes du Nether abrite un colosse de netherite. Il crache la lave trois fois, puis l'aspire pour recharger et se soigner : ne lui en laissez pas l'occasion. À un tiers de sa vie, il s'enflamme et frappe plus souvent."]
+	quest.00D7AE15D6225CA4.quest_subtitle: "La Soul Black Smith"
+	quest.00D7AE15D6225CA4.title: "La Netherite Monstrosity"
 	quest.00DB3FC9E2899396.quest_desc: ["Le casque fait respirer sous l'eau et éclaircit la vue. Le reste de la tenue vous garde entier."]
 	quest.00DB3FC9E2899396.quest_subtitle: "Cuivre et verre"
 	quest.00DB3FC9E2899396.title: "Le grand plongeon"
@@ -143,9 +146,6 @@
 	quest.02A0B9C98E0F0934.quest_desc: ["Il montre d'un coup le contenu des coffres qu'on lui relie à la baguette, jusqu'à trente blocs, et permet d'y fabriquer. Le nombre de coffres dépend des Dragolivres qui le servent."]
 	quest.02A0B9C98E0F0934.quest_subtitle: "Tous les coffres en un"
 	quest.02A0B9C98E0F0934.title: "Le pupitre de rangement"
-	quest.02DDD2A83CCFF6DC.quest_desc: ["Trois écoles de magie, un seul sujet d'étude : vous."]
-	quest.02DDD2A83CCFF6DC.quest_subtitle: "Cours magistral"
-	quest.02DDD2A83CCFF6DC.title: "Le cercle des mages"
 	quest.02EEEAACE6CDD270.quest_desc: ["Quatre capsules d'expérience et de l'imperium : une culture qui rend de l'essence d'expérience, la monnaie de l'enchanteur."]
 	quest.02EEEAACE6CDD270.quest_subtitle: "Le savoir qui pousse"
 	quest.02EEEAACE6CDD270.title: "Graines d'expérience"
@@ -173,9 +173,6 @@
 	quest.0409CE10AA064129.quest_desc: ["Le vide a horreur du vide. Il le remplit d'insectes."]
 	quest.0409CE10AA064129.quest_subtitle: "Petits, nombreux, partout"
 	quest.0409CE10AA064129.title: "L'essaim du vide"
-	quest.040F7BD36C1D8857.quest_desc: ["Elles volent les âmes. Gardez la vôtre occupée."]
-	quest.040F7BD36C1D8857.quest_subtitle: "Même les torches hésitent"
-	quest.040F7BD36C1D8857.title: "Les ombres de Mortum"
 	quest.04109222AF755F0C.quest_desc: ["Des pierres terrestres, nées des éclats que gardent les vers des déserts."]
 	quest.04109222AF755F0C.quest_subtitle: "Le sable et la roche"
 	quest.04109222AF755F0C.title: "Armure terrestre"
@@ -230,9 +227,6 @@
 	quest.051CBF4F4A678A45.quest_desc: ["Un fantôme abattu de votre main laisse, une fois sur quarante environ, un lingot pâle. Gardez-le : il attend une lame digne de lui."]
 	quest.051CBF4F4A678A45.quest_subtitle: "Du métal d'outre-tombe"
 	quest.051CBF4F4A678A45.title: "Le lingot fantasmagorique"
-	quest.0529F56B1E0AEEEE.quest_desc: ["Le minerai de Mortum est très rare. Ses gemmes servent aussi hors des royaumes : les lasers de minerai et de fluide d'Industrial Foregoing en réclament."]
-	quest.0529F56B1E0AEEEE.quest_subtitle: "Une pierre de minuit"
-	quest.0529F56B1E0AEEEE.title: "Gemme de Mortum"
 	quest.05305E17BFD973DB.quest_desc: ["Schiste des âmes poli, citrouille sculptée : il chante faux, mais il garde bien."]
 	quest.05305E17BFD973DB.quest_subtitle: "Un golem d'écho"
 	quest.05305E17BFD973DB.title: "Chef de chœur"
@@ -269,9 +263,9 @@
 	quest.063D8F9D45916BDC.quest_desc: ["Elle coule, puis elle explose. Le soufre se ramasse dans les grottes sulfureuses, sous la mer."]
 	quest.063D8F9D45916BDC.quest_subtitle: "Soufre et fer"
 	quest.063D8F9D45916BDC.title: "La charge de fond"
-	quest.0655E96CAC9AB5EB.quest_desc: ["Un regard, une morsure, et la conversation s'arrête là."]
-	quest.0655E96CAC9AB5EB.quest_subtitle: "Ne le regardez pas"
-	quest.0655E96CAC9AB5EB.title: "Le Basilic couronné"
+	quest.065E8C2D36E3923F.quest_desc: ["Starlight ne connaît pas le jour ; ses chasseurs non plus."]
+	quest.065E8C2D36E3923F.quest_subtitle: "Ils voient sans lumière"
+	quest.065E8C2D36E3923F.title: "Les rôdeurs du crépuscule"
 	quest.0668646122C75C3B.quest_desc: ["L'accordeur (or et lapis) accorde un diamant, qui garde 10 000 de mana, ou une émeraude, 5 000. Clic droit pour les remplir : les sorts y puisent d'eux-mêmes."]
 	quest.0668646122C75C3B.quest_subtitle: "Les gemmes accordées"
 	quest.0668646122C75C3B.title: "Mana en réserve"
@@ -296,7 +290,7 @@
 	quest.071B85A650D0EBE4.quest_desc: ["De minuscules maisons, à l'ombre des forêts épaisses : un village de lutins. Ils n'attaquent pas, et répandent une poudre qui brille."]
 	quest.071B85A650D0EBE4.quest_subtitle: "Sous les grands arbres"
 	quest.071B85A650D0EBE4.title: "Le village des lutins"
-	quest.0734D396B59D016F.quest_desc: ["Un tentacule du Warden, du sculk et une gemme de Skythern sur chaque étagère profonde : 80 d'éterna, et un indice de plus."]
+	quest.0734D396B59D016F.quest_desc: ["Un tentacule du Warden, du sculk et une gemme de Skythern ou un starlit diamond de Starlight sur chaque étagère profonde : 80 d'éterna, et un indice de plus."]
 	quest.0734D396B59D016F.quest_subtitle: "Quatre-vingts"
 	quest.0734D396B59D016F.title: "Les étagères de sculk"
 	quest.0739B63F609539D7.quest_desc: ["On n'éteint pas un brasier sans fin. On tient plus longtemps que les autres.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
@@ -459,7 +453,7 @@
 	quest.0BCD0612F1A9DE60.quest_subtitle: "Le temple de givre"
 	quest.0BCD0612F1A9DE60.title: "Un froid polaire"
 	quest.0BE8CA65515AE126.quest_desc: ["Son âme, des pièces d'armure, et votre parole : cette fois, il protège quelqu'un."]
-	quest.0BE8CA65515AE126.quest_subtitle: "Des gemmes de Skythern en plus"
+	quest.0BE8CA65515AE126.quest_subtitle: "Une matière de l'acte IV en plus"
 	quest.0BE8CA65515AE126.title: "Le dernier serment"
 	quest.0C0617988605C28A.quest_desc: ["Il vide un coffre dans des colis de carton portant une adresse ; un autre emballeur les ouvre à l'arrivée. Le carton sort de la presse."]
 	quest.0C0617988605C28A.quest_subtitle: "Tout en colis"
@@ -467,6 +461,9 @@
 	quest.0C197B066230A8C6.quest_desc: ["Une laisse, une perle de l'Ender et un peu d'or : elle capture un animal et le relâche où vous voulez. Plus besoin de le pousser jusqu'à l'enclos."]
 	quest.0C197B066230A8C6.quest_subtitle: "Un animal dans la poche"
 	quest.0C197B066230A8C6.title: "Laisse de l'Ender"
+	quest.0C525C2628FB5C10.quest_desc: ["Les lunar berries des vignes de Starlight comptent parmi les productions de la clé."]
+	quest.0C525C2628FB5C10.quest_subtitle: "Une récolte du crépuscule"
+	quest.0C525C2628FB5C10.title: "Les baies de lune"
 	quest.0C684D8F444B3E8E.quest_desc: ["Une cabane de pêcheur au bord d'une île. Ce qu'on pêchait ici ne venait pas de l'eau."]
 	quest.0C684D8F444B3E8E.quest_subtitle: "Au bord du vide"
 	quest.0C684D8F444B3E8E.title: "La cabane du pêcheur"
@@ -482,9 +479,6 @@
 	quest.0CA261969D04501F.quest_desc: ["Une forge de dragon (briques d'écailles, un cœur de forge) s'allume au souffle d'un dragon, apprivoisé ou non. Sang de dragon et fer y deviennent acier de dragon : le meilleur métal de l'acte."]
 	quest.0CA261969D04501F.quest_subtitle: "Facultatif"
 	quest.0CA261969D04501F.title: "Forgé dans la flamme"
-	quest.0CB4978E859910FD.quest_desc: ["L'air de Skythern est rare. Ce portail en laisse passer un peu, et ce qui le respire."]
-	quest.0CB4978E859910FD.quest_subtitle: "Ils tombent du ciel"
-	quest.0CB4978E859910FD.title: "Les démons des cimes"
 	quest.0CC762FBA44EEBB9.quest_desc: ["Les évocateurs le gardent sur eux. Tenu en main, il vous retient au seuil de la mort ; le grimoire d'archimage, bien plus tard, en réclame un."]
 	quest.0CC762FBA44EEBB9.quest_subtitle: "Une seconde chance"
 	quest.0CC762FBA44EEBB9.title: "Le totem d'immortalité"
@@ -686,6 +680,9 @@
 	quest.126B12A7C860D50B.quest_desc: ["De la poudre de fée dans un bol. Mangée, elle rend beaucoup de vie et donne une foule d'effets."]
 	quest.126B12A7C860D50B.quest_subtitle: "La nourriture des dieux"
 	quest.126B12A7C860D50B.title: "L'ambroisie"
+	quest.129F65333DD0D31D.quest_desc: ["Ils poussent plus qu'ils ne naissent, et repoussent volontiers."]
+	quest.129F65333DD0D31D.quest_subtitle: "Des os et des ronces"
+	quest.129F65333DD0D31D.title: "Les enchevêtrés"
 	quest.12B680CC2D963EA5.quest_desc: ["Posez-y votre grimoire, choisissez un glyphe, jetez-lui ce qu'il demande : la table l'écrit, contre un peu de votre expérience. Le grimoire du novice en connaît déjà cinq, de quoi blesser, briser et viser.", "", "Chaque glyphe appris agrandit un peu votre réserve de mana."]
 	quest.12B680CC2D963EA5.quest_subtitle: "Écrire un glyphe"
 	quest.12B680CC2D963EA5.title: "La table de scribe"
@@ -701,9 +698,6 @@
 	quest.12EB56BA7251BA36.quest_desc: ["Un temple oublié se dresse dans le désert rouge. Qui l'a bâti, et pour qui ? Les raptors ne répondent pas."]
 	quest.12EB56BA7251BA36.quest_subtitle: "Facultatif : qui l'a bâti ?"
 	quest.12EB56BA7251BA36.title: "Le temple de Mars"
-	quest.132982597058EA85.quest_desc: ["Statues vivantes, rôdeurs, razorbacks : le dédale a ses gardiens, et chacun sa salle."]
-	quest.132982597058EA85.quest_subtitle: "Statues, rôdeurs, razorbacks"
-	quest.132982597058EA85.title: "Les gardiens du dédale"
 	quest.133173D0E8425F3A.quest_desc: ["Le cahier la dit digne d'un mage du deuxième cercle. Elle résiste au froid et plonge du ciel en explosant : invoquez-la loin de tout ce que vous aimez, car elle détruit les blocs autour du brasero.", "", "Son hommage ouvre le grimoire d'archimage."]
 	quest.133173D0E8425F3A.quest_subtitle: "Le tribut des Wilden"
 	quest.133173D0E8425F3A.title: "La Chimère sauvage"
@@ -791,6 +785,9 @@
 	quest.1565F70CAAE19607.quest_desc: ["La Clé de l'End a été tournée : le portail des forts mène désormais quelque part. L'End n'est plus le désert d'autrefois : des îles sans fin, des villages perdus, des chapelles de lumière, et un dragon qui a appris de nouveaux tours.", "", "Battez le dragon ou l'Obsidilithe, forgez la &6Clé des Rêves&r : elle ouvrira le dernier acte à tout le serveur."]
 	quest.1565F70CAAE19607.quest_subtitle: "Au bout du voyage"
 	quest.1565F70CAAE19607.title: "L'End"
+	quest.1586F3C5250DD069.quest_desc: ["Une armure complète en unrealium, le métal le plus solide de Starlight, forgé dans la fournaise du Golem."]
+	quest.1586F3C5250DD069.quest_subtitle: "Défi : le métal ultime"
+	quest.1586F3C5250DD069.title: "L'unrealium"
 	quest.15A04E3507A9528D.quest_desc: ["Sa force suit votre capacité de mana, et elle emporte vos maux pour les répandre là où elle frappe. Abattez une créature avec."]
 	quest.15A04E3507A9528D.quest_subtitle: "La malédiction première"
 	quest.15A04E3507A9528D.title: "Gandr"
@@ -836,6 +833,9 @@
 	quest.16D6B7435F0DA453.quest_desc: ["Jetez une corne de Wilden près d'une Drygmée sauvage, elle vous laissera un éclat. Son charme posé sur la pierre moussue élève un cromlech : elle y tire des créatures voisines ce qu'elles laisseraient en mourant, sans leur faire de mal, contre de la source."]
 	quest.16D6B7435F0DA453.quest_subtitle: "Le berger qui ne tue pas"
 	quest.16D6B7435F0DA453.title: "La Drygmée"
+	quest.16D7FEF3D07D1024.quest_desc: ["Le petit cousin du Starlight Golem a quitté son aile gelée. Il n'a rien perdu de sa poigne."]
+	quest.16D7FEF3D07D1024.quest_subtitle: "Un froid qui frappe"
+	quest.16D7FEF3D07D1024.title: "Le gardien de la forge"
 	quest.16D9EAF413874EF1.quest_desc: ["Les shulkers des cités gardent leur carapace sur le dos. Elle compte parmi les productions de la clé, et ouvre l'antimatière de Mekanism et le dernier palier des cultures."]
 	quest.16D9EAF413874EF1.quest_subtitle: "Une coquille qui garde tout"
 	quest.16D9EAF413874EF1.title: "Carapace de shulker"
@@ -893,6 +893,9 @@
 	quest.183631DAC704BC4B.quest_desc: ["Un rayon de miel sur le pot : la plante qu'on y met reste adulte pour toujours, sans jamais se récolter. Un pot pour décorer, pas pour nourrir."]
 	quest.183631DAC704BC4B.quest_subtitle: "Un jardin figé"
 	quest.183631DAC704BC4B.title: "Le pot ciré"
+	quest.18373411BE8EC2A1.quest_desc: ["Dans une arène du Nether, deux Ignited Revenants gardent l'autel de feu ; quatre de leurs Dying Embers font des Burning Ashes, qui réveillent Ignis. Ses coups pèsent selon votre vie maximale, et sa lame fait fondre l'armure."]
+	quest.18373411BE8EC2A1.quest_subtitle: "La Burning Arena"
+	quest.18373411BE8EC2A1.title: "Ignis"
 	quest.1842B4D5424D600A.quest_desc: ["Mekanism commence par l'acier : du fer et du charbon dans un infuseur métallurgique."]
 	quest.1842B4D5424D600A.quest_subtitle: "Le premier alliage"
 	quest.1842B4D5424D600A.title: "L'acier"
@@ -932,9 +935,6 @@
 	quest.1914B3B0D5235219.quest_desc: ["Il pousse ce que vous lui désignez vers le bloc d'à côté : un four, une machine, un coffre. Avec une amélioration de régulation, il s'arrête dès que la cible en a assez."]
 	quest.1914B3B0D5235219.quest_subtitle: "Du réseau vers le monde"
 	quest.1914B3B0D5235219.title: "L'exportateur"
-	quest.1923C1CCE122B499.quest_desc: ["Six maîtres règnent sur Mortum, chacun appelé par son cristal. N'importe lequel, vaincu, laisse le cœur de Mortum : un des butins qui forgent la clé."]
-	quest.1923C1CCE122B499.quest_subtitle: "Boss de l'acte IV"
-	quest.1923C1CCE122B499.title: "Un maître de Mortum"
 	quest.1976A10825A4F957.quest_desc: ["Les câbles portent l'énergie, la cellule la garde pour la nuit. Chaque palier de Powah en refait de plus gros."]
 	quest.1976A10825A4F957.quest_subtitle: "Relier et garder"
 	quest.1976A10825A4F957.title: "Câbles et cellule"
@@ -983,7 +983,7 @@
 	quest.1A981041C992A6C8.quest_desc: ["Il plane au-dessus des jungles. Une flèche le fait tomber ; montez-lui sur le dos et tenez bon sous ses coups de bec, jusqu'à ce qu'il cède. Aucune monture n'est plus rapide.", "", "Comme toutes les montures volantes, il ne se monte qu'à partir de l'acte III."]
 	quest.1A981041C992A6C8.quest_subtitle: "Le gardien des jungles"
 	quest.1A981041C992A6C8.title: "L'amphithère"
-	quest.1AB938807575F65C.quest_desc: ["Les foreuses laser nourrissent la base de leurs rayons ; une lentille colorée l'oriente vers un minerai. Une gemme de Mortum dans sa recette : ces minerais sans fin attendent l'acte IV."]
+	quest.1AB938807575F65C.quest_desc: ["Les foreuses laser nourrissent la base de leurs rayons ; une lentille colorée l'oriente vers un minerai. Une gemme de Mortum ou de Skythern, ou un starlit diamond, dans sa recette : ces minerais sans fin attendent l'acte IV."]
 	quest.1AB938807575F65C.quest_subtitle: "Des minerais à volonté"
 	quest.1AB938807575F65C.title: "La foreuse laser"
 	quest.1AD800D3662C4C84.quest_desc: ["Il prend pour hélice ce qu'on pose devant lui, pourvu qu'il y trouve au moins deux voiles ; plus elles sont nombreuses, plus il pousse. Un coup de clé inverse la poussée."]
@@ -992,24 +992,21 @@
 	quest.1AE447B5D8DFAD00.quest_desc: ["Un reptile marin géant hante les océans profonds. Dans l'eau, il a tous les avantages : à vous de les lui reprendre."]
 	quest.1AE447B5D8DFAD00.quest_subtitle: "Défi : le monstre des abysses"
 	quest.1AE447B5D8DFAD00.title: "Le liopleurodon"
-	quest.1AE50FC704BE1AF5.quest_desc: ["Les vingt-trois boss de DivineRPG, de la surface aux rêves de Vethea, et deux victoires sur la Bête de l'End."]
+	quest.1AE50FC704BE1AF5.quest_desc: ["Les huit colosses de Cataclysm, les gardiens de Starlight, les boss de la surface et du Nether, le Warden, le Wither, un dragon de chaque élément, et deux victoires sur la Bête de l'End."]
 	quest.1AE50FC704BE1AF5.quest_subtitle: "Merveille du combat"
 	quest.1AE50FC704BE1AF5.title: "Le Panthéon"
+	quest.1B112F6283C7039E.quest_desc: ["Huit Starlight Flowers autour d'une perle de l'Ender : l'œil ouvre une carte du ciel et vous mène aux structures et aux biomes de Starlight. Il ne voit rien hors de cette dimension."]
+	quest.1B112F6283C7039E.quest_subtitle: "L'œil qui cherche"
+	quest.1B112F6283C7039E.title: "Le Seeking Eye"
 	quest.1B16465B363A9B3E.quest_desc: ["Grippe, rougeole, variole : les colons tombent parfois malades, et l'hôpital les soigne. La recherche « Endurance » ne coûte qu'une carotte."]
 	quest.1B16465B363A9B3E.quest_subtitle: "Soigner les siens"
 	quest.1B16465B363A9B3E.title: "L'hôpital"
-	quest.1B34C310550FA5CB.quest_desc: ["Un cristal par maître, chacun de sa recette d'âmes : Eden, Wildwood, Apalachia, Skythern et Mortum y passent tous. De quoi appeler Mortum tout entier."]
-	quest.1B34C310550FA5CB.quest_subtitle: "Défi : appeler chaque maître"
-	quest.1B34C310550FA5CB.title: "Les six cristaux"
 	quest.1B3B8F6C4BA47B12.quest_desc: ["Les commandes de l'autocrafting sous les yeux, d'où que vous soyez dans la base."]
 	quest.1B3B8F6C4BA47B12.quest_subtitle: "Suivre les commandes de loin"
 	quest.1B3B8F6C4BA47B12.title: "Le moniteur sans fil"
 	quest.1B47B68E9BC437FC.quest_desc: ["Un loup apprivoisé peut apprendre bien plus que s'asseoir : avec un peu de dressage, il devient un vrai compagnon."]
 	quest.1B47B68E9BC437FC.quest_subtitle: "Un loup qui apprend"
 	quest.1B47B68E9BC437FC.title: "Le meilleur ami"
-	quest.1B52FB8B2F385557.quest_desc: ["Les créatures du royaume du soir en lâchent une chacune. Trois des cristaux d'appel de Mortum en demandent."]
-	quest.1B52FB8B2F385557.quest_subtitle: "Pour les cristaux"
-	quest.1B52FB8B2F385557.title: "Âmes d'Apalachia"
 	quest.1B6556099C23CECB.quest_desc: ["Rien que des archers. Le plus court chemin est rarement le bon."]
 	quest.1B6556099C23CECB.quest_subtitle: "Un toit ne serait pas du luxe"
 	quest.1B6556099C23CECB.title: "Pluie de flèches"
@@ -1073,9 +1070,6 @@
 	quest.1C80EFD08F0A0FE4.quest_desc: ["Le fourneau d'or, garni de diamants : un cran de plus en vitesse. L'émeraude vient ensuite."]
 	quest.1C80EFD08F0A0FE4.quest_subtitle: "Or, puis diamant"
 	quest.1C80EFD08F0A0FE4.title: "Le fourneau de diamant"
-	quest.1C8A6D7DBBD8602B.quest_desc: ["Le basilic, le cadillion de Mortum et l'archer crépusculaire chassent dans le noir. Ce dernier vise juste : ne restez pas à découvert."]
-	quest.1C8A6D7DBBD8602B.quest_subtitle: "Basilic, cadillion, archer"
-	quest.1C8A6D7DBBD8602B.title: "Les chasseurs de minuit"
 	quest.1C948C706FE8BF58.quest_desc: ["L'alliage renforcé s'infuse désormais avec ce qu'Eden a de plus précieux. Il compte parmi les composants de la clé, et ouvre les machines d'élite."]
 	quest.1C948C706FE8BF58.quest_subtitle: "L'élite de Mekanism"
 	quest.1C948C706FE8BF58.title: "Alliage renforcé"
@@ -1130,6 +1124,9 @@
 	quest.1E4B07CE2BEF41F5.quest_desc: ["Des fées servantes rôdent dans le monde, jamais dans le Nether ni l'End. Vaincues, elles laissent des points spirituels, que l'autel consomme."]
 	quest.1E4B07CE2BEF41F5.quest_subtitle: "Des fées dans la nuit"
 	quest.1E4B07CE2BEF41F5.title: "Points spirituels"
+	quest.1E65D82149D69C07.quest_desc: ["Des ruines de portail se dressent dans les plaines, savanes, déserts, forêts, jungles et terres froides : seulement dans les terres encore jamais parcourues. Leur cadre de voidstone attend d'être réparé."]
+	quest.1E65D82149D69C07.quest_subtitle: "Une porte brisée"
+	quest.1E65D82149D69C07.title: "Les ruines du portail"
 	quest.1E69576F97EF96DA.quest_desc: ["Un premier échange, et la Reine vous confie ses désirs. Chacun exaucé rapporte une bouteille de gelée royale, qu'elle aime plus que tout.", "", "Ses récompenses d'un acte pas encore ouvert sortent scellées."]
 	quest.1E69576F97EF96DA.quest_subtitle: "Un premier échange"
 	quest.1E69576F97EF96DA.title: "Le Désir de la Reine"
@@ -1154,15 +1151,12 @@
 	quest.1EDED32555BE06F7.quest_desc: ["Il vous suit, ramasse ce qui traîne et fond vos minerais. Le mineur numérique en réclame un dans sa recette : faites-en deux."]
 	quest.1EDED32555BE06F7.quest_subtitle: "Un compagnon de métal"
 	quest.1EDED32555BE06F7.title: "Robit"
-	quest.1F06D22684CD6335.quest_desc: ["Le golem d'Apalachia porte parfois des graines de glowbone ; ses voisins, une viande enrichie."]
-	quest.1F06D22684CD6335.quest_subtitle: "Tomos, cadillions, golems"
-	quest.1F06D22684CD6335.title: "Les bêtes du soir"
+	quest.1EF7C5C0CCCEA405.quest_desc: ["Complétez le cadre de voidstone, puis frappez-le de l'orbe : le portail s'ouvre. Il se bâtit dans toute dimension, mène aux mêmes coordonnées dans Starlight, et un portail de retour vous y attend. L'orbe se fabrique aussi, avec des éclats de cristal bleu de Starlight."]
+	quest.1EF7C5C0CCCEA405.quest_subtitle: "La clé des étoiles"
+	quest.1EF7C5C0CCCEA405.title: "L'Orb of Prophecy"
 	quest.1F06E1D4E8473885.quest_desc: ["Posé au-dessus d'un bassin, il mélange ce qu'on y jette. Certaines recettes veulent de la chaleur sous le bassin : gardez-le en tête pour plus tard."]
 	quest.1F06E1D4E8473885.quest_subtitle: "Un fouet sur un bassin"
 	quest.1F06E1D4E8473885.title: "Le mixeur mécanique"
-	quest.1F4017D5A8102DE8.quest_desc: ["Tout ce qui vit à Skythern en lâche une. Le cristal d'appel de base en prend cinq, et trois des six cristaux des maîtres une de plus."]
-	quest.1F4017D5A8102DE8.quest_subtitle: "La matière des cristaux"
-	quest.1F4017D5A8102DE8.title: "Âmes de Skythern"
 	quest.1F4E91B1F283A35B.quest_desc: ["Ils marchent depuis la dernière glaciation. Le rang se referme dès qu'un homme tombe."]
 	quest.1F4E91B1F283A35B.quest_subtitle: "Une armée qui ne dort plus"
 	quest.1F4E91B1F283A35B.title: "La garde de l'Effroi"
@@ -1316,8 +1310,8 @@
 	quest.23062C5B28662466.quest_desc: ["Le cœur d'Eden jeté dans la flamme divine la change en flamme sauvage ; une horloge figée en début d'après-midi en fait la faille de Wildwood.", "", "Un cœur ne sert qu'une fois, et la clé en veut un aussi : il faudra peut-être réveiller le gardien deux fois."]
 	quest.23062C5B28662466.quest_subtitle: "Vers Wildwood"
 	quest.23062C5B28662466.title: "La flamme sauvage"
-	quest.230B325164BA4CF9.quest_desc: ["Le mégalithe et le golem de Skythern se voient de loin. Le mégalithe laisse parfois des graines de fleur du ciel."]
-	quest.230B325164BA4CF9.quest_subtitle: "Mégalithe et golem"
+	quest.230B325164BA4CF9.quest_desc: ["Sept colosses dorment dans des forteresses nées dans les terres encore jamais parcourues. Un œil fabriqué guide vers chacune : Eye of Flame, of Monstrous, of Mech, of Abyss, of Desert, of Curse, of Storm."]
+	quest.230B325164BA4CF9.quest_subtitle: "Sept forteresses"
 	quest.230B325164BA4CF9.title: "Les colosses"
 	quest.23176E8FDC113D47.quest_desc: ["Un villageois sous verre, de la lave et de la pierre : un golem de fer y naît et y tombe, encore et encore. Du fer sans mine."]
 	quest.23176E8FDC113D47.quest_subtitle: "Un golem qui naît sans fin"
@@ -1358,6 +1352,9 @@
 	quest.23D6CFB7DBFB3C01.quest_desc: ["La plus lourde des masses de Vethea. Elle broie les objets comme les autres, et le reste aussi."]
 	quest.23D6CFB7DBFB3C01.quest_subtitle: "Une masse pour les gouverner"
 	quest.23D6CFB7DBFB3C01.title: "La masse de Karos"
+	quest.23DF75B9396263C0.quest_desc: ["Le Golem laisse une Oxidized Alloy Furnace et des lingots oxydés ; passés au haut fourneau, ils donnent le golem steel. Gardez la fournaise : elle forge aussi l'unrealium."]
+	quest.23DF75B9396263C0.quest_subtitle: "L'alliage de la forge"
+	quest.23DF75B9396263C0.title: "Golem steel"
 	quest.23F2F7CF8827E8B9.quest_desc: ["Le squelette des blocs du réseau. Il compte aussi comme composant de machine pour la Clé du Nether."]
 	quest.23F2F7CF8827E8B9.quest_subtitle: "Huit fers et une pierre"
 	quest.23F2F7CF8827E8B9.title: "Le boîtier de machine"
@@ -1376,9 +1373,6 @@
 	quest.2449F02A797F7448.quest_desc: ["Trois cent quatre-vingt-dix créatures, deux sur trois de celles que connaît le Guide. Sous le soleil, il ne vous reste presque rien à découvrir. Sous l'eau, en revanche..."]
 	quest.2449F02A797F7448.quest_subtitle: "390 créatures"
 	quest.2449F02A797F7448.title: "Le Grand Bestiaire"
-	quest.246E61091F2FA453.quest_desc: ["L'arcanium brut se cache dans le dédale, souvent derrière des portes fermées : Kazari vend leurs clés. Un extracteur nourri d'un collecteur en tire le métal."]
-	quest.246E61091F2FA453.quest_subtitle: "Le métal du dédale"
-	quest.246E61091F2FA453.title: "L'arcanium"
 	quest.249A7E3DA25D1637.quest_desc: ["Le sculk a appris à construire. Marchez doucement."]
 	quest.249A7E3DA25D1637.quest_subtitle: "Dans les Abîmes"
 	quest.249A7E3DA25D1637.title: "Le laboratoire infesté"
@@ -1427,7 +1421,7 @@
 	quest.25A12E8D6B50349D.quest_desc: ["Des cercles disposés en polygone, d'autres posés dedans : la coupe abat ses maux sur tout ce qui s'y trouve. Le nombre de cercles intérieurs décide des maux."]
 	quest.25A12E8D6B50349D.quest_subtitle: "La coupe du ciel"
 	quest.25A12E8D6B50349D.title: "Le Graal"
-	quest.25BABAB53A46C032.quest_desc: ["Un monde de lumière dorée, où tout semble paisible. Tout ne l'est pas.", "", "Une pierre divine jetée au feu, puis une horloge réglée sur midi, ouvrent une première faille ; le guide en dit plus."]
+	quest.25BABAB53A46C032.quest_desc: ["Un monde de lumière dorée, où tout semble paisible. Tout ne l'est pas.", "", "Une pierre divine, une âme ou un cœur d'Eden jetés au feu en font une flamme divine ; une horloge jetée dedans vers midi ouvre une faille juste au-dessus. Il faut y rester quelques secondes, et elle se referme vite sans obsidienne brillante autour ; le guide en dit plus."]
 	quest.25BABAB53A46C032.quest_subtitle: "Le premier royaume de lumière"
 	quest.25BABAB53A46C032.title: "Eden"
 	quest.25C7788D2192E512.quest_desc: ["Ses chercheurs explorent trois branches : civile, militaire, technique. Chaque recherche coûte des objets et du temps, et beaucoup de bâtiments en dépendent : scierie, forge, hôpital, cimetière..."]
@@ -1472,6 +1466,9 @@
 	quest.265D1466B5048F06.quest_desc: ["On le croyait disparu. Il pense sans doute la même chose de vous."]
 	quest.265D1466B5048F06.quest_subtitle: "Cœlacanthe"
 	quest.265D1466B5048F06.title: "Le fossile vivant"
+	quest.26719E602E748CDF.quest_desc: ["Un jardin maudit en labyrinthe, un par région de 512 blocs. En son cœur dort la Lunar Monstrosity."]
+	quest.26719E602E748CDF.quest_subtitle: "Un dédale de ronces"
+	quest.26719E602E748CDF.title: "Le Cursed Garden"
 	quest.2674B58579FBB818.quest_desc: ["Au fond, une lumière n'est jamais une bonne nouvelle."]
 	quest.2674B58579FBB818.quest_subtitle: "Baudroie et poisson-vipère"
 	quest.2674B58579FBB818.title: "Des lumières dans le noir"
@@ -1595,9 +1592,6 @@
 	quest.2A4E5CF6238BBA0A.quest_desc: ["Une créature enfermée dans l'outil, de l'essence, et le duplicateur en fait naître des copies. Une gemme d'Eden dans sa recette : il attend l'acte III."]
 	quest.2A4E5CF6238BBA0A.quest_subtitle: "Copie conforme"
 	quest.2A4E5CF6238BBA0A.title: "Duplicateur de mobs"
-	quest.2A80CB69C7E21890.quest_desc: ["Densos et Reyvor, Karot, Soul Fiend, Twilight Demon, Vamacheron. Qui les aura tous vaincus ?"]
-	quest.2A80CB69C7E21890.quest_subtitle: "Facultatif"
-	quest.2A80CB69C7E21890.title: "Les six maîtres"
 	quest.2A81B82026B4E027.quest_desc: ["Sans tête, il irait sans doute encore plus vite."]
 	quest.2A81B82026B4E027.quest_subtitle: "Et des œufs en prime"
 	quest.2A81B82026B4E027.title: "Courir comme un poulet"
@@ -1619,9 +1613,6 @@
 	quest.2B5C09BA00C4FC80.quest_desc: ["Une tête de dragon couronne l'étagère de l'End : 100 d'éterna. Aucune table ne va plus haut."]
 	quest.2B5C09BA00C4FC80.quest_subtitle: "Le sommet"
 	quest.2B5C09BA00C4FC80.title: "L'étagère draconique"
-	quest.2B82871E2E1D3C70.quest_desc: ["Plus fort que le cori faible d'Eden, moins que le gardien de Skythern. Une bonne mesure avant d'affronter ce dernier."]
-	quest.2B82871E2E1D3C70.quest_subtitle: "Le cadet du gardien"
-	quest.2B82871E2E1D3C70.title: "Le cori avancé"
 	quest.2B8F4D3FFF5B6056.quest_desc: ["Trois bâtons et du papier. C'est lui qui éveille un sanctuaire."]
 	quest.2B8F4D3FFF5B6056.quest_subtitle: "Un bâton de papier"
 	quest.2B8F4D3FFF5B6056.title: "Le gohei"
@@ -1748,9 +1739,6 @@
 	quest.2F0B1CDE736E4C6B.quest_desc: ["Œil, œil, or : tenez le regard d'une créature et elle se fige. Un joueur se libère en détournant les yeux ; un boss ne se laisse jamais lier."]
 	quest.2F0B1CDE736E4C6B.quest_subtitle: "Les yeux mystiques"
 	quest.2F0B1CDE736E4C6B.title: "Le regard qui lie"
-	quest.2F142AD9B6D51683.quest_desc: ["Dans les dunes se dressent les restes d'un ancien portail d'Arcana. Le dédale n'a pas toujours été si fermé."]
-	quest.2F142AD9B6D51683.quest_subtitle: "Un repère dans les dunes"
-	quest.2F142AD9B6D51683.title: "Un portail en ruine"
 	quest.2F36C86ADCDC1574.quest_desc: ["Cuivre et chaîne. Enchantée, à la table ou chez le dresseur d'un village, puis passée au cou d'une bête apprivoisée, elle lui donne ses dons : vitesse, santé, flair des minerais, retour au maître..."]
 	quest.2F36C86ADCDC1574.quest_subtitle: "Des enchantements pour les bêtes"
 	quest.2F36C86ADCDC1574.title: "La plaque de collier"
@@ -1766,6 +1754,9 @@
 	quest.2FAC692513C70172.quest_desc: ["Un boss de l'acte est tombé : cette boussole trouve les structures du monde où vous êtes. Chaque recherche coûte deux niveaux d'expérience (trois pour les cités antiques, les manoirs, les forteresses et les antres de boss) ; elle s'use en huit recherches et se répare avec une boussole."]
 	quest.2FAC692513C70172.quest_subtitle: "Après un premier boss"
 	quest.2FAC692513C70172.title: "La boussole de l'explorateur"
+	quest.2FBD9E4CEF4A4023.quest_desc: ["Le métal de base de Starlight, dans les minerais de grimstone, de voidstone, de glace et de boue nocturne. Viennent ensuite le starlit diamond, le golem steel et l'unrealium."]
+	quest.2FBD9E4CEF4A4023.quest_subtitle: "Le fer du crépuscule"
+	quest.2FBD9E4CEF4A4023.title: "Deepsilver"
 	quest.2FD783D3716EA034.quest_desc: ["Le module de portée maximale, un bloc de diamant et une pelle : une foreuse qui creuse une zone entière d'un coup. Elle boit l'énergie : un chargeur Infinity la remplit."]
 	quest.2FD783D3716EA034.quest_subtitle: "Creuser large"
 	quest.2FD783D3716EA034.title: "Perceuse Infinity"
@@ -1853,9 +1844,6 @@
 	quest.328A3F7CEDD7D292.quest_desc: ["Au large, en eau profonde, quelque chose tourne sous vos pieds. Trois dents et deux bâtons de prismarine font un trident."]
 	quest.328A3F7CEDD7D292.quest_subtitle: "Grand requin blanc"
 	quest.328A3F7CEDD7D292.title: "Un plus gros bateau"
-	quest.329ED9D645BB7BDB.quest_desc: ["Des tombes, un sanctuaire, une hutte et les traces d'un portail : même ici, quelqu'un est venu avant vous."]
-	quest.329ED9D645BB7BDB.quest_subtitle: "Même ici"
-	quest.329ED9D645BB7BDB.title: "Les tombes de Mortum"
 	quest.32B75BBDABFF1039.quest_desc: ["Une épée mythique, d'une origine vraiment inconnue."]
 	quest.32B75BBDABFF1039.quest_subtitle: "Facultatif"
 	quest.32B75BBDABFF1039.title: "Lame du dragon"
@@ -1979,9 +1967,6 @@
 	quest.361CB131238ADEC1.quest_desc: ["Il bondit pour exploser, et explose encore en mourant : dès qu'il s'effondre, reculez de vingt pas.", "", "L'œuf qu'il laisse est plus gentil que lui."]
 	quest.361CB131238ADEC1.quest_subtitle: "Creeper mutant"
 	quest.361CB131238ADEC1.title: "La bombe vivante"
-	quest.36498EE835AAA5F3.quest_desc: ["Des armures vides qui savent très bien se battre. Ne cherchez pas le point faible : cherchez le bruit."]
-	quest.36498EE835AAA5F3.quest_subtitle: "Au pas, et en silence"
-	quest.36498EE835AAA5F3.title: "La légion enchantée"
 	quest.3664800CD0EE3141.quest_desc: ["La table dépasse ici le niveau 30 du jeu, et certains enchantements ne se montrent qu'au-delà.", "", "Sa force suit l'acte : 45 sur la Terre, 65 au Nether, 75 dans les royaumes, 80 dans les royaumes profonds, 100 dans l'End."]
 	quest.3664800CD0EE3141.quest_subtitle: "Une table sans plafond"
 	quest.3664800CD0EE3141.title: "Au-delà de trente"
@@ -1994,6 +1979,9 @@
 	quest.369347BC7D037B10.quest_desc: ["Il change vos effets en leurs versions monstrueuses. Votre estomac aussi."]
 	quest.369347BC7D037B10.quest_subtitle: "Tous les péchés à la fois"
 	quest.369347BC7D037B10.title: "Le burger monstrueux"
+	quest.36C3883820D8F6EA.quest_desc: ["Assis contre le mur des ruines, il pare tous les coups : parlez-lui pour le défier. Il bondit, tire des volées de flèches, dresse un hexagone de boules de feu et mange pour se soigner ; interrompez son repas."]
+	quest.36C3883820D8F6EA.quest_subtitle: "Le gardien de la porte"
+	quest.36C3883820D8F6EA.title: "The Gatekeeper"
 	quest.36E0D359FA1C91DB.quest_desc: ["Dix cœurs de plus et la force la plus haute, forgés avec la calorite des planètes. Le sommet de ce que la terre peut donner à un corps."]
 	quest.36E0D359FA1C91DB.quest_subtitle: "Défi : vie V et force III"
 	quest.36E0D359FA1C91DB.title: "Les augments ultimes"
@@ -2009,9 +1997,6 @@
 	quest.37099F01BA642E87.quest_desc: ["Lunarien corrompu et rampeur des étoiles sur la Lune, raptor sur Mars, mogler, creeper sulfurique et pygro zombifié sur Vénus, bélier glacian sur Glacio : un de chaque, pour le tableau de chasse."]
 	quest.37099F01BA642E87.quest_subtitle: "Défi : une créature de chaque monde"
 	quest.37099F01BA642E87.title: "Le bestiaire des étoiles"
-	quest.373DF568B1B1E7FD.quest_desc: ["Des sanctuaires, un bâtiment, des troncs tombés et les morceaux d'un portail. Quelques coffres gardent encore des outils de Skythern."]
-	quest.373DF568B1B1E7FD.quest_subtitle: "Et les morceaux d'un portail"
-	quest.373DF568B1B1E7FD.title: "Les sanctuaires du ciel"
 	quest.37400E61DAA945A1.quest_desc: ["Un bloc de supremium, de la poudre du savoir, et les quatre éléments dans leurs récipients : le supremium s'éveille. Il refait les outils et l'armure de supremium au-dessus de tout."]
 	quest.37400E61DAA945A1.quest_subtitle: "Les quatre éléments réunis"
 	quest.37400E61DAA945A1.title: "Le supremium éveillé"
@@ -2057,7 +2042,7 @@
 	quest.3896FF01F1B1A1FF.quest_desc: ["La tanière des chasseurs, celle des traqueurs, celle des défenseurs au fond du froid : entrez dans chacune, et ressortez-en."]
 	quest.3896FF01F1B1A1FF.quest_subtitle: "Défi : chez les Wilden"
 	quest.3896FF01F1B1A1FF.title: "Les trois tanières"
-	quest.389D03C60DA29235.quest_desc: ["Le Warden tué de votre main lâche un éclat d'os ; deux éclats, un éclat d'écho et du cuivre font un lingot de sculkium. Ses outils et son armure attendront les gemmes de Skythern."]
+	quest.389D03C60DA29235.quest_desc: ["Le Warden tué de votre main lâche un éclat d'os ; deux éclats, un éclat d'écho et du cuivre font un lingot de sculkium. Ses outils et son armure attendront l'acte IV : gemmes de Skythern ou starlit diamonds."]
 	quest.389D03C60DA29235.quest_subtitle: "Les os du gardien"
 	quest.389D03C60DA29235.title: "Le sculkium"
 	quest.38E1BBF18E722E18.quest_desc: ["Un cochon ou un hoglin abattu au couteau laisse parfois un jambon. Au fumoir, il devient jambon fumé, bien plus nourrissant."]
@@ -2195,7 +2180,7 @@
 	quest.3C68A664F03BB8B8.quest_desc: ["La baguette de commandement leur dit de suivre, de garder ou d'errer ; d'autres baguettes les invoquent ou les rappellent."]
 	quest.3C68A664F03BB8B8.quest_subtitle: "Commander l'escouade"
 	quest.3C68A664F03BB8B8.title: "Les baguettes"
-	quest.3C922F16D6891588.quest_desc: ["Une faille ne dure pas. Un cadre de blocs d'Eden (neuf morceaux chacun), de la forme d'un portail du Nether, s'ouvre pour de bon quand on jette au feu en son creux une pierre divine ou une âme d'Eden.", "", "Un grand ouvrage, à mener à trois."]
+	quest.3C922F16D6891588.quest_desc: ["Une faille ne dure pas. Un cadre de blocs d'Eden (neuf morceaux chacun), de la forme d'un portail du Nether, s'ouvre pour de bon quand on jette au feu en son creux une pierre divine, une âme ou un cœur d'Eden, ou qu'on le touche d'une horloge vers midi.", "", "Un grand ouvrage, à mener à trois."]
 	quest.3C922F16D6891588.quest_subtitle: "Défi : le portail d'Eden"
 	quest.3C922F16D6891588.title: "Un chemin permanent"
 	quest.3C99A9FFB1FC8EE3.quest_desc: ["Au cœur d'une terre sacrée, une chapelle garde un autel. Ce qu'on y sacrifie appelle quelqu'un de très lumineux."]
@@ -2213,7 +2198,7 @@
 	quest.3CDF2A2ECC2A8B35.quest_desc: ["Huit fragments draconiques autour d'un œuf : une coquille de dragon, vide. Le souffle du dragon la réveille, et la ruche légendaire n'est plus loin."]
 	quest.3CDF2A2ECC2A8B35.quest_subtitle: "Un dragon qui n'éclora pas"
 	quest.3CDF2A2ECC2A8B35.title: "L'œuf inactif"
-	quest.3CF63A503578481F.quest_desc: ["Un golem aux douze améliorations, vingt-quatre golems invoqués d'un coup, un Warden vaincu par un golem."]
+	quest.3CF63A503578481F.quest_desc: ["Un golem aux douze améliorations, un Warden vaincu par un golem, et vingt-quatre golems sortis d'un seul geste : rangés dans leurs Golem Holders, puis tous libérés de l'inventaire par la Summon Wand (Maj + clic droit). Des golems déjà posés ne comptent pas."]
 	quest.3CF63A503578481F.quest_subtitle: "Merveille des golems"
 	quest.3CF63A503578481F.title: "L'armée de métal"
 	quest.3CF77424D6D313CA.quest_desc: ["Frappez la boule de feu d'un ghast au bon moment : elle repart d'où elle vient. Rien n'humilie mieux un ghast."]
@@ -2315,9 +2300,6 @@
 	quest.3F87BCF85619F3DB.quest_desc: ["Les araignées de l'enfer et les wildfires du Nether portent des éclats en fusion : neuf font une pierre, huit pierres un plastron."]
 	quest.3F87BCF85619F3DB.quest_subtitle: "La pierre en fusion"
 	quest.3F87BCF85619F3DB.title: "Armure infernale"
-	quest.3F9CE649B1431897.quest_desc: ["Les ombres de Mortum en lâchent une chacune. Cinq des six cristaux des maîtres en demandent ; celui de Vamacheron, quatre à lui seul."]
-	quest.3F9CE649B1431897.quest_subtitle: "Le prix des maîtres"
-	quest.3F9CE649B1431897.title: "Âmes de Mortum"
 	quest.3FA2E85F00D62311.quest_desc: ["Dissipez une sorcière à moitié morte : il en reste un éclat. Le charme, posé sur un chaudron, y installe une Wixie qui fabrique ce que vous lui montrez avec les coffres voisins, potions comprises. Son charme demande un alambic : le Nether d'abord."]
 	quest.3FA2E85F00D62311.quest_subtitle: "L'artisane du chaudron"
 	quest.3FA2E85F00D62311.title: "La Wixie"
@@ -2336,9 +2318,6 @@
 	quest.3FE95EA26855BB98.quest_desc: ["Sous certaines dunes, le sable remue tout seul. Mieux vaut ne pas rester immobile."]
 	quest.3FE95EA26855BB98.quest_subtitle: "Facultatif"
 	quest.3FE95EA26855BB98.title: "Le Ver des sables"
-	quest.3FF1C07F3B550E96.quest_desc: ["Ils ont eu très longtemps pour y penser."]
-	quest.3FF1C07F3B550E96.quest_subtitle: "Personne ne devait les rouvrir"
-	quest.3FF1C07F3B550E96.title: "Les oubliettes"
 	quest.4031188BD24CDFAD.quest_desc: ["Des chaînes, et des murets d'os de dragon pour les attacher : un dragon sauvage, enchaîné devant l'ouverture d'une forge, la souffle comme un dragon apprivoisé. Un muret de pierre ne le retiendrait pas."]
 	quest.4031188BD24CDFAD.quest_subtitle: "Une forge sans dragon à soi"
 	quest.4031188BD24CDFAD.title: "Enchaîner un dragon"
@@ -2372,8 +2351,8 @@
 	quest.40C3C25A40E885EA.quest_desc: ["Un manche, une lame de silex ou de métal : le couteau tire des herbes de la paille, des bêtes des morceaux de choix, et tranche tout sur la planche."]
 	quest.40C3C25A40E885EA.quest_subtitle: "L'outil du cuisinier"
 	quest.40C3C25A40E885EA.title: "Le couteau"
-	quest.40C3E073283CB420.quest_desc: ["La meilleure armure d'essence avant l'éveil. Elle accepte les augments les plus forts, ceux que les royaumes profonds ont ouverts."]
-	quest.40C3E073283CB420.quest_subtitle: "Le palier de Skythern"
+	quest.40C3E073283CB420.quest_desc: ["La meilleure armure d'essence avant l'éveil. Elle accepte les augments les plus forts, ceux que l'acte IV a ouverts."]
+	quest.40C3E073283CB420.quest_subtitle: "Le palier de l'acte IV"
 	quest.40C3E073283CB420.title: "Armure de supremium"
 	quest.40D18DB3DBC58F4F.quest_desc: ["L'armure divine entière, et chaque outil divin. Il y faut beaucoup d'éclats, donc beaucoup de boss."]
 	quest.40D18DB3DBC58F4F.quest_subtitle: "Défi : tout l'équipement divin"
@@ -2486,6 +2465,9 @@
 	quest.436C7286624CEC80.quest_desc: ["Les pillards l'ont volé à quelqu'un de plus fort qu'eux. Vous, par exemple."]
 	quest.436C7286624CEC80.quest_subtitle: "Gant de puissance"
 	quest.436C7286624CEC80.title: "Une bonne droite"
+	quest.4391747EEA5886B3.quest_desc: ["Leur roi n'a jamais quitté sa cellule. Il attendait de la visite."]
+	quest.4391747EEA5886B3.quest_subtitle: "Le froid garde mieux que les murs"
+	quest.4391747EEA5886B3.title: "La prison des draugrs"
 	quest.43A3F1B0A51A0775.quest_desc: ["Avec l'alliage renforcé, les circuits d'élite : usines, câbles et cubes du palier suivant. Il compte parmi les composants de la clé."]
 	quest.43A3F1B0A51A0775.quest_subtitle: "Des machines plus rapides"
 	quest.43A3F1B0A51A0775.title: "Circuit d'élite"
@@ -2525,9 +2507,6 @@
 	quest.4498F6EB61F4BC9B.quest_desc: ["Elle récolte les cultures mûres devant elle et replante les graines. Le champ se garde tout seul."]
 	quest.4498F6EB61F4BC9B.quest_subtitle: "Récolter en douceur"
 	quest.4498F6EB61F4BC9B.title: "La moissonneuse"
-	quest.44B36420BE4CD1CC.quest_desc: ["Le gardien de Skythern flotte dans un donjon de son royaume ; un morceau de Skythern le réveille. Vaincu, il laisse le cœur de Skythern : un des butins qui forgent la clé, et la faille de Mortum."]
-	quest.44B36420BE4CD1CC.quest_subtitle: "Gardien de Skythern"
-	quest.44B36420BE4CD1CC.title: "Experienced Cori"
 	quest.44CF67522BD181D7.quest_desc: ["Les morceaux de Mortum font la plus solide des armures de royaume. La nuit éternelle se mérite."]
 	quest.44CF67522BD181D7.quest_subtitle: "Le noir de la nuit"
 	quest.44CF67522BD181D7.title: "Armure de Mortum"
@@ -2546,9 +2525,9 @@
 	quest.45F32CDC73DA4E59.quest_desc: ["Des briques et du fer autour d'un feu de camp. La marmite et la poêle y chauffent comme sur un feu, et l'on peut griller ce qu'on pose dessus."]
 	quest.45F32CDC73DA4E59.quest_subtitle: "Un feu bien tenu"
 	quest.45F32CDC73DA4E59.title: "Le fourneau"
-	quest.45F9B0BAD723D76E.quest_desc: ["La Clé du Crépuscule a été tournée : quatre royaumes plus durs s'ouvrent. Trois s'enchaînent comme les précédents, le cœur du gardien de l'un ouvrant la faille du suivant. Le quatrième, Arcana, est un dédale à part.", "", "Battez un gardien d'Apalachia, de Skythern ou de Mortum, forgez la &6Clé de l'End&r : elle ouvrira l'acte suivant à tout le serveur."]
-	quest.45F9B0BAD723D76E.quest_subtitle: "Plus loin que le crépuscule"
-	quest.45F9B0BAD723D76E.title: "Les royaumes profonds"
+	quest.45F9B0BAD723D76E.quest_desc: ["La Clé du Crépuscule a été tournée. Deux voies s'ouvrent : Starlight, une dimension au crépuscule éternel derrière les ruines d'un portail gardé, et les colosses de Cataclysm, endormis dans sept forteresses du monde.", "", "Battez un boss de l'une ou de l'autre et forgez la &6Clé de l'End&r : elle ouvrira l'acte suivant à tout le serveur. Les royaumes de DivineRPG restent ouverts, sans obligation."]
+	quest.45F9B0BAD723D76E.quest_subtitle: "Après le crépuscule"
+	quest.45F9B0BAD723D76E.title: "L'autre ciel"
 	quest.4605D4A9E67EACDC.quest_desc: ["Les colis filent sur la chaîne roulante ; le crapaud les happe au passage et les range chez lui. Tout un réseau se tisse ainsi d'un bout à l'autre de la base."]
 	quest.4605D4A9E67EACDC.quest_subtitle: "Attrapé au vol"
 	quest.4605D4A9E67EACDC.title: "Le crapauport"
@@ -2561,9 +2540,6 @@
 	quest.4667F6B8502C0E23.quest_desc: ["De l'alliage appliqué sur du bois écorcé : le boîtier qui abrite presses, mixeurs et ventilateurs."]
 	quest.4667F6B8502C0E23.quest_subtitle: "La première carcasse"
 	quest.4667F6B8502C0E23.title: "Le boîtier d'andésite"
-	quest.4697A55EF01F4C92.quest_desc: ["Prisonniers, chiens de la mort et deathcryx hantent les couloirs. Comme tous les habitants du dédale, ils lâchent des fragments de collecteur."]
-	quest.4697A55EF01F4C92.quest_subtitle: "Prisonniers et chiens"
-	quest.4697A55EF01F4C92.title: "Les captifs"
 	quest.46A25C2453B58715.quest_desc: ["Lent, immense, rancunier. Ne restez pas sous ses poings."]
 	quest.46A25C2453B58715.quest_subtitle: "Il dormait si bien"
 	quest.46A25C2453B58715.title: "Le Colosse moussu"
@@ -2798,10 +2774,7 @@
 	quest.4C500363AACE0E37.quest_desc: ["Ses mineurs partent en expédition et rapportent les matières du Nether, sans que personne franchisse le portail. La recherche « Ouvrir le Nether » demande trois blocs de roche noire dorée ; le bloc du bâtiment, ici, un bâton de blaze."]
 	quest.4C500363AACE0E37.quest_subtitle: "Des expéditions sans portail"
 	quest.4C500363AACE0E37.title: "La mine du Nether"
-	quest.4C652D8F693D40E1.quest_desc: ["Une maison, un sanctuaire, des piliers et les restes d'un portail : quelqu'un a vécu ici avant que le soir ne tombe pour de bon."]
-	quest.4C652D8F693D40E1.quest_subtitle: "Un sanctuaire, des piliers"
-	quest.4C652D8F693D40E1.title: "Les ruines du soir"
-	quest.4C70FFA569F9B876.quest_desc: ["L'alliage atomique s'infuse désormais à partir d'une gemme de Skythern. Il compte parmi les composants de la clé, et ouvre les machines ultimes."]
+	quest.4C70FFA569F9B876.quest_desc: ["L'alliage atomique s'infuse désormais à partir d'un starlit diamond de Starlight, ou d'une gemme de Skythern ou de Mortum. Il compte parmi les composants de la clé, et ouvre les machines ultimes."]
 	quest.4C70FFA569F9B876.quest_subtitle: "L'ultime de Mekanism"
 	quest.4C70FFA569F9B876.title: "Alliage atomique"
 	quest.4C78CA6907B54234.quest_desc: ["La lave refroidie par l'eau sucrée donne une pierre infusée de sucre ; avec de la poudre, elle fait un canon qu'on charge d'abeilles et qui les tire sur vos ennemis."]
@@ -2879,7 +2852,7 @@
 	quest.4E90C7419943F1FC.quest_desc: ["Le même voyage, sans cadre : une fréquence en mémoire, et vous voilà rentré."]
 	quest.4E90C7419943F1FC.quest_subtitle: "Rentrer d'un clic"
 	quest.4E90C7419943F1FC.title: "Téléporteur portable"
-	quest.4E960DF6547CED82.quest_desc: ["Trois apports forgent la clé, avec deux yeux de l'Ender : - le butin d'un gardien : cœur d'Apalachia, de Skythern ou de Mortum ; - un composant : circuit ultime, alliage atomique ou condensateur spirited ; - deux productions : essence de supremium, glowbone rose ou fleur du ciel.", "", "Tournée d'un clic droit, elle ouvre l'End à tout le serveur, joueurs absents compris."]
+	quest.4E960DF6547CED82.quest_desc: ["Trois apports forgent la clé, avec deux yeux de l'Ender : - le butin d'un boss : lingot d'ignitium, Monstrous Horn, bloc de witherite, Tidal Claws, Sandstorm in a Bottle, lingot de cursium, Essence of the Storm, Crescent Pendant ou garniture Forge du Starlight Golem (les cœurs de DivineRPG comptent aussi) ; - un composant : circuit ultime, alliage atomique ou condensateur spirited ; - deux productions : essence de supremium, lunar berries, glowbone rose ou fleur du ciel.", "", "Tournée d'un clic droit, elle ouvre l'End à tout le serveur, joueurs absents compris."]
 	quest.4E960DF6547CED82.quest_subtitle: "Fin de l'acte IV"
 	quest.4E960DF6547CED82.title: "La Clé de l'End"
 	quest.4EB8413DC045739C.quest_desc: ["Dans le désert, le sable ondule : un ver chasse dessous. Sa langue vous happe de loin. On dit qu'il raffole de la TNT."]
@@ -2912,6 +2885,9 @@
 	quest.4F7BA5D334243F4F.quest_desc: ["Parfois la ligne remonte une caisse. Posez-la, puis ouvrez-la : chaque contrée a la sienne, et son butin."]
 	quest.4F7BA5D334243F4F.quest_subtitle: "Facultatif : ouvrez-la"
 	quest.4F7BA5D334243F4F.title: "Une caisse du vide"
+	quest.4F7C9405281B05FA.quest_desc: ["Une acropole des océans chauds mène au repaire de Scylla, jusque dans le ciel de l'orage."]
+	quest.4F7C9405281B05FA.quest_subtitle: "L'Acropolis"
+	quest.4F7C9405281B05FA.title: "Scylla"
 	quest.4F8C0984A4D7EE97.quest_desc: ["À ce niveau, une horde hésite avant d'approcher."]
 	quest.4F8C0984A4D7EE97.quest_subtitle: "Tourelle élite"
 	quest.4F8C0984A4D7EE97.title: "Le rempart"
@@ -3098,7 +3074,7 @@
 	quest.54DEE3F401C0D2D0.quest_desc: ["Qui vous frappe s'embrase, et vous ne craignez plus le feu un moment."]
 	quest.54DEE3F401C0D2D0.quest_subtitle: "Pendentif de flammes"
 	quest.54DEE3F401C0D2D0.title: "Cœur ardent"
-	quest.54E3194878A7EECE.quest_desc: ["Le supremium de Skythern ouvre les pierres précieuses. Une récolte vaut désormais une expédition."]
+	quest.54E3194878A7EECE.quest_desc: ["Le supremium de l'acte IV ouvre les pierres précieuses. Une récolte vaut désormais une expédition."]
 	quest.54E3194878A7EECE.quest_subtitle: "Le palier de supremium"
 	quest.54E3194878A7EECE.title: "Diamant et émeraude"
 	quest.550C7F6D90A9F2A1.quest_desc: ["Un pot de confinement peut garder bien des choses, et même un éclair. Reste à le lui offrir."]
@@ -3137,6 +3113,9 @@
 	quest.560A3D57856AAEE4.quest_desc: ["Zelus vend des œufs de créatures qui combattront à vos côtés : fyracryx, seimer, paratiku, golem de régénération. Apprivoisez-en un."]
 	quest.560A3D57856AAEE4.quest_subtitle: "Un compagnon du dédale"
 	quest.560A3D57856AAEE4.title: "Les familiers de Zelus"
+	quest.561AA072CFB9C6D0.quest_desc: ["Sous une pyramide maudite du désert dort un roi des sables ; le Necklace of the Desert le réveille."]
+	quest.561AA072CFB9C6D0.quest_subtitle: "La Cursed Pyramid"
+	quest.561AA072CFB9C6D0.title: "L'Ancient Remnant"
 	quest.56200A99B2B7E8E0.quest_desc: ["Il change les récoltes en biocarburant, que le générateur brûle. Une ferme automatique le tient plein."]
 	quest.56200A99B2B7E8E0.quest_subtitle: "Tout ce qui pousse"
 	quest.56200A99B2B7E8E0.title: "Bioréacteur"
@@ -3167,9 +3146,6 @@
 	quest.56EEFD299B31E7BB.quest_desc: ["Diamant, lapis, or, redstone, fer et charbon sur l'autel : une boîte apparaît, et une servante dedans. Offrez-lui un gâteau, et elle est vôtre."]
 	quest.56EEFD299B31E7BB.quest_subtitle: "Livrée dans une boîte"
 	quest.56EEFD299B31E7BB.title: "Une servante"
-	quest.56F12A54A202354B.quest_desc: ["L'archer éternel veille dans un donjon d'Apalachia ; un morceau d'Apalachia le réveille. Vaincu, il laisse le cœur d'Apalachia : un des butins qui forgent la clé, et la faille de Skythern."]
-	quest.56F12A54A202354B.quest_subtitle: "Gardien d'Apalachia"
-	quest.56F12A54A202354B.title: "Eternal Archer"
 	quest.57023FD8EC35EC21.quest_desc: ["Une armée de quatre-vingts soldats, nourris, équipés, logés. Aucune horde n'approche plus de la ville."]
 	quest.57023FD8EC35EC21.quest_subtitle: "Défi : quatre-vingts gardes"
 	quest.57023FD8EC35EC21.title: "Centurion"
@@ -3182,6 +3158,9 @@
 	quest.5722E60C398C4B3C.quest_desc: ["Ce que la forteresse des âmes n'a pas réussi à digérer. Du lait dans le sac, au cas où."]
 	quest.5722E60C398C4B3C.quest_subtitle: "Restes d'une forteresse"
 	quest.5722E60C398C4B3C.title: "L'Abomination flétrie"
+	quest.57258D87B61C5516.quest_desc: ["Araignées de la nuit, squelettes solitaires, enchevêtrés : les créatures de Starlight ont le niveau des royaumes de l'acte IV."]
+	quest.57258D87B61C5516.quest_subtitle: "La faune de Starlight"
+	quest.57258D87B61C5516.title: "Les rôdeurs du crépuscule"
 	quest.573A63062B8D0E31.quest_desc: ["Pierre infernale, pierres corrompues et une horloge. Utilisée à la surface, elle réveille quelque chose de très ancien."]
 	quest.573A63062B8D0E31.quest_subtitle: "Elle sonne pour quelqu'un"
 	quest.573A63062B8D0E31.title: "L'horloge mystérieuse"
@@ -3194,7 +3173,7 @@
 	quest.576931E448B4F30A.quest_desc: ["Modular Golems assemble des golems pièce par pièce, du métal de votre choix. Le premier est le plus long à bâtir."]
 	quest.576931E448B4F30A.quest_subtitle: "Une armée en pièces détachées"
 	quest.576931E448B4F30A.title: "Un golem de métal"
-	quest.576D211AB1921104.quest_desc: ["Lingots de sculkium et gemmes de Skythern : une armure qui ajoute la vie et la vitesse à la protection. Il faut beaucoup de Wardens."]
+	quest.576D211AB1921104.quest_desc: ["Lingots de sculkium et gemmes de Skythern ou starlit diamonds : une armure qui ajoute la vie et la vitesse à la protection. Il faut beaucoup de Wardens."]
 	quest.576D211AB1921104.quest_subtitle: "Défi : quatre pièces"
 	quest.576D211AB1921104.title: "L'armure de sculkium"
 	quest.5770997A7BB5C91E.quest_desc: ["Elle fait pousser le blé et remplit les bols. Les fermiers vont l'adorer."]
@@ -3218,9 +3197,6 @@
 	quest.57CAC7AD63884007.quest_desc: ["Éterna et arcana à 100, quanta à zéro : une table où rien n'est laissé au hasard. Il faut toutes vos étagères, et savoir les choisir."]
 	quest.57CAC7AD63884007.quest_subtitle: "Défi : l'ordre parfait"
 	quest.57CAC7AD63884007.title: "Ni hasard ni faiblesse"
-	quest.57CBF9A2818EBC0F.quest_desc: ["Un cœur de Wildwood jeté dans la flamme sauvage la change en flamme enchantée ; une horloge figée en fin d'après-midi en fait la faille d'Apalachia.", "", "La flamme sauvage, elle, demande un cœur d'Eden : il vous en faut un de chaque."]
-	quest.57CBF9A2818EBC0F.quest_subtitle: "Vers Apalachia"
-	quest.57CBF9A2818EBC0F.title: "La flamme enchantée"
 	quest.57E0BDA72C4E2678.quest_desc: ["Près du brasero, chaque saut vous fait voler, et le rituel renouvelle ce don tant que la source tient. Sa tablette demande une gemme d'Eden : le vol attend les royaumes."]
 	quest.57E0BDA72C4E2678.quest_subtitle: "Le ciel autour du feu"
 	quest.57E0BDA72C4E2678.title: "Le rituel de vol"
@@ -3245,6 +3221,9 @@
 	quest.58404EA72924CF0D.quest_desc: ["Un cochon, un œil d'araignée fermenté, une giclée de Produit X. Il grimpe aux murs, et il se monte."]
 	quest.58404EA72924CF0D.quest_subtitle: "Ne demandez pas pourquoi"
 	quest.58404EA72924CF0D.title: "Un cochon au plafond"
+	quest.58622E383409A0A2.quest_desc: ["Une forge enfouie sous les forêts et les plaines de Starlight, une par région de 512 blocs. Le Seeking Eye la trouve."]
+	quest.58622E383409A0A2.quest_subtitle: "Sous les forêts étoilées"
+	quest.58622E383409A0A2.title: "La Golem Forge"
 	quest.58740D4A3535E27D.quest_desc: ["Plus long que votre maison, et il ne mange que de la soupe. Nagez à ses côtés, en eau chaude."]
 	quest.58740D4A3535E27D.quest_subtitle: "Requin-baleine"
 	quest.58740D4A3535E27D.title: "Le géant tranquille"
@@ -3380,6 +3359,9 @@
 	quest.5C4BEB828D020E0F.quest_desc: ["L'imperium des royaumes ouvre l'or et le lapis. L'enchantement ne manquera plus de rien."]
 	quest.5C4BEB828D020E0F.quest_subtitle: "Le palier d'imperium"
 	quest.5C4BEB828D020E0F.title: "L'or et le lapis"
+	quest.5C690D0D826908F8.quest_desc: ["Le désert enterre tout. Ici, il rend."]
+	quest.5C690D0D826908F8.quest_subtitle: "Des os qui marchent au soleil"
+	quest.5C690D0D826908F8.title: "Les sables maudits"
 	quest.5C6DB3C4B67C9379.quest_desc: ["Une plaque d'or passe et repasse sous les déployeurs, qui y posent roues dentées et pépites, jusqu'à devenir un mécanisme. Une part du lot finit en rebut."]
 	quest.5C6DB3C4B67C9379.quest_subtitle: "Patience et engrenages"
 	quest.5C6DB3C4B67C9379.title: "Mécanisme de précision"
@@ -3395,18 +3377,12 @@
 	quest.5CB92B4E94F8ABF8.quest_desc: ["Un menu sur chaque table, une clochette, et les plats arrivent chauds. Le pourboire est libre."]
 	quest.5CB92B4E94F8ABF8.quest_subtitle: "Une cheffe, une serveuse"
 	quest.5CB92B4E94F8ABF8.title: "Votre propre restaurant"
-	quest.5CD07B097ECBDF95.quest_desc: ["Sur son autel, au fond du dédale, attend un géant qui se rend invisible et frappe très fort."]
-	quest.5CD07B097ECBDF95.quest_subtitle: "Facultatif : Arcana"
-	quest.5CD07B097ECBDF95.title: "Dramix"
 	quest.5CDA3130C4576051.quest_desc: ["Le pendant de la graine de prospérité pour les créatures : toutes leurs cultures partent d'elle."]
 	quest.5CDA3130C4576051.quest_subtitle: "Le berceau des bêtes"
 	quest.5CDA3130C4576051.title: "Graine de soulium"
 	quest.5CDBD01399826509.quest_desc: ["Diamant, diamant, fer : le premier objet de votre barre devient un temps incassable, frappe plus fort et creuse mieux. Bâton, arc, livre, épée : renforcés, certains deviennent tout autre chose."]
 	quest.5CDBD01399826509.quest_subtitle: "Plus dur, plus fort"
 	quest.5CDBD01399826509.title: "Renforcement"
-	quest.5D129C137FFA9FBF.quest_desc: ["Le cœur de Skythern jeté dans le feu du ciel le change en braises de Mortum ; une horloge figée sur minuit ouvre la faille.", "", "N'entrez pas dans ces braises : elles maudissent ce que vous portez. La flamme divine lave ces malédictions."]
-	quest.5D129C137FFA9FBF.quest_subtitle: "Vers minuit"
-	quest.5D129C137FFA9FBF.title: "Les braises de Mortum"
 	quest.5D5DD92E67E4FA73.quest_desc: ["L'acide sulfurique dissout le minerai, l'eau lave la boue, le cristalliseur en tire des cristaux, que la chaîne des minerais quadruplés reprend. Cinq lingots par minerai."]
 	quest.5D5DD92E67E4FA73.quest_subtitle: "Dissoudre, laver, cristalliser"
 	quest.5D5DD92E67E4FA73.title: "Minerais quintuplés"
@@ -3428,9 +3404,9 @@
 	quest.5E6B7C5EBF60BCEC.quest_desc: ["Fer, or, bâton et teinture violette. Elle vous blesse proprement quand il faut tracer un cercle, et découpe la laine en tissu de sort."]
 	quest.5E6B7C5EBF60BCEC.quest_subtitle: "L'outil du premier sang"
 	quest.5E6B7C5EBF60BCEC.title: "La dague"
-	quest.5E93B80AFE076080.quest_desc: ["Démons des ténèbres, voleurs d'âmes, sorciers : Mortum est le plus sombre des royaumes, et ses habitants l'aiment ainsi."]
-	quest.5E93B80AFE076080.quest_subtitle: "Démons, voleurs, sorciers"
-	quest.5E93B80AFE076080.title: "Les ombres de minuit"
+	quest.5E94BF95D2117D14.quest_desc: ["Il ne craint les coups que pendant ses charges : éteignez ses Energy Blocks pour ouvrir sa garde, lancez-lui des Frozen Tubes pour vider son énergie. Sous un cinquième de sa vie, il ne se protège plus."]
+	quest.5E94BF95D2117D14.quest_subtitle: "Boss de l'acte IV"
+	quest.5E94BF95D2117D14.title: "Le Starlight Golem"
 	quest.5F159958EBE91E2E.quest_desc: ["Le livre des armes n'accepte que les enchantements d'armes, celui des mineurs que ceux des pioches. À la table, le hasard tire parmi eux seuls."]
 	quest.5F159958EBE91E2E.quest_subtitle: "Réduire le hasard"
 	quest.5F159958EBE91E2E.title: "Les livres choisis"
@@ -3452,6 +3428,9 @@
 	quest.5F671C389EE60567.quest_desc: ["Les forgerons des villages en gardent une paire pour les jours de raid."]
 	quest.5F671C389EE60567.quest_subtitle: "Courir plus vite"
 	quest.5F671C389EE60567.title: "Les baskets"
+	quest.5F67B47C51D90487.quest_desc: ["Les sept forteresses vidées de leurs maîtres."]
+	quest.5F67B47C51D90487.quest_subtitle: "Défi : tous abattus"
+	quest.5F67B47C51D90487.title: "Les sept colosses"
 	quest.5F7D8E1709F3A211.quest_desc: ["Le pétrole jaillit en geysers au-dessus de l'océan ; il ne revient pas, ménagez-le. La raffinerie en tire le carburant : trois seaux dans le réservoir pour partir, trois dans la soute pour revenir."]
 	quest.5F7D8E1709F3A211.quest_subtitle: "Six seaux pour un aller-retour"
 	quest.5F7D8E1709F3A211.title: "Le plein"
@@ -3476,9 +3455,6 @@
 	quest.600E0BC3F3287432.quest_desc: ["Collé à un tronc, l'extracteur en tire du latex goutte à goutte ; l'unité de traitement le mêle à l'eau et en fait du caoutchouc sec."]
 	quest.600E0BC3F3287432.quest_subtitle: "La sève des arbres"
 	quest.600E0BC3F3287432.title: "Le latex"
-	quest.6019341524105818.quest_desc: ["Les murs du dédale ne se cassent pas : il faut en suivre les couloirs, et certaines de leurs dalles brûlent qui marche dessus. Vous l'apprendrez de toute façon ; autant que cela rapporte."]
-	quest.6019341524105818.quest_subtitle: "Le dédale est piégé"
-	quest.6019341524105818.title: "Pieds brûlés"
 	quest.60226B513844CE77.quest_desc: ["Un tuyau branché sur une ruche pleine en tire le miel liquide. Au bec verseur, il nappe les pommes."]
 	quest.60226B513844CE77.quest_subtitle: "La ruche en conduite"
 	quest.60226B513844CE77.title: "Le miel au tuyau"
@@ -3536,7 +3512,7 @@
 	quest.612A9A40D8B5C079.quest_desc: ["Elle s'éveille à l'horloge de lune. Son trophée se réclame une fois réveillé : ce que l'on reçoit en rêve reste au rêve."]
 	quest.612A9A40D8B5C079.quest_subtitle: "Dame du rêve"
 	quest.612A9A40D8B5C079.title: "Lady Luna"
-	quest.612E5D36E66F263D.quest_desc: ["Il sait où est la particule, ou à quelle vitesse elle va. Une gemme de Skythern l'aide à choisir."]
+	quest.612E5D36E66F263D.quest_desc: ["Il sait où est la particule, ou à quelle vitesse elle va. Une gemme de Skythern ou un starlit diamond l'aide à choisir."]
 	quest.612E5D36E66F263D.quest_subtitle: "Ni ici, ni là"
 	quest.612E5D36E66F263D.title: "Le compensateur"
 	quest.6139ACBFC4EFB912.quest_desc: ["Une graine vide, qui attend au centre de l'autel la ressource qu'on lui donnera."]
@@ -3584,6 +3560,9 @@
 	quest.62488CF06290D83F.quest_desc: ["Quatre pièces de netherite refaites en machines. Seules, elles protègent ; garnies de modules, elles respirent sous l'eau, voient la nuit, courent plus vite."]
 	quest.62488CF06290D83F.quest_subtitle: "Une armure qui pense"
 	quest.62488CF06290D83F.title: "La MekaSuit"
+	quest.626415F5D3693118.quest_desc: ["Au fond d'une usine souterraine, le Harbinger est éteint : une étoile du Nether le réveille. Il alterne lasers et missiles ; un tir sur quatre est son rayon de mort, le plus dangereux. Les EMP de l'usine l'étourdissent, et passé la moitié de sa vie, les flèches ne le touchent plus."]
+	quest.626415F5D3693118.quest_subtitle: "L'Ancient Factory"
+	quest.626415F5D3693118.title: "The Harbinger"
 	quest.627590EF9C1ACEEE.quest_desc: ["Son minerai se trouve partout dans le Nether. DivineRPG l'appelait autrefois netherite ; ce n'est pas la même."]
 	quest.627590EF9C1ACEEE.quest_subtitle: "L'ancienne netherite"
 	quest.627590EF9C1ACEEE.title: "La torridite"
@@ -3734,9 +3713,9 @@
 	quest.6681D80BF0AAC498.quest_desc: ["Il dit où se trouve chacun de vos dragons. Eux ne décrochent jamais."]
 	quest.6681D80BF0AAC498.quest_subtitle: "Téléphone à dragon"
 	quest.6681D80BF0AAC498.title: "Où est passé mon dragon ?"
-	quest.669BD7D5C9479470.quest_desc: ["Archers, démons, mystiques et sameks peuplent ce monde sans couleur, et n'aiment pas qu'on le traverse."]
-	quest.669BD7D5C9479470.quest_subtitle: "Le bestiaire de Skythern"
-	quest.669BD7D5C9479470.title: "Le peuple du ciel"
+	quest.66AAB083887073DB.quest_desc: ["Le petit cousin du Golem garde l'aile gelée de la forge : esquivez son plongeon et ses volées de tubes gelés."]
+	quest.66AAB083887073DB.quest_subtitle: "Défi : l'aile gelée"
+	quest.66AAB083887073DB.title: "Le Permafrost"
 	quest.66B7E5B6D6C92D03.quest_desc: ["Six habitants que presque personne n'a vus. Une longue-vue aide, la patience aussi."]
 	quest.66B7E5B6D6C92D03.quest_subtitle: "Défi : les raretés du fond"
 	quest.66B7E5B6D6C92D03.title: "Le grand aquarium"
@@ -3749,9 +3728,6 @@
 	quest.66F734831B72A269.quest_desc: ["Elle se déplace avec ses abeilles dedans, sans feu de camp ni toucher de soie, et s'ouvre pour montrer qui l'habite. C'est là que les abeilles de Productive Bees déposent leurs rayons.", "", "Chaque bois en donne une ; la quête attend celle en chêne."]
 	quest.66F734831B72A269.quest_subtitle: "Une maison qui se déplace"
 	quest.66F734831B72A269.title: "La ruche avancée"
-	quest.671ABCC56E035488.quest_desc: ["Un insecte immense tourne autour de sa proie et la cogne au vol. Mieux vaut résister au recul."]
-	quest.671ABCC56E035488.quest_subtitle: "Facultatif : Arcana"
-	quest.671ABCC56E035488.title: "Parasecta"
 	quest.6734FBD7209477AB.quest_desc: ["Le Général d'Arcana vend bâtons, lames et l'armure de Vemos. Les armes d'Arcana boivent de l'arcana : surveillez la jauge."]
 	quest.6734FBD7209477AB.quest_subtitle: "L'armure de Vemos"
 	quest.6734FBD7209477AB.title: "Le Général de guerre"
@@ -3782,9 +3758,6 @@
 	quest.67BF77C19E65BFFE.quest_desc: ["Ils ne courent pas. Ils n'en ont pas besoin."]
 	quest.67BF77C19E65BFFE.quest_subtitle: "Lents, mais nombreux"
 	quest.67BF77C19E65BFFE.title: "La marche des morts"
-	quest.67DA8C4C01AD559E.quest_desc: ["Dans la vallée des dunes d'Arcana campe Lord Vatticus. Il vend le livre du sorcier, qui réveille les gardiens du dédale."]
-	quest.67DA8C4C01AD559E.quest_subtitle: "Dans la vallée des dunes"
-	quest.67DA8C4C01AD559E.title: "La caravane de Vatticus"
 	quest.67F5C6DB7E7E4C50.quest_desc: ["Chaque pièce d'halite, unie à une pièce corrompue de la surface, à des pierres divines et à de l'arcanium. Le plus haut de ce que DivineRPG forge avant les rêves."]
 	quest.67F5C6DB7E7E4C50.quest_subtitle: "Défi : l'armure réveillée"
 	quest.67F5C6DB7E7E4C50.title: "L'halite éveillée"
@@ -3893,12 +3866,6 @@
 	quest.6ABC7509E217436B.quest_desc: ["La centrifugeuse motorisée, deux améliorations de temps et l'œuf inactif en son cœur : la plus rapide de toutes."]
 	quest.6ABC7509E217436B.quest_subtitle: "Un cœur de dragon"
 	quest.6ABC7509E217436B.title: "Centrifugeuse chauffée"
-	quest.6ACB95BC2C2A3931.quest_desc: ["Des guerriers et des archers enchantés gardent Apalachia, et des lieurs de sorts les soutiennent. Leur butin est maigre ; leurs âmes, précieuses."]
-	quest.6ACB95BC2C2A3931.quest_subtitle: "Guerriers, archers, lieurs"
-	quest.6ACB95BC2C2A3931.title: "Les enchantés"
-	quest.6AF15082E33CA161.quest_desc: ["Les maîtres de Mortum ne dorment pas dans des donjons : on les appelle, dans Mortum seulement, avec des cristaux nourris d'âmes des royaumes. Tout part d'un cristal de base, fait de cinq âmes de Skythern."]
-	quest.6AF15082E33CA161.quest_subtitle: "Cinq âmes de Skythern"
-	quest.6AF15082E33CA161.title: "Cristal d'appel"
 	quest.6B15CADEFD1855D8.quest_desc: ["Canon, crosse et chien s'assemblent en pistolet ; balles et chargeurs se fabriquent à part, les plus fortes avec des matières du Nether."]
 	quest.6B15CADEFD1855D8.quest_subtitle: "Pour la justice"
 	quest.6B15CADEFD1855D8.title: "Le pistolet du chasseur"
@@ -3923,7 +3890,7 @@
 	quest.6C134151ED564D12.quest_desc: ["Prendre le miel des abeilles, ou les frapper, appelle la Colère de la ruche : tout l'essaim fond sur vous. Nourrissez un couvain ou une abeille jusqu'à gagner leur Protection : elles vous défendront, et le miel sera à vous."]
 	quest.6C134151ED564D12.quest_subtitle: "Se faire des amies"
 	quest.6C134151ED564D12.title: "La Protection de la ruche"
-	quest.6C1C8AE3617D5292.quest_desc: ["Tous les biomes de la surface, tous ceux d'Iceika et de l'End, les rêves de Vethea, le donjon d'Arcana, la ruche du monde des abeilles et la plus lointaine des planètes."]
+	quest.6C1C8AE3617D5292.quest_desc: ["Tous les biomes de la surface, de Starlight et de l'End, la ruche du monde des abeilles et la plus lointaine des planètes."]
 	quest.6C1C8AE3617D5292.quest_subtitle: "Merveille de l'exploration"
 	quest.6C1C8AE3617D5292.title: "Le grand voyage"
 	quest.6C20AFB1377D929D.quest_desc: ["Voir la nuit, frapper plus loin, miner au plasma. Votre ancien corps ne vous manquera pas."]
@@ -3941,6 +3908,12 @@
 	quest.6C54D99BB31CF72C.quest_desc: ["Un cœur de Wildwood, rendu à la flamme sauvage, ouvre la faille d'Apalachia quand l'après-midi s'achève. Le guide de DivineRPG dit comment régler l'horloge."]
 	quest.6C54D99BB31CF72C.quest_subtitle: "Le royaume du soir"
 	quest.6C54D99BB31CF72C.title: "Apalachia"
+	quest.6C67DBF6FC2830F9.quest_desc: ["Dans une prison gelée des plaines enneigées, Maledictus règne sur des draugrs ; ses alentours cachent temples et villages abandonnés."]
+	quest.6C67DBF6FC2830F9.quest_subtitle: "La Frosted Prison"
+	quest.6C67DBF6FC2830F9.title: "Maledictus"
+	quest.6C6A0CABBB602E11.quest_desc: ["Ils gardaient un autel ; ils ont oublié lequel, pas comment se battre."]
+	quest.6C6A0CABBB602E11.quest_subtitle: "Leurs boucliers ne brûlent pas"
+	quest.6C6A0CABBB602E11.title: "Les revenants ardents"
 	quest.6C7FCFAAD78D1F42.quest_desc: ["Émeraude, émeraude, quartz : ce cercle donne du mana douze heures autour de l'heure de sa pose, et en reprend les douze autres. Posez-le à l'heure où vous êtes là."]
 	quest.6C7FCFAAD78D1F42.quest_subtitle: "L'échange chronal"
 	quest.6C7FCFAAD78D1F42.title: "Le temps fait mana"
@@ -4049,6 +4022,9 @@
 	quest.6F7E0D303DFF1237.quest_desc: ["Des Endermen y prennent racine. Leurs perles ont de drôles d'effets sur ceux qui les lancent."]
 	quest.6F7E0D303DFF1237.quest_subtitle: "Au-dessus de la forêt biscornue"
 	quest.6F7E0D303DFF1237.title: "La citadelle biscornue"
+	quest.6F9338975E3A6AD6.quest_desc: ["Une cité engloutie au fond des océans profonds. L'Abyssal Sacrifice, posé sur l'autel des abysses, appelle le Leviathan ; hors de l'eau, il est invincible."]
+	quest.6F9338975E3A6AD6.quest_subtitle: "La Sunken City"
+	quest.6F9338975E3A6AD6.title: "The Leviathan"
 	quest.6FAA8CA5A459A652.quest_desc: ["Il fertilise les cultures, puis les fauche sur toute une zone."]
 	quest.6FAA8CA5A459A652.quest_subtitle: "Semer et faucher d'un geste"
 	quest.6FAA8CA5A459A652.title: "Le bâton de récolte"
@@ -4289,6 +4265,9 @@
 	quest.764C59F407880940.quest_desc: ["Elle garde un empire disparu. Personne ne l'a prévenue."]
 	quest.764C59F407880940.quest_subtitle: "Machine de guerre"
 	quest.764C59F407880940.title: "La Sentinelle des dunes"
+	quest.765AF3A8465D702E.quest_desc: ["Tant qu'elle ne brûle pas, chaque coup qu'elle reçoit est plafonné : mettez-la en feu, ou bloquez sa morsure au bouclier pour l'étourdir. Ses spores sont indestructibles : esquivez-les."]
+	quest.765AF3A8465D702E.quest_subtitle: "Boss de l'acte IV"
+	quest.765AF3A8465D702E.title: "La Lunar Monstrosity"
 	quest.766AE1BC759D2269.quest_desc: ["La faux cueille d'un clic droit tout un carré de cultures mûres sans les arracher ; la faucille fauche herbes et feuilles. Plus le palier est haut, plus la zone est grande."]
 	quest.766AE1BC759D2269.quest_subtitle: "Récolter large"
 	quest.766AE1BC759D2269.title: "Faux et faucille"
@@ -4370,9 +4349,6 @@
 	quest.78B546F9E623EA20.quest_desc: ["Corail, ichor, désert d'os et forêts envahies : onze paysages, aucun ciel."]
 	quest.78B546F9E623EA20.quest_subtitle: "Défi : tous ses biomes"
 	quest.78B546F9E623EA20.title: "Explorateur certifié"
-	quest.78B71F5230753425.quest_desc: ["Des fragments assemblés font un collecteur. Il nourrit les extracteurs d'arcanium, sert parfois de monnaie, et réveille autre chose sur l'autel de Dramix."]
-	quest.78B71F5230753425.quest_subtitle: "Le combustible du dédale"
-	quest.78B71F5230753425.title: "Le collecteur"
 	quest.78C60B5AB019EB07.quest_desc: ["Lié à l'hôtel de ville, il dresse la liste de tout ce que la colonie réclame. Une ville de cinquante bouches demande beaucoup : il vous dira par où commencer."]
 	quest.78C60B5AB019EB07.quest_subtitle: "Qui attend quoi"
 	quest.78C60B5AB019EB07.title: "Le presse-papier"
@@ -4478,9 +4454,6 @@
 	quest.7B609211A961D88E.quest_desc: ["Dans un arbre géant de Vénus, deux évocateurs sans pitié gardent leur donjon."]
 	quest.7B609211A961D88E.quest_subtitle: "Gardiens de Vénus"
 	quest.7B609211A961D88E.title: "Super Evoker"
-	quest.7B65B6DA7EE9463D.quest_desc: ["Le cœur d'Apalachia jeté dans la flamme enchantée la change en feu du ciel ; une horloge figée au coucher du soleil en fait la faille de Skythern."]
-	quest.7B65B6DA7EE9463D.quest_subtitle: "Vers Skythern"
-	quest.7B65B6DA7EE9463D.title: "Le feu du ciel"
 	quest.7B962F95848EEC87.quest_desc: ["Essence de Fae et émeraude en poudre : 100 000 de mana de plus. Un clic avec une essence de Fae l'ouvre aux autres joueurs."]
 	quest.7B962F95848EEC87.quest_subtitle: "La réserve de l'équipe"
 	quest.7B962F95848EEC87.title: "Le circuit de mana"
@@ -4517,7 +4490,7 @@
 	quest.7C4D96AE7CD35A45.quest_desc: ["Des seaux de miel l'apprivoisent, une selle en fait une monture volante. Il se laissera monter quand la clé de l'acte II aura ouvert les royaumes."]
 	quest.7C4D96AE7CD35A45.quest_subtitle: "Une abeille de trois mètres"
 	quest.7C4D96AE7CD35A45.title: "Le béhémoth"
-	quest.7C6E14F4A93B0978.quest_desc: ["Trois royaumes envoient leurs renforts. Vous, vous avez deux amis.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
+	quest.7C6E14F4A93B0978.quest_desc: ["Starlight et les forteresses envoient leurs renforts. Vous, vous avez deux amis.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
 	quest.7C6E14F4A93B0978.quest_subtitle: "Tenez la ligne"
 	quest.7C6E14F4A93B0978.title: "L'invasion sans fin"
 	quest.7C737456B6240654.quest_desc: ["La zone étend un sort aux blocs voisins de sa cible ; le perçage laisse un projectile traverser ce qu'il touche pour frapper derrière. Deux glyphes du deuxième cercle : le grimoire d'apprenti les attend."]
@@ -4595,8 +4568,8 @@
 	quest.7E6800E89343C205.quest_desc: ["Posez-le près d'un champ : le petit golem veille, et les jeunes pousses se dépêchent."]
 	quest.7E6800E89343C205.quest_subtitle: "Totem de mousse"
 	quest.7E6800E89343C205.title: "Un jardinier de pierre"
-	quest.7E857CCD9AF063AD.quest_desc: ["Une émeraude et une gemme de Skythern, et l'orbe donne le cristal fougueux. Il faut une énergie folle pour le charger : bâtissez d'abord le palier niotique."]
-	quest.7E857CCD9AF063AD.quest_subtitle: "Une gemme de Skythern"
+	quest.7E857CCD9AF063AD.quest_desc: ["Une émeraude et une gemme de Skythern ou un starlit diamond, et l'orbe donne le cristal fougueux. Il faut une énergie folle pour le charger : bâtissez d'abord le palier niotique."]
+	quest.7E857CCD9AF063AD.quest_subtitle: "Une matière de l'acte IV"
 	quest.7E857CCD9AF063AD.title: "Palier fougueux"
 	quest.7E8684837E793BF5.quest_desc: ["Le charpentier fabrique tout ce qui est de bois, d'après les recettes que vous lui apprenez. Un artisan ne travaille que sur demande d'un autre ouvrier : ne vous étonnez pas de le voir oisif."]
 	quest.7E8684837E793BF5.quest_subtitle: "Le premier artisan"
@@ -4631,7 +4604,7 @@
 	quest.7F252E4703D3DF4F.quest_desc: ["Chaque coup glace un peu plus. Un bon feu de camp attendra la fin du combat."]
 	quest.7F252E4703D3DF4F.quest_subtitle: "Couvrez-vous"
 	quest.7F252E4703D3DF4F.title: "Le Golem de givre"
-	quest.7F38E5DB58CA7458.quest_desc: ["Les cultures de ressources montent à leur cinquième palier, nourri par Skythern. L'essence de supremium compte parmi les productions de la clé."]
+	quest.7F38E5DB58CA7458.quest_desc: ["Les cultures de ressources montent à leur cinquième palier, nourri par les fragments de l'acte IV : Soul Dew des Tangled de Starlight, ou fragments de Skythern et d'Apalachia. L'essence de supremium compte parmi les productions de la clé."]
 	quest.7F38E5DB58CA7458.quest_subtitle: "Le cinquième palier"
 	quest.7F38E5DB58CA7458.title: "Essence de supremium"
 	quest.7F4DEBAD845B00AF.quest_desc: ["Gardez-la dans la barre : juste avant chaque repas, elle répare tout ce qui est abîmé. Il lui faut un lingot de fer."]
@@ -4646,10 +4619,14 @@
 	quest.7FD6D469718B93FB.quest_desc: ["La vapeur monte, les pales tournent, les bobines rendent l'énergie. Plus la turbine est grande, plus elle avale de vapeur."]
 	quest.7FD6D469718B93FB.quest_subtitle: "La vapeur qui tourne"
 	quest.7FD6D469718B93FB.title: "La turbine industrielle"
+	quest.7FF7801C6C618CC9.quest_desc: ["Le soleil ne s'y lève jamais et les créatures y naissent à toute lumière. Sous le ciel, gare aux pluies de météores ; les rivières d'éther rongent l'armure."]
+	quest.7FF7801C6C618CC9.quest_subtitle: "Un crépuscule sans fin"
+	quest.7FF7801C6C618CC9.title: "Le ciel de Starlight"
 	task.0A46C67F8CAB30CB.title: "Lu"
 	task.0A524778C2044925.title: "Affronter un mutant"
 	task.16C83B127ED89400.title: "Conquis"
 	task.22D459A667062B91.title: "Entrer dans une fosse océanique"
+	task.2645C4F4AAF610D2.title: "Lu"
 	task.327665FE13B0D5FF.title: "Lu"
 	task.4A414F4E884777D3.title: "Six merveilles"
 	task.54ADC7F6ADB1892B.title: "Lu"

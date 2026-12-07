@@ -14,5 +14,5 @@ ServerEvents.recipes(event => {
     }).id('legendary_monsters:' + a[0])
   })
   event.replaceInput({ id: 'modulargolems:cloud_cube' }, 'modulargolems:metal_golem_template', 'divinerpg:eden_gem')
-  event.replaceInput({ id: 'modulargolems:posessed_soul_cube' }, 'modulargolems:metal_golem_template', 'divinerpg:skythern_gem')
+  event.replaceInput({ id: 'modulargolems:posessed_soul_cube' }, 'modulargolems:metal_golem_template', '#argo:gemme_acte4')
 })

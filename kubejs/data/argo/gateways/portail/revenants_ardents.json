@@ -1,0 +1,258 @@
+{
+ "type": "gateways:normal",
+ "size": "medium",
+ "color": "#FF7043",
+ "waves": [
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:wither_skeleton",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1400,
+   "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.235
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.047
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:wither_skeleton",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.361
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.072
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:wither_skeleton",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2200,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.294
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.059
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 4
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:wither_skeleton",
+     "count": 2
+    }
+   ],
+   "max_wave_time": 2600,
+   "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.377
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.075
+    }
+   ],
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 1,
+     "desc": "argo.portail.champion.revenants_ardents",
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 3.928
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.knockback_resistance",
+       "operation": "add_value",
+       "value": 0.5
+      }
+     ],
+     "nbt": {
+      "CustomNameVisible": true,
+      "CustomName": "{\"translate\": \"argo.portail.champion.revenants_ardents\", \"color\": \"gold\"}"
+     }
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "cataclysm:ignited_revenant",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:blaze",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:wither_skeleton",
+     "count": 1
+    }
+   ],
+   "max_wave_time": 2500,
+   "setup_time": 160,
+   "rewards": [
+    {
+     "type": "gateways:experience",
+     "experience": 195,
+     "orb_size": 25
+    }
+   ]
+  }
+ ],
+ "rewards": [
+  {
+   "type": "gateways:experience",
+   "experience": 1300,
+   "orb_size": 50
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/revenants_ardents",
+   "rolls": 5,
+   "desc": "argo.portail.coffre.acte4"
+  },
+  {
+   "type": "gateways:loot_table",
+   "loot_table": "argo:portails/acte4/livre",
+   "rolls": 1,
+   "desc": "argo.portail.coffre.livre"
+  }
+ ],
+ "failures": [
+  {
+   "type": "gateways:mob_effect",
+   "effect": "minecraft:weakness",
+   "duration": 600,
+   "amplifier": 0
+  }
+ ],
+ "boss_event": {
+  "mode": "boss_bar",
+  "fog": false
+ }
+}

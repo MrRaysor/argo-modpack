@@ -60,9 +60,9 @@ ServerEvents.recipes(event => {
   event.replaceInput({ id: 'mob_grinding_utils:recipe_absorption_hopper' }, 'minecraft:ender_eye', 'minecraft:ender_pearl')
 
   // 4. Actes III et IV (dimensions de DivineRPG). Matériaux : gemmes des dimensions (trois fragments du minerai de la
-  // dimension font une gemme) ; acte III : Eden (Iceika et Wildwood sont du même acte) ; acte IV : Skythern, Mortum.
-  // Cristal niotic de Powah (réacteurs de 25 000 FE/t) : une gemme d'Eden ; cristal spirited (100 000 FE/t) : une gemme
-  // de Skythern. Panneaux, générateurs et cellules de ces paliers suivent leurs cristaux.
+  // dimension font une gemme) ; acte III : Eden (Iceika et Wildwood sont du même acte) ; acte IV : Skythern, Mortum ou Starlight (#argo:gemme_acte4).
+  // Cristal niotic de Powah (réacteurs de 25 000 FE/t) : une gemme d'Eden ; cristal spirited (100 000 FE/t) : une matière
+  // de l'acte IV (#argo:gemme_acte4). Panneaux, générateurs et cellules de ces paliers suivent leurs cristaux.
   event.remove({ id: 'powah:energizing/niotic_crystal' })
   event.custom({
     type: 'powah:energizing', energy: 300000,
@@ -72,7 +72,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'powah:energizing/spirited_crystal' })
   event.custom({
     type: 'powah:energizing', energy: 1000000,
-    ingredients: [{ tag: 'c:gems/emerald' }, { item: 'divinerpg:skythern_gem' }],
+    ingredients: [{ tag: 'c:gems/emerald' }, { tag: 'argo:gemme_acte4' }],
     result: { id: 'powah:crystal_spirited', count: 1 }
   }).id('powah:energizing/spirited_crystal')
   // Industrial Foregoing, acte III : module de portée maximale (tous les outils Infinity l'exigent) et duplicateur de
@@ -88,9 +88,9 @@ ServerEvents.recipes(event => {
   }).id('industrialforegoing:dissolution_chamber/range_addon_tier_11')
   event.replaceInput({ id: 'industrialforegoing:mob_duplicator' }, 'minecraft:emerald', 'divinerpg:eden_gem')
   event.replaceInput({ id: 'industrialforegoing:wither_builder' }, 'minecraft:soul_sand', 'divinerpg:eden_soul')
-  // Industrial Foregoing, acte IV : socles des foreuses laser (minerais et fluides à volonté) : une gemme de Mortum.
-  event.replaceInput({ id: 'industrialforegoing:ore_laser_base' }, '#c:dusts/redstone', 'divinerpg:mortum_gem')
-  event.replaceInput({ id: 'industrialforegoing:fluid_laser_base' }, 'minecraft:redstone', 'divinerpg:mortum_gem')
+  // Industrial Foregoing, acte IV : socles des foreuses laser (minerais et fluides à volonté) : une matière de l'acte IV (#argo:gemme_acte4 : gemme de Mortum ou de Skythern, starlit diamond).
+  event.replaceInput({ id: 'industrialforegoing:ore_laser_base' }, '#c:dusts/redstone', '#argo:gemme_acte4')
+  event.replaceInput({ id: 'industrialforegoing:fluid_laser_base' }, 'minecraft:redstone', '#argo:gemme_acte4')
 
   // Mekanism Tools : l'obsidienne raffinée (meilleure armure de Mekanism Tools) passe à l'acte III, une gemme d'Eden à
   // la place d'un lingot dans chaque recette ; ses valeurs sont ramenées au niveau de cet acte
@@ -218,7 +218,7 @@ ServerEvents.recipes(event => {
   // L2 Complements (dépendance de L2Hostility, 2026-11-29) : armures de sculkium (30 points, robustesse 16, vie et
   // vitesse en plus ; outils qui cassent tout à la même vitesse) et d'éternium (robustesse 40, presque inusables)
   // faisables dès l'acte I (éclats d'os du Warden, éclat d'explosion, pépites des créatures à traits : modificateurs de
-  // butin que le contrôle ne lisait pas). Acte IV : une gemme de Skythern dans chaque pièce de sculkium (la voie par
+  // butin que le contrôle ne lisait pas). Acte IV : une matière de l'acte IV (#argo:gemme_acte4) dans chaque pièce de sculkium (la voie par
   // gabarit est retirée) et dans le gabarit d'éternité, d'où passent toutes les pièces d'éternium.
   ;[
     ['helmet', ['AGA', 'A A']], ['chestplate', ['A A', 'AGA', 'AAA']], ['leggings', ['AGA', 'A A', 'A A']],
@@ -228,15 +228,15 @@ ServerEvents.recipes(event => {
     let base = 'l2complements:generated_tools/sculkium/'
     event.remove({ id: base + 'craft/sculkium_' + piece[0] })
     event.remove({ id: base + 'upgrade/sculkium_' + piece[0] })
-    let cles = { A: 'l2complements:sculkium_ingot', G: 'divinerpg:skythern_gem' }
+    let cles = { A: 'l2complements:sculkium_ingot', G: '#argo:gemme_acte4' }
     if (piece[1].join('').indexOf('B') >= 0) cles.B = 'minecraft:netherite_ingot'  // une clé inutilisée fait échouer la recette
     event.shaped('l2complements:sculkium_' + piece[0], piece[1], cles).id(base + 'craft/sculkium_' + piece[0])
   })
-  event.replaceInput({ id: 'l2complements:craft/eternal_upgrade_smithing_template' }, 'minecraft:obsidian', 'divinerpg:skythern_gem')
+  event.replaceInput({ id: 'l2complements:craft/eternal_upgrade_smithing_template' }, 'minecraft:obsidian', '#argo:gemme_acte4')
   // Golems d'éternium de Modular Golems (invulnérables, 1 000 PV ; 2026-12-02) : même verrou que l'équipement, la gemme
-  // de Skythern (acte IV), par la plaque d'éternium (startup_scripts/golems_eternium.js), matière des pièces de golem.
+  // de l'acte IV (#argo:gemme_acte4), par la plaque d'éternium (startup_scripts/golems_eternium.js), matière des pièces de golem.
   event.shaped('8x argo:plaque_eternium', ['LLL', 'LGL', 'LLL'], {
-    L: 'l2complements:eternium_ingot', G: 'divinerpg:skythern_gem'
+    L: 'l2complements:eternium_ingot', G: '#argo:gemme_acte4'
   }).id('argo:plaque_eternium')
 
   // Grimoire d'archimage d'Ars Nouveau (glyphes de rang 3, mana au plus haut) : livre d'apprenti (acte II), étoile du
@@ -255,7 +255,7 @@ ServerEvents.recipes(event => {
   // Apothic Enchanting (2026-11-29) : ses niveaux maximaux dépassent ceux du jeu de base (Tranchant IX, Fortune VIII,
   // Protection VIII) et la puissance de la table vient des étagères. Puissance par acte : I 45 (étagères marines, sans
   // infusion), II 65 (Nether ; l'étagère marine infusée exige désormais 50 d'éterna, que seules celles du Nether
-  // donnent), III 75 (Deep Dark : une gemme d'Eden dans l'étagère dormante), IV 80 (sculk : deux gemmes de Skythern),
+  // donnent), III 75 (Deep Dark : une gemme d'Eden dans l'étagère dormante), IV 80 (sculk : deux matières de l'acte IV, #argo:gemme_acte4),
   // V 100 (End, déjà). L'infusion se juge à l'éterna de la table : contrôle à l'œil (le modèle ne lit pas ces exigences).
   event.remove({ id: 'apothic_enchanting:infusion/infused_seashelf' })
   event.custom({
@@ -271,18 +271,18 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'apothic_enchanting:' + e[0] })
     event.shaped('apothic_enchanting:' + e[0], ['GTG', 'SBS', 'SCS'], {
       T: 'apothic_enchanting:warden_tendril', B: 'apothic_enchanting:' + e[1], S: 'minecraft:sculk',
-      C: 'minecraft:sculk_catalyst', G: 'divinerpg:skythern_gem'
+      C: 'minecraft:sculk_catalyst', G: '#argo:gemme_acte4'
     }).id('apothic_enchanting:' + e[0])
   })
 
   // Mystical Agriculture : chaque palier d'essence s'ouvre avec son acte, et avec lui les graines de ressources, les
   // outils et les armures de ce palier (épée d'imperium : 17 dégâts, de supremium : 24 ; netherite : 8). Une matière
   // d'acte par essence : tertium (acte II) poudre de blaze, imperium (III) fragments d'Eden, supremium (IV) fragments
-  // de Skythern, insanium (V, Mystical Agradditions) carapace de shulker. Le cristal d'infusion s'use comme avant.
+  // de l'acte IV (#argo:fragments_acte4), insanium (V, Mystical Agradditions) carapace de shulker. Le cristal d'infusion s'use comme avant.
   ;[
     ['mysticalagriculture:tertium_essence', 'mysticalagriculture:prudentium_essence', 'minecraft:blaze_powder'],
     ['mysticalagriculture:imperium_essence', 'mysticalagriculture:tertium_essence', 'divinerpg:eden_fragments'],
-    ['mysticalagriculture:supremium_essence', 'mysticalagriculture:imperium_essence', 'divinerpg:skythern_fragments'],
+    ['mysticalagriculture:supremium_essence', 'mysticalagriculture:imperium_essence', '#argo:fragments_acte4'],
     ['mysticalagradditions:insanium_essence', 'mysticalagriculture:supremium_essence', 'minecraft:shulker_shell']
   ].forEach(palier => {
     event.remove({ id: palier[0] })
@@ -300,7 +300,7 @@ ServerEvents.recipes(event => {
   // Mekanism par acte (carte ; option B choisie par l'utilisateur au tour 20) : de base à l'acte I (minerais doublés
   // puis triplés), avancé à l'acte II (minerais quadruplés), élite à l'acte III, ultime à l'acte IV, fusion et
   // antimatière à l'acte V. Élite et ultime passent par leurs alliages : l'alliage renforcé s'infuse à partir d'une
-  // gemme d'Eden, l'alliage atomique à partir d'une gemme de Skythern (au lieu de l'alliage du palier d'avant). Les
+  // gemme d'Eden, l'alliage atomique à partir d'une matière de l'acte IV (#argo:gemme_acte4) (au lieu de l'alliage du palier d'avant). Les
   // circuits élite et ultimes faits directement à l'infuseur sautaient ces alliages : retirés.
   event.remove({ id: 'mekanism:metallurgic_infusing/alloy/reinforced' })
   event.custom({
@@ -312,7 +312,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'mekanism:metallurgic_infusing/alloy/atomic' })
   event.custom({
     type: 'mekanism:metallurgic_infusing', per_tick_usage: false,
-    item_input: { item: 'divinerpg:skythern_gem', count: 1 },
+    item_input: { tag: 'argo:gemme_acte4', count: 1 },
     chemical_input: { tag: 'mekanism:refined_obsidian', amount: 40 },
     output: { id: 'mekanism:alloy_atomic', count: 1 }
   }).id('mekanism:metallurgic_infusing/alloy/atomic')

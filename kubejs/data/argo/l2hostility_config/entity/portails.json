@@ -2139,9 +2139,9 @@
   },
   {
    "entities": [
-    "divinerpg:samek",
-    "divinerpg:skythern_archer",
-    "divinerpg:skythern_fiend"
+    "eternal_starlight:lonestar_skeleton",
+    "eternal_starlight:nightfall_spider",
+    "eternal_starlight:thirst_walker"
    ],
    "difficulty": {
     "min": 24,
@@ -2155,7 +2155,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/demons_des_cimes",
+     "id": "argo:portail/rodeurs_du_crepuscule",
      "minWave": 0,
      "maxWave": -1,
      "maxCount": 1000,
@@ -2180,9 +2180,8 @@
   },
   {
    "entities": [
-    "divinerpg:mortum_cadillion",
-    "divinerpg:soul_stealer",
-    "divinerpg:twilight_archer"
+    "eternal_starlight:tangled",
+    "eternal_starlight:tangled_skull"
    ],
    "difficulty": {
     "min": 24,
@@ -2196,7 +2195,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/ombres_de_mortum",
+     "id": "argo:portail/enchevetres",
      "minWave": 0,
      "maxWave": -1,
      "maxCount": 1000,
@@ -2221,7 +2220,7 @@
   },
   {
    "entities": [
-    "divinerpg:apalachia_tomo"
+    "cataclysm:royal_draugr"
    ],
    "difficulty": {
     "min": 32,
@@ -2235,7 +2234,99 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/legion_enchantee",
+     "id": "argo:portail/prison_des_draugrs",
+     "minWave": 4,
+     "maxWave": 4,
+     "maxCount": 1,
+     "chance": 1.0
+    }
+   ],
+   "traits": [
+    {
+     "trait": "l2hostility:tank",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    },
+    {
+     "trait": "l2hostility:freezing",
+     "free": 1,
+     "min": 1,
+     "cap": false
+    }
+   ],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": true
+  },
+  {
+   "entities": [
+    "cataclysm:draugr",
+    "cataclysm:elite_draugr"
+   ],
+   "difficulty": {
+    "min": 24,
+    "base": 24,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/prison_des_draugrs",
+     "minWave": 0,
+     "maxWave": -1,
+     "maxCount": 1000,
+     "chance": 1.0
+    }
+   ],
+   "traits": [],
+   "items": [],
+   "blacklist": [
+    "l2hostility:moonwalk",
+    "l2hostility:gravity",
+    "l2hostility:invisible",
+    "l2hostility:arena",
+    "l2hostility:dispell"
+   ],
+   "minSpawnLevel": 0,
+   "maxLevel": 0,
+   "maxTraitCount": 2,
+   "healthScale": 1.0,
+   "attackScale": 1.0,
+   "presetTraitsOnly": false
+  },
+  {
+   "entities": [
+    "cataclysm:kobolediator"
+   ],
+   "difficulty": {
+    "min": 32,
+    "base": 32,
+    "variation": 0.0,
+    "scale": 0.0,
+    "suppression": 0.0,
+    "apply_chance": 1.0,
+    "trait_chance": 1.0
+   },
+   "specialConditions": [
+    {
+     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
+     "id": "argo:portail/sables_maudits",
      "minWave": 4,
      "maxWave": 4,
      "maxCount": 1,
@@ -2273,8 +2364,8 @@
   },
   {
    "entities": [
-    "divinerpg:enchanted_archer",
-    "divinerpg:enchanted_warrior"
+    "cataclysm:koboleton",
+    "minecraft:husk"
    ],
    "difficulty": {
     "min": 24,
@@ -2288,7 +2379,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/legion_enchantee",
+     "id": "argo:portail/sables_maudits",
      "minWave": 0,
      "maxWave": -1,
      "maxCount": 1000,
@@ -2313,7 +2404,7 @@
   },
   {
    "entities": [
-    "divinerpg:sorcerer"
+    "cataclysm:ignited_revenant"
    ],
    "difficulty": {
     "min": 32,
@@ -2327,7 +2418,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/cercle_des_mages",
+     "id": "argo:portail/revenants_ardents",
      "minWave": 4,
      "maxWave": 4,
      "maxCount": 1,
@@ -2336,115 +2427,16 @@
    ],
    "traits": [
     {
-     "trait": "l2hostility:slowness",
+     "trait": "l2hostility:fiery",
      "free": 1,
      "min": 1,
      "cap": false
     },
-    {
-     "trait": "l2hostility:weakness",
-     "free": 1,
-     "min": 1,
-     "cap": false
-    },
-    {
-     "trait": "l2hostility:protection",
-     "free": 1,
-     "min": 1,
-     "cap": false
-    }
-   ],
-   "items": [],
-   "blacklist": [
-    "l2hostility:moonwalk",
-    "l2hostility:gravity",
-    "l2hostility:invisible",
-    "l2hostility:arena",
-    "l2hostility:dispell"
-   ],
-   "minSpawnLevel": 0,
-   "maxLevel": 0,
-   "maxTraitCount": 3,
-   "healthScale": 1.0,
-   "attackScale": 1.0,
-   "presetTraitsOnly": true
-  },
-  {
-   "entities": [
-    "divinerpg:mystic",
-    "divinerpg:spellbinder",
-    "minecraft:witch"
-   ],
-   "difficulty": {
-    "min": 24,
-    "base": 24,
-    "variation": 0.0,
-    "scale": 0.0,
-    "suppression": 0.0,
-    "apply_chance": 1.0,
-    "trait_chance": 1.0
-   },
-   "specialConditions": [
-    {
-     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/cercle_des_mages",
-     "minWave": 0,
-     "maxWave": -1,
-     "maxCount": 1000,
-     "chance": 1.0
-    }
-   ],
-   "traits": [],
-   "items": [],
-   "blacklist": [
-    "l2hostility:moonwalk",
-    "l2hostility:gravity",
-    "l2hostility:invisible",
-    "l2hostility:arena",
-    "l2hostility:dispell"
-   ],
-   "minSpawnLevel": 0,
-   "maxLevel": 0,
-   "maxTraitCount": 2,
-   "healthScale": 1.0,
-   "attackScale": 1.0,
-   "presetTraitsOnly": false
-  },
-  {
-   "entities": [
-    "divinerpg:deathcryx"
-   ],
-   "difficulty": {
-    "min": 32,
-    "base": 32,
-    "variation": 0.0,
-    "scale": 0.0,
-    "suppression": 0.0,
-    "apply_chance": 1.0,
-    "trait_chance": 1.0
-   },
-   "specialConditions": [
-    {
-     "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/oubliettes",
-     "minWave": 4,
-     "maxWave": 4,
-     "maxCount": 1,
-     "chance": 1.0
-    }
-   ],
-   "traits": [
     {
      "trait": "l2hostility:tank",
      "free": 1,
      "min": 1,
      "cap": false
-    },
-    {
-     "trait": "l2hostility:wither",
-     "free": 1,
-     "min": 1,
-     "cap": false
     }
    ],
    "items": [],
@@ -2464,9 +2456,9 @@
   },
   {
    "entities": [
-    "divinerpg:death_hound",
-    "divinerpg:dungeon_prisoner",
-    "divinerpg:living_statue"
+    "cataclysm:ignited_revenant",
+    "minecraft:blaze",
+    "minecraft:wither_skeleton"
    ],
    "difficulty": {
     "min": 24,
@@ -2480,7 +2472,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/oubliettes",
+     "id": "argo:portail/revenants_ardents",
      "minWave": 0,
      "maxWave": -1,
      "maxCount": 1000,
@@ -2505,7 +2497,7 @@
   },
   {
    "entities": [
-    "divinerpg:basilisk"
+    "eternal_starlight:permafrost"
    ],
    "difficulty": {
     "min": 32,
@@ -2519,7 +2511,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/basilic",
+     "id": "argo:portail/gardien_de_la_forge",
      "minWave": 3,
      "maxWave": 3,
      "maxCount": 1,
@@ -2528,7 +2520,7 @@
    ],
    "traits": [
     {
-     "trait": "l2hostility:poison",
+     "trait": "l2hostility:freezing",
      "free": 1,
      "min": 1,
      "cap": false
@@ -2563,8 +2555,8 @@
   },
   {
    "entities": [
-    "divinerpg:death_hound",
-    "divinerpg:samek"
+    "eternal_starlight:freeze",
+    "eternal_starlight:grimstone_golem"
    ],
    "difficulty": {
     "min": 24,
@@ -2578,7 +2570,7 @@
    "specialConditions": [
     {
      "_class": "dev.xkmc.l2hostility.compat.gateway.GatewayCondition",
-     "id": "argo:portail/basilic",
+     "id": "argo:portail/gardien_de_la_forge",
      "minWave": 0,
      "maxWave": -1,
      "maxCount": 1000,
@@ -2603,9 +2595,9 @@
   },
   {
    "entities": [
-    "divinerpg:dungeon_prisoner",
-    "divinerpg:enchanted_warrior",
-    "divinerpg:samek"
+    "cataclysm:draugr",
+    "cataclysm:koboleton",
+    "eternal_starlight:nightfall_spider"
    ],
    "difficulty": {
     "min": 24,

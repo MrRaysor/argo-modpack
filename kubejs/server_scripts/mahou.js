@@ -191,8 +191,11 @@ ServerEvents.loaded(event => {
   }
 })
 
-// Troisième poudre d'un sort fermé : refusée avant que le mod la prenne
+// Troisième poudre d'un sort fermé : refusée avant que le mod la prenne. event.cancel() lève une exception (EventExit) : il
+// reste hors du try, sinon le catch l'avale et le cercle prend la poudre malgré le message (journal du serveur de l'hôte,
+// 2026-12-07 à 01 h 28).
 BlockEvents.rightClicked('mahoutsukai:mahoujin', event => {
+  let refus = null
   try {
     let id = String(event.item.id)
     if (id.indexOf('mahoutsukai:powdered_') !== 0) return
@@ -206,12 +209,13 @@ BlockEvents.rightClicked('mahoutsukai:mahoujin', event => {
     let sort = ARGO_MAHOU_RECETTES[noms.join('+')]
     argoMahouAppliquer(false)
     if (!sort || sort[1] <= argoMahouActe()) return
+    refus = sort
     event.player.setStatusMessage(Text.gold("Ce sort s'ouvrira à l'acte " + ARGO_MAHOU_ROMAINS[sort[1]] + ' : ')
       .append(Text.yellow(Text.translate('block.' + sort[0].replace(':', '.')))))
-    event.cancel()
   } catch (err) {
     console.error('mahou : cercle : ' + err)
   }
+  if (refus) event.cancel()
 })
 
 const argoMahouBossProche = joueur => {
@@ -222,14 +226,16 @@ const argoMahouBossProche = joueur => {
 }
 
 ItemEvents.rightClicked(event => {
+  let refus = false
   try {
     if (ARGO_MAHOU_ANTI_BOSS.indexOf(String(event.item.id)) < 0) return
     if (!argoMahouBossProche(event.player)) return
+    refus = true
     event.player.setStatusMessage(Text.gold('Un boss est trop proche : ce sort refuse de le toucher.'))
-    event.cancel()
   } catch (err) {
     console.error('mahou : boss : ' + err)
   }
+  if (refus) event.cancel()   // hors du try : voir le cercle ci-dessus
 })
 
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable'), event => {

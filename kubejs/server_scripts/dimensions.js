@@ -13,6 +13,8 @@ const ARGO_DIMENSIONS = {
   'divinerpg:skythern': ['argo_acte4', "Skythern s'ouvrira avec la clé de l'acte III."],
   'divinerpg:mortum': ['argo_acte4', "Mortum s'ouvrira avec la clé de l'acte III."],
   'divinerpg:arcana': ['argo_acte4', "Arcana s'ouvrira avec la clé de l'acte III."],
+  // Eternal Starlight (acte IV refait, tour 85) : portail réparé à l'Orb of Prophecy, n'importe où
+  'eternal_starlight:starlight': ['argo_acte4', "La dimension de Starlight s'ouvrira avec la clé de l'acte III."],
   'minecraft:the_end': ['argo_acte5', "L'End s'ouvrira avec la clé de l'acte IV."],
   'the_sift:the_sift': ['argo_acte5', "Le Sift s'ouvrira avec la clé de l'acte IV."],
   'divinerpg:vethea': ['argo_acte6', "Vethea s'ouvrira avec la clé de l'acte V."],

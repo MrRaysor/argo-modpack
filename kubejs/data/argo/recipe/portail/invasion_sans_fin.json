@@ -9,10 +9,10 @@
  ],
  "key": {
   "A": {
-   "item": "divinerpg:apalachia_fragments"
+   "item": "eternal_starlight:soul_dew"
   },
   "B": {
-   "item": "divinerpg:mortum_fragments"
+   "item": "eternal_starlight:deepsilver_ingot"
   },
   "P": {
    "type": "neoforge:components",
@@ -20,7 +20,7 @@
     "gateways:gate_pearl"
    ],
    "components": {
-    "gateways:gateway": "argo:portail/basilic"
+    "gateways:gateway": "argo:portail/gardien_de_la_forge"
    }
   }
  },

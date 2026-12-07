@@ -1,7 +1,7 @@
 // Oritech (choisi par l'hôte, 2026-12-04) : ses machines suivent les actes, par une matière de l'acte dans la pièce d'où part
 // chaque étape. Acte II : moteur (poudre de blaze), donc presque toutes ses machines ; III : forge atomique, réacteur, réacteur
 // dorsal, implants, catalyseur et générateur de créatures (gemme d'Eden) ; IV : compensateur de Heisenberg (foreuse profonde,
-// module ultime), implants arcaniques, laser portatif (gemme de Skythern) ; V : accélérateur de particules et implant de vol
+// module ultime), implants arcaniques, laser portatif (#argo:gemme_acte4) ; V : accélérateur de particules et implant de vol
 // (End) ; VI : enchanteur (il donne n'importe quel enchantement sans livre). Implants : data/oritech/recipe/augment/. Coupés :
 // les deux bombes (coupes.js). Réglages : config/oritech-common.toml et oritech-startup.toml. Étude : docs/etudes/verrous.md.
 ServerEvents.recipes(event => {
@@ -41,13 +41,13 @@ ServerEvents.recipes(event => {
   ;[['compensator', 'super_ai_chip'], ['compensatoralt', 'unholy_intelligence']].forEach(c =>
     refaire('oritech:atomicforge/' + c[0], {
       type: 'oritech:atomic_forge', time: 200,
-      ingredients: [{ item: 'oritech:' + c[1] }, { item: 'oritech:adamant_ingot' }, { item: 'divinerpg:skythern_gem' }],
+      ingredients: [{ item: 'oritech:' + c[1] }, { item: 'oritech:adamant_ingot' }, { tag: 'argo:gemme_acte4' }],
       results: [{ id: 'oritech:heisenberg_compensator', count: 1 }]
     }))
-  event.replaceInput({ id: 'oritech:crafting/augment/arcane' }, 'minecraft:ender_eye', 'divinerpg:skythern_gem')
+  event.replaceInput({ id: 'oritech:crafting/augment/arcane' }, 'minecraft:ender_eye', '#argo:gemme_acte4')
   event.remove({ id: 'oritech:crafting/portablelaser' })
   event.shaped('oritech:portable_laser', ['AG ', 'AL ', 'MBB'], {
-    A: 'oritech:adamant_ingot', G: 'divinerpg:skythern_gem', L: 'oritech:laser_arm_block', M: 'oritech:accelerator_motor',
+    A: 'oritech:adamant_ingot', G: '#argo:gemme_acte4', L: 'oritech:laser_arm_block', M: 'oritech:accelerator_motor',
     B: 'oritech:advanced_battery'
   }).id('oritech:crafting/portablelaser')
 

@@ -1,6 +1,6 @@
 {
   "dragon": {
-    "maxHealth": 500.0,
+    "maxHealth": 750.0,
     "eggBornTime": 7200,
     "maxPathingNodes": 5000,
     "villagersFear": true,
@@ -14,7 +14,7 @@
     "tamedGriefing": true,
     "flapNoiseDistance": 4,
     "fluteDistance": 8,
-    "attackDamage": 17,
+    "attackDamage": 25,
     "attackDamageFire": 2.0,
     "attackDamageIce": 2.5,
     "attackDamageLightning": 3.5,
