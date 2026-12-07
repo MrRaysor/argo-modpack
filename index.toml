@@ -2438,7 +2438,7 @@ hash = "0c6872dc04c8f7e1c41e75399e4fcc050514f03491c7c31074d1facae2cc0e01"
 
 [[files]]
 file = "kubejs/server_scripts/boss_starlight.js"
-hash = "ad379f634fd4d6bad8c798ebd259b44a35607e16dae9e76071e61278fde66c81"
+hash = "6179189ab15273fbccd7ea1a8c142ad2df70e7d34ab93d34287119e401fb378e"
 
 [[files]]
 file = "kubejs/server_scripts/boucles.js"

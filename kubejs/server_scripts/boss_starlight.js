@@ -7,11 +7,13 @@
 // Une fois pour toutes (drapeau dans ses données), à son entrée dans le monde, le boss reçoit une vie de base multipliée
 // (ARGO_BS_VIE) et revient à sa vie pleine : boss_joueurs.js ajoute ensuite 100 % de cette base par joueur présent. Chacun de
 // ses coups, projectiles compris, compte ARGO_BS_DEGATS fois. VALEURS CALCULÉES, NON ÉPROUVÉES AU BANC (2026-12-07) : à
-// régler sur les retours de l'hôte et un essai.
+// régler sur les retours de l'hôte et un essai. Retour de l'hôte du 2026-12-08 (tour 86) sur le Gantelet du Nether : son
+// invincibilité presque constante a rendu le combat interminable ; les boss à phases d'invulnérabilité ou de dégâts plafonnés
+// visent donc un combat plus court (~70 s seul) : Golem x4 au lieu de x6, Monstrosity x7 au lieu de x10.
 const ARGO_BS_BOSS = {
   'eternal_starlight:the_gatekeeper': { vie: 9, degats: 2.5 },     // 175 -> 1 575 (boss d'entrée, duel)
-  'eternal_starlight:starlight_golem': { vie: 6, degats: 2.5 },    // 200 -> 1 200, vulnérable un tiers du temps
-  'eternal_starlight:lunar_monstrosity': { vie: 10, degats: 2.5 }, // 200 -> 2 000, plafond de 3 hors du feu
+  'eternal_starlight:starlight_golem': { vie: 4, degats: 2.5 },    // 200 -> 800, vulnérable un tiers du temps
+  'eternal_starlight:lunar_monstrosity': { vie: 7, degats: 2.5 },  // 200 -> 1 400, plafond de 3 hors du feu
   'eternal_starlight:permafrost': { vie: 6, degats: 2.0 }          // 120 -> 720 (mini-boss)
 }
 const ARGO_BS_DRAPEAU = 'argo_boss_starlight'
