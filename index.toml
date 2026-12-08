@@ -2614,7 +2614,7 @@ hash = "e0be3a68331769ef44b05a0f0c1e5c74d418c710f506b84643b595b8f861f2e5"
 
 [[files]]
 file = "kubejs/server_scripts/plafond_joueurs.js"
-hash = "a0c86537d36bb7e2503350ca91a531a692ecb812a4fc4a7b7de5b80277517333"
+hash = "4bdc2543e22d466081fc893b0a2e06ef713d601754d195c1ecbb26ebe2341d95"
 
 [[files]]
 file = "kubejs/server_scripts/portails.js"
@@ -2694,7 +2694,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "8257106eb973747ba4a37265fa290836e0e292db4ab4b0667506b0579c5db2a1"
+hash = "6d1cf2148d5465e46c3c66dc314d30f18b60b62091d8c06881a238e05d710dc8"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

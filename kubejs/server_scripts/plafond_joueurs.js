@@ -7,6 +7,8 @@
 // enchantements, potions, objets obtenus trop tôt ou d'acte inconnu. Dégâts bruts (avant armure), comme les plafonds.
 // Les coups bridés sont comptés par objet en main et type de dégâts, et résumés toutes les 5 minutes dans le journal
 // (« plafond des joueurs : … ») : ce qui dépasse en vraie partie se repère et se corrige à la source.
+// Compagnons (créatures à maître : loups, servantes, dragons apprivoisés...), hors golems de Modular Golems, déjà bornés
+// par golems_plafond.js : leur propre réserve, au plafond de l'acte sans marge de critique (même règle que les golems).
 const ARGO_PJ_FACTEUR = 1.5
 const ARGO_PJ_RESERVE = 1.5
 let argoPJSoldes = {}
@@ -22,10 +24,10 @@ const argoPJHorloge = niveau => {
 }
 
 // Montant permis pour ce coup : seau à jetons par joueur et par cible (débit : facteur x plafond par seconde)
-const argoPJPermis = (joueur, cible, montant) => {
+const argoPJPermis = (joueur, cible, montant, facteur) => {
   let acte = typeof ARGO_ACTE_OUVERT === 'number' ? ARGO_ACTE_OUVERT : 1
   let plafonds = typeof ARGO_GOLEM_PLAFONDS !== 'undefined' ? ARGO_GOLEM_PLAFONDS : [0, 16, 29, 37, 58, 58, 84]
-  let debit = plafonds[Math.max(1, Math.min(6, acte))] * ARGO_PJ_FACTEUR
+  let debit = plafonds[Math.max(1, Math.min(6, acte))] * facteur
   let capacite = debit * ARGO_PJ_RESERVE
   let t = argoPJHorloge(cible.level)
   let cle = String(joueur.uuid) + '|' + String(cible.uuid)
@@ -56,10 +58,21 @@ const argoPJPermis = (joueur, cible, montant) => {
   return permis
 }
 
+// Maître d'un compagnon (null : sans maître, ou golem de Modular Golems)
+const argoPJMaitre = e => {
+  try {
+    if (String(e.type).indexOf('modulargolems:') === 0) return null
+    let u = e.getOwnerUUID ? e.getOwnerUUID() : null
+    return u ? String(u) : null
+  } catch (err) {
+    return null
+  }
+}
+
 const argoPJCompter = (joueur, source, retire) => {
   let objet = 'main vide'
   let genre = '?'
-  try { objet = String(joueur.mainHandItem.id) } catch (err) { /* objet inconnu */ }
+  try { objet = joueur.isPlayer() ? String(joueur.mainHandItem.id) : 'compagnon ' + String(joueur.type) } catch (err) { /* inconnu */ }
   try { genre = String(source.getType()) } catch (err) { /* genre inconnu */ }
   let cle = objet + ' / ' + genre
   let b = argoPJBrides[cle] || { coups: 0, retire: 0 }
@@ -74,12 +87,17 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
   try {
     let montant = event.getAmount()
     if (!(montant > 0)) return
-    let source = event.getSource()
-    let auteur = source.actual
-    if (!auteur || !auteur.isPlayer()) return
     let cible = event.getEntity()
     if (cible.isPlayer()) return
-    let permis = argoPJPermis(auteur, cible, montant)
+    let source = event.getSource()
+    let auteur = source.actual
+    if (!auteur) return
+    let facteur = ARGO_PJ_FACTEUR
+    if (!auteur.isPlayer()) {
+      if (!argoPJMaitre(auteur)) return
+      facteur = 1
+    }
+    let permis = argoPJPermis(auteur, cible, montant, facteur)
     if (permis >= montant) return
     event.setAmount(permis)
     argoPJCompter(auteur, source, montant - permis)

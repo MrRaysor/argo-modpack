@@ -79,6 +79,11 @@ const ARGO_ACTE4_ARMES = {
   'eternal_starlight:thermal_springstone_sword': [21.8, -2.4]
 }
 
+// Armure de sculkium de L2 Complements (acte IV) : +20 de vie en plus de 30/16, soit près de deux fois l'endurance du
+// meilleur ensemble de l'acte V (revue du 2026-12-08, `progression.py echelle` compte maintenant la vie) : bonus de vie
+// retiré, armure, robustesse et vitesse gardées.
+const ARGO_SANS_VIE = /^l2complements:sculkium_(helmet|chestplate|leggings|boots)$/
+
 // Variables déclarées par « let » en tête du rappel : un « const » dans un bloc d'un rappel répété a déjà fait échouer
 // un script (« redeclaration of var », docs/pieges/outils.md).
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent'), event => {
@@ -89,6 +94,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
   let cle = null
   let base = ARGO_DEGATS_BASE[id]
   let piece = armure || outil ? null : id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
+  if (ARGO_SANS_VIE.test(id)) event.removeAllModifiersFor(ArgoAttributs.MAX_HEALTH)
   if (base !== undefined) {
     cle = ArgoId.withDefaultNamespace('base_attack_damage')
     event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_DAMAGE, cle)
