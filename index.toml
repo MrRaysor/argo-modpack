@@ -2613,6 +2613,10 @@ file = "kubejs/server_scripts/oritech.js"
 hash = "e0be3a68331769ef44b05a0f0c1e5c74d418c710f506b84643b595b8f861f2e5"
 
 [[files]]
+file = "kubejs/server_scripts/plafond_joueurs.js"
+hash = "a0c86537d36bb7e2503350ca91a531a692ecb812a4fc4a7b7de5b80277517333"
+
+[[files]]
 file = "kubejs/server_scripts/portails.js"
 hash = "9db4e95247f492de4f4254f6dab516ec45a48eacbb09f9fb766a38a507dc603e"
 
