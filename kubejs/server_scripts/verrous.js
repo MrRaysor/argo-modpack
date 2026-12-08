@@ -235,7 +235,8 @@ ServerEvents.recipes(event => {
   event.replaceInput({ id: 'l2complements:craft/eternal_upgrade_smithing_template' }, 'minecraft:obsidian', '#argo:gemme_acte4')
   // Golems d'éternium de Modular Golems (invulnérables, 1 000 PV ; 2026-12-02) : même verrou que l'équipement, la gemme
   // de l'acte IV (#argo:gemme_acte4), par la plaque d'éternium (startup_scripts/golems_eternium.js), matière des pièces de golem.
-  event.shaped('8x argo:plaque_eternium', ['LLL', 'LGL', 'LLL'], {
+  // 9 plaques par fabrication (2026-12-08, demande de l'hôte) : une pièce de golem en demande 9, une fabrication suffit.
+  event.shaped('9x argo:plaque_eternium', ['LLL', 'LGL', 'LLL'], {
     L: 'l2complements:eternium_ingot', G: '#argo:gemme_acte4'
   }).id('argo:plaque_eternium')
 

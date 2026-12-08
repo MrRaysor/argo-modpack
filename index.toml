@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "dc3e378c9b6d804ca448166418e8e58dfa7f6a496c619583d9ecb15dfae9d2cd"
+hash = "bb0e3a9de8ceee26405f6270204fd12cd93f09d82913578e6875fa1d8f05a785"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "dc3e378c9b6d804ca448166418e8e58dfa7f6a496c619583d9ecb15dfae9d2cd"
+hash = "bb0e3a9de8ceee26405f6270204fd12cd93f09d82913578e6875fa1d8f05a785"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -2690,7 +2690,7 @@ hash = "27399ed3f685df6c779718daa67b3febeeeb8c75395f2f07fe063659f361b3d7"
 
 [[files]]
 file = "kubejs/server_scripts/verrous.js"
-hash = "6b6bf94ac7fa325b4737bd0859ed6b104652e627b23c10927604bba043d5cc22"
+hash = "e2f1a2fc0bfbcc4d0512cc6de97a5e0d990009e3ccdec632964031e6de0a8d43"
 
 [[files]]
 file = "kubejs/startup_scripts/cles.js"
