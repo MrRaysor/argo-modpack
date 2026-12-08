@@ -1,0 +1,61 @@
+// Golems, compagnons et attaques à distance contre les boss (demande de l'hôte du 2026-12-08, après la Netherite
+// Monstrosity : des golems qui encaissent tout et frappent fort, des joueurs à distance sans risque ;
+// docs/etudes/equilibrage.md). Contre tout boss (argoEstBoss : #c:bosses et gardiens des planètes, facultatifs compris),
+// sauf les boss spéciaux bien plus puissants (Warden, dragons d'Ice and Fire : ARGO_BA_SPECIAUX) :
+//   - dégâts des golems et des compagnons (golems de tous les mods, toute créature à maître, colons, servantes) : -85 % ;
+//   - attaques d'un joueur à plus de 6 blocs de la boîte du boss au moment du coup, projectile ou non : -80 %.
+// Réduction appliquée avant les plafonds (priorité HIGH ; plafond_joueurs.js et golems_plafond.js agissent à LOWEST).
+// Le combat au corps à corps du joueur reste entier : c'est lui qui prend les coups du boss.
+// Essai : scripts/essais_banc/zz_essai_boss_allies.js.
+const ARGO_BA_ALLIES = 0.15
+const ARGO_BA_DISTANCE = 0.20
+const ARGO_BA_PORTEE = 6
+const ARGO_BA_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
+const ARGO_BA_MODS = /^(modulargolems|golemoverhaul|minecolonies|touhou_little_maid):/
+const ArgoBAGolem = Java.loadClass('net.minecraft.world.entity.animal.AbstractGolem')
+const ArgoBAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
+
+// Golem ou compagnon : créature non joueur d'un mod de golems, de colons ou de servantes, golem du jeu, ou créature à maître
+const argoBAEstAllie = e => {
+  if (!e || e.isPlayer() || !e.isLiving()) return false
+  if (ARGO_BA_MODS.test(String(e.type))) return true
+  if (e instanceof ArgoBAGolem) return true
+  try { if (e.getOwnerUUID && e.getOwnerUUID()) return true } catch (err) { /* sans maître */ }
+  try { if (e.getOwner && e.getOwner()) return true } catch (err) { /* sans maître */ }
+  return false
+}
+
+// Distance entre la boîte du joueur et celle du boss (0 si elles se touchent)
+const argoBADistance = (joueur, boss) => {
+  let a = joueur.getBoundingBox()
+  let b = boss.getBoundingBox()
+  let dx = Math.max(0, Number(b.minX) - Number(a.maxX), Number(a.minX) - Number(b.maxX))
+  let dy = Math.max(0, Number(b.minY) - Number(a.maxY), Number(a.minY) - Number(b.maxY))
+  let dz = Math.max(0, Number(b.minZ) - Number(a.maxZ), Number(a.minZ) - Number(b.maxZ))
+  return Math.sqrt(dx * dx + dy * dy + dz * dz)
+}
+
+// Part des dégâts gardée pour ce coup porté à un boss (1 : rien ne change)
+const argoBAPart = (boss, source) => {
+  if (boss.isPlayer() || typeof argoEstBoss !== 'function' || !argoEstBoss(boss)) return 1
+  if (ARGO_BA_SPECIAUX.test(String(boss.type))) return 1
+  let auteur = typeof argoBossAuteur === 'function' ? argoBossAuteur(source) : null
+  if (!auteur) return 1
+  if (auteur.isPlayer()) {
+    if (String(auteur.level.dimension) !== String(boss.level.dimension)) return ARGO_BA_DISTANCE
+    return argoBADistance(auteur, boss) > ARGO_BA_PORTEE ? ARGO_BA_DISTANCE : 1
+  }
+  return argoBAEstAllie(auteur) ? ARGO_BA_ALLIES : 1
+}
+
+NativeEvents.onEvent(ArgoBAPriorite.HIGH,
+  Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
+  try {
+    let montant = event.getAmount()
+    if (!(montant > 0)) return
+    let part = argoBAPart(event.getEntity(), event.getSource())
+    if (part < 1) event.setAmount(montant * part)
+  } catch (err) {
+    console.error('boss_allies : ' + err)
+  }
+})

@@ -43,6 +43,9 @@
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:crimson_nylium"
+			}
 			id: "23BD55B06BD107AE"
 			rewards: [
 				{
@@ -160,6 +163,9 @@
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "minecraft:polished_basalt"
+			}
 			id: "6A86A8836442DC3B"
 			optional: true
 			rewards: [
@@ -269,6 +275,9 @@
 		{
 			dependencies: ["59B31C2D59053182"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:nether_bricks"
+			}
 			id: "0D09ECD1920D7E0A"
 			rewards: [
 				{
@@ -349,6 +358,9 @@
 		{
 			dependencies: ["59B31C2D59053182"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:gilded_blackstone"
+			}
 			id: "0D543FDFB3001842"
 			rewards: [
 				{
@@ -1333,6 +1345,9 @@
 		{
 			dependencies: ["59B31C2D59053182"]
 			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:gauntlet_blackstone"
+			}
 			id: "7EF9B3A7A3E661C2"
 			rewards: [
 				{
@@ -1353,6 +1368,9 @@
 		}
 		{
 			dependencies: ["7EF9B3A7A3E661C2"]
+			icon: {
+				id: "bosses_of_mass_destruction:blazing_eye"
+			}
 			id: "179A392DD835E587"
 			rewards: [
 				{
@@ -1394,6 +1412,9 @@
 		{
 			dependencies: ["59B31C2D59053182"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:soul_campfire"
+			}
 			id: "032464E9680A5FA0"
 			rewards: [
 				{
@@ -1438,6 +1459,9 @@
 		}
 		{
 			dependencies: ["032464E9680A5FA0"]
+			icon: {
+				id: "block_factorys_bosses:underworld_knight_spawn_egg"
+			}
 			id: "6D833E694E7EC0F7"
 			rewards: [
 				{
@@ -1531,6 +1555,9 @@
 		{
 			dependencies: ["0D09ECD1920D7E0A"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
 			id: "56DF683C3AA32FBF"
 			rewards: [
 				{
@@ -1572,6 +1599,9 @@
 		{
 			dependencies: ["59B31C2D59053182"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:king_of_scorchers_spawn_egg"
+			}
 			id: "75EF98E589DDDC21"
 			optional: true
 			rewards: [
@@ -1603,7 +1633,6 @@
 		}
 		{
 			dependencies: ["179A392DD835E587", "6D833E694E7EC0F7", "56DF683C3AA32FBF"]
-			dependency_requirement: "one_completed"
 			icon: {
 				id: "argo:cle_acte2"
 			}

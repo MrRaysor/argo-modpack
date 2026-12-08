@@ -65,6 +65,9 @@
 		}
 		{
 			dependencies: ["1E65D82149D69C07"]
+			icon: {
+				id: "eternal_starlight:the_gatekeeper_spawn_egg"
+			}
 			id: "36C3883820D8F6EA"
 			rewards: [
 				{
@@ -318,6 +321,9 @@
 		}
 		{
 			dependencies: ["58622E383409A0A2"]
+			icon: {
+				id: "eternal_starlight:starlight_golem_spawn_egg"
+			}
 			id: "5E94BF95D2117D14"
 			rewards: [
 				{
@@ -358,6 +364,9 @@
 		}
 		{
 			dependencies: ["58622E383409A0A2"]
+			icon: {
+				id: "eternal_starlight:permafrost_spawn_egg"
+			}
 			id: "66AAB083887073DB"
 			optional: true
 			rewards: [
@@ -462,6 +471,9 @@
 		}
 		{
 			dependencies: ["26719E602E748CDF"]
+			icon: {
+				id: "eternal_starlight:lunar_monstrosity_spawn_egg"
+			}
 			id: "765AF3A8465D702E"
 			rewards: [
 				{
@@ -525,6 +537,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:ignis_spawn_egg"
+			}
 			id: "18373411BE8EC2A1"
 			rewards: [
 				{
@@ -570,6 +585,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:netherite_monstrosity_spawn_egg"
+			}
 			id: "00D7AE15D6225CA4"
 			rewards: [
 				{
@@ -615,6 +633,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:the_harbinger_spawn_egg"
+			}
 			id: "626415F5D3693118"
 			rewards: [
 				{
@@ -660,6 +681,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:the_leviathan_spawn_egg"
+			}
 			id: "6F9338975E3A6AD6"
 			rewards: [
 				{
@@ -705,6 +729,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:ancient_remnant_spawn_egg"
+			}
 			id: "561AA072CFB9C6D0"
 			rewards: [
 				{
@@ -750,6 +777,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:maledictus_spawn_egg"
+			}
 			id: "6C67DBF6FC2830F9"
 			rewards: [
 				{
@@ -795,6 +825,9 @@
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
+			icon: {
+				id: "cataclysm:scylla_spawn_egg"
+			}
 			id: "4F7C9405281B05FA"
 			rewards: [
 				{
@@ -1346,8 +1379,7 @@
 			y: 14.0d
 		}
 		{
-			dependencies: ["5E94BF95D2117D14", "765AF3A8465D702E", "18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
-			dependency_requirement: "one_completed"
+			dependencies: ["18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
 			hide_dependency_lines: true
 			icon: {
 				id: "argo:cle_acte4"

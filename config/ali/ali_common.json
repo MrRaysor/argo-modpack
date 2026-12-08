@@ -30,7 +30,7 @@
     {
       "key": "ali:trade_loot",
       "icon": "minecraft:emerald",
-      "hide": true,
+      "hide": false,
       "pattern": [
         ".*"
       ]

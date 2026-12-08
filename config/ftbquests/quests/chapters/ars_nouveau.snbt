@@ -1480,6 +1480,9 @@
 			y: 17.75d
 		}
 		{
+			icon: {
+				id: "ars_nouveau:blue_archwood_sapling"
+			}
 			id: "6D7D65219685F5F3"
 			rewards: [
 				{

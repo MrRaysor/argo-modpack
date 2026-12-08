@@ -183,6 +183,9 @@
 		}
 		{
 			dependencies: ["39C7481CD1415342"]
+			icon: {
+				id: "divinerpg:workshop_carpet"
+			}
 			id: "1E8943EFEA34704F"
 			rewards: [
 				{
@@ -203,6 +206,9 @@
 		}
 		{
 			dependencies: ["39C7481CD1415342"]
+			icon: {
+				id: "divinerpg:icy_bricks"
+			}
 			id: "4712E561833D6F8A"
 			rewards: [
 				{
@@ -254,6 +260,9 @@
 		}
 		{
 			dependencies: ["39C7481CD1415342"]
+			icon: {
+				id: "minecraft:campfire"
+			}
 			id: "20532C4669CFAFE8"
 			rewards: [
 				{
@@ -274,6 +283,9 @@
 		}
 		{
 			dependencies: ["39C7481CD1415342"]
+			icon: {
+				id: "divinerpg:coalstone"
+			}
 			id: "421B189920634CDE"
 			rewards: [
 				{
@@ -317,6 +329,9 @@
 		}
 		{
 			dependencies: ["39C7481CD1415342"]
+			icon: {
+				id: "divinerpg:kitra_spawn_egg"
+			}
 			id: "217379B53777AC47"
 			optional: true
 			rewards: [
@@ -673,6 +688,9 @@
 		}
 		{
 			dependencies: ["07CD37E95A7B9FA2"]
+			icon: {
+				id: "divinerpg:sunstorm_spawn_egg"
+			}
 			id: "0D01EFD1B0D87111"
 			rewards: [
 				{
@@ -827,6 +845,9 @@
 		}
 		{
 			dependencies: ["25BABAB53A46C032"]
+			icon: {
+				id: "divinerpg:glinthop_spawn_egg"
+			}
 			id: "1540BCEF6447E260"
 			rewards: [
 				{
@@ -999,6 +1020,9 @@
 		}
 		{
 			dependencies: ["155FA9502B48B9A2"]
+			icon: {
+				id: "divinerpg:termasect_spawn_egg"
+			}
 			id: "326CF40689F6731A"
 			rewards: [
 				{
@@ -1493,7 +1517,6 @@
 		}
 		{
 			dependencies: ["0D01EFD1B0D87111", "326CF40689F6731A"]
-			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "argo:cle_acte3"

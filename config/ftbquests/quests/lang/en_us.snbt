@@ -11,7 +11,7 @@
 	chapter.190DC63701968E1E.title: "Acte I : la Terre"
 	chapter.1AC71021CB56D74B.chapter_subtitle: ["Tout ranger, tout retrouver"]
 	chapter.1AC71021CB56D74B.title: "Stockage et logistique"
-	chapter.1E0D90E787B5B2A0.chapter_subtitle: ["Le meilleur de chaque acte : arme, arc, armure, golem, compagnon et bonus permanents"]
+	chapter.1E0D90E787B5B2A0.chapter_subtitle: ["Le meilleur de chaque acte : arme, arc, armure, golem, compagnon, bonus permanents et nourriture"]
 	chapter.1E0D90E787B5B2A0.title: "Équipement par acte"
 	chapter.20723700D8375A7A.chapter_subtitle: ["Le Guide de terrain, les coffres, les boss"]
 	chapter.20723700D8375A7A.title: "Trophées d'explorateur"
@@ -76,6 +76,9 @@
 	quest.00513AC6E628E3E0.quest_desc: ["Les plantes de chorus poussent sur les îles ; leur fruit compte parmi les productions de la clé."]
 	quest.00513AC6E628E3E0.quest_subtitle: "Les plantes des îles"
 	quest.00513AC6E628E3E0.title: "Fruit de chorus"
+	quest.007AB245871BBB63.quest_desc: ["&eSupremium Apple&r de Mystical Agradditions : 16 de faim et 22 de Saturation, mangeable même la faim pleine.", "", "Dans Starlight : &eShadow Escargot&r (10 de faim, 16 de Saturation), &eCooked Aurora Deer Steak&r (8 et 13). La &eBlossom of Stars&r nourrit peu mais donne &eDream Catcher&r : +5 d'armure pendant 2 minutes.", "", "Le &eCannoli&r de l'acte III reste le meilleur repas d'avant combat.", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.007AB245871BBB63.quest_subtitle: "16 de faim, 22 de Saturation"
+	quest.007AB245871BBB63.title: "Nourriture : Supremium Apple"
 	quest.00948D6BA61E9A8A.quest_desc: ["ExtraStorage refait les deux : bien plus de filtres pour l'importateur, un exportateur bien plus grand."]
 	quest.00948D6BA61E9A8A.quest_subtitle: "ExtraStorage"
 	quest.00948D6BA61E9A8A.title: "Importer, exporter en grand"
@@ -499,6 +502,9 @@
 	quest.0CC762FBA44EEBB9.quest_desc: ["Les évocateurs le gardent sur eux. Tenu en main, il vous retient au seuil de la mort ; le grimoire d'archimage, bien plus tard, en réclame un."]
 	quest.0CC762FBA44EEBB9.quest_subtitle: "Une seconde chance"
 	quest.0CC762FBA44EEBB9.title: "Le totem d'immortalité"
+	quest.0CE6733EC3663A56.quest_desc: ["Les planètes et Vethea nourrissent peu : &eDream Cake&r (8 de faim, 13 de Saturation), &eDream Melon&r (6 et 10), &eCheese&r d'Ad Astra (4 et 8). Emportez les repas des actes précédents : &eInsanium Apple&r, &eCannoli&r, &eHoney Apple&r.", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.0CE6733EC3663A56.quest_subtitle: "Rien de mieux au-delà du ciel"
+	quest.0CE6733EC3663A56.title: "Nourriture : repas des actes"
 	quest.0CE95CA5A2D6C951.quest_desc: ["Blé, légumes de Farmer's Delight, champignons, baies, cacao, algues, verrues du Nether, jusqu'à la fleur de chorus : chaque plante que ce succès connaît, plantée de vos mains."]
 	quest.0CE95CA5A2D6C951.quest_subtitle: "Défi : tout planter"
 	quest.0CE95CA5A2D6C951.title: "Rotation des cultures"
@@ -616,7 +622,7 @@
 	quest.1010918C1FB2EC96.quest_desc: ["Roche des âmes et essence de wither squelette : un bloc que le Wither ne brise pas, ni le dragon, même s'il passe au travers. De quoi bâtir une arène."]
 	quest.1010918C1FB2EC96.quest_subtitle: "Des murs qui tiennent"
 	quest.1010918C1FB2EC96.title: "Contre le Wither"
-	quest.101E0622E489CE09.quest_desc: ["Trois apports forgent la clé, avec de l'obsidienne : - le butin d'un boss de l'acte : anima ancienne, os de dragon ou dent du Kraken ; - un composant de machine : boîtier en acier, boîtier en andésite, cadre de machine simple, boîtier de machine ou boîtier diélectrique ; - deux productions : essence de prudentium, bloc de gemmes de source, friandise au miel ou cristal de miel.", "", "Tournée d'un clic droit, elle ouvre le Nether à tout le serveur, joueurs absents compris."]
+	quest.101E0622E489CE09.quest_desc: ["Trois apports forgent la clé, avec de l'obsidienne : - le butin d'un boss de l'acte : anima ancienne, os de dragon ou dent du Kraken ; - un composant de machine : boîtier en acier, boîtier en andésite, cadre de machine simple, boîtier de machine ou boîtier diélectrique ; - deux productions : essence de prudentium, bloc de gemmes de source, friandise au miel ou cristal de miel.", "", "La clé ne tourne qu'une fois les trois boss de l'acte battus : la Liche de la nuit, le Dragon infernal et le Kraken. Tournée d'un clic droit, elle ouvre le Nether à tout le serveur, joueurs absents compris."]
 	quest.101E0622E489CE09.quest_subtitle: "Fin de l'acte I"
 	quest.101E0622E489CE09.title: "La Clé du Nether"
 	quest.106C1924E913C5F4.quest_desc: ["Dans les savanes, son regard flétrit l'âme de qui le soutient. Un basilic sauvage se dompte en le fixant par courtes reprises, sans y laisser la vôtre ; un petit sorti d'un œuf pourri, sans danger."]
@@ -724,7 +730,7 @@
 	quest.135AB12EB19323C2.quest_desc: ["Des palétuviers géants, une cabane perchée, un avant-poste, un donjon : la forêt bleue garde les traces d'anciens visiteurs. Le nid du gardien est de ces lieux-là."]
 	quest.135AB12EB19323C2.quest_subtitle: "Une cabane là-haut"
 	quest.135AB12EB19323C2.title: "Le palétuvier géant"
-	quest.136523592C3D5EA6.quest_desc: ["La Clé des Royaumes a été tournée : trois mondes s'ouvrent, l'un de glace, deux de lumière. Ils s'enchaînent : ce qu'on rapporte de l'un ouvre souvent la porte du suivant.", "", "Battez le boss d'Eden ou celui de Wildwood, forgez la &6Clé du Crépuscule&r : elle ouvrira l'acte suivant à tout le serveur."]
+	quest.136523592C3D5EA6.quest_desc: ["La Clé des Royaumes a été tournée : trois mondes s'ouvrent, l'un de glace, deux de lumière. Ils s'enchaînent : ce qu'on rapporte de l'un ouvre souvent la porte du suivant.", "", "Battez le boss d'Eden et celui de Wildwood, forgez la &6Clé du Crépuscule&r : elle ouvrira l'acte suivant à tout le serveur."]
 	quest.136523592C3D5EA6.quest_subtitle: "Au-delà du Nether"
 	quest.136523592C3D5EA6.title: "Les royaumes"
 	quest.1368E1C62B36263E.quest_desc: ["Un panier de laine et de planches. L'animal apprivoisé qui y est lié y revient après sa mort : un chat, un perroquet ou un renard ne se perd plus pour de bon."]
@@ -802,7 +808,7 @@
 	quest.1561116FF814C928.quest_desc: ["L'osmium et l'acier poussent aussi, une fois l'imperium en main. Les machines de vos voisins vous en sauront gré."]
 	quest.1561116FF814C928.quest_subtitle: "Osmium et acier"
 	quest.1561116FF814C928.title: "Les métaux de Mekanism"
-	quest.1565F70CAAE19607.quest_desc: ["La Clé de l'End a été tournée : le portail des forts mène désormais quelque part. L'End n'est plus le désert d'autrefois : des îles sans fin, des villages perdus, des chapelles de lumière, et un dragon qui a appris de nouveaux tours.", "", "Battez le dragon ou l'Obsidilithe, forgez la &6Clé des Rêves&r : elle ouvrira le dernier acte à tout le serveur."]
+	quest.1565F70CAAE19607.quest_desc: ["La Clé de l'End a été tournée : le portail des forts mène désormais quelque part. L'End n'est plus le désert d'autrefois : des îles sans fin, des villages perdus, des chapelles de lumière, et un dragon qui a appris de nouveaux tours.", "", "Battez le dragon et l'Obsidilithe, forgez la &6Clé des Rêves&r : elle ouvrira le dernier acte à tout le serveur."]
 	quest.1565F70CAAE19607.quest_subtitle: "Au bout du voyage"
 	quest.1565F70CAAE19607.title: "L'End"
 	quest.156F72C80E234324.quest_desc: ["Chaque rangée de ce chapitre montre le meilleur équipement de son acte. Chaque icône donne ses chiffres et ses alternatives ; JEI donne les recettes. Une rangée apparaît quand son acte s'ouvre.", "", "À l'acte I, aucune arme ne dépasse &e16 dégâts par seconde&r. Ce qui rend vraiment plus fort : une armure complète, les premières compétences et un golem de sculk."]
@@ -1003,7 +1009,7 @@
 	quest.1A34B7FA2462497C.quest_desc: ["Elle double chaque tir, à trente blocs. Prévoyez la facture d'électricité."]
 	quest.1A34B7FA2462497C.quest_subtitle: "Tourelle ultime"
 	quest.1A34B7FA2462497C.title: "Deux tirs pour un"
-	quest.1A53652C09BE7D89.quest_desc: ["Un coffre colossal de fer d'au moins dix blocs de côté : une salle entière de murs, et plus de place qu'il n'en faut à trois."]
+	quest.1A53652C09BE7D89.quest_desc: ["Un coffre colossal de fer d'au moins dix blocs de côté : une salle entière de murs, et plus de place qu'il n'en faut à toute une équipe."]
 	quest.1A53652C09BE7D89.quest_subtitle: "Défi : dix blocs de côté"
 	quest.1A53652C09BE7D89.title: "Un colosse de fer"
 	quest.1A733E8C9DA3EB60.quest_desc: ["Des pointes jaillissent du sol pendant l'épreuve. L'essence gagnée révèle les créatures et certains coffres à travers les murs."]
@@ -2047,7 +2053,7 @@
 	quest.36FEBAC586A4C35B.quest_desc: ["Douze cadres d'Arcana, posés comme un portail de l'End et tournés vers le centre, ouvrent le dédale.", "", "En s'allumant, le portail efface tout ce qui se trouve dans son carré central : bâtissez-le à l'écart."]
 	quest.36FEBAC586A4C35B.quest_subtitle: "Le dédale"
 	quest.36FEBAC586A4C35B.title: "Arcana"
-	quest.3705CB96A01C8935.quest_desc: ["Trois apports forgent la clé, avec deux gemmes d'Eden : - le butin d'un boss de l'acte : cœur d'Eden ou cœur de Wildwood ; - un composant : circuit d'élite, alliage renforcé, condensateur niotic ou module de portée maximale ; - deux productions : essence d'imperium, baie d'hiver, champignon blanc ou moonbulb.", "", "Tournée d'un clic droit, elle ouvre les royaumes profonds de l'acte IV à tout le serveur, joueurs absents compris. Le premier d'entre eux s'ouvre avec un cœur de Wildwood : gardez-en un, ou réveillez encore son gardien."]
+	quest.3705CB96A01C8935.quest_desc: ["Trois apports forgent la clé, avec deux gemmes d'Eden : - le butin d'un boss de l'acte : cœur d'Eden ou cœur de Wildwood ; - un composant : circuit d'élite, alliage renforcé, condensateur niotic ou module de portée maximale ; - deux productions : essence d'imperium, baie d'hiver, champignon blanc ou moonbulb.", "", "La clé ne tourne qu'une fois les deux boss de l'acte battus : Sunstorm et Termasect. Tournée d'un clic droit, elle ouvre les royaumes profonds de l'acte IV à tout le serveur, joueurs absents compris. Le premier d'entre eux s'ouvre avec un cœur de Wildwood : gardez-en un, ou réveillez encore son gardien."]
 	quest.3705CB96A01C8935.quest_subtitle: "Fin de l'acte III"
 	quest.3705CB96A01C8935.title: "La Clé du Crépuscule"
 	quest.37099F01BA642E87.quest_desc: ["Lunarien corrompu et rampeur des étoiles sur la Lune, raptor sur Mars, mogler, creeper sulfurique et pygro zombifié sur Vénus, bélier glacian sur Glacio : un de chaque, pour le tableau de chasse."]
@@ -2122,7 +2128,7 @@
 	quest.393AF1B5283CFBB1.quest_desc: ["Des voiles à perte de vue, un mât assez solide pour les porter : un moulin qui ne peut plus tourner plus vite. Le paysage s'en souviendra."]
 	quest.393AF1B5283CFBB1.quest_subtitle: "Défi : la force maximale"
 	quest.393AF1B5283CFBB1.title: "Le moulin géant"
-	quest.394DC8F0E594A2D3.quest_desc: ["Posé au bâton de construction, l'hôtel de ville fonde la colonie et marque son territoire. Depuis lui, vous pourrez y inviter vos deux compagnons : une seule ville pour trois."]
+	quest.394DC8F0E594A2D3.quest_desc: ["Posé au bâton de construction, l'hôtel de ville fonde la colonie et marque son territoire. Depuis lui, vous pourrez y inviter vos compagnons : une seule ville pour toute l'équipe."]
 	quest.394DC8F0E594A2D3.quest_subtitle: "L'hôtel de ville posé"
 	quest.394DC8F0E594A2D3.title: "Le premier jalon"
 	quest.395DEAD90ECB8FE2.quest_desc: ["Le transmetteur boit l'énergie ; le récepteur, lié à lui et posé à la place du combustible, chauffe un fourneau de fer ou mieux."]
@@ -2245,7 +2251,7 @@
 	quest.3C68A664F03BB8B8.quest_desc: ["La baguette de commandement leur dit de suivre, de garder ou d'errer ; d'autres baguettes les invoquent ou les rappellent."]
 	quest.3C68A664F03BB8B8.quest_subtitle: "Commander l'escouade"
 	quest.3C68A664F03BB8B8.title: "Les baguettes"
-	quest.3C922F16D6891588.quest_desc: ["Une faille ne dure pas. Un cadre de blocs d'Eden (neuf morceaux chacun), de la forme d'un portail du Nether, s'ouvre pour de bon quand on jette au feu en son creux une pierre divine, une âme ou un cœur d'Eden, ou qu'on le touche d'une horloge vers midi.", "", "Un grand ouvrage, à mener à trois."]
+	quest.3C922F16D6891588.quest_desc: ["Une faille ne dure pas. Un cadre de blocs d'Eden (neuf morceaux chacun), de la forme d'un portail du Nether, s'ouvre pour de bon quand on jette au feu en son creux une pierre divine, une âme ou un cœur d'Eden, ou qu'on le touche d'une horloge vers midi.", "", "Un grand ouvrage, à mener en équipe."]
 	quest.3C922F16D6891588.quest_subtitle: "Défi : le portail d'Eden"
 	quest.3C922F16D6891588.title: "Un chemin permanent"
 	quest.3C99A9FFB1FC8EE3.quest_desc: ["Au cœur d'une terre sacrée, une chapelle garde un autel. Ce qu'on y sacrifie appelle quelqu'un de très lumineux."]
@@ -2605,7 +2611,7 @@
 	quest.45F32CDC73DA4E59.quest_desc: ["Des briques et du fer autour d'un feu de camp. La marmite et la poêle y chauffent comme sur un feu, et l'on peut griller ce qu'on pose dessus."]
 	quest.45F32CDC73DA4E59.quest_subtitle: "Un feu bien tenu"
 	quest.45F32CDC73DA4E59.title: "Le fourneau"
-	quest.45F9B0BAD723D76E.quest_desc: ["La Clé du Crépuscule a été tournée. Deux voies s'ouvrent : Starlight, une dimension au crépuscule éternel derrière les ruines d'un portail gardé, et les colosses de Cataclysm, endormis dans sept forteresses du monde.", "", "Battez un boss de l'une ou de l'autre et forgez la &6Clé de l'End&r : elle ouvrira l'acte suivant à tout le serveur. Les royaumes de DivineRPG restent ouverts, sans obligation."]
+	quest.45F9B0BAD723D76E.quest_desc: ["La Clé du Crépuscule a été tournée. Deux voies s'ouvrent : Starlight, une dimension au crépuscule éternel derrière les ruines d'un portail gardé, et les colosses de Cataclysm, endormis dans sept forteresses du monde.", "", "Abattez les sept colosses et forgez la &6Clé de l'End&r : elle ouvrira l'acte suivant à tout le serveur. Les royaumes de DivineRPG restent ouverts, sans obligation."]
 	quest.45F9B0BAD723D76E.quest_subtitle: "Après le crépuscule"
 	quest.45F9B0BAD723D76E.title: "L'autre ciel"
 	quest.4605D4A9E67EACDC.quest_desc: ["Les colis filent sur la chaîne roulante ; le crapaud les happe au passage et les range chez lui. Tout un réseau se tisse ainsi d'un bout à l'autre de la base."]
@@ -2932,7 +2938,7 @@
 	quest.4E90C7419943F1FC.quest_desc: ["Le même voyage, sans cadre : une fréquence en mémoire, et vous voilà rentré."]
 	quest.4E90C7419943F1FC.quest_subtitle: "Rentrer d'un clic"
 	quest.4E90C7419943F1FC.title: "Téléporteur portable"
-	quest.4E960DF6547CED82.quest_desc: ["Trois apports forgent la clé, avec deux yeux de l'Ender : - le butin d'un boss : lingot d'ignitium, Monstrous Horn, bloc de witherite, Tidal Claws, Sandstorm in a Bottle, lingot de cursium, Essence of the Storm, Crescent Pendant ou garniture Forge du Starlight Golem (les cœurs de DivineRPG comptent aussi) ; - un composant : circuit ultime, alliage atomique ou condensateur spirited ; - deux productions : essence de supremium, lunar berries, glowbone rose ou fleur du ciel.", "", "Tournée d'un clic droit, elle ouvre l'End à tout le serveur, joueurs absents compris."]
+	quest.4E960DF6547CED82.quest_desc: ["Trois apports forgent la clé, avec deux yeux de l'Ender : - le butin d'un boss : lingot d'ignitium, Monstrous Horn, bloc de witherite, Tidal Claws, Sandstorm in a Bottle, lingot de cursium, Essence of the Storm, Crescent Pendant ou garniture Forge du Starlight Golem (les cœurs de DivineRPG comptent aussi) ; - un composant : circuit ultime, alliage atomique ou condensateur spirited ; - deux productions : essence de supremium, lunar berries, glowbone rose ou fleur du ciel.", "", "La clé ne tourne qu'une fois les sept colosses abattus : Ignis, Netherite Monstrosity, Harbinger, Leviathan, Ancient Remnant, Maledictus et Scylla. Tournée d'un clic droit, elle ouvre l'End à tout le serveur, joueurs absents compris."]
 	quest.4E960DF6547CED82.quest_subtitle: "Fin de l'acte IV"
 	quest.4E960DF6547CED82.title: "La Clé de l'End"
 	quest.4EB8413DC045739C.quest_desc: ["Dans le désert, le sable ondule : un ver chasse dessous. Sa langue vous happe de loin. On dit qu'il raffole de la TNT."]
@@ -3037,6 +3043,9 @@
 	quest.516A6663CC846F44.quest_desc: ["Posé sur la lave, il tire l'énergie de la chaleur, pourvu qu'on le refroidisse à l'eau. Ses plaques réclament de la poudre de blaze : il attend le Nether."]
 	quest.516A6663CC846F44.quest_subtitle: "Chaleur dessous, eau dedans"
 	quest.516A6663CC846F44.title: "Thermogénérateur"
+	quest.519721140162A807.quest_desc: ["&eHoney Apple&r de Cyclic (Solidifier) : 16 de faim et la Saturation remplie d'un coup.", "", "Repas de Farmer's Delight au même niveau : &eRoasted Mutton Chops&r, &eBaked Cod Stew&r ou &eRabbit Stew&r, 14 de faim, 21 de Saturation et &eNourishment&r pendant 5 minutes (la faim ne baisse plus, sauf pour soigner). En chemin, la &eGolden Carrot&r suffit (6 de faim, 14 de Saturation).", "", "Effets utiles : &eEmerald Apple&r de Cyclic (Haste III, Luck II, Strength II, 90 s) ; &eIron Apple&r (Health Boost III et Resistance III, 3 min ; face à un boss, Resistance ne dépasse pas le niveau II et la vie ajoutée ne change pas le nombre de coups encaissés).", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.519721140162A807.quest_subtitle: "16 de faim, Saturation au maximum"
+	quest.519721140162A807.title: "Nourriture : Honey Apple"
 	quest.519B708FCDF41B22.quest_desc: ["Remplissez-le de gènes et donnez-lui un signal de redstone : il réunit seul les gènes pareils."]
 	quest.519B708FCDF41B22.quest_subtitle: "Trier sans se lasser"
 	quest.519B708FCDF41B22.title: "L'indexeur de gènes"
@@ -3367,9 +3376,12 @@
 	quest.59AF9E416996B61D.quest_desc: ["Un bâton de blaze et un peu de pierre : l'alambic fait des potions. La verrue du Nether, qui pousse sur le sable des âmes, en est la base."]
 	quest.59AF9E416996B61D.quest_subtitle: "La brasserie commence"
 	quest.59AF9E416996B61D.title: "L'alambic"
-	quest.59B31C2D59053182.quest_desc: ["La Clé du Nether a été tournée : le portail mène enfin quelque part. Là-bas, rien ne pousse comme il faut et tout brûle.", "", "Battez un des boss de l'acte, forgez la &6Clé des Royaumes&r : elle ouvrira l'acte suivant à tout le serveur."]
+	quest.59B31C2D59053182.quest_desc: ["La Clé du Nether a été tournée : le portail mène enfin quelque part. Là-bas, rien ne pousse comme il faut et tout brûle.", "", "Battez tous les boss de l'acte, forgez la &6Clé des Royaumes&r : elle ouvrira l'acte suivant à tout le serveur."]
 	quest.59B31C2D59053182.quest_subtitle: "La porte est ouverte"
 	quest.59B31C2D59053182.title: "Le Nether"
+	quest.59BB81B2E86259C8.quest_desc: ["&eCannoli&r d'Ice and Fire : 20 de faim, la Saturation remplie et &eStrength III&r pendant 3 minutes, mangeable même la faim pleine.", "", "Au quotidien : &eChicken Dinner&r de DivineRPG (16 de faim, 19 de Saturation, Nourishment 5 minutes) ; la chair de dragon (&eFire Dragon Flesh&r et ses sœurs) vaut un steak : 8 de faim, 13 de Saturation.", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.59BB81B2E86259C8.quest_subtitle: "20 de faim, Strength III pendant 3 minutes"
+	quest.59BB81B2E86259C8.title: "Nourriture : Cannoli"
 	quest.59BEC2C3EB4A344F.quest_desc: ["Activée, elle attire objets et expérience ; tenue clic droit enfoncé, elle aspire bien plus loin."]
 	quest.59BEC2C3EB4A344F.quest_subtitle: "Tout vient à vous"
 	quest.59BEC2C3EB4A344F.title: "La pièce de fortune"
@@ -3535,7 +3547,7 @@
 	quest.5FE00428A3D5625E.quest_desc: ["Une pince de chaque crabe : plages, rochers, mangroves, jungles, fonds froids, cheminées noires. Assemblées, elles attirent quelque chose de bien plus gros."]
 	quest.5FE00428A3D5625E.quest_subtitle: "L'hameçon de mauvais augure"
 	quest.5FE00428A3D5625E.title: "Neuf pinces"
-	quest.5FF4F8DB62A3A207.quest_desc: ["Des coffres pour un camp, des bateaux pour un navire : posé d'un clic droit, il devient le premier abri de la colonie. Le camp veut un sol plat et dégagé de seize blocs sur dix-sept, le navire de l'eau dessous.", "", "On n'en pose qu'un : choisissez l'endroit à trois, la ville grandira autour."]
+	quest.5FF4F8DB62A3A207.quest_desc: ["Des coffres pour un camp, des bateaux pour un navire : posé d'un clic droit, il devient le premier abri de la colonie. Le camp veut un sol plat et dégagé de seize blocs sur dix-sept, le navire de l'eau dessous.", "", "On n'en pose qu'un : choisissez l'endroit ensemble, la ville grandira autour."]
 	quest.5FF4F8DB62A3A207.quest_subtitle: "Tout commence par un coffre"
 	quest.5FF4F8DB62A3A207.title: "Le camp de départ"
 	quest.60044127F97ED87C.quest_desc: ["Pierre infernale, pierres en fusion et un œil arraché aux guetteurs de l'End. Il ne s'utilise que dans le Nether."]
@@ -3664,6 +3676,9 @@
 	quest.627590EF9C1ACEEE.quest_desc: ["Son minerai se trouve partout dans le Nether. DivineRPG l'appelait autrefois netherite ; ce n'est pas la même."]
 	quest.627590EF9C1ACEEE.quest_subtitle: "L'ancienne netherite"
 	quest.627590EF9C1ACEEE.title: "La torridite"
+	quest.6278196667668DF1.quest_desc: ["&eEternal Steak&r d'Artifacts : 8 de faim, 13 de Saturation, jamais consommé (courte recharge entre deux bouchées). Idéal en expédition.", "", "Pour un combat, les repas de l'acte I restent les meilleurs : &eHoney Apple&r, ou un plat de Farmer's Delight avec &eNourishment&r. La &eTertium Apple&r de Mystical Agradditions donne 10 de faim et 10 de Saturation, mangeable même la faim pleine.", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.6278196667668DF1.quest_subtitle: "8 de faim, ne s'épuise jamais"
+	quest.6278196667668DF1.title: "Nourriture : Eternal Steak"
 	quest.628C219B8AB72639.quest_desc: ["Des blocs d'écailles et des briques de pierre : des briques que ni flamme ni givre de dragon n'entament. Une forge en demande dix-sept, plus huit blocs d'os."]
 	quest.628C219B8AB72639.quest_subtitle: "Des écailles dans la pierre"
 	quest.628C219B8AB72639.title: "Briques de forge"
@@ -3874,8 +3889,8 @@
 	quest.68325160CC2D2FE4.quest_desc: ["Il en manque quelques-uns. Il en manquera toujours."]
 	quest.68325160CC2D2FE4.quest_subtitle: "Défi : quarante accessoires"
 	quest.68325160CC2D2FE4.title: "Le musée"
-	quest.683AB5580C9D8D21.quest_desc: ["Six actes vous attendent, chacun fermé par un boss. Le premier se joue sur la Terre : la surface, les grottes, les profondeurs.", "", "Battez un des boss de l'acte, forgez la &6Clé du Nether&r : elle ouvrira l'acte suivant à tout le serveur."]
-	quest.683AB5580C9D8D21.quest_subtitle: "Six actes, six boss"
+	quest.683AB5580C9D8D21.quest_desc: ["Six actes vous attendent, chacun fermé par ses boss. Le premier se joue sur la Terre : la surface, les grottes, les profondeurs.", "", "Battez tous les boss de l'acte, forgez la &6Clé du Nether&r : elle ouvrira l'acte suivant à tout le serveur."]
+	quest.683AB5580C9D8D21.quest_subtitle: "Six actes et leurs boss"
 	quest.683AB5580C9D8D21.title: "Le départ"
 	quest.68597A05BD54B52A.quest_desc: ["Huit soldats sous vos couleurs : le début d'une armée."]
 	quest.68597A05BD54B52A.quest_subtitle: "Une armée commence quelque part"
@@ -3982,7 +3997,7 @@
 	quest.6B36B5D398E6EA83.quest_desc: ["Les traqueurs vont en petites bandes, au sol comme dans les airs. Leurs ailes font l'essence d'air."]
 	quest.6B36B5D398E6EA83.quest_subtitle: "Il frappe du ciel"
 	quest.6B36B5D398E6EA83.title: "Le traqueur Wilden"
-	quest.6B40E122C6A5098D.quest_desc: ["Trois apports forgent la clé, avec deux bâtons de blaze : - le butin d'un boss de l'acte : œil ardent, épée du Chevalier des enfers ou étoile du Nether ; - un composant de machine : chambre d'injection, boîtier en laiton, condensateur ardent ou cadre de machine avancé ; - deux productions : essence de tertium, larme de ghast, crème de magma ou œil de salamandre.", "", "Tournée d'un clic droit, elle ouvre les royaumes de l'acte III à tout le serveur, joueurs absents compris."]
+	quest.6B40E122C6A5098D.quest_desc: ["Trois apports forgent la clé, avec deux bâtons de blaze : - le butin d'un boss de l'acte : œil ardent, épée du Chevalier des enfers ou étoile du Nether ; - un composant de machine : chambre d'injection, boîtier en laiton, condensateur ardent ou cadre de machine avancé ; - deux productions : essence de tertium, larme de ghast, crème de magma ou œil de salamandre.", "", "La clé ne tourne qu'une fois les trois boss de l'acte battus : le Gantelet du Nether, le Chevalier des enfers et le Wither. Tournée d'un clic droit, elle ouvre les royaumes de l'acte III à tout le serveur, joueurs absents compris."]
 	quest.6B40E122C6A5098D.quest_subtitle: "Fin de l'acte II"
 	quest.6B40E122C6A5098D.title: "La Clé des Royaumes"
 	quest.6B842F6ACC6364FD.quest_desc: ["Il efface une zone entière de blocs. À manier avec prudence près de la base de vos amis."]
@@ -4303,6 +4318,9 @@
 	quest.73FC9FD71D17D284.quest_desc: ["Voler enfin sans ailes, et sans craindre ni le froid ni le feu."]
 	quest.73FC9FD71D17D284.quest_subtitle: "Facultatif"
 	quest.73FC9FD71D17D284.title: "Combinaison à réacteurs"
+	quest.7413D96804B25174.quest_desc: ["&eInsanium Apple&r de Mystical Agradditions : 20 de faim et la Saturation remplie, mangeable même la faim pleine.", "", "Sur les îles : &eCooked Slabber Meat&r et &eCooked Sifter Meat&r de The Sift (8 de faim, 13 de Saturation). Le &eChorus Fruit&r nourrit à peine.", "", "En combat de boss, la régénération par la Saturation reste la principale source de soin : elle agit à &e25 %&r, tous les autres soins à &e10 %&r (50 % et 25 % face au Warden et aux dragons). Arrivez la faim pleine et mangez dès qu'elle baisse : sous 18 de faim, plus de régénération."]
+	quest.7413D96804B25174.quest_subtitle: "20 de faim, 32 de Saturation"
+	quest.7413D96804B25174.title: "Nourriture : Insanium Apple"
 	quest.74281397604196A2.quest_desc: ["Comme à Apalachia : trois fragments font une gemme, trois gemmes un morceau, qui réveille le gardien. Les gemmes de Skythern servent aussi à l'alliage atomique."]
 	quest.74281397604196A2.quest_subtitle: "Trois gemmes"
 	quest.74281397604196A2.title: "Morceau de Skythern"
@@ -4702,7 +4720,7 @@
 	quest.7E9AAC60E18D762F.quest_desc: ["Le vide n'a pas de fond. Votre record, si.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
 	quest.7E9AAC60E18D762F.quest_subtitle: "Il regarde aussi en vous"
 	quest.7E9AAC60E18D762F.title: "Le vide sans fin"
-	quest.7E9EDA7532DCAA7A.quest_desc: ["Trois apports forgent la clé, avec deux blocs de pierre de l'End : - le butin d'un boss : cœur d'obsidienne ou souffle du dragon ; - un composant : pastille d'antimatière ou condensateur nitro ; - deux productions : essence d'insanium, fruit de chorus ou carapace de shulker.", "", "Tournée d'un clic droit, elle ouvre le dernier acte à tout le serveur, joueurs absents compris : Vethea, le monde des rêves, d'abord."]
+	quest.7E9EDA7532DCAA7A.quest_desc: ["Trois apports forgent la clé, avec deux blocs de pierre de l'End : - le butin d'un boss : cœur d'obsidienne ou souffle du dragon ; - un composant : pastille d'antimatière ou condensateur nitro ; - deux productions : essence d'insanium, fruit de chorus ou carapace de shulker.", "", "La clé ne tourne qu'une fois les deux boss de l'acte battus : le dragon de l'End et l'Obsidilithe. Tournée d'un clic droit, elle ouvre le dernier acte à tout le serveur, joueurs absents compris : Vethea, le monde des rêves, d'abord."]
 	quest.7E9EDA7532DCAA7A.quest_subtitle: "Fin de l'acte V"
 	quest.7E9EDA7532DCAA7A.title: "La Clé des Rêves"
 	quest.7EA651F01606E2B2.quest_desc: ["Un dragon élevé depuis l'œuf : adulte, 750 de vie et une morsure de 26, sous le plafond de l'acte. Il se monte et vole. La &eDragon Flute&r rappelle les dragons apprivoisés.", "", "Les dragons sauvages, eux, sont un défi spécial de l'acte : bien plus forts que les boss."]

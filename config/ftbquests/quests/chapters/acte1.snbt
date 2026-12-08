@@ -31,6 +31,9 @@
 		}
 		{
 			dependencies: ["683AB5580C9D8D21"]
+			icon: {
+				id: "minecraft:bell"
+			}
 			id: "750F15C48E11F660"
 			rewards: [
 				{
@@ -51,6 +54,9 @@
 		}
 		{
 			dependencies: ["683AB5580C9D8D21"]
+			icon: {
+				id: "waystones:waystone"
+			}
 			id: "0F6100CF9F461649"
 			rewards: [
 				{
@@ -360,6 +366,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:glow_berries"
+			}
 			id: "0DED5C53FA5DB3D7"
 			rewards: [
 				{
@@ -437,6 +446,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:sculk_catalyst"
+			}
 			id: "79C13D1B29D58D40"
 			rewards: [
 				{
@@ -457,6 +469,9 @@
 		}
 		{
 			dependencies: ["79C13D1B29D58D40"]
+			icon: {
+				id: "minecraft:sculk_shrieker"
+			}
 			id: "67FA0124D6630B6F"
 			rewards: [
 				{
@@ -485,6 +500,9 @@
 		}
 		{
 			dependencies: ["79C13D1B29D58D40"]
+			icon: {
+				id: "minecraft:warden_spawn_egg"
+			}
 			id: "5017034A1A495F17"
 			optional: true
 			rewards: [
@@ -713,6 +731,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:yeti_spawn_egg"
+			}
 			id: "7603AE7DE229A93D"
 			optional: true
 			rewards: [
@@ -761,6 +782,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "block_factorys_bosses:sandworm_spawn_egg"
+			}
 			id: "3FE95EA26855BB98"
 			optional: true
 			rewards: [
@@ -809,6 +833,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "bosses_of_mass_destruction:void_blossom"
+			}
 			id: "3610718822D3C4CB"
 			optional: true
 			rewards: [
@@ -857,6 +884,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "the_bumblezone:honey_crystal"
+			}
 			id: "7DC7C19BE11BC9BC"
 			rewards: [
 				{
@@ -908,6 +938,9 @@
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
+			icon: {
+				id: "the_bumblezone:bee_queen_spawn_egg"
+			}
 			id: "387C6F9A6B9DD49B"
 			optional: true
 			rewards: [
@@ -1061,6 +1094,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "adorablehamsterpets:cheese"
+			}
 			id: "5F930E386F604A14"
 			optional: true
 			rewards: [
@@ -1094,6 +1130,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "doggytalents:dog_bed"
+			}
 			id: "1B47B68E9BC437FC"
 			optional: true
 			rewards: [
@@ -1127,6 +1166,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "modulargolems:metal_golem_holder"
+			}
 			id: "576931E448B4F30A"
 			optional: true
 			rewards: [
@@ -1552,6 +1594,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:soul_lantern"
+			}
 			id: "2271A94F900FF6A5"
 			rewards: [
 				{
@@ -1572,6 +1617,9 @@
 		}
 		{
 			dependencies: ["2271A94F900FF6A5"]
+			icon: {
+				id: "bosses_of_mass_destruction:ancient_anima"
+			}
 			id: "300309535187874A"
 			rewards: [
 				{
@@ -1613,6 +1661,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:dragon_head"
+			}
 			id: "2E8DA6187AA73A02"
 			rewards: [
 				{
@@ -1633,6 +1684,9 @@
 		}
 		{
 			dependencies: ["2E8DA6187AA73A02"]
+			icon: {
+				id: "block_factorys_bosses:infernal_dragon_spawn_egg"
+			}
 			id: "712AD02C1EF352D0"
 			rewards: [
 				{
@@ -1689,6 +1743,9 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spyglass"
+			}
 			id: "015612D1A412DE46"
 			rewards: [
 				{
@@ -1709,6 +1766,9 @@
 		}
 		{
 			dependencies: ["015612D1A412DE46"]
+			icon: {
+				id: "block_factorys_bosses:kraken_spawn_egg"
+			}
 			id: "46FEA843062938CF"
 			rewards: [
 				{
@@ -1806,7 +1866,6 @@
 		}
 		{
 			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF"]
-			dependency_requirement: "one_completed"
 			icon: {
 				id: "argo:cle_acte1"
 			}

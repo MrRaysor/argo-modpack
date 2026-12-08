@@ -243,6 +243,9 @@
 			y: 0.0d
 		}
 		{
+			icon: {
+				id: "the_bumblezone:bee_stinger"
+			}
 			id: "7DF619475F0650E0"
 			optional: true
 			rewards: [
@@ -336,6 +339,9 @@
 			y: 0.0d
 		}
 		{
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+			}
 			id: "503F66FB2B8E7C92"
 			rewards: [
 				{
@@ -918,6 +924,9 @@
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
+			icon: {
+				id: "the_bumblezone:honey_crystal_shield"
+			}
 			id: "6C134151ED564D12"
 			rewards: [
 				{
@@ -967,6 +976,9 @@
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
+			icon: {
+				id: "the_bumblezone:honey_slime_spawn_egg"
+			}
 			id: "4FC707951B8B674D"
 			rewards: [
 				{
@@ -1010,6 +1022,9 @@
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
+			icon: {
+				id: "the_bumblezone:beehemoth_spawn_egg"
+			}
 			id: "7C4D96AE7CD35A45"
 			rewards: [
 				{
@@ -1054,6 +1069,9 @@
 		}
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
+			icon: {
+				id: "the_bumblezone:honey_compass"
+			}
 			id: "7976B0C0AA811A16"
 			optional: true
 			rewards: [
@@ -1116,6 +1134,9 @@
 		}
 		{
 			dependencies: ["3EC90FB180F22C8E"]
+			icon: {
+				id: "the_bumblezone:carvable_wax_bricks"
+			}
 			id: "08306510664EF865"
 			optional: true
 			rewards: [
@@ -1235,6 +1256,9 @@
 		}
 		{
 			dependencies: ["357ACDEDA6506E91"]
+			icon: {
+				id: "the_bumblezone:bumble_bee_chestplate_1"
+			}
 			id: "75079CD8191E859F"
 			optional: true
 			rewards: [
@@ -1259,6 +1283,9 @@
 		{
 			dependencies: ["387C6F9A6B9DD49B"]
 			hide_dependency_lines: true
+			icon: {
+				id: "the_bumblezone:bee_queen_spawn_egg"
+			}
 			id: "1E69576F97EF96DA"
 			rewards: [
 				{
@@ -1280,6 +1307,9 @@
 		}
 		{
 			dependencies: ["1E69576F97EF96DA"]
+			icon: {
+				id: "the_bumblezone:honey_cocoon"
+			}
 			id: "1DB35E9FBE170217"
 			rewards: [
 				{
@@ -1319,6 +1349,9 @@
 		}
 		{
 			dependencies: ["1DB35E9FBE170217"]
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+			}
 			id: "39976CBFF7F80709"
 			rewards: [
 				{
@@ -1358,6 +1391,9 @@
 		}
 		{
 			dependencies: ["39976CBFF7F80709"]
+			icon: {
+				id: "the_bumblezone:royal_jelly_bottle"
+			}
 			id: "3CC322B33EA532BE"
 			rewards: [
 				{
@@ -1385,6 +1421,9 @@
 		}
 		{
 			dependencies: ["3CC322B33EA532BE", "59B31C2D59053182"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
 			id: "4776BA0FCFD71208"
 			rewards: [
 				{
@@ -1406,6 +1445,9 @@
 		}
 		{
 			dependencies: ["4776BA0FCFD71208"]
+			icon: {
+				id: "the_bumblezone:sugar_water_bottle"
+			}
 			id: "26A98A8F3B4CDFA9"
 			rewards: [
 				{
@@ -1439,6 +1481,9 @@
 		}
 		{
 			dependencies: ["26A98A8F3B4CDFA9", "1565F70CAAE19607"]
+			icon: {
+				id: "minecraft:dragon_head"
+			}
 			id: "3394B61A873C7E9F"
 			rewards: [
 				{
@@ -1460,6 +1505,9 @@
 		}
 		{
 			dependencies: ["3394B61A873C7E9F"]
+			icon: {
+				id: "minecraft:emerald"
+			}
 			id: "115779C24B7F7B75"
 			rewards: [
 				{
@@ -1481,6 +1529,9 @@
 		}
 		{
 			dependencies: ["115779C24B7F7B75"]
+			icon: {
+				id: "the_bumblezone:essence_of_the_bees"
+			}
 			id: "2551EF45A85ED643"
 			rewards: [
 				{
@@ -1511,6 +1562,9 @@
 		{
 			dependencies: ["2551EF45A85ED643"]
 			hide_dependency_lines: true
+			icon: {
+				id: "the_bumblezone:ancient_wax_diamond"
+			}
 			id: "0E171945784D5310"
 			rewards: [
 				{
@@ -1532,6 +1586,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_raging"
+			}
 			id: "65BF4ED07D8469D9"
 			rewards: [
 				{
@@ -1553,6 +1610,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_knowing"
+			}
 			id: "1A733E8C9DA3EB60"
 			rewards: [
 				{
@@ -1574,6 +1634,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_calming"
+			}
 			id: "713EF06E51361F7A"
 			rewards: [
 				{
@@ -1595,6 +1658,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_life"
+			}
 			id: "7AE3C6C3C1D1416A"
 			rewards: [
 				{
@@ -1616,6 +1682,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_radiance"
+			}
 			id: "0F9D9BECE6B7CF05"
 			rewards: [
 				{
@@ -1637,6 +1706,9 @@
 		}
 		{
 			dependencies: ["0E171945784D5310"]
+			icon: {
+				id: "the_bumblezone:essence_continuity"
+			}
 			id: "7601BBA674FFB408"
 			rewards: [
 				{

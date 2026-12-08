@@ -4,15 +4,91 @@
 // le serveur (équipe partagée) ; les joueurs présents reçoivent son étape (`argo_acte2`...), ceux qui se connectent plus
 // tard aussi. L'étape ouvre les dimensions de l'acte (dimensions.js) et la récolte de ses matières (recolte.js, même
 // mémoire du serveur : `argo_ouvert_<étape>`).
+// Boss à battre (demande de l'hôte du 2026-12-08 : des clés bien plus dures) : une clé ne tourne que si tous les boss de
+// l'acte ont été battus, pas un seul au choix (`boss` ; pour l'End, les sept colosses de Cataclysm). Ce sont les boss des
+// quêtes « Les boss de l'acte » (quetes/acteN.toml) : `scripts/quetes.py verifier` échoue si les deux listes divergent.
+// Un boss compte pour tout le serveur dès qu'il meurt avec un joueur à moins de 100 blocs (mémoire du serveur :
+// `argo_battu_<boss>`) ; les victoires d'avant cette règle sont reprises des statistiques de chaque joueur, à sa connexion
+// et au clic de la clé. Un acte déjà ouvert le reste.
 let ARGO_CLES = {
-  'argo:cle_acte1': { etape: 'argo_acte2', message: "Le Nether s'ouvre : la clé de l'acte I a été tournée par " },
+  'argo:cle_acte1': { etape: 'argo_acte2', message: "Le Nether s'ouvre : la clé de l'acte I a été tournée par ",
+    boss: ['bosses_of_mass_destruction:lich', 'block_factorys_bosses:infernal_dragon', 'block_factorys_bosses:kraken'] },
   'argo:cle_acte2': { etape: 'argo_acte3',
-    message: "Iceika, Eden et Wildwood s'ouvrent : la clé de l'acte II a été tournée par " },
+    message: "Iceika, Eden et Wildwood s'ouvrent : la clé de l'acte II a été tournée par ",
+    boss: ['bosses_of_mass_destruction:gauntlet', 'block_factorys_bosses:underworld_knight', 'minecraft:wither'] },
   'argo:cle_acte3': { etape: 'argo_acte4',
-    message: "Starlight et les colosses de Cataclysm s'éveillent : la clé de l'acte III a été tournée par " },
-  'argo:cle_acte4': { etape: 'argo_acte5', message: "L'End s'ouvre : la clé de l'acte IV a été tournée par " },
-  'argo:cle_acte5': { etape: 'argo_acte6', message: "Les planètes s'ouvrent : la clé de l'acte V a été tournée par " }
+    message: "Starlight et les colosses de Cataclysm s'éveillent : la clé de l'acte III a été tournée par ",
+    boss: ['divinerpg:sunstorm', 'divinerpg:termasect'] },
+  'argo:cle_acte4': { etape: 'argo_acte5', message: "L'End s'ouvre : la clé de l'acte IV a été tournée par ",
+    boss: ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:the_harbinger', 'cataclysm:the_leviathan',
+      'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla'] },
+  'argo:cle_acte5': { etape: 'argo_acte6', message: "Les planètes s'ouvrent : la clé de l'acte V a été tournée par ",
+    boss: ['minecraft:ender_dragon', 'bosses_of_mass_destruction:obsidilith'] }
 }
+const ARGO_CLES_PORTEE = 100
+let argoClesBoss = null   // boss de toutes les clés (ensemble, rempli à la première utilisation)
+
+const argoClesEstBoss = id => {
+  if (!argoClesBoss) {
+    argoClesBoss = {}
+    Object.keys(ARGO_CLES).forEach(c => ARGO_CLES[c].boss.forEach(b => { argoClesBoss[b] = true }))
+  }
+  return argoClesBoss[id] === true
+}
+
+// Victoires d'un joueur lues dans ses statistiques (créatures tuées) : notées pour tout le serveur
+const argoClesReprendre = (serveur, joueur) => {
+  try {
+    let types = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
+    let Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
+    Object.keys(ARGO_CLES).forEach(c => ARGO_CLES[c].boss.forEach(b => {
+      if (serveur.persistentData.getBoolean('argo_battu_' + b)) return
+      let type = types.get(Id.parse(b))
+      if (!type || String(types.getKey(type)) !== b) return
+      // getStats rend l'enveloppe de KubeJS (PlayerStatsJS) : getKilled(type), pas getValue (banc du 2026-12-08)
+      if (Number(joueur.getStats().getKilled(type)) > 0) {
+        serveur.persistentData.putBoolean('argo_battu_' + b, true)
+        console.info('clés : ' + b + ' déjà battu par ' + joueur.username + ' (statistiques)')
+      }
+    }))
+  } catch (err) {
+    console.error('clés (statistiques) : ' + err)
+  }
+}
+
+// Boss de la clé pas encore battus (noms d'affichage)
+const argoClesManquants = (serveur, cle) => {
+  let manque = []
+  cle.boss.forEach(b => {
+    if (serveur.persistentData.getBoolean('argo_battu_' + b)) return
+    let nom = b
+    try { nom = Text.translate('entity.' + b.replace(':', '.')).getString() } catch (err) { nom = b }
+    manque.push(nom)
+  })
+  return manque
+}
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDeathEvent'), event => {
+  try {
+    let boss = event.getEntity()
+    if (boss.isPlayer()) return
+    let id = String(boss.type)
+    if (!argoClesEstBoss(id)) return
+    let serveur = boss.server
+    if (!serveur || serveur.persistentData.getBoolean('argo_battu_' + id)) return
+    let dim = String(boss.level.dimension)
+    let proche = false
+    serveur.players.forEach(p => {
+      if (String(p.level.dimension) === dim && !p.isSpectator()
+          && p.distanceToSqr(boss.x, boss.y, boss.z) <= ARGO_CLES_PORTEE * ARGO_CLES_PORTEE) proche = true
+    })
+    if (!proche) return
+    serveur.persistentData.putBoolean('argo_battu_' + id, true)
+    console.info('clés : ' + id + ' battu')
+  } catch (err) {
+    console.error('clés (boss) : ' + err)
+  }
+})
 
 ServerEvents.tags('item', event => {
   // Acte I : boss au choix (tour 22) : Liche de la nuit, Dragon infernal, Kraken
@@ -102,6 +178,12 @@ function argoUtiliserCle(joueur, pile, serveur) {
     if (!joueur.stages.has(cle.etape)) joueur.stages.add(cle.etape)
     return false
   }
+  serveur.players.forEach(p => argoClesReprendre(serveur, p))
+  let manque = argoClesManquants(serveur, cle)
+  if (manque.length > 0) {
+    joueur.tell(Text.red('La clé ne tourne pas : il reste ' + manque.length + " boss de l'acte à battre (" + manque.join(', ') + ').'))
+    return false
+  }
   argoOuvrirActe(serveur, cle.etape)
   serveur.tell(Text.gold(cle.message + joueur.username + '.'))
   console.info('clés : ' + String(pile.id) + ' utilisée par ' + joueur.username + ', étape ' + cle.etape + ' ouverte')
@@ -115,6 +197,7 @@ ItemEvents.rightClicked(event => {
 
 // Joueur qui arrive après l'ouverture d'un acte : il en reçoit l'étape
 PlayerEvents.loggedIn(event => {
+  argoClesReprendre(event.server, event.player)
   Object.keys(ARGO_CLES).forEach(id => {
     let etape = ARGO_CLES[id].etape
     if (event.server.persistentData.getBoolean('argo_ouvert_' + etape) && !event.player.stages.has(etape)) {

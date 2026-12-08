@@ -13,11 +13,24 @@
 // est refusée par KubeJS, java.lang.Exception, banc du 2026-12-08 ; Puffish Attributes change le montant avant l'événement) :
 // faim d'au moins 18, aucun tick d'effet Regeneration à cet instant, soin de 2,2 au plus (1 de base, compétences comprises),
 // et au plus un tous les 10 ticks (son propre rythme) : un vol de vie rapide ne passe pas pour elle.
-// Essai : scripts/essais_banc/zz_essai_soins_combat.js.
+// Boss spéciaux (Warden, dragons sauvages d'Ice and Fire ; décision de l'hôte du 2026-12-08 : « un nerf, mais moins fort
+// qu'aux autres boss », un joueur ayant tué un Warden presque seul) : régénération naturelle à 50 %, autres soins à 25 %,
+// pour les joueurs à 128 blocs d'un échange de coups avec l'un d'eux, 30 s après le dernier coup (pas de suivi de leur
+// cible : un dragon qui chasse du bétail ne met personne en combat).
+// Resistance (2026-12-08, relevé des aliments : la Diamond Apple de Cyclic donne Resistance V, soit plus aucun dégât pendant
+// 90 s ; Iron Apple III dès l'acte I, Enchanted Totemic Apple IV) : en combat de boss ou de boss spécial, l'effet Resistance
+// d'un joueur est ramené au niveau II (40 %, le niveau d'une balise), durée gardée, deux fois par seconde.
+// Essai : scripts/essais_banc/zz_essai_soins_combat.js ; Resistance : zz_essai_boss_vie_allies.js.
 const ARGO_SC_FAIM = 0.25
 const ARGO_SC_AUTRES = 0.10
+const ARGO_SC_FAIM_SPECIAL = 0.50
+const ARGO_SC_AUTRES_SPECIAL = 0.25
+const ARGO_SC_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
+let argoSCSpecial = {}  // uuid du joueur -> tick de fin du combat contre un boss spécial
 const ARGO_SC_DUREE = 600   // ticks (30 s)
 const ARGO_SC_PORTEE = 128
+const ARGO_SC_RESISTANCE = 1   // amplificateur le plus haut gardé en combat (1 : Resistance II)
+const ArgoSCEffet = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
 const ArgoSCPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const ArgoSCEffets = Java.loadClass('net.minecraft.world.effect.MobEffects')
 let argoSCCombat = {}   // uuid du joueur -> tick de fin du combat
@@ -55,6 +68,22 @@ const argoSCDeLaFaim = (joueur, montant) => {
   return true
 }
 
+// Boss spécial sauvage (un dragon apprivoisé n'en est pas un)
+const argoSCEstSpecial = e => {
+  if (!e || e.isPlayer() || !ARGO_SC_SPECIAUX.test(String(e.type))) return false
+  try { if (e.getOwnerUUID && e.getOwnerUUID()) return false } catch (err) { /* sans maître */ }
+  return true
+}
+
+const argoSCEnCombatSpecial = joueur => {
+  let fin = argoSCSpecial[String(joueur.uuid)]
+  if (fin === undefined) return false
+  let t = argoSCHorloge(joueur.level)
+  if (t <= fin && fin - t <= ARGO_SC_DUREE) return true
+  delete argoSCSpecial[String(joueur.uuid)]
+  return false
+}
+
 // Échanges de coups avec un boss
 NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
@@ -63,6 +92,13 @@ NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
     let cible = event.getEntity()
     let auteur = typeof argoBossAuteur === 'function' ? argoBossAuteur(event.getSource()) : null
     if (!auteur) return
+    let special = cible.isPlayer() ? (argoSCEstSpecial(auteur) ? auteur : null)
+      : (auteur.isPlayer() && argoSCEstSpecial(cible) ? cible : null)
+    if (special) {
+      let fin = argoSCHorloge(special.level) + ARGO_SC_DUREE
+      argoSCProches(special).forEach(p => { argoSCSpecial[String(p.uuid)] = fin })
+      return
+    }
     if (cible.isPlayer() && !auteur.isPlayer() && argoEstBoss(auteur)) {
       argoSCMarquer(cible)
       argoSCBoss[String(auteur.uuid)] = auteur
@@ -132,7 +168,12 @@ ServerEvents.tick(event => {
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDeathEvent'), event => {
   try {
     let b = event.getEntity()
-    if (b.isPlayer() || typeof argoEstBoss !== 'function' || !argoEstBoss(b)) return
+    if (b.isPlayer() || typeof argoEstBoss !== 'function') return
+    if (argoSCEstSpecial(b)) {
+      argoSCProches(b).forEach(p => delete argoSCSpecial[String(p.uuid)])
+      return
+    }
+    if (!argoEstBoss(b)) return
     delete argoSCBoss[String(b.uuid)]
     argoSCProches(b).forEach(p => delete argoSCCombat[String(p.uuid)])
   } catch (err) {
@@ -145,10 +186,38 @@ NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingHealEvent'), event => {
   try {
     let j = event.getEntity()
-    if (!j.isPlayer() || !(event.getAmount() > 0) || !argoSCEnCombat(j)) return
+    if (!j.isPlayer() || !(event.getAmount() > 0)) return
     let montant = Number(event.getAmount())
-    event.setAmount(montant * (argoSCDeLaFaim(j, montant) ? ARGO_SC_FAIM : ARGO_SC_AUTRES))
+    if (argoSCEnCombat(j)) {
+      event.setAmount(montant * (argoSCDeLaFaim(j, montant) ? ARGO_SC_FAIM : ARGO_SC_AUTRES))
+    } else if (argoSCEnCombatSpecial(j)) {
+      event.setAmount(montant * (argoSCDeLaFaim(j, montant) ? ARGO_SC_FAIM_SPECIAL : ARGO_SC_AUTRES_SPECIAL))
+    }
   } catch (err) {
     console.error('soins_combat : ' + err)
+  }
+})
+
+// Resistance au-dessus du niveau II : ramenée au niveau II pour les joueurs en combat de boss
+const argoSCBornerResistance = joueur => {
+  let e = joueur.getEffect(ArgoSCEffets.DAMAGE_RESISTANCE)
+  if (!e || Number(e.getAmplifier()) <= ARGO_SC_RESISTANCE) return false
+  let duree = Number(e.getDuration())
+  let ambiant = e.isAmbient()
+  let visible = e.isVisible()
+  joueur.removeEffect(ArgoSCEffets.DAMAGE_RESISTANCE)
+  joueur.addEffect(new ArgoSCEffet(ArgoSCEffets.DAMAGE_RESISTANCE, duree, ARGO_SC_RESISTANCE, ambiant, visible))
+  return true
+}
+
+ServerEvents.tick(event => {
+  if (event.server.tickCount % 10 !== 3) return
+  try {
+    event.server.players.forEach(p => {
+      if (!argoSCEnCombat(p) && !argoSCEnCombatSpecial(p)) return
+      if (argoSCBornerResistance(p)) p.setStatusMessage(Text.gold('Face à un boss, Resistance ne dépasse pas le niveau II.'))
+    })
+  } catch (err) {
+    console.error('soins_combat (résistance) : ' + err)
   }
 })

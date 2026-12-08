@@ -389,7 +389,6 @@
 		}
 		{
 			dependencies: ["01E6113B4DE380C9", "61D6950C480FAAD6"]
-			dependency_requirement: "one_completed"
 			icon: {
 				id: "argo:cle_acte5"
 			}
@@ -587,6 +586,9 @@
 		}
 		{
 			dependencies: ["4CAA6FF6BE939DE2"]
+			icon: {
+				id: "minecraft:purpur_pillar"
+			}
 			id: "6D15CE5C9A1FDC48"
 			optional: true
 			rewards: [
@@ -699,6 +701,9 @@
 		{
 			dependencies: ["19880487DB83AA85"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_stone_bricks"
+			}
 			id: "2D233D1F4D278853"
 			rewards: [
 				{
@@ -776,6 +781,9 @@
 		{
 			dependencies: ["19880487DB83AA85"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:fishing_rod"
+			}
 			id: "04D781AD63105B9E"
 			optional: true
 			rewards: [
@@ -987,6 +995,9 @@
 		{
 			dependencies: ["19880487DB83AA85"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:end_rod"
+			}
 			id: "3C99A9FFB1FC8EE3"
 			rewards: [
 				{
@@ -1106,6 +1117,9 @@
 		}
 		{
 			dependencies: ["3C99A9FFB1FC8EE3"]
+			icon: {
+				id: "minecraft:glowstone"
+			}
 			id: "3AEAB0B641671829"
 			optional: true
 			rewards: [
@@ -1172,6 +1186,9 @@
 		{
 			dependencies: ["19880487DB83AA85"]
 			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
 			id: "3E8D2233026038DF"
 			rewards: [
 				{
@@ -1226,6 +1243,9 @@
 		}
 		{
 			dependencies: ["3E8D2233026038DF"]
+			icon: {
+				id: "minecraft:dragon_breath"
+			}
 			id: "32B75BBDABFF1039"
 			optional: true
 			rewards: [

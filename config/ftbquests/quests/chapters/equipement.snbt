@@ -836,5 +836,107 @@
 			x: 9.5d
 			y: 10.0d
 		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "cyclic:apple_honey"
+			}
+			id: "519721140162A807"
+			tasks: [
+				{
+					id: "79CD77CC8997F517"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "artifacts:eternal_steak"
+			}
+			id: "6278196667668DF1"
+			tasks: [
+				{
+					id: "271C9BFCB12CE106"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "iceandfire:cannoli"
+			}
+			id: "59BB81B2E86259C8"
+			tasks: [
+				{
+					id: "43E1E93DA91A1811"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagradditions:supremium_apple"
+			}
+			id: "007AB245871BBB63"
+			tasks: [
+				{
+					id: "08E43B6B6C68C608"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagradditions:insanium_apple"
+			}
+			id: "7413D96804B25174"
+			tasks: [
+				{
+					id: "25D2EC9D3C4045F3"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "divinerpg:dream_cake"
+			}
+			id: "0CE6733EC3663A56"
+			tasks: [
+				{
+					id: "4719BE593D45201E"
+					type: "checkmark"
+				}
+			]
+			x: 11.0d
+			y: 10.0d
+		}
 	]
 }

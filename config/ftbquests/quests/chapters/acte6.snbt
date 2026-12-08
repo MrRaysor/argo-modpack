@@ -375,6 +375,9 @@
 		}
 		{
 			dependencies: ["388FAA704CB0FB44"]
+			icon: {
+				id: "ad_astra:moon_stone"
+			}
 			id: "2895191C4FE543BB"
 			optional: true
 			rewards: [
@@ -468,6 +471,9 @@
 		}
 		{
 			dependencies: ["7EEF2FB7D7BE9423"]
+			icon: {
+				id: "ad_astra:corrupted_lunarian_spawn_egg"
+			}
 			id: "5D768F3D7CD74F32"
 			rewards: [
 				{
@@ -800,6 +806,9 @@
 		}
 		{
 			dependencies: ["5519E9EF5AFCBD65"]
+			icon: {
+				id: "ad_astra:martian_raptor_spawn_egg"
+			}
 			id: "05D83D5DA3958B1C"
 			rewards: [
 				{
@@ -1058,6 +1067,9 @@
 		}
 		{
 			dependencies: ["47AC44B67F0456BE"]
+			icon: {
+				id: "minecraft:evoker_spawn_egg"
+			}
 			id: "7B609211A961D88E"
 			rewards: [
 				{
@@ -1226,6 +1238,9 @@
 		}
 		{
 			dependencies: ["3F84F1E0F543B76B"]
+			icon: {
+				id: "ad_astra:zombified_mogler_spawn_egg"
+			}
 			id: "1FEA286FDB913377"
 			rewards: [
 				{
@@ -1370,6 +1385,9 @@
 		}
 		{
 			dependencies: ["79FB89FA9DB92365"]
+			icon: {
+				id: "minecraft:iron_golem_spawn_egg"
+			}
 			id: "5C20255DC6B4523A"
 			rewards: [
 				{
@@ -1647,6 +1665,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:karos_spawn_egg"
+			}
 			id: "4B62905D9C1FBF0D"
 			optional: true
 			rewards: [
@@ -1709,6 +1730,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:karos_spawn_egg"
+			}
 			id: "7C18E7CC491722BF"
 			optional: true
 			rewards: [
@@ -1739,6 +1763,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:quadro_spawn_egg"
+			}
 			id: "0852B1F0B45A94EC"
 			optional: true
 			rewards: [
@@ -1769,6 +1796,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:raglok_spawn_egg"
+			}
 			id: "2744C4E4CF0D22CC"
 			optional: true
 			rewards: [
@@ -1799,6 +1829,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:wreck_spawn_egg"
+			}
 			id: "75334D9BC286639F"
 			optional: true
 			rewards: [
@@ -1829,6 +1862,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:lady_luna_spawn_egg"
+			}
 			id: "612A9A40D8B5C079"
 			optional: true
 			rewards: [
@@ -1859,6 +1895,9 @@
 		{
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
+			icon: {
+				id: "divinerpg:hive_queen_spawn_egg"
+			}
 			id: "3BE664730A7C7645"
 			optional: true
 			rewards: [

@@ -16,6 +16,13 @@
 // 6. Chunks revendiqués : le mod casse les blocs (rayon du bâton, ensevelissement...) par un faux joueur qu'il annonce
 //    par l'événement de casse ; FTB Chunks laisse les faux joueurs agir chez l'équipe (def_fake_players, pour ses
 //    machines). Ce faux joueur-là ne casse rien dans un chunk revendiqué.
+// 7. Défenses (2026-12-08, un joueur a encaissé et tué un Warden presque seul ; code lu, docs/etudes/mahou.md) : en combat
+//    de boss (soins_combat.js : boss ordinaires, Warden, dragons sauvages), l'échange d'immunité, le jardin du familier et
+//    la collection de morts se dissipent (le mod annule le coup ou la mort avant tout autre script : rien à borner après),
+//    la Replica ne se lève plus, un Rho Aias proche disparaît ; leurs parchemins sont refusés à moins de 48 blocs d'un boss
+//    ou d'un boss spécial. L'absorption (échange de dégâts) et l'armure renforcée, qui réduisent le coup sans l'annuler,
+//    sont bornées par le plancher des protections de boss_coups.js. Les soins (frontière de vie drainée, Caliburn)
+//    passent par soins_combat.js.
 const ArgoMahouConfig = Java.loadClass('stepsword.mahoutsukai.config.MTConfig')
 const ArgoMahouProjection = Java.loadClass('stepsword.mahoutsukai.effects.projection.ProjectionSpellEffect')
 const ArgoMahouListe = Java.loadClass('java.util.ArrayList')
@@ -107,7 +114,11 @@ const ARGO_MAHOU_ALCHIMIE = {
 const ARGO_MAHOU_EFFETS_BOSS = ['mahoutsukai:bound', 'mahoutsukai:fear', 'mahoutsukai:confusion']
 // Sorts refusés près d'un boss (objets tenus en main ; l'échange de place se perd aussi près d'un boss, plus bas)
 const ARGO_MAHOU_ANTI_BOSS = ['mahoutsukai:scroll_retribution', 'mahoutsukai:scroll_reality_marble',
-  'mahoutsukai:scroll_selective_displacement', 'mahoutsukai:spatial_disorientation_staff']
+  'mahoutsukai:scroll_selective_displacement', 'mahoutsukai:spatial_disorientation_staff',
+  'mahoutsukai:scroll_rho_aias', 'mahoutsukai:scroll_immunity_exchange', 'mahoutsukai:scroll_death_collection']
+// Défenses dissipées en combat de boss (effets), boss spéciaux comptés comme des boss pour les refus de proximité
+const ARGO_MAHOU_DEFENSES = ['mahoutsukai:immunity_exchange', 'mahoutsukai:peaceful_garden', 'mahoutsukai:death_collection_eyes']
+const ARGO_MAHOU_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
 const ARGO_MAHOU_PORTEE_BOSS = 48
 const ARGO_MAHOU_PROJECTION_VIE = 12000  // ticks : dix minutes
 const ARGO_MAHOU_FENETRE = 20
@@ -221,8 +232,36 @@ BlockEvents.rightClicked('mahoutsukai:mahoujin', event => {
 const argoMahouBossProche = joueur => {
   let r = ARGO_MAHOU_PORTEE_BOSS
   let liste = joueur.level.getEntitiesOfClass(ArgoMahouVivant, joueur.boundingBox.inflate(r, r, r))
-  for (let i = 0; i < liste.size(); i++) if (argoMahouEstBoss(liste.get(i))) return true
+  for (let i = 0; i < liste.size(); i++) {
+    let e = liste.get(i)
+    if (argoMahouEstBoss(e)) return true
+    if (ARGO_MAHOU_SPECIAUX.test(String(e.type))) {
+      let maitre = null
+      try { maitre = e.getOwnerUUID ? e.getOwnerUUID() : null } catch (err) { maitre = null }
+      if (!maitre) return true
+    }
+  }
   return false
+}
+
+// Défenses du mod en combat de boss (point 7) : effets dissipés, Replica en recharge, Rho Aias proche retiré
+const argoMahouDefenses = (serveur, j) => {
+  try {
+    if (typeof argoSCEnCombat !== 'function' || typeof argoSCEnCombatSpecial !== 'function') return
+    if (!argoSCEnCombat(j) && !argoSCEnCombatSpecial(j)) return
+    let retire = false
+    ARGO_MAHOU_DEFENSES.forEach(id => {
+      if (j.potionEffects.isActive(id)) {
+        j.removeEffect(id)
+        retire = true
+      }
+    })
+    j.getCooldowns().addCooldown(Item.of('mahoutsukai:replica').getItem(), 30)
+    serveur.runCommandSilent('execute at ' + j.username + ' run kill @e[type=mahoutsukai:rho_aias_entity,distance=..' + ARGO_MAHOU_PORTEE_BOSS + ']')
+    if (retire) j.setStatusMessage(Text.gold('Face à un boss, cette protection se dissipe.'))
+  } catch (err) {
+    console.error('mahou : défenses : ' + err)
+  }
 }
 
 ItemEvents.rightClicked(event => {
@@ -412,6 +451,7 @@ ServerEvents.tick(event => {
   argoMahouTicks++
   try {
     if (argoMahouTicks % 10 === 0) {
+      event.server.players.forEach(j => argoMahouDefenses(event.server, j))
       event.server.players.forEach(j => {
         if (j.potionEffects.isActive('mahoutsukai:selective_displacement') && argoMahouBossProche(j)) {
           j.removeEffect('mahoutsukai:selective_displacement')

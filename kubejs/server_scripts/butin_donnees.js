@@ -885,6 +885,7 @@ const ARGO_ATTENDUS_ACTE = {
   "iceandfire:dragonsteel_lightning_ingot": 3,
   "iceandfire:summoning_crystal_ice": 3,
   "industrialforegoing:dissolution_chamber": 1,
+  "industrialforegoing:enchantment_factory": 6,
   "industrialforegoing:fluid_laser_base": 4,
   "industrialforegoing:infinity_drill": 3,
   "industrialforegoing:infinity_hammer": 3,
