@@ -56,6 +56,9 @@ const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0 
 // x3,8, 50 au plus (ordre entre elles gardé). Vitesse gardée ; outils, objets d'acte I et objets d'acte inconnu du
 // contrôle de progression inchangés (une arme d'acte inconnu pourrait s'obtenir plus tôt). [dégâts ajoutés, vitesse ajoutée]
 const ARGO_ACTE4_ARMES = {
+  // Oubliés relevés le 2026-12-08 (l'hôte : Sculkium Sword à 9, son armure recommandée à l'acte IV) : sculkium 48 et 45 par
+  // seconde, éternium 40 (inusable). Le plancher de `progression.py echelle` les aurait trouvés.
+  'l2complements:sculkium_sword': [24.3, -2.1], 'l2complements:sculkium_axe': [36.5, -2.8], 'l2complements:eternium_sword': [24.0, -2.4],
   'cataclysm:astrape': [34.7, -2.6], 'cataclysm:brontes': [49.0, -3.0], 'cataclysm:ceraunus': [50.4, -3.3],
   'cataclysm:gauntlet_of_bulwark': [31.5, -2.4], 'cataclysm:gauntlet_of_guard': [31.5, -2.4],
   'cataclysm:gauntlet_of_maelstrom': [31.5, -2.4], 'cataclysm:infernal_forge': [49.0, -3.0],

@@ -2001,6 +2001,78 @@ file = "kubejs/data/c/tags/entity_type/bosses.json"
 hash = "032173f8e7fb05c07a21596fc419b30797fb7969265b876d9853d89a6f3add23"
 
 [[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/amethyst_crab.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/ancient_remnant.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/aptrgangr.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/clawdian.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/draugr.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/elite_draugr.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/ender_golem.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/ender_guardian.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/ignis.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/ignited_berserker.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/kobolediator.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/maledictus.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/netherite_monstrosity.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/royal_draugr.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/scylla.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/the_harbinger.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/the_leviathan.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
+file = "kubejs/data/cataclysm/l2hostility_config/entity/wadjet.json"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
+
+[[files]]
 file = "kubejs/data/create/modulargolems_config/materials/andesite_alloy.json"
 hash = "e04de97cf48292d0b7a53e145acef9f8595de1c29cfcb47e4cfd1591c67065a7"
 
@@ -2233,6 +2305,10 @@ file = "kubejs/data/l2hostility/l2hostility_config/entity/bosses.json"
 hash = "2481748dc9e368e79f1063e00c05d2fb1bfac11ea2243c26399429daec66832c"
 
 [[files]]
+file = "kubejs/data/l2hostility/tags/entity_type/blacklist.json"
+hash = "4dcae3c08fa8dc21447775d52b2709048555f52b03aff1c50d377122b4ffcbe4"
+
+[[files]]
 file = "kubejs/data/legendary_monsters/advancement/legendary_monsters_root.json"
 hash = "c3a0fc5233967c452117236644fb286e0832e3ceb14f383398c240bd4a5c8e01"
 
@@ -2438,11 +2514,15 @@ hash = "9cd720eee22a92f24aa4669b8d566637e320a016648e858cc981c0feb7733bcf"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "f840c432d6b6d58dfdb341a03a0cd24f2a6ac82d8c195860930618d8bcb4dfb2"
+hash = "5d0c92633fcf2ff32b25cb91e17abe5d4877949b5b6d69ba27a0de6cd259fbd3"
 
 [[files]]
 file = "kubejs/server_scripts/boss_joueurs.js"
 hash = "0c6872dc04c8f7e1c41e75399e4fcc050514f03491c7c31074d1facae2cc0e01"
+
+[[files]]
+file = "kubejs/server_scripts/boss_l2hostility.js"
+hash = "766e35ba01b3a3036293fcbad50c3e7ca16489963a97699c7bb51105a943e9e7"
 
 [[files]]
 file = "kubejs/server_scripts/boss_starlight.js"
@@ -2589,6 +2669,10 @@ file = "kubejs/server_scripts/legendary.js"
 hash = "a45876c0be0a982487793a0e21771a581ec3d4fcc28368d2dc23d8c678bd2789"
 
 [[files]]
+file = "kubejs/server_scripts/life_leech.js"
+hash = "0d7cdbb2a3b1c6538bb25fe5d51aaa90c7d02e4c396946b5ad4bab8cd37aece9"
+
+[[files]]
 file = "kubejs/server_scripts/mahou.js"
 hash = "ab0193ec3718d4e8d0f05caabe89242114af4f2b883ffb3bd647982c1e0be55d"
 
@@ -2657,6 +2741,10 @@ file = "kubejs/server_scripts/sift.js"
 hash = "2dd0d0e05af45b99efe02eaf9cb42769948e10e0a939c5b915657ae14b48d287"
 
 [[files]]
+file = "kubejs/server_scripts/soins_combat.js"
+hash = "9da51308a5cf047e017bc43b207e40ace434cf9273ca511de8d90558497bfa0e"
+
+[[files]]
 file = "kubejs/server_scripts/sommeil.js"
 hash = "627ced8a44df0f0bb9a1408b6f0f6bc1a9243cea0cab15a6a71ecdc7280deec9"
 
@@ -2702,7 +2790,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "6d1cf2148d5465e46c3c66dc314d30f18b60b62091d8c06881a238e05d710dc8"
+hash = "2bf4701cfcb39325442ec3bc67d1d09ba80f691c68c3907c691924c2e4da9cbe"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"
