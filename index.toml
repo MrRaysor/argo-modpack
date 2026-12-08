@@ -38,7 +38,7 @@ hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "33a6d8ef8a4e1a14c2d4c622ccbd1e55211fb6e146362186fd8add3f0c29b401"
+hash = "a3ac0125ed486cef3c36934694175ec90bda174ef953e32bd52d7e8cb55b3d99"
 
 [[files]]
 file = "config/colonypathingedition-common.toml"
@@ -2433,12 +2433,16 @@ file = "kubejs/server_scripts/armes_golems.js"
 hash = "9cd720eee22a92f24aa4669b8d566637e320a016648e858cc981c0feb7733bcf"
 
 [[files]]
+file = "kubejs/server_scripts/boss_coups.js"
+hash = "f840c432d6b6d58dfdb341a03a0cd24f2a6ac82d8c195860930618d8bcb4dfb2"
+
+[[files]]
 file = "kubejs/server_scripts/boss_joueurs.js"
 hash = "0c6872dc04c8f7e1c41e75399e4fcc050514f03491c7c31074d1facae2cc0e01"
 
 [[files]]
 file = "kubejs/server_scripts/boss_starlight.js"
-hash = "6179189ab15273fbccd7ea1a8c142ad2df70e7d34ab93d34287119e401fb378e"
+hash = "ea1a84437be58b91bec2c94124c570e717fdcf768f08181b9d7dc77accb72e43"
 
 [[files]]
 file = "kubejs/server_scripts/boucles.js"

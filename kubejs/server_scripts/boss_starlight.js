@@ -10,11 +10,14 @@
 // régler sur les retours de l'hôte et un essai. Retour de l'hôte du 2026-12-08 (tour 86) sur le Gantelet du Nether : son
 // invincibilité presque constante a rendu le combat interminable ; les boss à phases d'invulnérabilité ou de dégâts plafonnés
 // visent donc un combat plus court (~70 s seul) : Golem x4 au lieu de x6, Monstrosity x7 au lieu de x10.
+// Coups x6 (2026-12-08, tour 90) : leurs attaques ont des dégâts fixés dans leur code (écrasement du golem 4, poison de la
+// Lunar Monstrosity 3, Gatekeeper selon son arme), trop faibles pour la règle de l'hôte ; le haut est borné par
+// boss_coups.js (plein coup de l'acte, réserve contre les rafales et poisons continus).
 const ARGO_BS_BOSS = {
-  'eternal_starlight:the_gatekeeper': { vie: 9, degats: 2.5 },     // 175 -> 1 575 (boss d'entrée, duel)
-  'eternal_starlight:starlight_golem': { vie: 4, degats: 2.5 },    // 200 -> 800, vulnérable un tiers du temps
-  'eternal_starlight:lunar_monstrosity': { vie: 7, degats: 2.5 },  // 200 -> 1 400, plafond de 3 hors du feu
-  'eternal_starlight:permafrost': { vie: 6, degats: 2.0 }          // 120 -> 720 (mini-boss)
+  'eternal_starlight:the_gatekeeper': { vie: 9, degats: 6 },     // 175 -> 1 575 (boss d'entrée, duel)
+  'eternal_starlight:starlight_golem': { vie: 4, degats: 6 },    // 200 -> 800, vulnérable un tiers du temps
+  'eternal_starlight:lunar_monstrosity': { vie: 7, degats: 6 },  // 200 -> 1 400, plafond de 3 hors du feu
+  'eternal_starlight:permafrost': { vie: 6, degats: 6 }          // 120 -> 720 (mini-boss)
 }
 const ARGO_BS_DRAPEAU = 'argo_boss_starlight'
 const ArgoBSAttributs = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
