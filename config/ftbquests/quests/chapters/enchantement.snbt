@@ -7,7 +7,7 @@
 		id: "apothic_enchanting:draconic_endshelf"
 	}
 	id: "40F2FDDB8571277C"
-	order_index: 20
+	order_index: 21
 	quest_links: [
 		{
 			id: "3408667C27F0C714"

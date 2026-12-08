@@ -7,7 +7,7 @@
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "26FEE50F163D9080"
-	order_index: 10
+	order_index: 11
 	quest_links: [
 		{
 			id: "513955E7774CAC9B"

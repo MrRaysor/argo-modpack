@@ -11,6 +11,8 @@
 	chapter.190DC63701968E1E.title: "Acte I : la Terre"
 	chapter.1AC71021CB56D74B.chapter_subtitle: ["Tout ranger, tout retrouver"]
 	chapter.1AC71021CB56D74B.title: "Stockage et logistique"
+	chapter.1E0D90E787B5B2A0.chapter_subtitle: ["Le meilleur de chaque acte : arme, arc, armure, golem, compagnon et bonus permanents"]
+	chapter.1E0D90E787B5B2A0.title: "Équipement par acte"
 	chapter.20723700D8375A7A.chapter_subtitle: ["Le Guide de terrain, les coffres, les boss"]
 	chapter.20723700D8375A7A.title: "Trophées d'explorateur"
 	chapter.25E96CC4CF360228.chapter_subtitle: ["Starlight et Cataclysm"]
@@ -107,6 +109,9 @@
 	quest.016AF439AA6A8BF5.quest_desc: ["Elle vit dans les nids de briques des forteresses. Attention à son enclos : elle change la pierre en lave."]
 	quest.016AF439AA6A8BF5.quest_subtitle: "L'abeille magmatique"
 	quest.016AF439AA6A8BF5.title: "Le nid de briques"
+	quest.01771C4BE9C78E09.quest_desc: ["Donne à ta servante le &eMoonring Bow&r et une armure d'Ignitium : elle tire à distance pendant que ton golem tient la ligne. Comme tout compagnon, elle reste sous le plafond de l'acte."]
+	quest.01771C4BE9C78E09.quest_subtitle: "Moonring Bow et armure d'Ignitium"
+	quest.01771C4BE9C78E09.title: "Compagnon : la servante à l'arc"
 	quest.019E9F189A2F64F6.quest_desc: ["Une vraie assiette tient au corps : sous l'effet « Bien mangé », la faim ne baisse plus, sauf quand la satiété sert à guérir. De quoi tenir toute une expédition."]
 	quest.019E9F189A2F64F6.quest_subtitle: "Une assiette copieuse"
 	quest.019E9F189A2F64F6.title: "Bien mangé"
@@ -176,6 +181,9 @@
 	quest.04109222AF755F0C.quest_desc: ["Des pierres terrestres, nées des éclats que gardent les vers des déserts."]
 	quest.04109222AF755F0C.quest_subtitle: "Le sable et la roche"
 	quest.04109222AF755F0C.title: "Armure terrestre"
+	quest.042A1C873DDACA36.quest_desc: ["&eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r : 48,4 par seconde ; avec des &eFury Arrows&r, 45,4."]
+	quest.042A1C873DDACA36.quest_subtitle: "48,4 dégâts par seconde"
+	quest.042A1C873DDACA36.title: "Arbalète : Awakened Supremium Crossbow"
 	quest.042C8699C4EF13AC.quest_desc: ["Six merveilles accomplies, six éclats en main. Il ne manque plus que les étoiles."]
 	quest.042C8699C4EF13AC.quest_subtitle: "La moitié du chemin des douze"
 	quest.042C8699C4EF13AC.title: "Six merveilles"
@@ -290,6 +298,9 @@
 	quest.071B85A650D0EBE4.quest_desc: ["De minuscules maisons, à l'ombre des forêts épaisses : un village de lutins. Ils n'attaquent pas, et répandent une poudre qui brille."]
 	quest.071B85A650D0EBE4.quest_subtitle: "Sous les grands arbres"
 	quest.071B85A650D0EBE4.title: "Le village des lutins"
+	quest.073446E4F6AACD6D.quest_desc: ["À l'acte II, le plafond monte à &e29 dégâts par seconde&r. Les augments de &eMystical Agriculture&r et le golem en netherite font la différence."]
+	quest.073446E4F6AACD6D.quest_subtitle: "Plafond : 29 dégâts par seconde"
+	quest.073446E4F6AACD6D.title: "Acte II : le Nether"
 	quest.0734D396B59D016F.quest_desc: ["Un tentacule du Warden, du sculk et une gemme de Skythern ou un starlit diamond de Starlight sur chaque étagère profonde : 80 d'éterna, et un indice de plus."]
 	quest.0734D396B59D016F.quest_subtitle: "Quatre-vingts"
 	quest.0734D396B59D016F.title: "Les étagères de sculk"
@@ -446,6 +457,9 @@
 	quest.0B853BBA1E1A7CF2.quest_desc: ["Sous les royaumes, des dragons dorment dans une caverne sur un lit d'or et de gemmes. Le trésor est à qui ose le prendre ; le dormeur, lui, se réveille."]
 	quest.0B853BBA1E1A7CF2.quest_subtitle: "Un trésor sous la terre"
 	quest.0B853BBA1E1A7CF2.title: "L'antre du dragon"
+	quest.0B8BD9DC493D06F8.quest_desc: ["Le plafond des compagnons monte à 84 par seconde et par cible : un golem au cursium, avec l'Attack Upgrade V et la meilleure arme de golem, en profite pleinement."]
+	quest.0B8BD9DC493D06F8.quest_subtitle: "Son plafond monte avec l'acte"
+	quest.0B8BD9DC493D06F8.title: "Golem : le même, au plafond de l'acte"
 	quest.0B93ABA0DB78A8BB.quest_desc: ["Certains arbres sont habités. Regardez où vous marchez : la TNT aussi aime les hauteurs."]
 	quest.0B93ABA0DB78A8BB.quest_subtitle: "Un nid pas comme les autres"
 	quest.0B93ABA0DB78A8BB.title: "Là-haut dans l'arbre"
@@ -461,6 +475,9 @@
 	quest.0C197B066230A8C6.quest_desc: ["Une laisse, une perle de l'Ender et un peu d'or : elle capture un animal et le relâche où vous voulez. Plus besoin de le pousser jusqu'à l'enclos."]
 	quest.0C197B066230A8C6.quest_subtitle: "Un animal dans la poche"
 	quest.0C197B066230A8C6.title: "Laisse de l'Ender"
+	quest.0C386D6FB80A086E.quest_desc: ["Une servante de &eTouhou Little Maid&r se bat avec ton arme ou ton arc : donne-lui ta meilleure arme et une armure. Plus fragile qu'un golem (20 de vie de base), elle frappe aussi fort que lui.", "", "Son affection relève son attaque et sa vie (paliers à 64, 128 et 192 points)."]
+	quest.0C386D6FB80A086E.quest_subtitle: "Elle se bat avec l'arme que tu lui donnes"
+	quest.0C386D6FB80A086E.title: "Compagnon : une servante"
 	quest.0C525C2628FB5C10.quest_desc: ["Les lunar berries des vignes de Starlight comptent parmi les productions de la clé."]
 	quest.0C525C2628FB5C10.quest_subtitle: "Une récolte du crépuscule"
 	quest.0C525C2628FB5C10.title: "Les baies de lune"
@@ -749,6 +766,9 @@
 	quest.147319B57E8FE47F.quest_desc: ["Huit morceaux d'Apalachia pour le plastron : la première armure des royaumes profonds."]
 	quest.147319B57E8FE47F.quest_subtitle: "Le violet des hauteurs"
 	quest.147319B57E8FE47F.title: "Armure d'Apalachia"
+	quest.147C394D01D6FC5F.quest_desc: ["&eGolden Fury&r de DivineRPG : environ 28 par seconde, un tir toutes les 12 ticks.", "", "Autre choix : un arc ordinaire ou l'&eElectric Bow&r de Mekanism avec des &eSoulfire Arrows&r (25 par seconde)."]
+	quest.147C394D01D6FC5F.quest_subtitle: "Environ 28 dégâts par seconde"
+	quest.147C394D01D6FC5F.title: "Arc : Golden Fury"
 	quest.1481DE2831682C6F.quest_desc: ["Chaque simulation rend une prédiction généralisée, et parfois celle de la créature, d'autant plus souvent que le modèle est précis."]
 	quest.1481DE2831682C6F.quest_subtitle: "Ce que le rêve rapporte"
 	quest.1481DE2831682C6F.title: "Prédictions"
@@ -785,6 +805,9 @@
 	quest.1565F70CAAE19607.quest_desc: ["La Clé de l'End a été tournée : le portail des forts mène désormais quelque part. L'End n'est plus le désert d'autrefois : des îles sans fin, des villages perdus, des chapelles de lumière, et un dragon qui a appris de nouveaux tours.", "", "Battez le dragon ou l'Obsidilithe, forgez la &6Clé des Rêves&r : elle ouvrira le dernier acte à tout le serveur."]
 	quest.1565F70CAAE19607.quest_subtitle: "Au bout du voyage"
 	quest.1565F70CAAE19607.title: "L'End"
+	quest.156F72C80E234324.quest_desc: ["Chaque rangée de ce chapitre montre le meilleur équipement de son acte. Clique une icône pour ses chiffres et ses alternatives ; JEI donne les recettes. Une rangée apparaît quand son acte s'ouvre.", "", "À l'acte I, aucune arme ne dépasse &e16 dégâts par seconde&r. Ce qui te rend vraiment plus fort : une armure complète, les premières compétences et un golem de sculk."]
+	quest.156F72C80E234324.quest_subtitle: "Plafond : 16 dégâts par seconde"
+	quest.156F72C80E234324.title: "Acte I : la Terre"
 	quest.1586F3C5250DD069.quest_desc: ["Une armure complète en unrealium, le métal le plus solide de Starlight, forgé dans la fournaise du Golem."]
 	quest.1586F3C5250DD069.quest_subtitle: "Défi : le métal ultime"
 	quest.1586F3C5250DD069.title: "L'unrealium"
@@ -872,6 +895,9 @@
 	quest.17C149074C2EC2F2.quest_desc: ["Un collier radio au cou du chien, une carte et de l'or autour : le traqueur montre où se trouvent vos chiens, même loin."]
 	quest.17C149074C2EC2F2.quest_subtitle: "Où est-il passé ?"
 	quest.17C149074C2EC2F2.title: "Le traqueur canin"
+	quest.17C1E32C2E272E30.quest_desc: ["Bras en &enetherite&r (16 d'attaque), corps de sculk, et la &eGolem Slicing Axe&r (+40 % de l'attaque du golem, coup en zone).", "", "Pose un &eMechanic Repair Arm&r sur chaque épaule : sous 75 % de vie, chacun rend 25 % de la vie toutes les 14 secondes, en prenant la matière du corps dans les emplacements de munitions."]
+	quest.17C1E32C2E272E30.quest_subtitle: "16 d'attaque par bras, réparation automatique"
+	quest.17C1E32C2E272E30.title: "Golem : bras en netherite"
 	quest.17C2F51832D9E92C.quest_desc: ["Les avant-postes et les bastions cachent ce que leurs chefs avaient de plus cher."]
 	quest.17C2F51832D9E92C.quest_subtitle: "Cœur de cristal"
 	quest.17C2F51832D9E92C.title: "Trois cœurs de plus"
@@ -932,6 +958,9 @@
 	quest.18F1B39DDDB0602C.quest_desc: ["Le module de portée le plus grand d'Industrial Foregoing. Il compte parmi les composants de la clé."]
 	quest.18F1B39DDDB0602C.quest_subtitle: "Facultatif : Industrial Foregoing"
 	quest.18F1B39DDDB0602C.title: "Portée maximale"
+	quest.190B22C344C5AF1E.quest_desc: ["Ensemble en &eDragonsteel&r : 27 d'armure et 12 de robustesse.", "", "Même protection sans dragon : &eRefined Obsidian&r de Mekanism Tools (27/12), &eWildwood&r de DivineRPG (26/14), &eImperium&r (27/11, accepte des augments)."]
+	quest.190B22C344C5AF1E.quest_subtitle: "27 d'armure, 12 de robustesse"
+	quest.190B22C344C5AF1E.title: "Armure : Dragonsteel"
 	quest.1914B3B0D5235219.quest_desc: ["Il pousse ce que vous lui désignez vers le bloc d'à côté : un four, une machine, un coffre. Avec une amélioration de régulation, il s'arrête dès que la cible en a assez."]
 	quest.1914B3B0D5235219.quest_subtitle: "Du réseau vers le monde"
 	quest.1914B3B0D5235219.title: "L'exportateur"
@@ -995,6 +1024,9 @@
 	quest.1AE50FC704BE1AF5.quest_desc: ["Les huit colosses de Cataclysm, les gardiens de Starlight, les boss de la surface et du Nether, le Warden, le Wither, un dragon de chaque élément, et deux victoires sur la Bête de l'End."]
 	quest.1AE50FC704BE1AF5.quest_subtitle: "Merveille du combat"
 	quest.1AE50FC704BE1AF5.title: "Le Panthéon"
+	quest.1AF31915A464D78B.quest_desc: ["&ePrudentium Bow&r de Mystical Agriculture, avec des &eAmphithere Arrows&r d'Ice and Fire si tu en as : environ 16 par seconde.", "", "Autre choix : &eShadow Bow&r de DivineRPG (16 par seconde). Garde le clic droit enfoncé : l'arc tire tout seul à pleine charge."]
+	quest.1AF31915A464D78B.quest_subtitle: "Environ 16 dégâts par seconde"
+	quest.1AF31915A464D78B.title: "Arc : Prudentium Bow"
 	quest.1B112F6283C7039E.quest_desc: ["Huit Starlight Flowers autour d'une perle de l'Ender : l'œil ouvre une carte du ciel et vous mène aux structures et aux biomes de Starlight. Il ne voit rien hors de cette dimension."]
 	quest.1B112F6283C7039E.quest_subtitle: "L'œil qui cherche"
 	quest.1B112F6283C7039E.title: "Le Seeking Eye"
@@ -1055,6 +1087,9 @@
 	quest.1C42C56DC80F9AC6.quest_desc: ["Du cuir, de la ficelle, un coffre : vingt-sept cases de plus, et une place pour un module."]
 	quest.1C42C56DC80F9AC6.quest_subtitle: "Un coffre sur le dos"
 	quest.1C42C56DC80F9AC6.title: "Le sac à dos"
+	quest.1C45DFAA04F81E91.quest_desc: ["&eMetal Golem&r avec corps et jambes en &esculk&r (500 de vie) et bras en fer. Ajoute l'&eAttack Upgrade&r (+2 d'attaque par niveau, jusqu'à +10).", "", "Un golem tient la ligne pendant que tu frappes ; ses dégâts restent sous le plafond de l'acte."]
+	quest.1C45DFAA04F81E91.quest_subtitle: "500 de vie, le meilleur garde du corps de l'acte"
+	quest.1C45DFAA04F81E91.title: "Golem : corps de sculk"
 	quest.1C6358489FC1C840.quest_desc: ["Une machine d'au moins deux cents blocs montée sur wagonnets, puis ramassée d'un geste : une maison entière qui part avec vous."]
 	quest.1C6358489FC1C840.quest_subtitle: "Défi : deux cents blocs"
 	quest.1C6358489FC1C840.title: "La maison sur rails"
@@ -1100,6 +1135,9 @@
 	quest.1D52EF7FFC5EA204.quest_desc: ["Sans tissu, un sort reste au sol. Fer, fer, quartz signale qui entre ; diamant, fer, fer dresse un mur invisible que vous traversez, mais ni les créatures ni les flèches.", "", "Un clic droit les éteint : allumées, elles boivent du mana."]
 	quest.1D52EF7FFC5EA204.quest_subtitle: "Un cercle qui veille"
 	quest.1D52EF7FFC5EA204.title: "Les frontières"
+	quest.1D771199216F1590.quest_desc: ["Ta servante profite des armes de l'acte VI : &eTwilight Bow&r à distance ou &eEverbright&r au corps à corps, et une armure en Crystal."]
+	quest.1D771199216F1590.quest_subtitle: "Twilight Bow ou Everbright"
+	quest.1D771199216F1590.title: "Compagnon : la servante, au sommet"
 	quest.1D95017AF91B0D25.quest_desc: ["La chambre d'enrichissement tire deux lingots d'un minerai."]
 	quest.1D95017AF91B0D25.quest_subtitle: "Deux lingots par minerai"
 	quest.1D95017AF91B0D25.title: "Minerais doublés"
@@ -1169,6 +1207,9 @@
 	quest.1F72B54A841037FC.quest_desc: ["Ficelle, os, poudre, sucre et un bol de riz : donnée à un loup, elle en fait un chien qui apprend. Le riz se trouve dans les herbes hautes et se décortique à la meule."]
 	quest.1F72B54A841037FC.quest_subtitle: "Du loup au chien"
 	quest.1F72B54A841037FC.title: "Friandise de dressage"
+	quest.1FD2EA2E3E9B0E5F.quest_desc: ["Les arbres de &eDéfense&r et de &eMagie&r donnent de la vie et de l'armure à chaque palier (palier I : +6 de vie, +3 d'armure au plus). Les autres arbres renforcent ton style : dégâts par type d'arme, tir, minage.", "", "Ces bonus s'ajoutent à ton armure : c'est ce qui permet de survivre aux boss."]
+	quest.1FD2EA2E3E9B0E5F.quest_subtitle: "+6 de vie et +3 d'armure au plus"
+	quest.1FD2EA2E3E9B0E5F.title: "Bonus : compétences du palier I"
 	quest.1FDEA652175F2AD2.quest_desc: ["Le Jack o'Man garde sa plus belle armure pour qui lui rapporte un crâne de wither squelette. Les forteresses du Nether en ont."]
 	quest.1FDEA652175F2AD2.quest_subtitle: "Un crâne pour prix"
 	quest.1FDEA652175F2AD2.title: "L'armure du faucheur"
@@ -1331,6 +1372,9 @@
 	quest.237D6DEDEB39443B.quest_desc: ["Les os d'un dragon se taillent en épée, en pioche, en hache. C'est la première chose à tirer d'un dragon vaincu."]
 	quest.237D6DEDEB39443B.quest_subtitle: "Le premier butin"
 	quest.237D6DEDEB39443B.title: "Des outils d'os"
+	quest.238707571F846B0A.quest_desc: ["Garde les bras en &ecursium&r : la matière de l'Ender Guardian (20 d'attaque) apporte surtout ses attaques. Le plafond des compagnons reste celui de l'acte (58 par seconde et par cible)."]
+	quest.238707571F846B0A.quest_subtitle: "Le cursium reste le meilleur bras"
+	quest.238707571F846B0A.title: "Golem : celui de l'acte IV, amélioré"
 	quest.239E24C926EFFE0A.quest_desc: ["Les plus humbles des cultures. Gardez leurs essences : bien plus tard, l'éveil du supremium en réclamera par dizaines."]
 	quest.239E24C926EFFE0A.quest_subtitle: "Air, terre, eau, feu"
 	quest.239E24C926EFFE0A.title: "Les quatre éléments"
@@ -1364,6 +1408,9 @@
 	quest.24274302A0281867.quest_desc: ["Eden semble paisible, mais ses archers solaires et ses bêtes n'aiment pas les visiteurs. Le cori faible n'est que le premier d'une lignée : ses aînés attendent plus loin."]
 	quest.24274302A0281867.quest_subtitle: "Le bestiaire d'Eden"
 	quest.24274302A0281867.title: "Les êtres de lumière"
+	quest.243A72158C5E36E9.quest_desc: ["Ensemble en &eAwakened Supremium&r : 36 d'armure et 14 de robustesse, et il accepte des augments.", "", "Autre choix : l'armure de l'&eAnnihilator&r de Legendary Monsters (31/16)."]
+	quest.243A72158C5E36E9.quest_subtitle: "36 d'armure, 14 de robustesse"
+	quest.243A72158C5E36E9.title: "Armure : Awakened Supremium"
 	quest.2442159FA6D45D31.quest_desc: ["Terre, paille, poudre d'os et chair pourrie : posé au sol, ce compost se décompose, plus vite au soleil, près de l'eau et des champignons."]
 	quest.2442159FA6D45D31.quest_subtitle: "De la terre qui travaille"
 	quest.2442159FA6D45D31.title: "Le compost"
@@ -1565,6 +1612,9 @@
 	quest.29549C1C045F61AA.quest_desc: ["Des bêtes qui n'ont jamais vu le soleil, et la part de minerai qu'elles couvaient."]
 	quest.29549C1C045F61AA.quest_subtitle: "Le minerai avait des gardiens"
 	quest.29549C1C045F61AA.title: "Les galeries perdues"
+	quest.296AA8410ADF025F.quest_desc: ["À l'acte VI, le plafond monte à &e84 dégâts par seconde&r : les armes de Vethea et le dernier augment de force ouvrent le dernier palier."]
+	quest.296AA8410ADF025F.quest_subtitle: "Plafond : 84 dégâts par seconde"
+	quest.296AA8410ADF025F.title: "Acte VI : les étoiles"
 	quest.296C14407A0D7411.quest_desc: ["Remplissez-la de leurs plats préférés : ils se servent tout seuls."]
 	quest.296C14407A0D7411.quest_subtitle: "À table !"
 	quest.296C14407A0D7411.title: "La musette"
@@ -1808,6 +1858,9 @@
 	quest.3103CFBB76AAA485.quest_desc: ["Posé sous la terre, il pousse la première plante au-dessus de lui. Ils s'empilent : une colonne d'accélérateurs sous chaque culture précieuse ne sera pas de trop."]
 	quest.3103CFBB76AAA485.quest_subtitle: "Sous la terre"
 	quest.3103CFBB76AAA485.title: "Accélérateur de pousse"
+	quest.310E993BF22BE485.quest_desc: ["&eFire, Ice ou Lightning Dragonsteel Sword&r : 23 par coup, 36,8 par seconde, avec brûlure, gel ou foudre. Il faut le sang du dragon de l'élément.", "", "Même niveau sans dragon : &eWildwood Blade&r et &eIcicle Dagger&r de DivineRPG."]
+	quest.310E993BF22BE485.quest_subtitle: "36,8 dégâts par seconde, plus un effet"
+	quest.310E993BF22BE485.title: "Arme : Dragonsteel Sword"
 	quest.314D119E9D0F793B.quest_desc: ["Un tronc, un arbre, un instant."]
 	quest.314D119E9D0F793B.quest_subtitle: "Tronçonneuse"
 	quest.314D119E9D0F793B.title: "Timber !"
@@ -1859,6 +1912,9 @@
 	quest.32E8344C8EA83208.quest_desc: ["On l'appelle la griffe de l'Ender. Personne ne sait quelle bête l'a laissée là, ni si elle reviendra la chercher."]
 	quest.32E8344C8EA83208.quest_subtitle: "Une bête disparue ?"
 	quest.32E8344C8EA83208.title: "La griffe de l'Ender"
+	quest.3305A763EA97BCF9.quest_desc: ["&ePrudentium Sword&r de Mystical Agriculture : 10 par coup, au plafond de l'acte I.", "", "Autres choix au même niveau : &ePirate Saber&r (pirates du navire du Kraken, rare), &eCorrupted Maul&r de DivineRPG (coup plus lourd, plus lent)."]
+	quest.3305A763EA97BCF9.quest_subtitle: "16 dégâts par seconde, au plafond de l'acte"
+	quest.3305A763EA97BCF9.title: "Arme : Prudentium Sword"
 	quest.3366A77D70FD1CFB.quest_desc: ["Chacun arrive en ce monde avec un vieux cahier en poche. Tout Ars Nouveau y est écrit, page par page : quand une quête se tait, il parle."]
 	quest.3366A77D70FD1CFB.quest_subtitle: "Tout commence par une lecture"
 	quest.3366A77D70FD1CFB.title: "Le cahier usé"
@@ -2090,6 +2146,9 @@
 	quest.39A0680FA1972C6D.quest_desc: ["Le dernier disque qui compte encore. Le suivant ne compte plus du tout."]
 	quest.39A0680FA1972C6D.quest_subtitle: "Un milliard d'objets"
 	quest.39A0680FA1972C6D.title: "Disque de 1048m"
+	quest.39A35FBA0AA63D1B.quest_desc: ["&eStrength II Augment&r : +10 dégâts sur une épée de Mystical Agriculture. Implants de l'acte IV : &eHyper-Redundancy Matrix&r (+4 de vie), &eAegis System&r (+3 d'armure), &ePsionic Strikes&r (+1 dégât), &eLuck&r ; poste &eArcane&r.", "", "Compétences du palier IV : +5 de vie et +2,5 d'armure de plus. Un joueur bien équipé atteint ainsi 49 de vie et 49,5 d'armure."]
+	quest.39A35FBA0AA63D1B.quest_subtitle: "+10 dégâts, +4 de vie, +3 d'armure"
+	quest.39A35FBA0AA63D1B.title: "Bonus : Strength II et implants"
 	quest.39C305D8F27181FC.quest_desc: ["Un dragon de glace à Iceika, un de feu à Eden, un de foudre à Wildwood. Chacun a son souffle et ses armes : ce qui protège de l'un ne protège pas de l'autre."]
 	quest.39C305D8F27181FC.quest_subtitle: "Défi : feu, glace et foudre"
 	quest.39C305D8F27181FC.title: "Trois royaumes, trois dragons"
@@ -2120,6 +2179,9 @@
 	quest.3A3D97043425A7A5.quest_desc: ["Ils rôdent dans l'End et crachent des boules de feu. Ne restez pas à découvert."]
 	quest.3A3D97043425A7A5.quest_subtitle: "Trois fois le danger"
 	quest.3A3D97043425A7A5.title: "Les triplés de l'Ender"
+	quest.3A4B3E8376E941CB.quest_desc: ["&eEverbright&r de DivineRPG : 42 par coup, 84 par seconde, au plafond de l'acte.", "", "Autre choix : &eAwakened Supremium Sword&r avec &eStrength III&r (75,2)."]
+	quest.3A4B3E8376E941CB.quest_subtitle: "84 dégâts par seconde"
+	quest.3A4B3E8376E941CB.title: "Arme : Everbright"
 	quest.3A4C0263FF5C633E.quest_desc: ["Des barreaux, et du courant dedans. Elle ne fait pas la différence entre un zombie et vous."]
 	quest.3A4C0263FF5C633E.quest_subtitle: "Clôture électrique"
 	quest.3A4C0263FF5C633E.title: "Ne pas toucher"
@@ -2162,6 +2224,9 @@
 	quest.3BD6E9F27E4C4077.quest_desc: ["Une boîte de verre et de boîtiers, des cellules au lithium dedans pour stocker, des fournisseurs pour débiter. Elle grandit avec vos besoins."]
 	quest.3BD6E9F27E4C4077.quest_subtitle: "Une réserve à bâtir"
 	quest.3BD6E9F27E4C4077.title: "La matrice d'induction"
+	quest.3BDAE6532B723210.quest_desc: ["Le &eCybernetic Augmentation Center&r pose des implants permanents : &eSteel-Infused Frame&r (+4 de vie), &eHardened Plating&r et &eReactive Plating&r (+2 d'armure chacun), &eSteel Fist&r (+1 dégât), &eSynthetic Muscles&r et &eFlash Steps&r (+10 % de vitesse chacun).", "", "Compétences du palier III : +4 de vie et +2,5 d'armure de plus."]
+	quest.3BDAE6532B723210.quest_subtitle: "Vie, armure, dégâts et vitesse permanents"
+	quest.3BDAE6532B723210.title: "Bonus : implants d'Oritech"
 	quest.3BE664730A7C7645.quest_desc: ["Elle garde sa salle. Son trophée se réclame une fois réveillé : ce que l'on reçoit en rêve reste au rêve."]
 	quest.3BE664730A7C7645.quest_subtitle: "Dame du rêve"
 	quest.3BE664730A7C7645.title: "La reine de la ruche"
@@ -2261,6 +2326,9 @@
 	quest.3E330F4D958183EA.quest_desc: ["Elle surveille un stock et commande d'elle-même au réseau de quoi le refaire : une usine qui tourne sans vous. Il y faut un mécanisme de précision."]
 	quest.3E330F4D958183EA.quest_subtitle: "L'usine qui se commande"
 	quest.3E330F4D958183EA.title: "La jauge d'usine"
+	quest.3E58107913E28D2D.quest_desc: ["&eStrength III Augment&r : +20 dégâts sur une épée de Mystical Agriculture. Compétences du palier VI : +6 de vie et +2,5 d'armure de plus ; tout débloqué, un joueur dépasse 40 de vie."]
+	quest.3E58107913E28D2D.quest_subtitle: "+20 dégâts sur une épée d'essence"
+	quest.3E58107913E28D2D.title: "Bonus : Strength III Augment"
 	quest.3E83265EB6E91D2D.quest_desc: ["Une boule de neige passée à l'orbe : lancée, elle appelle la foudre là où elle frappe. Gare aux toits de bois."]
 	quest.3E83265EB6E91D2D.quest_subtitle: "La foudre à la main"
 	quest.3E83265EB6E91D2D.title: "Boule de neige chargée"
@@ -2303,6 +2371,9 @@
 	quest.3FA2E85F00D62311.quest_desc: ["Dissipez une sorcière à moitié morte : il en reste un éclat. Le charme, posé sur un chaudron, y installe une Wixie qui fabrique ce que vous lui montrez avec les coffres voisins, potions comprises. Son charme demande un alambic : le Nether d'abord."]
 	quest.3FA2E85F00D62311.quest_subtitle: "L'artisane du chaudron"
 	quest.3FA2E85F00D62311.title: "La Wixie"
+	quest.3FAD6EE914E06624.quest_desc: ["Ensemble en &eCrystal&r de Cyclic : 35 d'armure et 24 de robustesse, la meilleure protection du jeu."]
+	quest.3FAD6EE914E06624.quest_subtitle: "35 d'armure, 24 de robustesse"
+	quest.3FAD6EE914E06624.title: "Armure : Crystal"
 	quest.3FBF74D92612A49E.quest_desc: ["Des éclats de cristal de miel en font un bouclier, que l'enclume renforce à force de réparations. Les haches en viennent à bout."]
 	quest.3FBF74D92612A49E.quest_subtitle: "Du miel qui arrête les coups"
 	quest.3FBF74D92612A49E.title: "Le bouclier de cristal"
@@ -2414,6 +2485,9 @@
 	quest.425A47682B0E81F5.quest_desc: ["La lumière y est douce. Pas ses archers."]
 	quest.425A47682B0E81F5.quest_subtitle: "On n'y est plus les bienvenus"
 	quest.425A47682B0E81F5.title: "Le jardin d'Eden"
+	quest.427DE88761943103.quest_desc: ["&eSnowstorm Bow&r avec des &eEden Arrows&r : 38,6 par seconde, le meilleur tir de l'acte. Avec des &eWildwood Arrows&r ou des &eDragonbone Arrows&r : 38.", "", "Contre un groupe, l'&eInferno Bow&r tire des rafales de 9 flèches."]
+	quest.427DE88761943103.quest_subtitle: "38,6 dégâts par seconde"
+	quest.427DE88761943103.title: "Arc : Snowstorm Bow"
 	quest.4289909B58FA613E.quest_desc: ["Autour de vous, le temps traîne. Les boss, eux, ont rendez-vous."]
 	quest.4289909B58FA613E.quest_subtitle: "Trou noir de poche"
 	quest.4289909B58FA613E.title: "Tout finit par y tomber"
@@ -2522,6 +2596,12 @@
 	quest.4562FD492DD110DE.quest_desc: ["Seul, ce rituel appelle quelques Wilden pour un temps. Une pointe, une corne et une aile en offrande, et c'est la Chimère qui répond."]
 	quest.4562FD492DD110DE.quest_subtitle: "Appeler la meute"
 	quest.4562FD492DD110DE.title: "L'invocation sauvage"
+	quest.456582E949B7DE2B.quest_desc: ["Ensemble en &eTertium&r : 26 d'armure et 10 de robustesse, le haut de l'acte II.", "", "Autres choix : &eDivine&r de DivineRPG (24/12), &eBedrock&r (23/12), &eNetherite&r (20/12)."]
+	quest.456582E949B7DE2B.quest_subtitle: "26 d'armure, 10 de robustesse"
+	quest.456582E949B7DE2B.title: "Armure : Tertium"
+	quest.45E4A504B6A2B4C1.quest_desc: ["À l'acte III, le plafond monte à &e37 dégâts par seconde&r. L'acier de dragon, les implants d'Oritech et un dragon apprivoisé sont les grands progrès de l'acte."]
+	quest.45E4A504B6A2B4C1.quest_subtitle: "Plafond : 37 dégâts par seconde"
+	quest.45E4A504B6A2B4C1.title: "Acte III : les royaumes"
 	quest.45F32CDC73DA4E59.quest_desc: ["Des briques et du fer autour d'un feu de camp. La marmite et la poêle y chauffent comme sur un feu, et l'on peut griller ce qu'on pose dessus."]
 	quest.45F32CDC73DA4E59.quest_subtitle: "Un feu bien tenu"
 	quest.45F32CDC73DA4E59.title: "Le fourneau"
@@ -3119,6 +3199,9 @@
 	quest.56200A99B2B7E8E0.quest_desc: ["Il change les récoltes en biocarburant, que le générateur brûle. Une ferme automatique le tient plein."]
 	quest.56200A99B2B7E8E0.quest_subtitle: "Tout ce qui pousse"
 	quest.56200A99B2B7E8E0.title: "Bioréacteur"
+	quest.56321C98964E60A5.quest_desc: ["Ta servante suit tes armes : une &eTertium Sword&r avec son augment, ou un arc avec des &eSoulfire Arrows&r, et une armure en Tertium."]
+	quest.56321C98964E60A5.quest_subtitle: "Donne-lui ton arme de l'acte II"
+	quest.56321C98964E60A5.title: "Compagnon : la servante, réarmée"
 	quest.56376F26A10B43D7.quest_desc: ["Vénus dépasse les 400 degrés, Mercure les 150 : seule une combinaison spatiale de netherite y tient."]
 	quest.56376F26A10B43D7.quest_subtitle: "La combinaison de netherite"
 	quest.56376F26A10B43D7.title: "Résister au feu"
@@ -3149,6 +3232,9 @@
 	quest.57023FD8EC35EC21.quest_desc: ["Une armée de quatre-vingts soldats, nourris, équipés, logés. Aucune horde n'approche plus de la ville."]
 	quest.57023FD8EC35EC21.quest_subtitle: "Défi : quatre-vingts gardes"
 	quest.57023FD8EC35EC21.title: "Centurion"
+	quest.5712E25EE6A54F02.quest_desc: ["À l'acte V, le plafond reste à &e58 dégâts par seconde&r : on progresse surtout en protection, en vie et en mobilité, avec le vol libre."]
+	quest.5712E25EE6A54F02.quest_subtitle: "Plafond : 58 dégâts par seconde"
+	quest.5712E25EE6A54F02.title: "Acte V : l'End"
 	quest.5717A11640EB9089.quest_desc: ["Cuivre, fer, or, diamant : chaque métal agrandit le sac. En diamant, cent huit cases et cinq modules."]
 	quest.5717A11640EB9089.quest_subtitle: "Cent huit cases"
 	quest.5717A11640EB9089.title: "Le sac en diamant"
@@ -3323,6 +3409,9 @@
 	quest.5B0036CA232129FF.quest_desc: ["Cinquante. Les biomes lointains, les océans et le monde des abeilles en cachent beaucoup d'autres."]
 	quest.5B0036CA232129FF.quest_subtitle: "50 créatures"
 	quest.5B0036CA232129FF.title: "Naturaliste"
+	quest.5B10D1510387829F.quest_desc: ["&eStrength I Augment&r : +5 dégâts sur une épée de Mystical Agriculture de son palier ou plus.", "", "Compétences du palier II : jusqu'à +4 de vie et +2,5 d'armure de plus."]
+	quest.5B10D1510387829F.quest_subtitle: "+5 dégâts sur une épée d'essence"
+	quest.5B10D1510387829F.title: "Bonus : Strength I Augment"
 	quest.5B189D91BEAB0AB8.quest_desc: ["Trente-six blocs nitro, chacun refait palier après palier depuis le premier : un seul réacteur qui tient tête à une fusion."]
 	quest.5B189D91BEAB0AB8.quest_subtitle: "Défi : un réacteur nitro entier"
 	quest.5B189D91BEAB0AB8.title: "Le cœur nitro"
@@ -3521,6 +3610,9 @@
 	quest.613A512B0D1BDFDC.quest_desc: ["Quelque part sous terre s'étend une forêt de champignons lumineux. L'endroit est beau, et rarement désert."]
 	quest.613A512B0D1BDFDC.quest_subtitle: "Des champignons pour lanternes"
 	quest.613A512B0D1BDFDC.title: "La forêt lumineuse"
+	quest.61529C08D2749765.quest_desc: ["Les armes des colosses frappent à &e50 par seconde&r : &eThe Incinerator&r (Ignis), &eInfernal Forge&r et &eMeat Shredder&r (Netherite Monstrosity), &eTidal Claws&r (Leviathan), &eAstrape&r et &eBrontes&r (Scylla). &eSoul Render&r, &eThe Annihilator&r et &eThe Immolator&r : 44, leur capacité suit l'attaque.", "", "Autres choix : &eSupremium Sword&r avec &eStrength II&r (54,4), &eHalite Blade&r des royaumes facultatifs de DivineRPG (57,6)."]
+	quest.61529C08D2749765.quest_subtitle: "50 dégâts par seconde, plus sa frappe de flammes"
+	quest.61529C08D2749765.title: "Arme : The Incinerator"
 	quest.617D61B67BD9513E.quest_desc: ["Fer, or et boue rose, passés à la chambre de dissolution : le plus étrange des métaux."]
 	quest.617D61B67BD9513E.quest_subtitle: "Un métal qui rebondit"
 	quest.617D61B67BD9513E.title: "Lingot de slime rose"
@@ -3548,6 +3640,9 @@
 	quest.61E3199F2813D976.quest_desc: ["Ce qui frappe ici ne s'arrête pas aux armures. Le bruit non plus."]
 	quest.61E3199F2813D976.quest_subtitle: "Défi : l'épreuve du sculk"
 	quest.61E3199F2813D976.title: "La calamité cachée"
+	quest.61EA03A0907AD9DA.quest_desc: ["Passe à ta servante l'&eAwakened Supremium Crossbow&r et une armure de l'acte V."]
+	quest.61EA03A0907AD9DA.quest_subtitle: "Arbalète et armure de l'acte V"
+	quest.61EA03A0907AD9DA.title: "Compagnon : la servante, réarmée"
 	quest.621B7E2FF20F7132.quest_desc: ["Donnez-lui une recette : elle fabrique tant qu'elle a de quoi, et s'alimente par tuyaux."]
 	quest.621B7E2FF20F7132.quest_subtitle: "Un établi qui travaille seul"
 	quest.621B7E2FF20F7132.title: "La machine à fabriquer"
@@ -3560,6 +3655,9 @@
 	quest.62488CF06290D83F.quest_desc: ["Quatre pièces de netherite refaites en machines. Seules, elles protègent ; garnies de modules, elles respirent sous l'eau, voient la nuit, courent plus vite."]
 	quest.62488CF06290D83F.quest_subtitle: "Une armure qui pense"
 	quest.62488CF06290D83F.title: "La MekaSuit"
+	quest.62532705620F7733.quest_desc: ["Bras en &eacier de dragon&r (23 d'attaque) : la foudre appelle des éclairs, le feu enflamme et repousse, la glace gèle. Garde le corps de sculk et les deux &eMechanic Repair Arms&r."]
+	quest.62532705620F7733.quest_subtitle: "23 d'attaque par bras, avec un effet"
+	quest.62532705620F7733.title: "Golem : bras en acier de dragon"
 	quest.626415F5D3693118.quest_desc: ["Au fond d'une usine souterraine, le Harbinger est éteint : une étoile du Nether le réveille. Il alterne lasers et missiles ; un tir sur quatre est son rayon de mort, le plus dangereux. Les EMP de l'usine l'étourdissent, et passé la moitié de sa vie, les flèches ne le touchent plus."]
 	quest.626415F5D3693118.quest_subtitle: "L'Ancient Factory"
 	quest.626415F5D3693118.title: "The Harbinger"
@@ -3623,6 +3721,9 @@
 	quest.639EBB2267CA6E16.quest_desc: ["La source se cristallise en gemmes. Un bloc de gemmes de source compte parmi les productions de la clé."]
 	quest.639EBB2267CA6E16.quest_subtitle: "La magie en bloc"
 	quest.639EBB2267CA6E16.title: "Gemmes de source"
+	quest.63AAD5B9D58E1C6D.quest_desc: ["À l'acte IV, le plafond monte à &e58 dégâts par seconde&r. Les colosses de Cataclysm donnent les meilleures armes de l'acte. Un coup de colosse retire environ un quart de la vie d'un joueur bien équipé : mal équipé, on perd."]
+	quest.63AAD5B9D58E1C6D.quest_subtitle: "Plafond : 58 dégâts par seconde"
+	quest.63AAD5B9D58E1C6D.title: "Acte IV : l'autre ciel et les colosses"
 	quest.63C6D931401132E3.quest_desc: ["Posé dans l'eau et muni d'une canne, il pêche seul. Les prises tombent à côté : prévoyez de quoi les ramasser."]
 	quest.63C6D931401132E3.quest_subtitle: "Pêcher en dormant"
 	quest.63C6D931401132E3.title: "Le filet de pêche"
@@ -3653,6 +3754,9 @@
 	quest.64A297B39018D31D.quest_desc: ["Elle ne s'arrête que quand vous tombez. Le serveur retient votre record.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
 	quest.64A297B39018D31D.quest_subtitle: "Combien de vagues ?"
 	quest.64A297B39018D31D.title: "La nuit sans fin"
+	quest.64AD3860C620DE36.quest_desc: ["Ensemble complet en &ePrudentium&r : 23 d'armure et 8 de robustesse, le haut de l'acte I.", "", "Même protection : l'armure en écailles de &eSea Serpent&r (Ice and Fire). Juste en dessous : &eElite Realmite&r et &eCorrupted&r de DivineRPG (22/8)."]
+	quest.64AD3860C620DE36.quest_subtitle: "23 d'armure, 8 de robustesse"
+	quest.64AD3860C620DE36.title: "Armure : Prudentium"
 	quest.64D476318B0ABC64.quest_desc: ["L'étagère à abeilles déchaîne le hasard (le quanta), au prix d'une grosse part d'éterna ; celle à melons le calme un peu. De quoi régler la table au lieu de la subir."]
 	quest.64D476318B0ABC64.quest_subtitle: "Le chaos et son remède"
 	quest.64D476318B0ABC64.title: "Abeilles et melons"
@@ -3812,6 +3916,9 @@
 	quest.69167EFAD2FA4460.quest_desc: ["Un seul de chaque, pas deux : il n'y aurait plus de place pour vous."]
 	quest.69167EFAD2FA4460.quest_subtitle: "Défi : tous les animaux"
 	quest.69167EFAD2FA4460.title: "L'arche"
+	quest.6924773AE1F866E9.quest_desc: ["&eMoonring Bow&r d'Eternal Starlight : environ 47 par seconde avec des flèches ordinaires. Les arbalètes de Starlight (&emécanique&r, &eflétrie&r, &ede cristal&r) vont de 34 à 55 selon leur cadence ; le &eCursed Bow&r du Maledictus, vers 46.", "", "Autre choix : &eTwilight Bow&r de DivineRPG avec des &eFury Arrows&r (54,6), dans les royaumes facultatifs."]
+	quest.6924773AE1F866E9.quest_subtitle: "Environ 47 dégâts par seconde"
+	quest.6924773AE1F866E9.title: "Arc : Moonring Bow"
 	quest.69258B134B060359.quest_desc: ["Deux blocs sur la même fréquence n'en font qu'un : énergie, objets, liquides, gaz et chaleur passent de l'un à l'autre, quelle que soit la distance."]
 	quest.69258B134B060359.quest_subtitle: "Ici et là-bas à la fois"
 	quest.69258B134B060359.title: "L'entangloporteur quantique"
@@ -3863,6 +3970,9 @@
 	quest.6A86A8836442DC3B.quest_desc: ["Au cœur des deltas se dresse un château de basalte. Son roi ne quitte jamais son trône."]
 	quest.6A86A8836442DC3B.quest_subtitle: "Facultatif"
 	quest.6A86A8836442DC3B.title: "Le château de basalte"
+	quest.6A8FCD6C82C8E192.quest_desc: ["&eTwilight Bow&r avec des &eEver Arrows&r : 78,4 par seconde. Avec le &eHalite Bow&r : 74,1."]
+	quest.6A8FCD6C82C8E192.quest_subtitle: "78,4 dégâts par seconde avec des Ever Arrows"
+	quest.6A8FCD6C82C8E192.title: "Arc : Twilight Bow"
 	quest.6ABC7509E217436B.quest_desc: ["La centrifugeuse motorisée, deux améliorations de temps et l'œuf inactif en son cœur : la plus rapide de toutes."]
 	quest.6ABC7509E217436B.quest_subtitle: "Un cœur de dragon"
 	quest.6ABC7509E217436B.title: "Centrifugeuse chauffée"
@@ -3989,6 +4099,9 @@
 	quest.6EC87220D3130276.quest_desc: ["Pyramide, sphère, cylindre : il bâtit la forme choisie avec l'énergie et les blocs qu'on lui donne."]
 	quest.6EC87220D3130276.quest_subtitle: "Sphères et pyramides"
 	quest.6EC87220D3130276.title: "Le constructeur de formes"
+	quest.6ED71035379F424B.quest_desc: ["&eTertium Sword&r avec un &eStrength I Augment&r (+5 dégâts) : 18 par coup, 28,8 par seconde.", "", "Même niveau : &eSandslash&r de DivineRPG. Juste en dessous : &eDivine Sword&r (24 par seconde)."]
+	quest.6ED71035379F424B.quest_subtitle: "28,8 dégâts par seconde"
+	quest.6ED71035379F424B.title: "Arme : Tertium Sword + Strength I"
 	quest.6F082904233C6FC3.quest_desc: ["La magie d'Ars Nouveau s'écrit sort par sort, dans un grimoire. Le premier est modeste ; les suivants le sont moins."]
 	quest.6F082904233C6FC3.quest_subtitle: "Un sort à la fois"
 	quest.6F082904233C6FC3.title: "Le grimoire du novice"
@@ -4127,6 +4240,9 @@
 	quest.71EFDA50E9A87222.quest_desc: ["Ils sont nés dans votre sommeil. Ils aimeraient y retourner, avec vous."]
 	quest.71EFDA50E9A87222.quest_subtitle: "Vous rêvez les yeux ouverts"
 	quest.71EFDA50E9A87222.title: "Les cauchemars de Vethea"
+	quest.71F98646409BB6C8.quest_desc: ["Ensemble en &eIgnitium&r (butin d'Ignis) : 32 d'armure et 16 de robustesse, la meilleure protection de l'acte.", "", "Autres choix : &eSculkium&r (30/16, plus rapide), &eCursium&r (28/16, fait revivre une fois toutes les 6 minutes), &eEternium&r (20/40, presque inusable)."]
+	quest.71F98646409BB6C8.quest_subtitle: "32 d'armure, 16 de robustesse"
+	quest.71F98646409BB6C8.title: "Armure : Ignitium"
 	quest.71FF0D71DCE95C65.quest_desc: ["Une station au bord de la voie, des bogies faits de boîtiers de train posés sur le rail, des contrôles à l'avant : assemblez, et le convoi s'ébranle. D'une base à l'autre, rien ne va plus vite au sol."]
 	quest.71FF0D71DCE95C65.quest_subtitle: "En voiture"
 	quest.71FF0D71DCE95C65.title: "Le premier train"
@@ -4136,6 +4252,9 @@
 	quest.721320D9EB275F4A.quest_desc: ["Des bottes électriques : plus de dégâts de chute, et les marches se montent sans sauter. Tant qu'elles sont chargées."]
 	quest.721320D9EB275F4A.quest_subtitle: "Tomber sans se briser"
 	quest.721320D9EB275F4A.title: "Coureurs libres"
+	quest.723D261F460341BE.quest_desc: ["Implants de l'acte V : &eLiving Fortress&r (+4 de vie), &eFlight&r (il faut du souffle de dragon) et &eReduced Gravity&r. Le vol libre s'ouvre à cet acte.", "", "Compétences du palier V : +5 de vie et +2,5 d'armure de plus."]
+	quest.723D261F460341BE.quest_subtitle: "+4 de vie, vol, gravité réduite"
+	quest.723D261F460341BE.title: "Bonus : implants de l'acte V"
 	quest.72434BD56EED1A56.quest_desc: ["Une gemme dans la chambre d'imprégnation, trois objets sur des piédestaux tout contre elle : la gemme devient essence, et les piédestaux gardent leurs objets. L'essence d'air réclame une aile de Wilden."]
 	quest.72434BD56EED1A56.quest_subtitle: "La source, triée"
 	quest.72434BD56EED1A56.title: "Les essences"
@@ -4355,6 +4474,9 @@
 	quest.78C7AF9B584F54C2.quest_desc: ["Votre coffre de l'Ender, sans jamais le poser."]
 	quest.78C7AF9B584F54C2.quest_subtitle: "Coffre de l'Ender de poche"
 	quest.78C7AF9B584F54C2.title: "Le coffre d'ailleurs"
+	quest.78CBB846DC2A09A8.quest_desc: ["&eAwakened Supremium Sword&r avec &eStrength II&r : 37 par coup, 59,2 par seconde, au plafond de l'acte.", "", "Autres choix : les gantelets de l'Ender Guardian (&eGauntlet of Guard&r, &eof Bulwark&r, &eof Maelstrom&r) et la &eVoid Forge&r, à 52 par seconde, avec leurs capacités."]
+	quest.78CBB846DC2A09A8.quest_subtitle: "59,2 dégâts par seconde avec Strength II"
+	quest.78CBB846DC2A09A8.title: "Arme : Awakened Supremium Sword"
 	quest.78EA88F78DD66FF1.quest_desc: ["Cinq huttes, cinq troupeaux. Les bâtiments ne viennent pas avec leurs bêtes : à vous de les mener à leur enclos."]
 	quest.78EA88F78DD66FF1.quest_subtitle: "Poules, vaches, cochons, lapins, moutons"
 	quest.78EA88F78DD66FF1.title: "Tous les éleveurs"
@@ -4583,6 +4705,9 @@
 	quest.7E9EDA7532DCAA7A.quest_desc: ["Trois apports forgent la clé, avec deux blocs de pierre de l'End : - le butin d'un boss : cœur d'obsidienne ou souffle du dragon ; - un composant : pastille d'antimatière ou condensateur nitro ; - deux productions : essence d'insanium, fruit de chorus ou carapace de shulker.", "", "Tournée d'un clic droit, elle ouvre le dernier acte à tout le serveur, joueurs absents compris : Vethea, le monde des rêves, d'abord."]
 	quest.7E9EDA7532DCAA7A.quest_subtitle: "Fin de l'acte V"
 	quest.7E9EDA7532DCAA7A.title: "La Clé des Rêves"
+	quest.7EA651F01606E2B2.quest_desc: ["Un dragon élevé depuis l'œuf : adulte, 750 de vie et une morsure de 26, sous le plafond de l'acte. Il se monte et vole. La &eDragon Flute&r rappelle tes dragons.", "", "Les dragons sauvages, eux, sont un défi spécial de l'acte : bien plus forts que les boss."]
+	quest.7EA651F01606E2B2.quest_subtitle: "750 de vie adulte, une monture qui vole"
+	quest.7EA651F01606E2B2.title: "Compagnon : un dragon apprivoisé"
 	quest.7EEF2FB7D7BE9423.quest_desc: ["Une tour se dresse sur la plaine grise. Ce qui la garde n'a plus rien d'un Lunarien."]
 	quest.7EEF2FB7D7BE9423.quest_subtitle: "Un donjon dans la poussière"
 	quest.7EEF2FB7D7BE9423.title: "La tour lunaire"
@@ -4607,6 +4732,9 @@
 	quest.7F38E5DB58CA7458.quest_desc: ["Les cultures de ressources montent à leur cinquième palier, nourri par les fragments de l'acte IV : Soul Dew des Tangled de Starlight, ou fragments de Skythern et d'Apalachia. L'essence de supremium compte parmi les productions de la clé."]
 	quest.7F38E5DB58CA7458.quest_subtitle: "Le cinquième palier"
 	quest.7F38E5DB58CA7458.title: "Essence de supremium"
+	quest.7F475CA7CACDC58E.quest_desc: ["Corps et jambes en &eéternium&r : 1 000 de vie et invulnérable (sauf au vide), mais ignoré des monstres. Bras en &ecursium&r (40 d'attaque, avec les attaques du Maledictus) : avec l'Attack Upgrade V et une arme de golem, environ 55 par coup.", "", "Pour un golem qui encaisse à ta place, garde plutôt un corps à grosse vie (sculk) avec ses bras réparateurs."]
+	quest.7F475CA7CACDC58E.quest_subtitle: "Invulnérable, environ 55 par coup"
+	quest.7F475CA7CACDC58E.title: "Golem : éternium et cursium"
 	quest.7F4DEBAD845B00AF.quest_desc: ["Gardez-la dans la barre : juste avant chaque repas, elle répare tout ce qui est abîmé. Il lui faut un lingot de fer."]
 	quest.7F4DEBAD845B00AF.quest_subtitle: "Des outils toujours neufs"
 	quest.7F4DEBAD845B00AF.title: "L'enclume qui vous aime"

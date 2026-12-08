@@ -1,0 +1,840 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "equipement"
+	group: "3C8E26B719BE2D22"
+	icon: {
+		id: "minecraft:netherite_sword"
+	}
+	id: "1E0D90E787B5B2A0"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:grass_block"
+			}
+			id: "156F72C80E234324"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1C6CC9FD4220BE69"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:prudentium_sword"
+			}
+			id: "3305A763EA97BCF9"
+			tasks: [
+				{
+					id: "6EB66D87BA762587"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:prudentium_bow"
+			}
+			id: "1AF31915A464D78B"
+			tasks: [
+				{
+					id: "6116E2F99CC8D705"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:prudentium_chestplate"
+			}
+			id: "64AD3860C620DE36"
+			tasks: [
+				{
+					id: "468A0AB8155C4081"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "modulargolems:metal_golem_template"
+			}
+			id: "1C45DFAA04F81E91"
+			tasks: [
+				{
+					id: "3A62794D928BC3BE"
+					type: "checkmark"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "0C386D6FB80A086E"
+			tasks: [
+				{
+					id: "1ACD4F9E28D39C25"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:experience_bottle"
+			}
+			id: "1FD2EA2E3E9B0E5F"
+			tasks: [
+				{
+					id: "52678A47672ED174"
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:netherrack"
+			}
+			id: "073446E4F6AACD6D"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "62AF66FC56CFC95F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:tertium_sword"
+			}
+			id: "6ED71035379F424B"
+			tasks: [
+				{
+					id: "52D344718CC1182A"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "divinerpg:golden_fury"
+			}
+			id: "147C394D01D6FC5F"
+			tasks: [
+				{
+					id: "3A83886E86917E27"
+					item: {
+						count: 1
+						id: "divinerpg:golden_fury"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:tertium_chestplate"
+			}
+			id: "456582E949B7DE2B"
+			tasks: [
+				{
+					id: "4996594AC8AB0F1D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:tertium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "modulargolems:golem_slicing_axe"
+			}
+			id: "17C1E32C2E272E30"
+			tasks: [
+				{
+					id: "60604CB4ACAD33A8"
+					item: {
+						count: 1
+						id: "modulargolems:golem_slicing_axe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "56321C98964E60A5"
+			tasks: [
+				{
+					id: "46FD5FD603DB60E5"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["59B31C2D59053182"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:strength_i_augment"
+			}
+			id: "5B10D1510387829F"
+			tasks: [
+				{
+					id: "4ACA321B2781D618"
+					item: {
+						count: 1
+						id: "mysticalagriculture:strength_i_augment"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:blue_ice"
+			}
+			id: "45E4A504B6A2B4C1"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7F2545A9A4AC39F0"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "iceandfire:dragonsteel_fire_sword"
+			}
+			id: "310E993BF22BE485"
+			tasks: [
+				{
+					id: "4351B96F7316332B"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "divinerpg:snowstorm_bow"
+			}
+			id: "427DE88761943103"
+			tasks: [
+				{
+					id: "3C836AC7B078F24A"
+					item: {
+						count: 1
+						id: "divinerpg:snowstorm_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "iceandfire:dragonsteel_fire_chestplate"
+			}
+			id: "190B22C344C5AF1E"
+			tasks: [
+				{
+					id: "40914B610FFD5CAF"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "iceandfire:dragonsteel_fire_ingot"
+			}
+			id: "62532705620F7733"
+			tasks: [
+				{
+					id: "752DBAC2151020FC"
+					item: {
+						count: 1
+						id: "iceandfire:dragonsteel_fire_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "iceandfire:dragon_flute"
+			}
+			id: "7EA651F01606E2B2"
+			tasks: [
+				{
+					id: "33939A662EE37550"
+					item: {
+						count: 1
+						id: "iceandfire:dragon_flute"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["136523592C3D5EA6"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "oritech:augment_application_block"
+			}
+			id: "3BDAE6532B723210"
+			tasks: [
+				{
+					id: "4FE8459C2E9E8E3B"
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "eternal_starlight:starlit_diamond"
+			}
+			id: "63AAD5B9D58E1C6D"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "37464A330AB80385"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "cataclysm:the_incinerator"
+			}
+			id: "61529C08D2749765"
+			tasks: [
+				{
+					id: "691EAAABCB4D265C"
+					item: {
+						count: 1
+						id: "cataclysm:the_incinerator"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "eternal_starlight:moonring_bow"
+			}
+			id: "6924773AE1F866E9"
+			tasks: [
+				{
+					id: "20BB67CA158CBF56"
+					item: {
+						count: 1
+						id: "eternal_starlight:moonring_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "cataclysm:ignitium_chestplate"
+			}
+			id: "71F98646409BB6C8"
+			tasks: [
+				{
+					id: "0F0604506186166F"
+					item: {
+						count: 1
+						id: "cataclysm:ignitium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "cataclysm:cursium_ingot"
+			}
+			id: "7F475CA7CACDC58E"
+			tasks: [
+				{
+					id: "572DBC7CBA433DB2"
+					item: {
+						count: 1
+						id: "cataclysm:cursium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "01771C4BE9C78E09"
+			tasks: [
+				{
+					id: "10A19C133CBCF8A2"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:strength_ii_augment"
+			}
+			id: "39A35FBA0AA63D1B"
+			tasks: [
+				{
+					id: "1E3A3426F3A017EB"
+					item: {
+						count: 1
+						id: "mysticalagriculture:strength_ii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "5712E25EE6A54F02"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "603972CC1587CE17"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:awakened_supremium_sword"
+			}
+			id: "78CBB846DC2A09A8"
+			tasks: [
+				{
+					id: "5EE899BD1E37E411"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakened_supremium_sword"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:awakened_supremium_crossbow"
+			}
+			id: "042A1C873DDACA36"
+			tasks: [
+				{
+					id: "5E608DDC4829503D"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakened_supremium_crossbow"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:awakened_supremium_chestplate"
+			}
+			id: "243A72158C5E36E9"
+			tasks: [
+				{
+					id: "46683111A5D67A9B"
+					item: {
+						count: 1
+						id: "mysticalagriculture:awakened_supremium_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "modulargolems:metal_golem_holder"
+			}
+			id: "238707571F846B0A"
+			tasks: [
+				{
+					id: "4886AC6AC1FBA838"
+					type: "checkmark"
+				}
+			]
+			x: 6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "61EA03A0907AD9DA"
+			tasks: [
+				{
+					id: "752CC8C70D2C09D2"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1565F70CAAE19607"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "oritech:augment_application_block"
+			}
+			id: "723D261F460341BE"
+			tasks: [
+				{
+					id: "5AF5825C4433BAC7"
+					type: "checkmark"
+				}
+			]
+			x: 9.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "296AA8410ADF025F"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "050E4BEF66441998"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "divinerpg:everbright"
+			}
+			id: "3A4B3E8376E941CB"
+			tasks: [
+				{
+					id: "4C50FF6B424A24E1"
+					item: {
+						count: 1
+						id: "divinerpg:everbright"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "divinerpg:twilight_bow"
+			}
+			id: "6A8FCD6C82C8E192"
+			tasks: [
+				{
+					id: "24C3866707C14494"
+					item: {
+						count: 1
+						id: "divinerpg:twilight_bow"
+					}
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "cyclic:crystal_chestplate"
+			}
+			id: "3FAD6EE914E06624"
+			tasks: [
+				{
+					id: "1B829649267CCD39"
+					item: {
+						count: 1
+						id: "cyclic:crystal_chestplate"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "modulargolems:metal_golem_holder"
+			}
+			id: "0B8BD9DC493D06F8"
+			tasks: [
+				{
+					id: "6D844AD28A2D3B1F"
+					type: "checkmark"
+				}
+			]
+			x: 6.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "touhou_little_maid:hakurei_gohei"
+			}
+			id: "1D771199216F1590"
+			tasks: [
+				{
+					id: "77301ACF911F1EDA"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "mysticalagriculture:strength_iii_augment"
+			}
+			id: "3E58107913E28D2D"
+			tasks: [
+				{
+					id: "43FA78F4A3500313"
+					item: {
+						count: 1
+						id: "mysticalagriculture:strength_iii_augment"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 10.0d
+		}
+	]
+}
