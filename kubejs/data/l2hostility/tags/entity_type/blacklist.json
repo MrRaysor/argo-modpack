@@ -8,6 +8,10 @@
     "cataclysm:ancient_remnant",
     "cataclysm:maledictus",
     "cataclysm:scylla",
-    "cataclysm:ender_guardian"
+    "cataclysm:ender_guardian",
+    "eternal_starlight:the_gatekeeper",
+    "eternal_starlight:starlight_golem",
+    "eternal_starlight:lunar_monstrosity",
+    "eternal_starlight:permafrost"
   ]
 }

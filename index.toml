@@ -2006,7 +2006,7 @@ hash = "5e31d51ab4a0615dd8762203c054fe53133373b2fd14d189448c0f835402d5f6"
 
 [[files]]
 file = "kubejs/data/c/tags/entity_type/bosses.json"
-hash = "032173f8e7fb05c07a21596fc419b30797fb7969265b876d9853d89a6f3add23"
+hash = "0292ea58a5892e69d65e67b622c1c89203a78eca385c7826418f6e1c16ed0ab6"
 
 [[files]]
 file = "kubejs/data/cataclysm/l2hostility_config/entity/amethyst_crab.json"
@@ -2314,7 +2314,7 @@ hash = "2481748dc9e368e79f1063e00c05d2fb1bfac11ea2243c26399429daec66832c"
 
 [[files]]
 file = "kubejs/data/l2hostility/tags/entity_type/blacklist.json"
-hash = "4dcae3c08fa8dc21447775d52b2709048555f52b03aff1c50d377122b4ffcbe4"
+hash = "e1545620a2908b8339ed280d1bb1e52dbe46d54055271cd003a14f53afb2b8f0"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/advancement/legendary_monsters_root.json"
@@ -2534,11 +2534,11 @@ hash = "0c6872dc04c8f7e1c41e75399e4fcc050514f03491c7c31074d1facae2cc0e01"
 
 [[files]]
 file = "kubejs/server_scripts/boss_l2hostility.js"
-hash = "766e35ba01b3a3036293fcbad50c3e7ca16489963a97699c7bb51105a943e9e7"
+hash = "3fa6ba8730edd52bb1eff5a6b6060e37b23a4edd6c88930dd8a78959abadabac"
 
 [[files]]
 file = "kubejs/server_scripts/boss_starlight.js"
-hash = "ea1a84437be58b91bec2c94124c570e717fdcf768f08181b9d7dc77accb72e43"
+hash = "7dd1c0d6f35b8ddc01d1361d443a80f0f75ae0c9d1d9b2b324720685bd6964e4"
 
 [[files]]
 file = "kubejs/server_scripts/boucles.js"

@@ -14,7 +14,10 @@
 // depuis n'est plus touchée : ses traits ne sont pas retirés à chaque chargement.
 // Essai : scripts/essais_banc/zz_essai_boss_l2h.js.
 const ARGO_BL_BOSS = ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:the_harbinger', 'cataclysm:the_leviathan',
-  'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian']
+  'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian',
+  // Boss d'Eternal Starlight (2026-12-08, banc : vie x2,4 à x2,7 par L2Hostility dans leur dimension, en plus de boss_starlight.js)
+  'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:lunar_monstrosity',
+  'eternal_starlight:permafrost']
 // Créatures d'élite : niveau minimum que le réglage de L2Hostility leur imposait (le draugr simple, imposé à 30, n'est pas
 // repris : sa région donne autant)
 const ARGO_BL_ELITES = {

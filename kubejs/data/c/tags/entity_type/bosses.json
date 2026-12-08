@@ -92,6 +92,10 @@
     {
       "id": "the_sift:monarch",
       "required": false
+    },
+    {
+      "id": "eternal_starlight:permafrost",
+      "required": false
     }
   ]
 }
