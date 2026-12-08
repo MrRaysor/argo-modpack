@@ -2550,7 +2550,7 @@ hash = "d4cfed0053762f72c3242ac1fedd65f8ff17fc36af6d1dda71c2674db1eead4b"
 
 [[files]]
 file = "kubejs/server_scripts/golems_suivi.js"
-hash = "fc70a0a8e071111f24affc6712a26be28a82e2f831c3b7ccc110373df57bef8f"
+hash = "7b99ec468a9ff07a14fc0b81f5f74340c69867f2b301d2e59bac0c83bb8b6986"
 
 [[files]]
 file = "kubejs/server_scripts/golems_table.js"

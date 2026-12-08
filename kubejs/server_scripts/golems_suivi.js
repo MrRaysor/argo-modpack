@@ -11,7 +11,6 @@ const ArgoGSGolem = Java.loadClass('dev.xkmc.modulargolems.content.entity.common
 const ArgoGSModes = Java.loadClass('dev.xkmc.modulargolems.content.entity.mode.GolemModes')
 const ArgoGSPos = Java.loadClass('net.minecraft.core.BlockPos')
 const ArgoGSDir = Java.loadClass('net.minecraft.core.Direction')
-const ArgoGSRelatif = Java.loadClass('net.minecraft.world.entity.RelativeMovement')
 const ARGO_GS_DISTANCE2 = 40 * 40
 const ARGO_GS_RANGER2 = 96 * 96   // sans place (joueur en vol...) : rangé avant que sa zone ne se décharge (~160 blocs)
 // Places essayées autour du joueur, des plus proches aux plus lointaines (anneaux de 2 à 6 blocs), à 5 hauteurs : à l'entrée du
@@ -111,13 +110,16 @@ const argoGSSuivre = (s, cle, g) => {
     delete argoGSPrevenus[cle]
     return
   }
-  // Surcharges du jeu nommées : les teleportTo de KubeJS les masquent (« Can't find method EntityKJS.teleportTo », 2026-12-06 à
-  // 22 h 38 : golems de l'hôte restés dans le Nether après une Warp Stone). Échec : rangé plutôt que laissé derrière.
+  // Par la commande /tp du jeu, qui passe d'une dimension à l'autre : les teleportTo de KubeJS masquent celui du jeu, même nommé
+  // (« Can't find method EntityKJS.teleportTo » le 2026-12-06 à 22 h 38 ; « Cannot find function teleportTo(ServerLevel,…) » au banc
+  // le 2026-12-08 : aucun golem n'avait encore changé de dimension). Le jeu recrée le golem là-bas : l'ancien objet est retiré.
+  // Échec : rangé plutôt que laissé derrière.
   let de = String(g.level.dimension)
   let fait = false
   try {
-    fait = g['teleportTo(net.minecraft.server.level.ServerLevel,double,double,double,java.util.Set,float,float)'](p.level,
-      place[0], place[1], place[2], ArgoGSRelatif.ROTATION, 0, 0)
+    s.runCommandSilent('execute in ' + String(p.level.dimension) + ' run tp ' + String(g.uuid) + ' ' + place[0] + ' ' + place[1] + ' '
+      + place[2])
+    fait = g.isRemoved()
   } catch (err) {
     argoGSErreurUne(err)
   }
