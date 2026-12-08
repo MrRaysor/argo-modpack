@@ -2690,7 +2690,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "6cf4481c962ddfe75d4896aaee05fb0353a1df4b9a5c8dd54aba9c4d52d98524"
+hash = "8257106eb973747ba4a37265fa290836e0e292db4ab4b0667506b0579c5db2a1"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

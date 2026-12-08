@@ -48,12 +48,43 @@ const ARGO_PIECES_ARMURE = { helmet: 'HEAD', chestplate: 'CHEST', leggings: 'LEG
 // au-delà du plafond de 58 (revue du 2026-12-06, accord de l'hôte) ; ramenée de 29 à 27 (59 par seconde avec Force II).
 const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0 }
 
+// Acte IV refait (2026-12-08, revue d'équilibrage demandée par l'hôte) : les armes d'Eternal Starlight et de Cataclysm
+// gardaient l'échelle d'origine des mods (8 à 20 par seconde), sous la meilleure arme de l'acte III (36,8) : battre les
+// colosses ne donnait aucune arme utile. Ramenées dans la bande de l'acte IV (plafond 58, IV et V) : armes de boss de
+// Cataclysm à 50 par seconde ; 44 pour l'Annihilator, l'Immolator et le Soul Render, dont la capacité suit l'attaque
+// (lu dans leur code) ; 36 pour le Ceraunus, lancé ; gantelets et Void Forge (acte V) à 52 ; armes d'Eternal Starlight
+// x3,8, 50 au plus (ordre entre elles gardé). Vitesse gardée ; outils, objets d'acte I et objets d'acte inconnu du
+// contrôle de progression inchangés (une arme d'acte inconnu pourrait s'obtenir plus tôt). [dégâts ajoutés, vitesse ajoutée]
+const ARGO_ACTE4_ARMES = {
+  'cataclysm:astrape': [34.7, -2.6], 'cataclysm:brontes': [49.0, -3.0], 'cataclysm:ceraunus': [50.4, -3.3],
+  'cataclysm:gauntlet_of_bulwark': [31.5, -2.4], 'cataclysm:gauntlet_of_guard': [31.5, -2.4],
+  'cataclysm:gauntlet_of_maelstrom': [31.5, -2.4], 'cataclysm:infernal_forge': [49.0, -3.0],
+  'cataclysm:meat_shredder': [34.7, -2.6], 'cataclysm:soul_render': [40.9, -2.95],
+  'cataclysm:the_annihilator': [26.5, -2.4], 'cataclysm:the_immolator': [26.5, -2.4],
+  'cataclysm:the_incinerator': [34.7, -2.6], 'cataclysm:tidal_claws': [30.2, -2.4],
+  'cataclysm:void_forge': [51.0, -3.0], 'eternal_starlight:crescent_spear': [31.4, -2.7],
+  'eternal_starlight:crystal_greatsword': [33.2, -2.8], 'eternal_starlight:dagger_of_hunger': [23.7, -2.4],
+  'eternal_starlight:energy_sword': [25.6, -2.4], 'eternal_starlight:glacite_axe': [35.1, -3.0],
+  'eternal_starlight:glacite_scythe': [27.6, -2.7], 'eternal_starlight:glacite_sword': [23.7, -2.4],
+  'eternal_starlight:glistering_greatsword': [33.2, -2.8], 'eternal_starlight:glistering_morning_star': [37.0, -3.0],
+  'eternal_starlight:glistering_sword': [21.8, -2.4], 'eternal_starlight:golem_steel_greatsword': [37.0, -2.8],
+  'eternal_starlight:malarite_axe': [33.2, -3.0], 'eternal_starlight:malarite_sickle': [11.2, -1.5],
+  'eternal_starlight:malarite_spear': [21.8, -2.7], 'eternal_starlight:malarite_sword': [21.8, -2.4],
+  'eternal_starlight:moonring_greatsword': [38.9, -2.8], 'eternal_starlight:petal_scythe': [31.4, -2.7],
+  'eternal_starlight:pungency_fruit_axe': [35.1, -3.0], 'eternal_starlight:pungency_fruit_spear': [23.8, -2.7],
+  'eternal_starlight:starlit_diamond_axe': [40.8, -3.2], 'eternal_starlight:starlit_diamond_sword': [29.4, -2.6],
+  'eternal_starlight:thermal_springstone_axe': [33.2, -3.1],
+  'eternal_starlight:thermal_springstone_hammer': [37.0, -3.0],
+  'eternal_starlight:thermal_springstone_scythe': [25.6, -2.7],
+  'eternal_starlight:thermal_springstone_sword': [21.8, -2.4]
+}
+
 // Variables déclarées par « let » en tête du rappel : un « const » dans un bloc d'un rappel répété a déjà fait échouer
 // un script (« redeclaration of var », docs/pieges/outils.md).
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent'), event => {
   let id = String(event.itemStack.id)
   let armure = ARGO_EMERAUDE_ARMURE[id]
-  let outil = ARGO_EMERAUDE_OUTILS[id]
+  let outil = ARGO_EMERAUDE_OUTILS[id] || ARGO_ACTE4_ARMES[id]
   let slot = null
   let cle = null
   let base = ARGO_DEGATS_BASE[id]
