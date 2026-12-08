@@ -11,7 +11,7 @@
 	chapter.190DC63701968E1E.title: "Acte I : la Terre"
 	chapter.1AC71021CB56D74B.chapter_subtitle: ["Tout ranger, tout retrouver"]
 	chapter.1AC71021CB56D74B.title: "Stockage et logistique"
-	chapter.1E0D90E787B5B2A0.chapter_subtitle: ["Le meilleur de chaque acte : arme, arc, armure, golem, compagnon, bonus permanents et nourriture"]
+	chapter.1E0D90E787B5B2A0.chapter_subtitle: ["Le meilleur de chaque acte, et les règles des combats de boss"]
 	chapter.1E0D90E787B5B2A0.title: "Équipement par acte"
 	chapter.20723700D8375A7A.chapter_subtitle: ["Le Guide de terrain, les coffres, les boss"]
 	chapter.20723700D8375A7A.title: "Trophées d'explorateur"
@@ -118,6 +118,9 @@
 	quest.019E9F189A2F64F6.quest_desc: ["Une vraie assiette tient au corps : sous l'effet « Bien mangé », la faim ne baisse plus, sauf quand la satiété sert à guérir. De quoi tenir toute une expédition."]
 	quest.019E9F189A2F64F6.quest_subtitle: "Une assiette copieuse"
 	quest.019E9F189A2F64F6.title: "Bien mangé"
+	quest.01B1A5E986348D93.quest_desc: ["À plus de 6 blocs d'un boss, vos attaques ne lui retirent que &e20 %&r de leurs dégâts, projectiles et sorts compris. Les golems et les compagnons, eux, n'infligent que &e15 %&r des leurs.", "", "Le Warden et les dragons font exception : contre eux, tout porte."]
+	quest.01B1A5E986348D93.quest_subtitle: "Le combat se gagne au contact"
+	quest.01B1A5E986348D93.title: "Distance et golems"
 	quest.01C5ED30DD1B15AF.quest_desc: ["Fer, roues dentées et laiton, assemblés par les déployeurs : le cœur des hélices qui se redressent seules quand l'appareil penche. L'hélicoptère n'est plus très loin."]
 	quest.01C5ED30DD1B15AF.quest_subtitle: "Garder le cap"
 	quest.01C5ED30DD1B15AF.title: "Le mécanisme gyroscopique"
@@ -439,6 +442,9 @@
 	quest.0B25359E4D47F3F6.quest_desc: ["Le sorcier, l'arcaniste, le mage de guerre : les onze autres pièces des trois écoles, de la tête aux pieds. De quoi vêtir tout le groupe, et choisir en connaissance de cause."]
 	quest.0B25359E4D47F3F6.quest_subtitle: "Défi : les trois écoles"
 	quest.0B25359E4D47F3F6.title: "Trois garde-robes"
+	quest.0B3972CDCBC9764A.quest_desc: ["Pendant un combat de boss, la régénération par la Saturation agit à &e25 %&r, tout autre soin à &e10 %&r : potions, effets, vol de vie, sorts. Face au Warden et aux dragons : 50 % et 25 %.", "", "L'effet &eResistance&r ne dépasse pas le niveau II le temps du combat. Mangez avant, et gardez un repas en main."]
+	quest.0B3972CDCBC9764A.quest_subtitle: "La Saturation d'abord"
+	quest.0B3972CDCBC9764A.title: "Soins"
 	quest.0B3C9E99A10301F5.quest_desc: ["Une potion épaisse et un morceau de mutant dans l'alambic : marteau, crâne, éclat ou main. Jetée sur une créature ordinaire, la mixture en fait un mutant trois fois sur quatre ; sinon, elle explose."]
 	quest.0B3C9E99A10301F5.quest_subtitle: "Fabriquer ses monstres"
 	quest.0B3C9E99A10301F5.title: "Le Produit X"
@@ -943,6 +949,9 @@
 	quest.184F9D91808417C8.quest_desc: ["L'électricité sépare l'eau en hydrogène et en oxygène. L'un brûle, l'autre nourrit bien des réactions : gardez les deux."]
 	quest.184F9D91808417C8.quest_subtitle: "L'eau en deux gaz"
 	quest.184F9D91808417C8.title: "Séparateur électrolytique"
+	quest.18538D28FDE544C7.quest_desc: ["Une clé d'acte ne tourne que si tous les boss de l'acte ont été battus, par n'importe quel joueur de l'équipe. La quête de la clé, à la fin de chaque acte, les nomme ; la clé dit ceux qui manquent."]
+	quest.18538D28FDE544C7.quest_subtitle: "Tous les boss de l'acte"
+	quest.18538D28FDE544C7.title: "Clés d'acte"
 	quest.186C5D917098FE66.quest_desc: ["Il pare les flèches et freine les chutes. Il protège même de la pluie."]
 	quest.186C5D917098FE66.quest_subtitle: "Bouclier et parachute"
 	quest.186C5D917098FE66.title: "Le parapluie"
@@ -1339,6 +1348,9 @@
 	quest.2288D957FE6A9587.quest_desc: ["Quatre morceaux de charbon et du prudentium sur l'autel : votre première culture de ressource. Elle refuse la poudre d'os ; il lui faut d'autres soins."]
 	quest.2288D957FE6A9587.quest_subtitle: "La première ressource"
 	quest.2288D957FE6A9587.title: "Du charbon qui pousse"
+	quest.22A95C4AB7F87B84.quest_desc: ["Un seul sauvetage de la mort par joueur et par combat de boss : &eTotem of Undying&r ou &eSoulstone&r, pas l'un puis l'autre. Un combat s'achève trente secondes après son dernier coup.", "", "La &eSoulstone&r se recharge dix minutes après avoir servi, en combat ou non."]
+	quest.22A95C4AB7F87B84.quest_subtitle: "Un seul par combat"
+	quest.22A95C4AB7F87B84.title: "Sauvetages"
 	quest.22B50759BBFC6930.quest_desc: ["Vos coups portent plus fort, et laissent une trace."]
 	quest.22B50759BBFC6930.quest_subtitle: "Blaze de poche"
 	quest.22B50759BBFC6930.title: "Avoir du feu"
@@ -1903,6 +1915,9 @@
 	quest.326CF40689F6731A.quest_desc: ["Le gardien de Wildwood couve dans un nid sous les arbres bleus ; un morceau de Wildwood (trois gemmes) le réveille. Vaincu, il laisse le cœur de Wildwood : un des deux butins qui forgent la clé."]
 	quest.326CF40689F6731A.quest_subtitle: "Boss de l'acte III"
 	quest.326CF40689F6731A.title: "Termasect"
+	quest.3289F389AB7AC140.quest_desc: ["Un plein coup de boss retire environ un quart de la vie d'un joueur équipé pour l'acte : trois coups se survivent, rarement un quatrième. L'armure réduit le coup comme toujours ; c'est elle qui compte.", "", "La vie ajoutée (&eHeart Container&r, &eCrystal Heart&r, augments, Health Boost) ne change pas ce compte face à un boss ou à une créature d'élite : le coup grandit avec elle. Hors de ces combats, elle garde tout son intérêt."]
+	quest.3289F389AB7AC140.quest_subtitle: "Trois pleins coups, pas quatre"
+	quest.3289F389AB7AC140.title: "Coups et vie"
 	quest.328A3F7CEDD7D292.quest_desc: ["Au large, en eau profonde, quelque chose tourne sous vos pieds. Trois dents et deux bâtons de prismarine font un trident."]
 	quest.328A3F7CEDD7D292.quest_subtitle: "Grand requin blanc"
 	quest.328A3F7CEDD7D292.title: "Un plus gros bateau"
@@ -2377,6 +2392,9 @@
 	quest.3F87BCF85619F3DB.quest_desc: ["Les araignées de l'enfer et les wildfires du Nether portent des éclats en fusion : neuf font une pierre, huit pierres un plastron."]
 	quest.3F87BCF85619F3DB.quest_subtitle: "La pierre en fusion"
 	quest.3F87BCF85619F3DB.title: "Armure infernale"
+	quest.3F8F5239B6B1470A.quest_desc: ["Face à un boss, quelques règles changent. Elles valent pour tous les boss, sauf mention contraire ; le Warden et les dragons, plus forts encore, ont les leurs."]
+	quest.3F8F5239B6B1470A.quest_subtitle: "Ce qui change face à un boss"
+	quest.3F8F5239B6B1470A.title: "Combats de boss"
 	quest.3FA2E85F00D62311.quest_desc: ["Dissipez une sorcière à moitié morte : il en reste un éclat. Le charme, posé sur un chaudron, y installe une Wixie qui fabrique ce que vous lui montrez avec les coffres voisins, potions comprises. Son charme demande un alambic : le Nether d'abord."]
 	quest.3FA2E85F00D62311.quest_subtitle: "L'artisane du chaudron"
 	quest.3FA2E85F00D62311.title: "La Wixie"

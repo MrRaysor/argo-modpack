@@ -158,7 +158,7 @@ hash = "a0eb68b9529c7f1a08f9e7097e1ed199b2d20ab8468f63bd9273553fa21a4198"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "d8123c29dec75ec7ead77f0b4b36ab851f478678f4635ec7c75b8cb543630a64"
+hash = "e486c231df91edb3d195ac2a29535b87f0a4b5e8f85dad86a2c5fe5105f06827"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendes.snbt"
@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a3c30081a27f6079b8987311efc0978cbea2cf6852a4d9f7605e42d889afdbb3"
+hash = "a2a684428a2bc9b3007b73933beb9557a97d19f9addb544c6112ff1261dd6917"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "a3c30081a27f6079b8987311efc0978cbea2cf6852a4d9f7605e42d889afdbb3"
+hash = "a2a684428a2bc9b3007b73933beb9557a97d19f9addb544c6112ff1261dd6917"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -2778,7 +2778,7 @@ hash = "627ced8a44df0f0bb9a1408b6f0f6bc1a9243cea0cab15a6a71ecdc7280deec9"
 
 [[files]]
 file = "kubejs/server_scripts/structures.js"
-hash = "88b4fe18b863576980ddbfc93440b9e79aa35d79e4cb05d06afb459975b3b0e2"
+hash = "f59232ccb782103bfc09ec1ef581f78bd29cc8e86fdae14094736b55d0d6651b"
 
 [[files]]
 file = "kubejs/server_scripts/succes_repares.js"
@@ -2971,6 +2971,11 @@ metafile = true
 [[files]]
 file = "mods/botany-pots.pw.toml"
 hash = "f200a085681a40047222b701f6a52fc098b51702a2debd909d1789fac78a9c38"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin.pw.toml"
+hash = "816ae53b09d3b3c2e3b4e74470bf2332fcde8a5ae322e1a39bd11656ef1fa8e6"
 metafile = true
 
 [[files]]
@@ -3491,6 +3496,11 @@ metafile = true
 [[files]]
 file = "mods/maid-restaurant.pw.toml"
 hash = "36a99e1033272404c75c862940fcc2f7d1d3262fbcabc03f84e9eba9049c32b9"
+metafile = true
+
+[[files]]
+file = "mods/medieval-buildings-end-edition.pw.toml"
+hash = "ee0be0300c38aeddbfa1517dfaebacd0e5ac29b974e7ee1ee2565faa4aaa1949"
 metafile = true
 
 [[files]]

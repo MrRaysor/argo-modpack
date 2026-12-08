@@ -14,6 +14,11 @@ const ARGO_ICEIKA_TERRE = ['divinerpg:iceika/tundra', 'divinerpg:iceika/shiversp
   'divinerpg:iceika/morgue_marsh', 'divinerpg:iceika/geyser_plateau', 'divinerpg:iceika/ice_spikes']
 const ARGO_ICEIKA_RELIEF = ['divinerpg:iceika/frozen_peaks', 'divinerpg:iceika/snowy_peaks',
   'divinerpg:iceika/borealis_steeps', 'divinerpg:iceika/chill_passage']
+// Terres fermes de l'End de Stellarity (biomes relevés dans l'export du monde, 2026-12-08) : sans le vide, l'antre du dragon,
+// le nid ni les marais
+const ARGO_END_TERRES = ['stellarity:end_wilds', 'stellarity:end_shrubland', 'stellarity:ender_wastes',
+  'stellarity:amethyst_forest', 'stellarity:hallowed_tundra', 'stellarity:the_hallow', 'stellarity:frosted_valley',
+  'stellarity:frosted_hills', 'stellarity:endless_dunes', 'stellarity:prismatic_dunes', 'stellarity:crystal_crags']
 // Dragons aussi dans le monde normal, selon le climat (tour 93, choix de l'hôte du 2026-12-08 : « un défi propre à un acte
 // précis », pas un défi facultatif de plus) : feu dans les terres chaudes et sèches, glace dans les terres enneigées, foudre
 // dans les jungles. Seuls les nids et les antres y viennent (étiquettes `_roost` et `_cave`) : squelettes de dragon et lys
@@ -56,4 +61,7 @@ ServerEvents.tags('worldgen/biome', event => {
   event.add('iceandfire:structure_gen/mausoleum', ARGO_ICEIKA_TERRE)
   event.removeAll('idas:has_structure/dread_citadel_biomes')
   event.add('idas:has_structure/dread_citadel_biomes', ARGO_ICEIKA_TERRE)
+  // Medieval Buildings [End Edition] (tour 75, acte V) : ses cinq bâtiments ne visent que les hautes et moyennes terres du jeu
+  // de base ; l'End de Stellarity a 24 biomes de plus : ses terres fermes les reçoivent aussi.
+  ;['castle', 'ship', 'pyramid', 'house', 'shrine'].forEach(b => event.add('medievalend:has_structure/' + b, ARGO_END_TERRES))
 })

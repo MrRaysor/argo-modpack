@@ -938,5 +938,109 @@
 			x: 11.0d
 			y: 10.0d
 		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "3F8F5239B6B1470A"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3B1282A3D141F991"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:iron_chestplate"
+			}
+			id: "3289F389AB7AC140"
+			tasks: [
+				{
+					id: "46D5CAEF4739855D"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "01B1A5E986348D93"
+			tasks: [
+				{
+					id: "40726A46DF1010CF"
+					type: "checkmark"
+				}
+			]
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:golden_carrot"
+			}
+			id: "0B3972CDCBC9764A"
+			tasks: [
+				{
+					id: "086D18F4438DC5A9"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "22A95C4AB7F87B84"
+			tasks: [
+				{
+					id: "6D56DBB94E914609"
+					type: "checkmark"
+				}
+			]
+			x: 6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				id: "argo:cle_acte1"
+			}
+			id: "18538D28FDE544C7"
+			tasks: [
+				{
+					id: "0153A9C6FFB3AB93"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 12.0d
+		}
 	]
 }
