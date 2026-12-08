@@ -26,6 +26,55 @@ const argoGSGolems = {}     // uuid du golem -> golem chargé
 const argoGSAttente = {}    // uuid du golem -> tick avant lequel ne pas réessayer (pas de place libre)
 const argoGSPrevenus = {}   // uuid du golem -> propriétaire déjà prévenu (inventaire plein)
 let argoGSPret = false
+// Golems invisibles après une téléportation (signalé par l'hôte le 2026-12-08, souvent après une waystone ou une warpstone ; son
+// jeu notait alors « Received passengers for unknown entity ») : le serveur peut croire qu'un joueur voit encore un golem que
+// son jeu a oublié en quittant l'ancien endroit, et ne le lui renvoie plus. 40 ticks après le saut d'un joueur (plus de 48 blocs
+// d'un tick à l'autre, ou changement de monde) et après chaque golem amené par ce script, le suivi réseau des golems à moins de
+// 128 blocs de lui est refait : retrait puis ajout, le jeu les renvoie à tous les joueurs proches.
+const ARGO_GS_SAUT2 = 48 * 48
+const ARGO_GS_ZONE2 = 128 * 128
+let argoGSPositions = {}   // uuid du joueur -> [monde, x, y, z] au tick précédent
+let argoGSARafraichir = {} // uuid du joueur -> tick du rafraîchissement
+const argoGSRafraichir = g => {
+  let cache = g.level.getChunkSource()
+  cache.removeEntity(g)
+  cache.addEntity(g)
+}
+const argoGSSauts = s => {
+  let t = s.tickCount
+  let joueurs = {}
+  s.getPlayerList().getPlayers().forEach(p => {
+    let u = String(p.uuid)
+    joueurs[u] = p
+    let ici = [String(p.level.dimension), p.x, p.y, p.z]
+    let avant = argoGSPositions[u]
+    argoGSPositions[u] = ici
+    if (!avant) return
+    let dx = avant[1] - ici[1]
+    let dy = avant[2] - ici[2]
+    let dz = avant[3] - ici[3]
+    let saut = avant[0] !== ici[0] || dx * dx + dy * dy + dz * dz > ARGO_GS_SAUT2
+    if (saut) argoGSARafraichir[u] = t + 40
+  })
+  Object.keys(argoGSARafraichir).forEach(u => {
+    if (argoGSARafraichir[u] > t) return
+    delete argoGSARafraichir[u]
+    let p = joueurs[u]
+    if (!p) return
+    let n = 0
+    Object.keys(argoGSGolems).forEach(cle => {
+      let g = argoGSGolems[cle]
+      if (g.isRemoved() || String(g.level.dimension) !== String(p.level.dimension) || g.distanceToSqr(p) > ARGO_GS_ZONE2) return
+      try {
+        argoGSRafraichir(g)
+        n++
+      } catch (err) {
+        argoGSErreurUne(err)
+      }
+    })
+    if (n > 0) console.info('suivi des golems : ' + n + ' golem(s) renvoyé(s) au jeu de ' + p.username + ' après son saut')
+  })
+}
 let argoGSErreur = false
 
 const argoGSErreurUne = err => {
@@ -108,6 +157,7 @@ const argoGSSuivre = (s, cle, g) => {
   if (meme) {
     g['teleportTo(double,double,double)'](place[0], place[1], place[2])
     delete argoGSPrevenus[cle]
+    argoGSARafraichir[String(p.uuid)] = t + 40
     return
   }
   // Par la commande /tp du jeu, qui passe d'une dimension à l'autre : les teleportTo de KubeJS masquent celui du jeu, même nommé
@@ -125,6 +175,7 @@ const argoGSSuivre = (s, cle, g) => {
   }
   if (fait) {
     delete argoGSPrevenus[cle]
+    argoGSARafraichir[String(p.uuid)] = t + 40
     console.info('suivi des golems : ' + g.type + ' de ' + p.username + ' amené de ' + de + ' en ' + p.level.dimension)
   } else if (!g.isRemoved()) {
     argoGSRanger(g, p, 'passage de ' + de + ' en ' + p.level.dimension + ' impossible', cle, t)
@@ -154,6 +205,11 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.tick.ServerTic
     } catch (err) {
       argoGSErreurUne(err)
     }
+  }
+  try {
+    argoGSSauts(s)
+  } catch (err) {
+    argoGSErreurUne(err)
   }
   Object.keys(argoGSGolems).forEach(cle => {
     let g = argoGSGolems[cle]
