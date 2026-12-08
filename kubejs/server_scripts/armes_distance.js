@@ -29,7 +29,17 @@ const ARGO_DIST_FACTEURS = {
   'iceandfire:hydra_arrow': 0.6,
   'iceandfire:stymphalian_arrow': 0.8,
   'iceandfire:sea_serpent_arrow': 0.85,
-  'mekanism:flame': 0.8
+  'mekanism:flame': 0.8,
+  // Flèches fantômes du Cursed Bow de Cataclysm (acte IV, 38 par tir au banc, 2026-12-08) : relevées dans la bande de l'acte IV
+  'cataclysm:phantom_arrow': 1.2
+}
+// Arcs et arbalètes d'Eternal Starlight (2026-12-08, revue d'équilibrage, tours 89-90) : ils gardaient l'échelle d'origine
+// (flèche ordinaire de 6 à 17 par tir au banc, zz_essai_distance_acte4.js), sous le meilleur tir de l'acte III (38,6 par
+// seconde) ; flèche relevée x3,5, ordre gardé (Moonring Bow vers 47 par seconde, arbalète flétrie vers 50 avec son flétrissement).
+// Le lanceur est noté sur la flèche à son entrée dans le monde : changer d'arme avant l'impact ne compte pas.
+const ARGO_DIST_ARCS = {
+  'eternal_starlight:starfall_longbow': 3.5, 'eternal_starlight:moonring_bow': 3.5, 'eternal_starlight:glistering_bow': 3.5,
+  'eternal_starlight:crystal_crossbow': 3.5, 'eternal_starlight:mechanical_crossbow': 3.5, 'eternal_starlight:wilted_crossbow': 3.5
 }
 // Arme de DivineRPG : ticks de recharge entre deux tirs
 const ARGO_DIST_RECHARGES = {
@@ -48,6 +58,7 @@ const ArgoDistChunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
 const ArgoDistPosChunk = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
 const ArgoDistBloc = Java.loadClass('net.minecraft.core.BlockPos')
 const ArgoDistFentes = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+const ArgoDistFlecheJeu = Java.loadClass('net.minecraft.world.entity.projectile.AbstractArrow')
 
 // Une exception dans un gestionnaire d'événement natif ferait tomber le serveur : rattrapée, écrite une fois
 const argoDistErreurs = {}
@@ -115,13 +126,34 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     let source = event.getSource()
     let direct = source.immediate
     if (!direct) return
-    let facteur = ARGO_DIST_FACTEURS[String(direct.type)]
-    if (!facteur) return
+    let facteur = ARGO_DIST_FACTEURS[String(direct.type)] || 1
+    if (direct instanceof ArgoDistFlecheJeu) {
+      let lanceur = String(direct.persistentData.getString('argo_arc'))
+      if (ARGO_DIST_ARCS[lanceur]) facteur *= ARGO_DIST_ARCS[lanceur]
+    }
+    if (facteur === 1) return
     let auteur = source.actual
     if (auteur && !auteur.isPlayer()) return
     event.setAmount(event.getAmount() * facteur)
   } catch (err) {
     argoDistErreur('dégâts', err)
+  }
+})
+
+// Lanceur noté sur la flèche d'un joueur à son entrée dans le monde (arcs d'ARGO_DIST_ARCS, main droite puis gauche)
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {
+  try {
+    if (event.getLevel().isClientSide()) return
+    let f = event.getEntity()
+    if (!(f instanceof ArgoDistFlecheJeu) || f.persistentData.contains('argo_arc')) return
+    let tireur = f.getOwner()
+    if (!tireur || !tireur.isPlayer()) return
+    let main = String(tireur.mainHandItem.id)
+    let autre = String(tireur.offHandItem.id)
+    let lanceur = ARGO_DIST_ARCS[main] ? main : (ARGO_DIST_ARCS[autre] ? autre : '')
+    if (lanceur) f.persistentData.putString('argo_arc', lanceur)
+  } catch (err) {
+    argoDistErreur('lanceur', err)
   }
 })
 

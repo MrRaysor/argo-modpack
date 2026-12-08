@@ -2426,7 +2426,7 @@ hash = "8383df3d850f32b952390b84600d40f9059a319ce913878454a9afde097bfef8"
 
 [[files]]
 file = "kubejs/server_scripts/armes_distance.js"
-hash = "f50a4c4dbb8d860ee68cfbcfc2cdbef81f5b221360c6cfc6532d5f04e38c71d0"
+hash = "c6c02c8acf3075f895a0f1b97ffe266c114a49f02324a7a85a8d31e5486680b1"
 
 [[files]]
 file = "kubejs/server_scripts/armes_golems.js"
