@@ -91,8 +91,10 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJ
     let e = event.getEntity()
     let genre = ARGO_IAF_SUIVIS[String(e.type)]
     if (!genre) return
-    // Bébés dragons errants de Dragon Care (dragons.js) : avec l'acte III, comme les autres dragons
-    if (genre === 'dragon' && ARGO_ACTE_OUVERT < 3 && !event.loadedFromDisk() && !e.isTame()
+    // Bébés dragons errants de Dragon Care (dragons.js) : avec l'acte III. Seuls les jeunes (stades 1 et 2) sont refusés :
+    // depuis le tour 93, les nids et antres du monde normal gardent leur dragon (stade 3 et plus à la génération), endormi
+    // jusqu'à l'acte III (dragons_endormis.js). Sans cette limite, la règle vidait ces nids à la génération (banc du 2026-12-08).
+    if (genre === 'dragon' && ARGO_ACTE_OUVERT < 3 && !event.loadedFromDisk() && !e.isTame() && e.getDragonStage() < 3
         && String(event.getLevel().dimension) === 'minecraft:overworld') {
       event.setCanceled(true)
       return

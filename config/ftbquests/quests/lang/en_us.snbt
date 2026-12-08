@@ -457,7 +457,7 @@
 	quest.0B77DC73EDB013DF.quest_desc: ["Laine et diamants : on ne se fait plus mal en tombant. Les falaises du Nether deviennent des raccourcis."]
 	quest.0B77DC73EDB013DF.quest_subtitle: "Tomber sans se briser"
 	quest.0B77DC73EDB013DF.title: "Plus de chute"
-	quest.0B853BBA1E1A7CF2.quest_desc: ["Sous les royaumes, des dragons dorment dans une caverne sur un lit d'or et de gemmes. Le trésor est à qui ose le prendre ; le dormeur, lui, se réveille."]
+	quest.0B853BBA1E1A7CF2.quest_desc: ["Sous les royaumes comme sous le monde normal, des dragons dorment dans une caverne sur un lit d'or et de gemmes. Le trésor est à qui ose le prendre ; le dormeur, lui, se réveille."]
 	quest.0B853BBA1E1A7CF2.quest_subtitle: "Un trésor sous la terre"
 	quest.0B853BBA1E1A7CF2.title: "L'antre du dragon"
 	quest.0B8BD9DC493D06F8.quest_desc: ["Le plafond des compagnons monte à 84 par seconde et par cible : un golem au cursium, avec l'Attack Upgrade V et la meilleure arme de golem, en profite pleinement."]
@@ -1444,6 +1444,9 @@
 	quest.24E6A39330F7D358.quest_desc: ["Vous la lancez, elle frappe, elle revient. Un vrai talent."]
 	quest.24E6A39330F7D358.quest_subtitle: "Banane de poche"
 	quest.24E6A39330F7D358.title: "Elle revient toujours"
+	quest.251260B14BDD33A1.quest_desc: ["Dans les déserts et les savanes, sous la neige ou au cœur des jungles, des dragons dorment sur leur nid, dans les terres encore inexplorées. Rien ne les réveille avant l'acte III : ni les coups, ni le bruit. Repérez-en un : vous saurez où revenir."]
+	quest.251260B14BDD33A1.quest_subtitle: "Un nid sous d'autres cieux"
+	quest.251260B14BDD33A1.title: "Le dormeur"
 	quest.2541477BD8AA0F92.quest_desc: ["Deux villageois, de la nourriture, et l'éleveur donne des enfants ; l'incubateur les fait grandir plus vite."]
 	quest.2541477BD8AA0F92.quest_subtitle: "Un village qui grandit"
 	quest.2541477BD8AA0F92.title: "L'éleveur"
@@ -2083,7 +2086,7 @@
 	quest.37C5DE4BCA77C9D5.quest_desc: ["Huit cellules ultimes dans une seule matrice : de quoi tenir une base entière plusieurs nuits durant."]
 	quest.37C5DE4BCA77C9D5.quest_subtitle: "Défi : la matrice ultime"
 	quest.37C5DE4BCA77C9D5.title: "Une mer d'énergie"
-	quest.37EF373CACD731A5.quest_desc: ["Chaque royaume a ses dragons : de glace à Iceika, de feu à Eden, de foudre à Wildwood. Les adultes veillent sur un nid à la surface ; d'autres dorment sous terre, sur leur trésor. Ils cassent tout sur leur passage, sauf près de vos chunks protégés, et leur souffle ne pardonne pas."]
+	quest.37EF373CACD731A5.quest_desc: ["Chaque royaume a ses dragons : de glace à Iceika, de feu à Eden, de foudre à Wildwood. Le monde normal aussi, selon le climat : ceux-là dormaient jusqu'ici, la Clé des Royaumes les a réveillés. Les adultes veillent sur un nid à la surface ; d'autres dorment sous terre, sur leur trésor. Ils cassent tout sur leur passage, sauf près de vos chunks protégés, et leur souffle ne pardonne pas."]
 	quest.37EF373CACD731A5.quest_subtitle: "Un nid sur les hauteurs"
 	quest.37EF373CACD731A5.title: "Les dragons"
 	quest.3837D6348589A89C.quest_desc: ["Portés, ils laissent grimper n'importe quelle paroi comme une échelle."]
@@ -2155,7 +2158,7 @@
 	quest.39A35FBA0AA63D1B.quest_desc: ["&eStrength II Augment&r : +10 dégâts sur une épée de Mystical Agriculture. Implants de l'acte IV : &eHyper-Redundancy Matrix&r (+4 de vie), &eAegis System&r (+3 d'armure), &ePsionic Strikes&r (+1 dégât), &eLuck&r ; poste &eArcane&r.", "", "Compétences du palier IV : +5 de vie et +2,5 d'armure de plus. Un joueur bien équipé atteint ainsi 49 de vie et 49,5 d'armure."]
 	quest.39A35FBA0AA63D1B.quest_subtitle: "+10 dégâts, +4 de vie, +3 d'armure"
 	quest.39A35FBA0AA63D1B.title: "Bonus : Strength II et implants"
-	quest.39C305D8F27181FC.quest_desc: ["Un dragon de glace à Iceika, un de feu à Eden, un de foudre à Wildwood. Chacun a son souffle et ses armes : ce qui protège de l'un ne protège pas de l'autre."]
+	quest.39C305D8F27181FC.quest_desc: ["Un dragon de glace à Iceika ou sous la neige, un de feu à Eden ou dans les déserts et les savanes, un de foudre à Wildwood ou dans les jungles. Chacun a son souffle et ses armes : ce qui protège de l'un ne protège pas de l'autre."]
 	quest.39C305D8F27181FC.quest_subtitle: "Défi : feu, glace et foudre"
 	quest.39C305D8F27181FC.title: "Trois royaumes, trois dragons"
 	quest.39C7481CD1415342.quest_desc: ["On dit qu'un globe de neige, secoué près d'un cadre de neige, ouvre la voie d'un monde où l'hiver ne finit jamais."]

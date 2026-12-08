@@ -49,19 +49,19 @@
 			id: "3DE0B46F73FB075F"
 			linked_quest: "37EF373CACD731A5"
 			x: 1.5d
-			y: 22.75d
+			y: 21.5d
 		}
 		{
 			id: "5C1B3392CA05B8E2"
 			linked_quest: "5AA606AA41D96DE9"
 			x: 0.0d
-			y: 18.375d
+			y: 17.75d
 		}
 		{
 			id: "1AE78FCE64B126C2"
 			linked_quest: "0CA261969D04501F"
 			x: 1.5d
-			y: 21.5d
+			y: 20.25d
 		}
 		{
 			id: "54A27B9CA2059BCF"
@@ -923,6 +923,31 @@
 			y: 12.125d
 		}
 		{
+			dependencies: ["683AB5580C9D8D21"]
+			icon: {
+				id: "iceandfire:dragon_skull_ice"
+			}
+			id: "251260B14BDD33A1"
+			optional: true
+			rewards: [
+				{
+					id: "4143E32EB8654831"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "666BF7C3CFD15DAA"
+					structure: "#iceandfire:dragon_roost"
+					type: "structure"
+				}
+			]
+			x: 0.0d
+			y: 22.75d
+		}
+		{
 			dependencies: ["136523592C3D5EA6"]
 			icon: {
 				id: "minecraft:gold_ingot"
@@ -951,7 +976,7 @@
 				}
 			]
 			x: 1.5d
-			y: 14.0d
+			y: 22.75d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -975,7 +1000,7 @@
 				}
 			]
 			x: 1.5d
-			y: 16.5d
+			y: 15.25d
 		}
 		{
 			dependencies: ["237D6DEDEB39443B"]
@@ -999,7 +1024,7 @@
 				}
 			]
 			x: 3.0d
-			y: 17.125d
+			y: 16.5d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -1025,7 +1050,7 @@
 				}
 			]
 			x: 1.5d
-			y: 15.25d
+			y: 14.0d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -1051,7 +1076,7 @@
 				}
 			]
 			x: 1.5d
-			y: 17.75d
+			y: 16.5d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -1089,7 +1114,7 @@
 				}
 			]
 			x: 1.5d
-			y: 20.25d
+			y: 17.75d
 		}
 		{
 			dependencies: ["5AA606AA41D96DE9"]
@@ -1137,7 +1162,7 @@
 				}
 			]
 			x: 3.0d
-			y: 18.375d
+			y: 17.75d
 		}
 		{
 			dependencies: ["0CA261969D04501F"]
@@ -1181,7 +1206,7 @@
 				}
 			]
 			x: 3.0d
-			y: 19.625d
+			y: 19.0d
 		}
 		{
 			dependencies: ["14DC2E4F2FFBB511"]

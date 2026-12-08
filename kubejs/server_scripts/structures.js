@@ -4,7 +4,8 @@
 //
 // Ice and Fire (lot AD, docs/mods.md) : les dragons sont du contenu de l'acte III (docs/progression.md). Leurs nids,
 // antres, squelettes et lys quittent le monde normal, le Nether et l'End (tags « c:is_hot », « c:is_cold » qu'il y
-// ajoutait) pour les royaumes de l'acte III : glace à Iceika, feu à Eden, foudre à Wildwood. L'Effroi (liches et
+// ajoutait) pour les royaumes de l'acte III : glace à Iceika, feu à Eden, foudre à Wildwood ; nids et antres reviennent
+// dans le monde normal selon le climat depuis le tour 93 (plus bas). L'Effroi (liches et
 // citadelle de l'effroi d'IDAS, qui en tire monstres et butin et remplace le mausolée d'Ice and Fire) va à Iceika avec
 // les dragons de glace. Les autres structures d'Ice and Fire (cyclopes, hydres, sirènes, lutins, cimetières ; gorgone
 // dans le labyrinthe d'IDAS, au désert, qui remplace son temple) restent à l'acte I.
@@ -13,6 +14,17 @@ const ARGO_ICEIKA_TERRE = ['divinerpg:iceika/tundra', 'divinerpg:iceika/shiversp
   'divinerpg:iceika/morgue_marsh', 'divinerpg:iceika/geyser_plateau', 'divinerpg:iceika/ice_spikes']
 const ARGO_ICEIKA_RELIEF = ['divinerpg:iceika/frozen_peaks', 'divinerpg:iceika/snowy_peaks',
   'divinerpg:iceika/borealis_steeps', 'divinerpg:iceika/chill_passage']
+// Dragons aussi dans le monde normal, selon le climat (tour 93, choix de l'hôte du 2026-12-08 : « un défi propre à un acte
+// précis », pas un défi facultatif de plus) : feu dans les terres chaudes et sèches, glace dans les terres enneigées, foudre
+// dans les jungles. Seuls les nids et les antres y viennent (étiquettes `_roost` et `_cave`) : squelettes de dragon et lys
+// restent dans les royaumes de l'acte III (étiquette de base). Terrain neuf seulement ; avant l'acte III, ces dragons
+// dorment (dragons_endormis.js) et leur butin reste sous les verrous d'acte (butin.js, recolte.js).
+const ARGO_DRAGONS_MONDE = {
+  fire: ['minecraft:desert', '#minecraft:is_badlands', '#minecraft:is_savanna'],
+  ice: ['minecraft:snowy_plains', 'minecraft:ice_spikes', 'minecraft:snowy_taiga', 'minecraft:grove',
+    'minecraft:snowy_slopes', 'minecraft:frozen_peaks', 'minecraft:jagged_peaks'],
+  lightning: ['#minecraft:is_jungle']
+}
 
 ServerEvents.tags('worldgen/biome', event => {
   ;['badlands', 'bamboo', 'birch', 'cherry', 'dark_forest', 'giant_taiga', 'jungle', 'mountains', 'oak', 'ocean', 'swamp']
@@ -34,6 +46,11 @@ ServerEvents.tags('worldgen/biome', event => {
   // (dragons_sauvages.js) ; Iceika, qui a un vrai sous-sol, garde ses antres de glace.
   event.removeAll('iceandfire:structure_gen/fire_cave')
   event.removeAll('iceandfire:structure_gen/lightning_cave')
+  // Monde normal (tour 93) : nids et antres des trois éléments selon le climat ; son sous-sol porte de vrais antres
+  Object.keys(ARGO_DRAGONS_MONDE).forEach(element => {
+    event.add('iceandfire:structure_gen/' + element + '_roost', ARGO_DRAGONS_MONDE[element])
+    event.add('iceandfire:structure_gen/' + element + '_cave', ARGO_DRAGONS_MONDE[element])
+  })
   // Effroi : liches (tag du mausolée, que la citadelle d'IDAS remplace) et citadelle (terrain plat exigé : plaines, forêts)
   event.removeAll('iceandfire:structure_gen/mausoleum')
   event.add('iceandfire:structure_gen/mausoleum', ARGO_ICEIKA_TERRE)

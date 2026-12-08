@@ -146,7 +146,7 @@ hash = "eda3e85df5de39bf241c8f002a1042ab9d7e9c0b4a3069c32ef081a43db014f8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons.snbt"
-hash = "c4bfd58c6cf7227b7e3370272833d9d4bf5af00faad3e32e0a844d09d9911a0a"
+hash = "de51d5e1addd18a442913e2be9e8900209737db5f90751373c5c9c10e29cf510"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchantement.snbt"
@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "23a50d69068d21f6c1b30514d51d7ca98e6fe019c20cdcc5be45bd67440beb43"
+hash = "a3c30081a27f6079b8987311efc0978cbea2cf6852a4d9f7605e42d889afdbb3"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "23a50d69068d21f6c1b30514d51d7ca98e6fe019c20cdcc5be45bd67440beb43"
+hash = "a3c30081a27f6079b8987311efc0978cbea2cf6852a4d9f7605e42d889afdbb3"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -474,11 +474,11 @@ hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/en_us.json"
-hash = "59cda1181496972ed4b37c292b14a0278e0b37f01e8ae7c560060ca047288383"
+hash = "6d83db00736df8264a367fd00a70d776bd739a83502a2e10760485e7ab0f0537"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/fr_fr.json"
-hash = "59cda1181496972ed4b37c292b14a0278e0b37f01e8ae7c560060ca047288383"
+hash = "6d83db00736df8264a367fd00a70d776bd739a83502a2e10760485e7ab0f0537"
 
 [[files]]
 file = "kubejs/assets/artifacts/lang/fr_fr.json"
@@ -2617,6 +2617,10 @@ file = "kubejs/server_scripts/dragons.js"
 hash = "b1054d89c98d4c56971f8d3e2e81da5369e9d053ede691551c80060b2d242244"
 
 [[files]]
+file = "kubejs/server_scripts/dragons_endormis.js"
+hash = "4d3c3360edf3403e30894e327708fa9df73fb17732472f4829604a5e5845c1fd"
+
+[[files]]
 file = "kubejs/server_scripts/dragons_sauvages.js"
 hash = "5a3a960e1ee8bfdb003fb5d2859b2480ab0e344e00a6f1c81879a8a57ad502e8"
 
@@ -2678,7 +2682,7 @@ hash = "5858ebafaa1ccfb0076355ac106e0b6569d52d02beb3f7182009bbaac615f764"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
-hash = "1ab7a1d92fc7e774fe933b3eae1918b884e9a7457ec34736a94713d8e443dd9b"
+hash = "b9aff4d47a2673a1f0bbdf9224b4dc8b17d25f487e49524dc46b10dc25d9a60d"
 
 [[files]]
 file = "kubejs/server_scripts/legendary.js"
@@ -2695,6 +2699,10 @@ hash = "e0d65c66ea0b69ef699d3c003c096f12462c2a27dfbe3e72bf834f5a38133c5d"
 [[files]]
 file = "kubejs/server_scripts/mekanism_sans_qio.js"
 hash = "c39bb1d038cf08a0e059312d94a98484c8a5049115e80995724d795bc614585b"
+
+[[files]]
+file = "kubejs/server_scripts/memoire_cibles.js"
+hash = "9548ab4d4813390dfebfa3a0dfb7f08f663220d066ea63c861b44b6b3e80edc1"
 
 [[files]]
 file = "kubejs/server_scripts/memoire_fin_partie.js"
@@ -2770,7 +2778,7 @@ hash = "627ced8a44df0f0bb9a1408b6f0f6bc1a9243cea0cab15a6a71ecdc7280deec9"
 
 [[files]]
 file = "kubejs/server_scripts/structures.js"
-hash = "a1e4bccbfcf91801a6f3b435d3a1c3f8de47605cfddf01a171a8da5d3fddab73"
+hash = "88b4fe18b863576980ddbfc93440b9e79aa35d79e4cb05d06afb459975b3b0e2"
 
 [[files]]
 file = "kubejs/server_scripts/succes_repares.js"
