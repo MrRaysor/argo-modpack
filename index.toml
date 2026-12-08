@@ -474,11 +474,11 @@ hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/en_us.json"
-hash = "c18ce9db404e053562cc7c9bfd8304dbdf5db27ac628ef478b99bc6ccd3decf7"
+hash = "16feb22d0880a677eeedc41efd26265a24cf0319d4ba7e7f7c2fa5e11d12204b"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/fr_fr.json"
-hash = "c18ce9db404e053562cc7c9bfd8304dbdf5db27ac628ef478b99bc6ccd3decf7"
+hash = "16feb22d0880a677eeedc41efd26265a24cf0319d4ba7e7f7c2fa5e11d12204b"
 
 [[files]]
 file = "kubejs/assets/artifacts/lang/fr_fr.json"
