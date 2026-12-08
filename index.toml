@@ -474,11 +474,11 @@ hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/en_us.json"
-hash = "6d83db00736df8264a367fd00a70d776bd739a83502a2e10760485e7ab0f0537"
+hash = "c18ce9db404e053562cc7c9bfd8304dbdf5db27ac628ef478b99bc6ccd3decf7"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/fr_fr.json"
-hash = "6d83db00736df8264a367fd00a70d776bd739a83502a2e10760485e7ab0f0537"
+hash = "c18ce9db404e053562cc7c9bfd8304dbdf5db27ac628ef478b99bc6ccd3decf7"
 
 [[files]]
 file = "kubejs/assets/artifacts/lang/fr_fr.json"
@@ -2809,6 +2809,10 @@ file = "kubejs/server_scripts/verrous.js"
 hash = "e2f1a2fc0bfbcc4d0512cc6de97a5e0d990009e3ccdec632964031e6de0a8d43"
 
 [[files]]
+file = "kubejs/startup_scripts/armes_oubliees_donnees.js"
+hash = "7edc97cac623021a4e359d3eac6557e845f3c6959d07df88c9705750b8dc1bfb"
+
+[[files]]
 file = "kubejs/startup_scripts/cles.js"
 hash = "85967a9b8c45d1dc987ef0b10c1edf0a74165ad541d2d71a07a797b878de2e4a"
 
@@ -2818,7 +2822,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "2bf4701cfcb39325442ec3bc67d1d09ba80f691c68c3907c691924c2e4da9cbe"
+hash = "b1cb6bf5eccc5068afa3edea6ae5c4b10d06d5e736aae90e01903e0554fd26e6"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

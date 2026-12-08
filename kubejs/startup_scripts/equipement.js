@@ -92,12 +92,23 @@ const ARGO_SANS_VIE = /^l2complements:sculkium_(helmet|chestplate|leggings|boots
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeModifierEvent'), event => {
   let id = String(event.itemStack.id)
   let armure = ARGO_EMERAUDE_ARMURE[id]
+  // Armes et armures oubliées relevées dans la bande de leur acte (tour 94) : tables générées par scripts/armes_oubliees.py
+  // (armes_oubliees_donnees.js, chargé avant ce script)
   let outil = ARGO_EMERAUDE_OUTILS[id] || ARGO_ACTE4_ARMES[id]
+    || (typeof ARGO_ARMES_OUBLIEES !== 'undefined' ? ARGO_ARMES_OUBLIEES[id] : undefined)
+  let oubliee = typeof ARGO_ARMURES_OUBLIEES !== 'undefined' ? ARGO_ARMURES_OUBLIEES[id] : undefined
   let slot = null
   let cle = null
   let base = ARGO_DEGATS_BASE[id]
   let piece = armure || outil ? null : id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
   if (ARGO_SANS_VIE.test(id)) event.removeAllModifiersFor(ArgoAttributs.MAX_HEALTH)
+  if (oubliee !== undefined && piece) {
+    // Points d'armure de la pièce remplacés ; robustesse et autres attributs d'origine gardés
+    event.removeAllModifiersFor(ArgoAttributs.ARMOR)
+    event.addModifier(ArgoAttributs.ARMOR, new ArgoModificateur(ArgoId.withDefaultNamespace('armor.' + piece[2]),
+      oubliee, ArgoOperation.ADD_VALUE), ArgoEmplacements[ARGO_PIECES_ARMURE[piece[2]]])
+    return
+  }
   if (base !== undefined) {
     cle = ArgoId.withDefaultNamespace('base_attack_damage')
     event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_DAMAGE, cle)
