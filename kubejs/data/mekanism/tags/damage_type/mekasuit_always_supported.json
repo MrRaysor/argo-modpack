@@ -1,0 +1,18 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:falling_anvil",
+    "minecraft:cactus",
+    "minecraft:cramming",
+    "minecraft:dry_out",
+    "minecraft:fall",
+    "minecraft:falling_block",
+    "minecraft:fly_into_wall",
+    "minecraft:hot_floor",
+    "minecraft:in_wall",
+    "minecraft:sweet_berry_bush",
+    "minecraft:freeze",
+    "minecraft:falling_stalactite",
+    "minecraft:stalagmite"
+  ]
+}

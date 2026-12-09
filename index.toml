@@ -5,6 +5,10 @@ file = "config/Mekanism/client.toml"
 hash = "14784b761d4855d28f3af9f6fa5aeef92ac084db4d5839fcd599c8858cf46855"
 
 [[files]]
+file = "config/Mekanism/gear.toml"
+hash = "ec7274ba5cd42b2193a38b14bba8e6085d463994fd52e09e6c2d9eea060dbaf0"
+
+[[files]]
 file = "config/Mekanism/tools-materials-startup.toml"
 hash = "5c3498f7de0e6e31294660552de58841fe2f41ea29fe77c62397c6f1044ca37c"
 
@@ -50,7 +54,7 @@ hash = "1cb37ba6999e772bb7561b59b2d53a09f6d078898f220157bf256c0863878fc6"
 
 [[files]]
 file = "config/cyclic-common.toml"
-hash = "1825dddd137ce69e3bb00e8d53fb03bc1b6b4a6c5cd038e1b4f7969f04b02fd5"
+hash = "bcea6c02eac80094aa4455cb90b3cad30225a28ffff953a51457e0282583172b"
 
 [[files]]
 file = "config/cyclic-loot.toml"
@@ -218,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f958a3c5ca6ca60f539e2f8e999fa40a3cba266ef301aae26238a2e9c89034e7"
+hash = "f52687a57b7767295edf320d5eda2202641cfe3c869926ae7c979751bee711a9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "f958a3c5ca6ca60f539e2f8e999fa40a3cba266ef301aae26238a2e9c89034e7"
+hash = "f52687a57b7767295edf320d5eda2202641cfe3c869926ae7c979751bee711a9"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -2757,6 +2761,10 @@ file = "kubejs/data/legendary_monsters/neoforge/biome_modifier/bomber.json"
 hash = "44309e98b8504dd86d7bb9942fa330dfc30071ae6431994ae4f99e4413b3e635"
 
 [[files]]
+file = "kubejs/data/mekanism/tags/damage_type/mekasuit_always_supported.json"
+hash = "9125828df9ffdf46a06207a46f4d7feb555fa361c6c875760abd3f5ba1d434cc"
+
+[[files]]
 file = "kubejs/data/minecolonies/colony/diseases/influenza.json"
 hash = "cb7c4fc8a2f1f24d7e29a2caba1fbe77d3eb4390d7128465eaaccc8ff07ae09a"
 
@@ -3023,6 +3031,10 @@ hash = "89834c718aeef225f31fac5e31495dc1a7cc2ac6ec7414453952c2a0188cd256"
 [[files]]
 file = "kubejs/server_scripts/coupes.js"
 hash = "c8b0f61f9a7e59b78aef92b8ef8acb64d38b57b636e909306d157a1eb98dd141"
+
+[[files]]
+file = "kubejs/server_scripts/defenses_boss.js"
+hash = "7ff6bb4729363dbf40a947cc37e9b4ab4fa256e947a561a527e77537d1bc0fa7"
 
 [[files]]
 file = "kubejs/server_scripts/difficulte.js"

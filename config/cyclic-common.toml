@@ -226,7 +226,7 @@
 			# How many ticks of cooldown, 0 to disable
 			# Default: 20
 			# Range: 0 ~ 99999
-			cooldown = 20
+			cooldown = 12000
 
 		[cyclic.enchantment.traveler]
 			# Set false to stop enchantment from working
