@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3874bc6c3cf247ac43976da715fee3a416dee4e3b8d80d81759c7723d295ad74"
+hash = "4640be46f59490490678d3fb2a3b92c668f6bb66ff886ce0cb60b3a33e03218d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "3874bc6c3cf247ac43976da715fee3a416dee4e3b8d80d81759c7723d295ad74"
+hash = "4640be46f59490490678d3fb2a3b92c668f6bb66ff886ce0cb60b3a33e03218d"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -2525,6 +2525,10 @@ file = "kubejs/server_scripts/boss_allies.js"
 hash = "a47b0ed9200479e7584c5d8da54861603fb45903a8d6e0c3d90ccc13eed4c812"
 
 [[files]]
+file = "kubejs/server_scripts/boss_antisoin.js"
+hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
+
+[[files]]
 file = "kubejs/server_scripts/boss_coups.js"
 hash = "335e1a651c49b81f0c9dc7b5dad2f90593f8c20183852acf179e0b6da1b2d3c6"
 
@@ -2730,7 +2734,7 @@ hash = "e0be3a68331769ef44b05a0f0c1e5c74d418c710f506b84643b595b8f861f2e5"
 
 [[files]]
 file = "kubejs/server_scripts/plafond_joueurs.js"
-hash = "4bdc2543e22d466081fc893b0a2e06ef713d601754d195c1ecbb26ebe2341d95"
+hash = "6c4a76044cfb20e62e5f2c40f29b7ba836cbef6259ed761e12647ff7c6ae28ba"
 
 [[files]]
 file = "kubejs/server_scripts/portails.js"
@@ -2762,7 +2766,11 @@ hash = "09ff7c20f25936ace436ed6bfd95bc1850ec285282a32d67a1c3c231e447cec6"
 
 [[files]]
 file = "kubejs/server_scripts/sauvetages.js"
-hash = "35408b8d70f3d529d1e773bf6dedaf689d0495c2415fed08fb5a7e2f82cd33f8"
+hash = "c38f236d5fc90f24cdc9190fa31fe908f9b569c36253d6b0e3cf046e50a294c8"
+
+[[files]]
+file = "kubejs/server_scripts/sceaux_l2hostility.js"
+hash = "f009db8b4bb6f3879f316402822f98728d8692b7add361f37c22609ea1293cc8"
 
 [[files]]
 file = "kubejs/server_scripts/sift.js"
@@ -2770,7 +2778,7 @@ hash = "2dd0d0e05af45b99efe02eaf9cb42769948e10e0a939c5b915657ae14b48d287"
 
 [[files]]
 file = "kubejs/server_scripts/soins_combat.js"
-hash = "dc0a01b7ad6cd0be6a3292584b97feee3ab6f7cd0d55d2c786c32d658878835b"
+hash = "1653d5a023764e4824277cab20257a4d9539b4123ee9265ebb66c0bbd7bc939c"
 
 [[files]]
 file = "kubejs/server_scripts/sommeil.js"
@@ -2809,8 +2817,12 @@ file = "kubejs/server_scripts/verrous.js"
 hash = "e2f1a2fc0bfbcc4d0512cc6de97a5e0d990009e3ccdec632964031e6de0a8d43"
 
 [[files]]
+file = "kubejs/startup_scripts/aliments_cyclic.js"
+hash = "bd89c65ab596917c6f506e77ef062fa7f9cee7e183ea64e955bc26ebabd3ba4e"
+
+[[files]]
 file = "kubejs/startup_scripts/armes_oubliees_donnees.js"
-hash = "7edc97cac623021a4e359d3eac6557e845f3c6959d07df88c9705750b8dc1bfb"
+hash = "2f47d2b8e73ba8ae2f3b1236b313232b51f83835eddf60510fa31b0d4ebb3385"
 
 [[files]]
 file = "kubejs/startup_scripts/cles.js"

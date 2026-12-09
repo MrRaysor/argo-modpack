@@ -442,7 +442,7 @@
 	quest.0B25359E4D47F3F6.quest_desc: ["Le sorcier, l'arcaniste, le mage de guerre : les onze autres pièces des trois écoles, de la tête aux pieds. De quoi vêtir tout le groupe, et choisir en connaissance de cause."]
 	quest.0B25359E4D47F3F6.quest_subtitle: "Défi : les trois écoles"
 	quest.0B25359E4D47F3F6.title: "Trois garde-robes"
-	quest.0B3972CDCBC9764A.quest_desc: ["Pendant un combat de boss, la régénération par la Saturation agit à &e25 %&r, tout autre soin à &e10 %&r : potions, effets, vol de vie, sorts. Face au Warden et aux dragons : 50 % et 25 %.", "", "L'effet &eResistance&r ne dépasse pas le niveau II le temps du combat. Mangez avant, et gardez un repas en main."]
+	quest.0B3972CDCBC9764A.quest_desc: ["Hors combat de boss, tout soin autre que la régénération naturelle (faim et Saturation) ne compte que pour un quart : potions, pommes, effets, vol de vie, sorts, objets. Aucun ne rend toute la vie d'un coup.", "", "Pendant un combat de boss, la régénération par la Saturation agit à &e25 %&r, tout autre soin à &e10 %&r. Face au Warden et aux dragons : 50 % et 25 %.", "", "Les boss se soignent aussi, mais plus du tout sous l'effet &eCurse&r.", "", "L'effet &eResistance&r ne dépasse pas le niveau II le temps du combat. Mangez avant, et gardez un repas en main."]
 	quest.0B3972CDCBC9764A.quest_subtitle: "La Saturation d'abord"
 	quest.0B3972CDCBC9764A.title: "Soins"
 	quest.0B3C9E99A10301F5.quest_desc: ["Une potion épaisse et un morceau de mutant dans l'alambic : marteau, crâne, éclat ou main. Jetée sur une créature ordinaire, la mixture en fait un mutant trois fois sur quatre ; sinon, elle explose."]
@@ -1348,8 +1348,8 @@
 	quest.2288D957FE6A9587.quest_desc: ["Quatre morceaux de charbon et du prudentium sur l'autel : votre première culture de ressource. Elle refuse la poudre d'os ; il lui faut d'autres soins."]
 	quest.2288D957FE6A9587.quest_subtitle: "La première ressource"
 	quest.2288D957FE6A9587.title: "Du charbon qui pousse"
-	quest.22A95C4AB7F87B84.quest_desc: ["Un seul sauvetage de la mort par joueur et par combat de boss : &eTotem of Undying&r ou &eSoulstone&r, pas l'un puis l'autre. Un combat s'achève trente secondes après son dernier coup.", "", "La &eSoulstone&r se recharge dix minutes après avoir servi, en combat ou non."]
-	quest.22A95C4AB7F87B84.quest_subtitle: "Un seul par combat"
+	quest.22A95C4AB7F87B84.quest_desc: ["Après un sauvetage de la mort, quel qu'il soit (&eTotem of Undying&r, &eSoulstone&r, &ePhoenix Down&r, &eChorus Totem&r...), plus aucun ne joue pendant &edix minutes&r. Pendant ce temps, ces objets restent sans effet, mais ils ne sont pas perdus.", "", "En combat de boss, un seul sauvetage par combat, même au-delà des dix minutes. Un combat s'achève trente secondes après son dernier coup."]
+	quest.22A95C4AB7F87B84.quest_subtitle: "Un toutes les dix minutes"
 	quest.22A95C4AB7F87B84.title: "Sauvetages"
 	quest.22B50759BBFC6930.quest_desc: ["Vos coups portent plus fort, et laissent une trace."]
 	quest.22B50759BBFC6930.quest_subtitle: "Blaze de poche"

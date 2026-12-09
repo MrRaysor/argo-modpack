@@ -20,7 +20,11 @@
 // Resistance (2026-12-08, relevé des aliments : la Diamond Apple de Cyclic donne Resistance V, soit plus aucun dégât pendant
 // 90 s ; Iron Apple III dès l'acte I, Enchanted Totemic Apple IV) : en combat de boss ou de boss spécial, l'effet Resistance
 // d'un joueur est ramené au niveau II (40 %, le niveau d'une balise), durée gardée, deux fois par seconde.
+// Hors combat (décision de l'hôte du 2026-12-09 : « réduire tous les soins de façon générale, pour ne pas revenir en pleine
+// vie d'un coup ») : tout soin autre que la régénération naturelle compte pour un quart (potions, pommes, Regeneration, vol
+// de vie, sorts, objets...) ; la Saturation reste entière (consigne du 2026-12-08). Inventaire des sources : docs/etudes/soins.md.
 // Essai : scripts/essais_banc/zz_essai_soins_combat.js ; Resistance : zz_essai_boss_vie_allies.js.
+const ARGO_SC_AUTRES_HORS = 0.25
 const ARGO_SC_FAIM = 0.25
 const ARGO_SC_AUTRES = 0.10
 const ARGO_SC_FAIM_SPECIAL = 0.50
@@ -192,10 +196,83 @@ NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
       event.setAmount(montant * (argoSCDeLaFaim(j, montant) ? ARGO_SC_FAIM : ARGO_SC_AUTRES))
     } else if (argoSCEnCombatSpecial(j)) {
       event.setAmount(montant * (argoSCDeLaFaim(j, montant) ? ARGO_SC_FAIM_SPECIAL : ARGO_SC_AUTRES_SPECIAL))
+    } else if (!argoSCDeLaFaim(j, montant)) {
+      event.setAmount(montant * ARGO_SC_AUTRES_HORS)
     }
+    let s = argoSCVie[String(j.uuid)]
+    if (s) s.soins += Number(event.getAmount())
   } catch (err) {
     console.error('soins_combat : ' + err)
   }
+})
+
+// Soins posés directement sur la vie (setHealth, hors de l'événement de soin : Purplicious Cow et Wither Pet d'Inventory
+// Pets, Rewind d'Ars Nouveau, Ghostly Shape de Tombstone... ; inventaire : docs/etudes/soins.md). À chaque tick du joueur,
+// la vie gagnée depuis le relevé précédent, au-delà des soins de l'événement (déjà comptés ci-dessus), reçoit la même part :
+// 25 % hors combat, 10 % en combat de boss, 25 % face à un boss spécial. Un coup reçu refait le relevé ; une chute à 0 de vie
+// (sauvetage de la mort, sauvetages.js), une réapparition, une mise à terre (Hardcore Revival) ou le mode créatif l'ignorent.
+// Les réductions sont résumées toutes les 5 minutes dans le journal (« soins hors événement : … »).
+let argoSCVie = {}       // uuid -> { id (entité), v (vie au relevé), soins (de l'événement depuis), ignorer, ko }
+let argoSCRetraits = { n: 0, vie: 0 }
+
+const argoSCIgnorer = joueur => {
+  let s = argoSCVie[String(joueur.uuid)]
+  if (s) s.ignorer = true
+}
+
+const argoSCAterre = joueur => {
+  try {
+    return typeof argoSVKO === 'function' && argoSVKO(joueur)
+  } catch (err) {
+    return false
+  }
+}
+
+NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
+  Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Post'), event => {
+  try {
+    let j = event.getEntity()
+    if (!j.isPlayer()) return
+    let s = argoSCVie[String(j.uuid)]
+    if (!s) return
+    s.v = Number(j.getHealth())
+    s.soins = 0
+    if (s.v <= 0) s.ignorer = true
+  } catch (err) {
+    console.error('soins_combat (relevé) : ' + err)
+  }
+})
+
+PlayerEvents.tick(event => {
+  try {
+    let j = event.player
+    let cle = String(j.uuid)
+    let s = argoSCVie[cle]
+    let vie = Number(j.getHealth())
+    let ko = argoSCAterre(j)
+    if (!s || s.id !== Number(j.getId()) || s.ignorer || s.ko || ko || !j.isAlive() || j.isCreative() || j.isSpectator()) {
+      argoSCVie[cle] = { id: Number(j.getId()), v: vie, soins: 0, ignorer: false, ko: ko }
+      return
+    }
+    let gain = vie - s.v - s.soins
+    if (gain > 0.05) {
+      let part = argoSCEnCombat(j) ? ARGO_SC_AUTRES : (argoSCEnCombatSpecial(j) ? ARGO_SC_AUTRES_SPECIAL : ARGO_SC_AUTRES_HORS)
+      j.setHealth(vie - gain * (1 - part))
+      argoSCRetraits.n++
+      argoSCRetraits.vie += gain * (1 - part)
+    }
+    s.v = Number(j.getHealth())
+    s.soins = 0
+  } catch (err) {
+    console.error('soins_combat (soins hors événement) : ' + err)
+  }
+})
+
+ServerEvents.tick(event => {
+  if (event.server.tickCount % 6000 !== 0 || argoSCRetraits.n === 0) return
+  console.info('soins hors événement : ' + argoSCRetraits.n + ' soins réduits, ' + argoSCRetraits.vie.toFixed(1)
+    + ' de vie retirée (5 dernières minutes)')
+  argoSCRetraits = { n: 0, vie: 0 }
 })
 
 // Resistance au-dessus du niveau II : ramenée au niveau II pour les joueurs en combat de boss

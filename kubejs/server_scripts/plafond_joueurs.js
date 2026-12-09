@@ -69,6 +69,18 @@ const argoPJMaitre = e => {
   }
 }
 
+// Mob Masher de Mob Grinding Utils (décision de l'hôte du 2026-12-09) : sa broyeuse frappe au nom d'un faux joueur qui tient
+// l'épée interne du mod (mob_grinding_utils:null_sword) ; le filet la bridait 3 853 fois dans la partie du 2026-12-08. Sans
+// limite de dégâts contre les créatures ; contre un boss, le filet reste (un boss attiré sur la broyeuse ne fond pas).
+const ArgoPJFauxJoueur = Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')
+const argoPJBroyeuse = joueur => {
+  try {
+    return joueur instanceof ArgoPJFauxJoueur && String(joueur.mainHandItem.id) === 'mob_grinding_utils:null_sword'
+  } catch (err) {
+    return false
+  }
+}
+
 const argoPJCompter = (joueur, source, retire) => {
   let objet = 'main vide'
   let genre = '?'
@@ -96,6 +108,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
     if (!auteur.isPlayer()) {
       if (!argoPJMaitre(auteur)) return
       facteur = 1
+    } else if (argoPJBroyeuse(auteur) && !(typeof argoEstBoss === 'function' && argoEstBoss(cible))) {
+      return
     }
     let permis = argoPJPermis(auteur, cible, montant, facteur)
     if (permis >= montant) return
