@@ -224,6 +224,29 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
   }
 })
 
+// Soins des compagnons (créatures à maître : animaux de Redomesticate et leurs Rejuvenation, Healing Aura, Health Siphon,
+// dragons, servantes...) quand leur maître est en combat de boss : comme ceux des joueurs (soins_combat.js), 10 %, ou 25 %
+// contre un boss spécial (Warden, dragons sauvages). Golems de Modular Golems exceptés : leurs réparations sont réglées
+// avec l'hôte (bras réparateur, vitesse 0,5). Décision prise sans l'hôte (tour 108, « soins à brider partout »).
+const ARGO_DB_SOINS_COMPAGNON = 0.10
+const ARGO_DB_SOINS_COMPAGNON_SPECIAL = 0.25
+
+NativeEvents.onEvent(ArgoDBPriorite.LOW, Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingHealEvent'), event => {
+  try {
+    let e = event.getEntity()
+    if (e.isPlayer() || typeof e.getOwner !== 'function' || String(e.type).indexOf('modulargolems:') === 0) return
+    let maitre = null
+    try { maitre = e.getOwner() } catch (err) { maitre = null }
+    if (!maitre || typeof maitre.isPlayer !== 'function' || !maitre.isPlayer()) return
+    let ordinaire = typeof argoSCEnCombat === 'function' && argoSCEnCombat(maitre)
+    let special = !ordinaire && typeof argoSCEnCombatSpecial === 'function' && argoSCEnCombatSpecial(maitre)
+    if (!ordinaire && !special) return
+    event.setAmount(Number(event.getAmount()) * (ordinaire ? ARGO_DB_SOINS_COMPAGNON : ARGO_DB_SOINS_COMPAGNON_SPECIAL))
+  } catch (err) {
+    console.error('défenses de boss (soins des compagnons) : ' + err)
+  }
+})
+
 // Explosion Immunity (enchantement de L2 Complements, immunité à toute explosion, boss compris, sans équivalent au jeu de
 // base, livre fait d'Explosion Shards de l'acte I et de livres de protection IV) : recette repoussée à l'acte VI par un
 // Calorite Ingot à la place de l'obsidienne pleureuse. Fire Immunity reste libre : la potion de résistance au feu de

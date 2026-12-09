@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "20a29c49940618d195b1b0662ef8bd9de95fb1a3aff5645ebe3f5f4a4c6715f7"
+hash = "400c4049ab1baebf154ddcc95583fe6cad4e2938005c7841d524807abc38075c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "20a29c49940618d195b1b0662ef8bd9de95fb1a3aff5645ebe3f5f4a4c6715f7"
+hash = "400c4049ab1baebf154ddcc95583fe6cad4e2938005c7841d524807abc38075c"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3034,7 +3034,7 @@ hash = "c8b0f61f9a7e59b78aef92b8ef8acb64d38b57b636e909306d157a1eb98dd141"
 
 [[files]]
 file = "kubejs/server_scripts/defenses_boss.js"
-hash = "37c50e0f6307c9d173b7b09faccb648821a7b4bb3b4a1d178e303d24d8d38c26"
+hash = "0d206446f3cab0493e3caccde11f554f79c87c5544bd967a2fc5b6f1c8a96f69"
 
 [[files]]
 file = "kubejs/server_scripts/difficulte.js"
