@@ -204,6 +204,26 @@ ServerEvents.tick(event => {
   }
 })
 
+// Effets qui figent un boss sur place, posés par des sorts ou des objets de joueur : refusés sur les boss (comme les
+// effets de Mahou Tsukai, mahou.js) : Snared d'Ars Nouveau (Glyph of Snare), Paralyze de Cyclic, Incarceration de L2
+// Complements, Frozen d'Ice and Fire (acier de dragon de glace, souffle des dragons de glace apprivoisés), Paralyzed de
+// Bumblezone. Stun de Cataclysm et effets de Legendary Monsters laissés : leurs boss s'en servent eux-mêmes.
+const ARGO_DB_FIGEANTS = ['ars_nouveau:snared', 'cyclic:stun', 'l2complements:incarceration', 'iceandfire:frozen',
+  'the_bumblezone:paralyzed']
+const ArgoDBResultat = Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable$Result')
+
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable'), event => {
+  try {
+    let instance = event.getEffectInstance()
+    if (!instance || typeof argoEstBoss !== 'function') return
+    let effet = String(instance.getEffect().unwrapKey().get().location())
+    if (ARGO_DB_FIGEANTS.indexOf(effet) < 0 || !argoEstBoss(event.getEntity())) return
+    event.setResult(ArgoDBResultat.DO_NOT_APPLY)
+  } catch (err) {
+    console.error('défenses de boss (effets) : ' + err)
+  }
+})
+
 // Explosion Immunity (enchantement de L2 Complements, immunité à toute explosion, boss compris, sans équivalent au jeu de
 // base, livre fait d'Explosion Shards de l'acte I et de livres de protection IV) : recette repoussée à l'acte VI par un
 // Calorite Ingot à la place de l'obsidienne pleureuse. Fire Immunity reste libre : la potion de résistance au feu de
