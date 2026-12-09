@@ -15,9 +15,16 @@
 // Essai : scripts/essais_banc/zz_essai_boss_l2h.js.
 const ARGO_BL_BOSS = ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:the_harbinger', 'cataclysm:the_leviathan',
   'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian',
-  // Boss d'Eternal Starlight (2026-12-08, banc : vie x2,4 à x2,7 par L2Hostility dans leur dimension, en plus de boss_starlight.js)
+  // Boss d'Eternal Starlight (2026-12-08, banc : vie x2,4 à x2,7 par L2Hostility dans leur dimension ; vie et coups : boss_reglages.js)
   'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:lunar_monstrosity',
-  'eternal_starlight:permafrost']
+  'eternal_starlight:permafrost',
+  // Boss des actes IV (royaumes de DivineRPG), V et VI (2026-12-09, boss_reglages.js : vie et coups réglés au banc sans L2Hostility)
+  'divinerpg:densos', 'divinerpg:reyvor', 'divinerpg:dramix', 'divinerpg:parasecta', 'divinerpg:eternal_archer', 'divinerpg:experienced_cori',
+  'divinerpg:karot', 'divinerpg:soul_fiend', 'divinerpg:twilight_demon', 'divinerpg:vamacheron',
+  'minecraft:ender_dragon', 'bosses_of_mass_destruction:obsidilith', 'legendary_monsters:endersent', 'legendary_monsters:shulker_mimic',
+  'legendary_monsters:the_obliterator', 'legendary_monsters:annihilation_pursuer', 'divinerpg:ayeraco', 'the_sift:monarch',
+  'the_bumblezone:cosmic_crystal_entity', 'divinerpg:karos', 'divinerpg:quadro', 'divinerpg:raglok', 'divinerpg:lady_luna',
+  'divinerpg:hive_queen', 'divinerpg:wreck']
 // Créatures d'élite : niveau minimum que le réglage de L2Hostility leur imposait (le draugr simple, imposé à 30, n'est pas
 // repris : sa région donne autant)
 const ARGO_BL_ELITES = {

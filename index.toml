@@ -38,7 +38,7 @@ hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "500424c7da62898bdbea93fd0858641f59b95ecafa43415f31ccc1b2d7eabe32"
+hash = "10f79e569d10c096377798f914028a43a388aa5b9290d999848740d8fc26403b"
 
 [[files]]
 file = "config/colonypathingedition-common.toml"
@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a2a684428a2bc9b3007b73933beb9557a97d19f9addb544c6112ff1261dd6917"
+hash = "3874bc6c3cf247ac43976da715fee3a416dee4e3b8d80d81759c7723d295ad74"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "a2a684428a2bc9b3007b73933beb9557a97d19f9addb544c6112ff1261dd6917"
+hash = "3874bc6c3cf247ac43976da715fee3a416dee4e3b8d80d81759c7723d295ad74"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -1998,7 +1998,7 @@ hash = "7197f5f7ffde5babb849fe428e67e10ec9ad54c2e582e7c1ed10c992fee391da"
 
 [[files]]
 file = "kubejs/data/bosses_of_mass_destruction/l2hostility_config/entity/obsidilith.json"
-hash = "db0553f5d47033f0fa7a5dd4f8bbc0b8a793d1249a8450e7def3d2a86e56a96d"
+hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
 
 [[files]]
 file = "kubejs/data/bosses_of_mass_destruction/l2hostility_config/entity/void_blossom.json"
@@ -2314,7 +2314,7 @@ hash = "2481748dc9e368e79f1063e00c05d2fb1bfac11ea2243c26399429daec66832c"
 
 [[files]]
 file = "kubejs/data/l2hostility/tags/entity_type/blacklist.json"
-hash = "e1545620a2908b8339ed280d1bb1e52dbe46d54055271cd003a14f53afb2b8f0"
+hash = "1b2b2089be974989bb33bfc16bea10f63a4341d91f4a8a269d9a8102a2d04c97"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/advancement/legendary_monsters_root.json"
@@ -2522,23 +2522,27 @@ hash = "9cd720eee22a92f24aa4669b8d566637e320a016648e858cc981c0feb7733bcf"
 
 [[files]]
 file = "kubejs/server_scripts/boss_allies.js"
-hash = "66165ee40b0210d4c896a69ea27fb0be1e7e89bde948188657e384ddfdec1659"
+hash = "a47b0ed9200479e7584c5d8da54861603fb45903a8d6e0c3d90ccc13eed4c812"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "e519ddf4c5c8940d6a0f26c53de8f3d8ad2d457e4beef666842f81a5d5b38746"
+hash = "335e1a651c49b81f0c9dc7b5dad2f90593f8c20183852acf179e0b6da1b2d3c6"
+
+[[files]]
+file = "kubejs/server_scripts/boss_donnees.js"
+hash = "7163df3b1789ee9844c6643c13f74440f9aa7fadb6b06058a7b0f47e3e10e5bb"
 
 [[files]]
 file = "kubejs/server_scripts/boss_joueurs.js"
-hash = "0c6872dc04c8f7e1c41e75399e4fcc050514f03491c7c31074d1facae2cc0e01"
+hash = "10d37e99ecac010dbd1fc402b3a458e1867af00dbc07c3501b6ceec2b66c2bd4"
 
 [[files]]
 file = "kubejs/server_scripts/boss_l2hostility.js"
-hash = "3fa6ba8730edd52bb1eff5a6b6060e37b23a4edd6c88930dd8a78959abadabac"
+hash = "2b5fad51f2b66a7f626dafb8fe9900c4202c79500ae41315804fd08451f061d0"
 
 [[files]]
-file = "kubejs/server_scripts/boss_starlight.js"
-hash = "935f29790e47b6ba2e20beacb659ae25ead2884dc4809a5997cd30303b18a618"
+file = "kubejs/server_scripts/boss_reglages.js"
+hash = "cdfa4925aad2520cec48e78f56327a561089ad773b49011cd20754e4b9f712bc"
 
 [[files]]
 file = "kubejs/server_scripts/boucles.js"
@@ -2645,10 +2649,6 @@ file = "kubejs/server_scripts/equipe.js"
 hash = "cc9e1288c8ca8604316ad36b59cc70f56c1efb463057838baee3d078f2f5d467"
 
 [[files]]
-file = "kubejs/server_scripts/gardiens.js"
-hash = "2fb60fb9a452b502ab14bbd6081ebda1a9d474d635f3ded55e3fdcf1be512147"
-
-[[files]]
 file = "kubejs/server_scripts/golems_plafond.js"
 hash = "51b839c8f8e4b699c5335c284171ccd506255b9e9b4ca8d1f724717192eedb86"
 
@@ -2682,7 +2682,7 @@ hash = "5858ebafaa1ccfb0076355ac106e0b6569d52d02beb3f7182009bbaac615f764"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
-hash = "b9aff4d47a2673a1f0bbdf9224b4dc8b17d25f487e49524dc46b10dc25d9a60d"
+hash = "aadc6d63360bf1cef1dee1ecb85efaea1f5485bd67d8ac3b7b8dbc1837eaf96d"
 
 [[files]]
 file = "kubejs/server_scripts/legendary.js"

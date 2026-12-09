@@ -27,7 +27,7 @@ const ARGO_BOSS_MODIF = ArgoBossId.fromNamespaceAndPath('argo', 'joueurs_boss')
 const argoBossCache = {}
 
 const argoEstBoss = entite => {
-  if (entite.tags && entite.tags.contains('argo_boss')) return true  // gardiens des planètes (gardiens.js)
+  if (entite.tags && entite.tags.contains('argo_boss')) return true  // boss construits (boss_reglages.js)
   let id = String(entite.type)
   if (!(id in argoBossCache)) {
     let type = ArgoBossTypes.get(ArgoBossId.parse(id))
@@ -37,11 +37,29 @@ const argoEstBoss = entite => {
   return argoBossCache[id]
 }
 
-// Auteur et entité directe d'un coup : méthodes du jeu, sinon noms de KubeJS (actual, immediate) ; jamais undefined
+// Auteur et entité directe d'un coup : méthodes du jeu, sinon noms de KubeJS (actual, immediate) ; jamais undefined.
+// Aides d'un boss (2026-12-09) : les lances et rayons de l'Impératrice de lumière de Stellarity frappent au nom d'un marqueur
+// (étiquette stellarity.eol...) ; le coup revient à l'Impératrice la plus proche, pour toutes les règles des boss.
 const argoBossAuteur = source => {
   let e = null
   try { e = source.getEntity() } catch (err) { e = null }
   if (!e) { try { e = source.actual } catch (err) { e = null } }
+  if (e && String(e.type) === 'minecraft:marker') {
+    try {
+      let aide = false
+      e.tags.forEach(t => { if (String(t).indexOf('stellarity.eol') === 0) aide = true })
+      if (aide) {
+        let proche = null
+        let d = 64 * 64
+        e.level.getEntities().forEach(x => {
+          if (String(x.type) !== 'minecraft:vindicator' || !x.tags.contains('stellarity.eol')) return
+          let dd = x.distanceToSqr(e.x, e.y, e.z)
+          if (dd < d) { d = dd; proche = x }
+        })
+        if (proche) e = proche
+      }
+    } catch (err) { /* marqueur ordinaire */ }
+  }
   return e || null
 }
 const argoBossDirect = source => {
@@ -70,6 +88,12 @@ const argoBossEchelle = (boss, n) => {
   // Boss de Cataclysm (acte IV refait, tour 85) : leur plafond de dégâts par seconde (13 à 20, config/cataclysm-common.toml)
   // fixe déjà la durée du combat quel que soit le nombre de joueurs ; leur vie ne monte pas, leur butin si.
   if (String(boss.type).indexOf('cataclysm:') === 0) return
+  // Boss de duel (Gatekeeper d'Eternal Starlight : seul le joueur qui l'a défié le touche) : sa vie ne monte pas avec les
+  // spectateurs (boss_donnees.js, « duel »)
+  try {
+    let cle = boss.persistentData.getString('argo_boss_cle')
+    if (cle && typeof ARGO_BOSS_REGLAGES === 'object' && ARGO_BOSS_REGLAGES[cle] && ARGO_BOSS_REGLAGES[cle].duel) return
+  } catch (err) { /* boss ordinaire */ }
   let vie = boss.getAttribute(ArgoBossAttributs.MAX_HEALTH)
   if (!vie) return
   let part = boss.maxHealth > 0 ? boss.health / boss.maxHealth : 1

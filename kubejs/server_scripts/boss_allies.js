@@ -7,6 +7,10 @@
 // Réduction appliquée avant les plafonds (priorité HIGH ; plafond_joueurs.js et golems_plafond.js agissent à LOWEST).
 // Le combat au corps à corps du joueur reste entier : c'est lui qui prend les coups du boss.
 // Essai : scripts/essais_banc/zz_essai_boss_allies.js.
+// Dragon de l'End (2026-12-09, « sauf Warden et dragons » de l'hôte) : boss volant, qu'on ne touche à moins de 6 blocs que
+// posé sur le portail ; le reste du combat se mène à l'arc, comme le veut le jeu (cristaux à abattre, corps qui ne prend
+// qu'un quart des coups). Hors de la règle de distance ; golems et compagnons gardent la leur.
+const ARGO_BA_VOLANTS = /^minecraft:ender_dragon$/
 const ARGO_BA_ALLIES = 0.15
 const ARGO_BA_DISTANCE = 0.20
 const ARGO_BA_PORTEE = 6
@@ -42,6 +46,7 @@ const argoBAPart = (boss, source) => {
   let auteur = typeof argoBossAuteur === 'function' ? argoBossAuteur(source) : null
   if (!auteur) return 1
   if (auteur.isPlayer()) {
+    if (ARGO_BA_VOLANTS.test(String(boss.type))) return 1
     if (String(auteur.level.dimension) !== String(boss.level.dimension)) return ARGO_BA_DISTANCE
     return argoBADistance(auteur, boss) > ARGO_BA_PORTEE ? ARGO_BA_DISTANCE : 1
   }

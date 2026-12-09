@@ -118,7 +118,7 @@
 	quest.019E9F189A2F64F6.quest_desc: ["Une vraie assiette tient au corps : sous l'effet « Bien mangé », la faim ne baisse plus, sauf quand la satiété sert à guérir. De quoi tenir toute une expédition."]
 	quest.019E9F189A2F64F6.quest_subtitle: "Une assiette copieuse"
 	quest.019E9F189A2F64F6.title: "Bien mangé"
-	quest.01B1A5E986348D93.quest_desc: ["À plus de 6 blocs d'un boss, vos attaques ne lui retirent que &e20 %&r de leurs dégâts, projectiles et sorts compris. Les golems et les compagnons, eux, n'infligent que &e15 %&r des leurs.", "", "Le Warden et les dragons font exception : contre eux, tout porte."]
+	quest.01B1A5E986348D93.quest_desc: ["À plus de 6 blocs d'un boss, vos attaques ne lui retirent que &e20 %&r de leurs dégâts, projectiles et sorts compris. Les golems et les compagnons, eux, n'infligent que &e15 %&r des leurs.", "", "Le Warden et les dragons d'Ice and Fire font exception : contre eux, tout porte. Le dragon de l'End, qui vole, se combat aussi à l'arc : la règle de distance ne vaut pas pour lui, celle des golems si."]
 	quest.01B1A5E986348D93.quest_subtitle: "Le combat se gagne au contact"
 	quest.01B1A5E986348D93.title: "Distance et golems"
 	quest.01C5ED30DD1B15AF.quest_desc: ["Fer, roues dentées et laiton, assemblés par les déployeurs : le cœur des hélices qui se redressent seules quand l'appareil penche. L'hélicoptère n'est plus très loin."]
@@ -1915,7 +1915,7 @@
 	quest.326CF40689F6731A.quest_desc: ["Le gardien de Wildwood couve dans un nid sous les arbres bleus ; un morceau de Wildwood (trois gemmes) le réveille. Vaincu, il laisse le cœur de Wildwood : un des deux butins qui forgent la clé."]
 	quest.326CF40689F6731A.quest_subtitle: "Boss de l'acte III"
 	quest.326CF40689F6731A.title: "Termasect"
-	quest.3289F389AB7AC140.quest_desc: ["Un plein coup de boss retire environ un quart de la vie d'un joueur équipé pour l'acte : trois coups se survivent, rarement un quatrième. L'armure réduit le coup comme toujours ; c'est elle qui compte.", "", "La vie ajoutée (&eHeart Container&r, &eCrystal Heart&r, augments, Health Boost) ne change pas ce compte face à un boss ou à une créature d'élite : le coup grandit avec elle. Hors de ces combats, elle garde tout son intérêt."]
+	quest.3289F389AB7AC140.quest_desc: ["Un plein coup de boss retire environ un quart de la vie d'un joueur équipé pour l'acte : trois coups se survivent, rarement un quatrième. L'armure réduit le coup comme toujours ; c'est elle qui compte.", "", "La vie ajoutée (&eHeart Container&r, &eCrystal Heart&r, augments, Health Boost) ne change pas ce compte face à un boss ou à une créature d'élite : le coup grandit avec elle. Hors de ces combats, elle garde tout son intérêt.", "", "Sur la Lune, Mars, Vénus et Mercure, seule une combinaison spatiale fait vivre : les coups des boss y sont réglés pour la meilleure, la &eJet Suit&r."]
 	quest.3289F389AB7AC140.quest_subtitle: "Trois pleins coups, pas quatre"
 	quest.3289F389AB7AC140.title: "Coups et vie"
 	quest.328A3F7CEDD7D292.quest_desc: ["Au large, en eau profonde, quelque chose tourne sous vos pieds. Trois dents et deux bâtons de prismarine font un trident."]
@@ -2392,7 +2392,7 @@
 	quest.3F87BCF85619F3DB.quest_desc: ["Les araignées de l'enfer et les wildfires du Nether portent des éclats en fusion : neuf font une pierre, huit pierres un plastron."]
 	quest.3F87BCF85619F3DB.quest_subtitle: "La pierre en fusion"
 	quest.3F87BCF85619F3DB.title: "Armure infernale"
-	quest.3F8F5239B6B1470A.quest_desc: ["Face à un boss, quelques règles changent. Elles valent pour tous les boss, sauf mention contraire ; le Warden et les dragons, plus forts encore, ont les leurs."]
+	quest.3F8F5239B6B1470A.quest_desc: ["Face à un boss, quelques règles changent. Elles valent pour tous les boss, sauf mention contraire ; le Warden et les dragons d'Ice and Fire, plus forts encore, ont les leurs."]
 	quest.3F8F5239B6B1470A.quest_subtitle: "Ce qui change face à un boss"
 	quest.3F8F5239B6B1470A.title: "Combats de boss"
 	quest.3FA2E85F00D62311.quest_desc: ["Dissipez une sorcière à moitié morte : il en reste un éclat. Le charme, posé sur un chaudron, y installe une Wixie qui fabrique ce que vous lui montrez avec les coffres voisins, potions comprises. Son charme demande un alambic : le Nether d'abord."]

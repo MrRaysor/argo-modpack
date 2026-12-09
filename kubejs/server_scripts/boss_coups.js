@@ -6,7 +6,7 @@
 // lui retire 28 % de sa vie (il survit à trois coups, pas au quatrième), par la formule d'armure du pack vérifiée au banc
 // (part reçue = a / (a + armure + robustesse / 2), a = brut / 2 au-delà de 20 ; zz_essai_calibrage_boss.js). Rafales,
 // rayons et poisons continus : réserve par boss et par joueur, un plein coup rechargé toutes les 1,5 s. Les multiplicateurs
-// des boss (config de Cataclysm, boss_starlight.js) sont réglés pour que leurs grands coups atteignent ce plafond : un
+// des boss (config de Cataclysm, boss_reglages.js) sont réglés pour que leurs grands coups atteignent ce plafond : un
 // joueur mal équipé, qui encaisse davantage du même coup, perd.
 // Second filet, après l'armure (2026-12-08, Netherite Monstrosity de niveau 200 : un coup plafonné à 47 rendu x4,2 par
 // L2Hostility, morts d'un coup sous la meilleure armure) : L2DamageTracker applique ses multiplicateurs (niveau de
@@ -31,8 +31,21 @@
 // la moitié d'un coup de boss, d'élite ou de boss spécial ; l'armure, les enchantements et les effets du jeu agissent
 // ensuite comme avant. Les coups relevés sont résumés toutes les 5 minutes (« plancher des protections : … »). Un mod qui
 // annule le coup avant tout script (échange d'immunité de Mahou) n'y passe pas : mahou.js dissipe ces défenses en combat.
+// Planètes sans air (2026-12-09) : hors de -50 à 70 °C et sans oxygène, seule une combinaison d'Ad Astra y fait vivre ; la
+// meilleure (jet suit, 24/20) protège moins que l'armure de l'acte VI (cristal de Cyclic, 35/24). Le plein coup s'y calcule
+// pour le joueur type en combinaison (compétences et implants compris : armure 37, robustesse 26, 64 de vie) : 52 au lieu de
+// 60, le joueur bien équipé encaisse toujours trois coups. Glacio (air, -20 °C) garde le plein coup de l'acte.
+// Resistance II comptée (décision de l'hôte du 2026-12-09, tour 100), actes IV à VI : le joueur type survit à trois pleins coups
+// sous Resistance II (le plus permis en combat de boss, soins_combat.js), donc à deux sans la potion. Plein coup brut : celui qui
+// retire 28 % / 0,6 de sa vie à travers son armure (survie.md : IV 49 de vie, 43/20 ; V 58, 48/19 ; VI 64, 48/30 ; combinaison
+// 37/26) : IV 62, V 71, VI 78, planètes sans air 72. Actes I à III (passés) inchangés. Les créatures d'élite gardent l'ancien
+// plein coup (ARGO_BC_COUP_ELITE : la décision portait sur les boss).
+const ARGO_BC_COUP_SANS_AIR = 72
+const ARGO_BC_SANS_AIR = /^ad_astra:((moon|mars|venus|mercury)(_orbit)?|earth_orbit|glacio_orbit)$/
 const ARGO_BC_PLANCHER = 0.5
-const ARGO_BC_COUP = [0, 25, 29, 38, 47, 54, 60]
+const ARGO_BC_COUP = [0, 25, 29, 38, 62, 71, 78]
+const ARGO_BC_COUP_ELITE = [0, 25, 29, 38, 47, 54, 60]
+const ARGO_BC_COUP_ELITE_SANS_AIR = 52
 const ARGO_BC_VIE = [0, 26, 30, 40, 49, 58, 64]
 const ARGO_BC_RECHARGE = 30   // ticks pour un plein coup
 const ARGO_BC_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
@@ -40,6 +53,7 @@ const ARGO_BC_ELITE = 0.59
 const ARGO_BC_ELITE_VIE = 100
 const ArgoBCAttributs = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 const ArgoBCPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
+const ArgoBCResistance = Java.loadClass('net.minecraft.world.effect.MobEffects').DAMAGE_RESISTANCE
 const ArgoBCEnnemi = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
 const ArgoBCTypes = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
 const ArgoBCEliteTag = Java.loadClass('net.minecraft.tags.TagKey').create(
@@ -117,9 +131,15 @@ const argoBCSpecial = (joueur, source) => {
   return e
 }
 
-const argoBCPleinCoup = () => {
+const argoBCPleinCoup = (joueur, elite) => {
   let acte = typeof ARGO_ACTE_OUVERT === 'number' ? ARGO_ACTE_OUVERT : 1
-  return ARGO_BC_COUP[Math.max(1, Math.min(6, acte))]
+  let coup = (elite ? ARGO_BC_COUP_ELITE : ARGO_BC_COUP)[Math.max(1, Math.min(6, acte))]
+  try {
+    if (joueur && ARGO_BC_SANS_AIR.test(String(joueur.level.dimension))) {
+      coup = Math.min(coup, elite ? ARGO_BC_COUP_ELITE_SANS_AIR : ARGO_BC_COUP_SANS_AIR)
+    }
+  } catch (err) { /* dimension illisible : plein coup de l'acte */ }
+  return coup
 }
 
 // Prend au plus `montant` dans la réserve `cle` (pleine à `plein`, rechargée en ARGO_BC_RECHARGE ticks) ; rend la part permise
@@ -187,7 +207,7 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
     }
     if (boss && montant > 0) {
       let cle = String(boss.uuid) + '|' + String(joueur.uuid)
-      let permis = argoBCPrendre(argoBCSoldes, cle, argoBCHorloge(joueur.level), argoBCPleinCoup(), montant)
+      let permis = argoBCPrendre(argoBCSoldes, cle, argoBCHorloge(joueur.level), argoBCPleinCoup(joueur), montant)
       if (permis < montant) {
         montant = permis
         change = true
@@ -230,11 +250,19 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
       return
     }
     let r = argoBCRapport(joueur)
-    let coup = argoBCPleinCoup()
+    let coup = argoBCPleinCoup(joueur, part !== 1)
     let armure = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR)))
     let robustesse = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR_TOUGHNESS)))
     let a = Math.max(10, coup / 2)
     let plein = r * part * coup * a / (a + armure + robustesse / 2)
+    // Boss : le plafond suit la Resistance du joueur touché (20 % par niveau, II au plus en combat), sinon un coup qui ignore
+    // l'armure (souffle du dragon, magie) retirait la même part avec ou sans potion (banc du 2026-12-09 : 44 % sous Resistance II)
+    if (part === 1) {
+      try {
+        let res = joueur.getEffect(ArgoBCResistance)
+        if (res) plein = plein * Math.max(0, 1 - 0.2 * (Number(res.getAmplifier()) + 1))
+      } catch (err) { /* sans effet lisible : plafond sans potion */ }
+    }
     let cle = String(boss.uuid) + '|' + String(joueur.uuid)
     let permis = argoBCPrendre(argoBCSoldes2, cle, argoBCHorloge(joueur.level), plein, montant * r)
     if (permis !== montant) event.setNewDamage(permis)

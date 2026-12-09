@@ -17,7 +17,8 @@
 //      de plus) : un dragon sauvage ou une boule près d'une base suspend la casse de tous les dragons, un dragon
 //      apprivoisé celle des apprivoisés seulement. Le coup du troll crée une explosion qui garde les blocs (KEEP).
 // 3. Tête de gorgone (usage unique) : un boss n'est jamais changé en pierre (sinon retiré du monde sans combat ni
-//    butin). Ice and Fire épargne c:bosses ; s'y ajoutent les types des gardiens des planètes (gardiens.js).
+//    butin). Ice and Fire épargne c:bosses ; s'y ajoutent les types des boss construits (boss_reglages.js : gardiens des
+//    planètes, Impératrice de lumière de Stellarity, un vindicateur).
 const ARGO_IAF_VOLANTS = ['iceandfire:hippogryph', 'iceandfire:amphithere', 'iceandfire:fire_dragon',
   'iceandfire:ice_dragon', 'iceandfire:lightning_dragon', 'the_bumblezone:beehemoth', 'productivebees:bumble_bee']
 const ArgoIafChunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
@@ -204,5 +205,5 @@ NativeEvents.onEvent(Java.loadClass('com.iafenvoy.iceandfire.event.GriefBreakBlo
 
 ServerEvents.tags('entity_type', event => {
   event.add('iceandfire:immune_to_gorgon_stone', ['ad_astra:corrupted_lunarian', 'ad_astra:martian_raptor',
-    'ad_astra:zombified_mogler', 'minecraft:evoker', 'minecraft:iron_golem'])
+    'ad_astra:zombified_mogler', 'minecraft:evoker', 'minecraft:iron_golem', 'minecraft:vindicator'])
 })

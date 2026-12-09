@@ -412,11 +412,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 4.26
+			health_multiplier = 3.33
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 3.7
+			attack_multiplier = 4.86
 
 		[mobs.ender_guardian.cap_config]
 			#Damage Cap
@@ -534,7 +534,7 @@
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 2.7
+			attack_multiplier = 3.56
 
 		[mobs.netherite_monstrosity.cap_config]
 			#Damage Cap
@@ -594,7 +594,7 @@
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 3.7
+			attack_multiplier = 4.88
 
 		[mobs.ignis.cap_config]
 			#Damage Cap
@@ -678,11 +678,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 3.91
+			health_multiplier = 4.17
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 5.8
+			attack_multiplier = 7.65
 
 		[mobs.harbinger.cap_config]
 			#Damage Cap
@@ -810,11 +810,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 4.09
+			health_multiplier = 4.8
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 3.5
+			attack_multiplier = 4.62
 
 		[mobs.leviathan.cap_config]
 			#Damage Cap
@@ -880,7 +880,7 @@
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 2.5
+			attack_multiplier = 3.3
 
 		[mobs.ancient_remnant.cap_config]
 			#Damage Cap
@@ -998,11 +998,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 3.37
+			health_multiplier = 3.88
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 4.0
+			attack_multiplier = 5.28
 
 		[mobs.maledictus.cap_config]
 			#Damage Cap
@@ -1094,11 +1094,11 @@
 			#Scale mob health by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			health_multiplier = 3.63
+			health_multiplier = 3.87
 			#Scale mob attack damage by this value
 			# Default: 1.0
 			# Range: 0.1 ~ 1000000.0
-			attack_multiplier = 2.9
+			attack_multiplier = 3.83
 
 		[mobs.scylla.cap_config]
 			#Damage Cap
