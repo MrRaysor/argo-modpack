@@ -7,6 +7,22 @@
 		id: "argo:oeuvre"
 	}
 	id: "64FD6A0CEABCC58F"
+	images: [
+		{
+			alpha: 255
+			color: 13936954
+			corner: false
+			dev: false
+			height: 7.75d
+			id: "54B4EA5D72ACBA83"
+			image: "argo:textures/quetes/rond_124x124.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.75d
+			x: 0.0d
+			y: 0.0d
+		}
+	]
 	order_index: 7
 	quest_links: [ ]
 	quests: [
@@ -24,12 +40,14 @@
 				}
 			]
 			shape: "hexagon"
+			size: 1.5d
 			tasks: [ ]
-			x: 0.0d
-			y: 6.875d
+			x: -5.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:filled_map"
 			}
@@ -89,11 +107,12 @@
 					type: "dimension"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 0.776d
+			y: -2.898d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "cataclysm:ignitium_ingot"
 			}
@@ -281,11 +300,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 1.25d
+			x: 2.121d
+			y: -2.121d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "mekanismgenerators:fusion_reactor_controller"
 			}
@@ -352,11 +372,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 2.5d
+			x: 2.898d
+			y: -0.776d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "extradisks:infinite_item_storage_disk"
 			}
@@ -418,11 +439,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 3.75d
+			x: 2.898d
+			y: 0.776d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "productivebees:dragon_egg_hive"
 			}
@@ -496,11 +518,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 5.0d
+			x: 2.121d
+			y: 2.121d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "mysticalagriculture:nether_star_seeds"
 			}
@@ -564,11 +587,12 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 6.25d
+			x: 0.776d
+			y: 2.898d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "farmersdelight:roast_chicken_block"
 			}
@@ -624,11 +648,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 7.5d
+			x: -0.776d
+			y: 2.898d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "iceandfire:dragon_horn"
 			}
@@ -678,11 +703,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 8.75d
+			x: -2.121d
+			y: 2.121d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "modulargolems:command_wand"
 			}
@@ -732,11 +758,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 10.0d
+			x: -2.898d
+			y: 0.776d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "ars_nouveau:archmage_spell_book"
 			}
@@ -798,11 +825,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 11.25d
+			x: -2.898d
+			y: -0.776d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecolonies:blockhuttownhall"
 			}
@@ -852,11 +880,12 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 12.5d
+			x: -2.121d
+			y: -2.121d
 		}
 		{
 			dependencies: ["64FCB39B8870B8C4"]
+			hide_dependency_lines: true
 			icon: {
 				id: "aeronautics:propeller_bearing"
 			}
@@ -918,8 +947,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 13.75d
+			x: -0.776d
+			y: -2.898d
 		}
 		{
 			dependencies: ["6C1C8AE3617D5292", "1AE50FC704BE1AF5", "7B25B189E82F925B", "79B2FF7359F864E0", "430D7D20C58B845A", "69E81A77F75E3C49", "567E2CCDDD4562D0", "19C21769DE0BA6EF", "3CF63A503578481F", "7D2E755E604C6F59", "62FA61A5634CBC6F", "7CAE02BEF37B6090"]
@@ -935,14 +964,16 @@
 					xp: 2000
 				}
 			]
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
 					id: "4A414F4E884777D3"
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: 6.875d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["042C8699C4EF13AC", "7BAC05BB581F3AAA"]
@@ -997,8 +1028,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 6.875d
+			x: 5.75d
+			y: 0.0d
 		}
 	]
 }

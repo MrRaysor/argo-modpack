@@ -7,6 +7,305 @@
 		id: "inventorypets:pet_chicken"
 	}
 	id: "6E8F89BDA1B5DDF0"
+	images: [
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 5.75d
+			id: "48AAC36C4A65F92B"
+			image: "argo:textures/quetes/cadre_108x92.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 3.3d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "36C91FB64CA70F46"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 5.75d
+			id: "4BDBF1F9012043C0"
+			image: "argo:textures/quetes/cadre_108x92.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 3.3d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "605D729466213BDF"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 3.25d
+			id: "41153CAA261AC371"
+			image: "argo:textures/quetes/cadre_132x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "60A21E8D7F94D6F5"
+			image: "argo:textures/quetes/bandeau_132x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 3.25d
+			id: "6B867798B9618813"
+			image: "argo:textures/quetes/cadre_132x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 6.2749999999999995d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "1C275A1F261260E0"
+			image: "argo:textures/quetes/bandeau_132x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 4.5d
+			id: "408302C47A265F58"
+			image: "argo:textures/quetes/cadre_108x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 9.399999999999999d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "43AC19C8A3222CF1"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 6.974999999999999d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 4.5d
+			id: "77D9E3705DFF4782"
+			image: "argo:textures/quetes/cadre_108x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 9.399999999999999d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "7DBF1A370F3802A7"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 6.974999999999999d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 3.25d
+			id: "448FD896D54A3F41"
+			image: "argo:textures/quetes/cadre_132x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 10.5d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "6F47A2D36E9D6190"
+			image: "argo:textures/quetes/bandeau_132x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.25d
+			x: 18.94243421052631d
+			y: 8.7d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 4.5d
+			id: "006C702B0F7B17BA"
+			image: "argo:textures/quetes/cadre_108x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 14.875d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "0589DF1F9857B4DB"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 3.338815789473683d
+			y: 12.45d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 2.0d
+			id: "36D3ACD6555A68A8"
+			image: "argo:textures/quetes/cadre_108x32.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 13.625d
+		}
+		{
+			alpha: 255
+			color: 7048782
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "5B82106351ED81BA"
+			image: "argo:textures/quetes/bandeau_108x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.75d
+			x: 10.76644736842105d
+			y: 12.45d
+		}
+	]
 	order_index: 28
 	quest_links: [ ]
 	quests: [
@@ -32,8 +331,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 1.838815789473683d
+			y: 1.4249999999999998d
 		}
 		{
 			dependencies: ["16B5A48DF6C650BF"]
@@ -58,8 +357,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 3.338815789473683d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -83,8 +382,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.25d
+			x: 1.838815789473683d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -108,8 +407,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 1.25d
+			x: 3.338815789473683d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -133,8 +432,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.25d
+			x: 4.838815789473683d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -158,8 +457,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.5d
+			x: 1.838815789473683d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -183,8 +482,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 2.5d
+			x: 3.338815789473683d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -208,8 +507,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 2.5d
+			x: 4.838815789473683d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -233,8 +532,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 3.75d
+			x: 1.838815789473683d
+			y: 5.175d
 		}
 		{
 			icon: {
@@ -258,8 +557,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 3.75d
+			x: 3.338815789473683d
+			y: 5.175d
 		}
 		{
 			icon: {
@@ -283,8 +582,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 1.25d
+			x: 9.26644736842105d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -308,8 +607,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 1.25d
+			x: 10.76644736842105d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -333,8 +632,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 1.25d
+			x: 12.26644736842105d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -358,8 +657,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 2.5d
+			x: 9.26644736842105d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -383,8 +682,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 2.5d
+			x: 10.76644736842105d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -408,8 +707,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 2.5d
+			x: 12.26644736842105d
+			y: 3.925d
 		}
 		{
 			icon: {
@@ -433,8 +732,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 3.75d
+			x: 9.26644736842105d
+			y: 5.175d
 		}
 		{
 			icon: {
@@ -458,8 +757,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 0.0d
+			x: 9.26644736842105d
+			y: 1.4249999999999998d
 		}
 		{
 			dependencies: ["16B5A48DF6C650BF"]
@@ -485,8 +784,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 3.75d
+			x: 10.76644736842105d
+			y: 5.175d
 		}
 		{
 			dependencies: ["48A49276012510D5"]
@@ -511,8 +810,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 0.0d
+			x: 10.76644736842105d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -536,8 +835,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 5.75d
+			x: 16.69243421052631d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -561,8 +860,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 5.75d
+			x: 18.19243421052631d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -586,8 +885,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 5.75d
+			x: 19.69243421052631d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -611,8 +910,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 5.75d
+			x: 21.19243421052631d
+			y: 1.4249999999999998d
 		}
 		{
 			icon: {
@@ -636,8 +935,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 7.0d
+			x: 16.69243421052631d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -661,8 +960,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 7.0d
+			x: 18.19243421052631d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -686,8 +985,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 7.0d
+			x: 19.69243421052631d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -711,8 +1010,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 7.0d
+			x: 21.19243421052631d
+			y: 2.675d
 		}
 		{
 			icon: {
@@ -733,8 +1032,8 @@
 					type: "structure"
 				}
 			]
-			x: 6.75d
-			y: 5.75d
+			x: 16.69243421052631d
+			y: 5.6499999999999995d
 		}
 		{
 			icon: {
@@ -755,8 +1054,8 @@
 					type: "structure"
 				}
 			]
-			x: 8.25d
-			y: 5.75d
+			x: 18.19243421052631d
+			y: 5.6499999999999995d
 		}
 		{
 			icon: {
@@ -777,8 +1076,8 @@
 					type: "structure"
 				}
 			]
-			x: 9.75d
-			y: 5.75d
+			x: 19.69243421052631d
+			y: 5.6499999999999995d
 		}
 		{
 			icon: {
@@ -799,8 +1098,8 @@
 					type: "structure"
 				}
 			]
-			x: 11.25d
-			y: 5.75d
+			x: 21.19243421052631d
+			y: 5.6499999999999995d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -822,8 +1121,8 @@
 					type: "structure"
 				}
 			]
-			x: 6.75d
-			y: 7.0d
+			x: 16.69243421052631d
+			y: 6.8999999999999995d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -845,8 +1144,8 @@
 					type: "structure"
 				}
 			]
-			x: 8.25d
-			y: 7.0d
+			x: 18.19243421052631d
+			y: 6.8999999999999995d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -871,8 +1170,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 9.0d
+			x: 1.088815789473683d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -897,8 +1196,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 9.0d
+			x: 2.588815789473683d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -923,8 +1222,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 9.0d
+			x: 4.088815789473683d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -949,8 +1248,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 9.0d
+			x: 5.588815789473683d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -975,8 +1274,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 10.25d
+			x: 1.088815789473683d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1001,8 +1300,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 10.25d
+			x: 2.588815789473683d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1027,8 +1326,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 10.25d
+			x: 4.088815789473683d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1053,8 +1352,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 10.25d
+			x: 5.588815789473683d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1079,8 +1378,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 11.5d
+			x: 1.088815789473683d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1105,8 +1404,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 11.5d
+			x: 2.588815789473683d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1131,8 +1430,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 11.5d
+			x: 4.088815789473683d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["59B31C2D59053182"]
@@ -1157,8 +1456,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 11.5d
+			x: 5.588815789473683d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["406667A5A682FDC0", "136523592C3D5EA6"]
@@ -1184,8 +1483,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 9.0d
+			x: 8.51644736842105d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1210,8 +1509,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 9.0d
+			x: 10.01644736842105d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1244,8 +1543,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 9.0d
+			x: 11.51644736842105d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1270,8 +1569,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 9.0d
+			x: 13.01644736842105d
+			y: 8.149999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1304,8 +1603,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 10.25d
+			x: 8.51644736842105d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1330,8 +1629,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 10.25d
+			x: 10.01644736842105d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1356,8 +1655,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 10.25d
+			x: 11.51644736842105d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1382,8 +1681,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 10.25d
+			x: 13.01644736842105d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1408,8 +1707,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 11.5d
+			x: 8.51644736842105d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1434,8 +1733,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 11.5d
+			x: 10.01644736842105d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["136523592C3D5EA6"]
@@ -1460,8 +1759,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 11.5d
+			x: 11.51644736842105d
+			y: 10.649999999999999d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1486,8 +1785,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 13.5d
+			x: 16.69243421052631d
+			y: 9.875d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1512,8 +1811,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 13.5d
+			x: 18.19243421052631d
+			y: 9.875d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1538,8 +1837,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 13.5d
+			x: 19.69243421052631d
+			y: 9.875d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1564,8 +1863,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 13.5d
+			x: 21.19243421052631d
+			y: 9.875d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1590,8 +1889,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 14.75d
+			x: 16.69243421052631d
+			y: 11.125d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1616,8 +1915,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: 14.75d
+			x: 18.19243421052631d
+			y: 11.125d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1642,8 +1941,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 14.75d
+			x: 19.69243421052631d
+			y: 11.125d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1668,8 +1967,8 @@
 					type: "item"
 				}
 			]
-			x: 4.5d
-			y: 14.75d
+			x: 21.19243421052631d
+			y: 11.125d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1702,8 +2001,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 13.5d
+			x: 1.0888157894736834d
+			y: 13.625d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1728,8 +2027,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 13.5d
+			x: 2.588815789473683d
+			y: 13.625d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1754,8 +2053,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 13.5d
+			x: 4.088815789473683d
+			y: 13.625d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1780,8 +2079,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 13.5d
+			x: 5.588815789473683d
+			y: 13.625d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1806,8 +2105,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 14.75d
+			x: 1.0888157894736834d
+			y: 14.875d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -1832,8 +2131,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 14.75d
+			x: 2.588815789473683d
+			y: 14.875d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -1858,8 +2157,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 14.75d
+			x: 4.088815789473683d
+			y: 14.875d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -1884,8 +2183,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 14.75d
+			x: 5.588815789473683d
+			y: 14.875d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -1910,8 +2209,8 @@
 					type: "item"
 				}
 			]
-			x: 6.75d
-			y: 16.0d
+			x: 1.0888157894736834d
+			y: 16.125d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -1938,8 +2237,8 @@
 					type: "item"
 				}
 			]
-			x: 8.25d
-			y: 16.0d
+			x: 2.588815789473683d
+			y: 16.125d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -2014,8 +2313,8 @@
 					type: "item"
 				}
 			]
-			x: 9.75d
-			y: 16.0d
+			x: 4.088815789473683d
+			y: 16.125d
 		}
 		{
 			dependencies: ["1387325A67479842"]
@@ -2066,8 +2365,8 @@
 					type: "item"
 				}
 			]
-			x: 11.25d
-			y: 16.0d
+			x: 5.588815789473683d
+			y: 16.125d
 		}
 		{
 			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
@@ -2100,8 +2399,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 16.75d
+			x: 8.51644736842105d
+			y: 13.625d
 		}
 		{
 			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
@@ -2126,8 +2425,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 1.5d
-			y: 16.75d
+			x: 10.01644736842105d
+			y: 13.625d
 		}
 		{
 			dependencies: ["16B5A48DF6C650BF", "2A81B82026B4E027", "3D44DA4437780E5A", "3F53136D01932E44", "5F48BBBFF555640F", "3DCE45B440BC0C47", "5770997A7BB5C91E", "406667A5A682FDC0", "341664D61C149388", "34CDFE739EDE9AC2", "137B9C46E0D3B669", "7B39E501EC5E4C3A", "646E7A0E84D961AD", "05DCBBC8DCD179CA", "3CF9E486375D62FC", "19E784B1F22FA5EB", "48A49276012510D5", "029D9BAC91185C06", "6653826095F81E92", "664441F89B31C553", "24E6A39330F7D358", "2A0DA246780B1BF5", "407FF04FEFF3FA0D", "7459999E3D539D56", "757AAE34495E52D8", "36704BC24C87AFA6", "4E28FBA9DC86C2BF", "116A03D4DBD5BC13", "22B50759BBFC6930", "7855CB356FC4F0C4", "57CAA663924D40DB", "7464EF184734ADC8", "77CFE999DDC1CD1F", "021B8AC36FE348DF", "7F4DEBAD845B00AF", "78C7AF9B584F54C2", "2E6A175491E07839", "3E99AACF764A3BDD", "77E27E25054398CB", "6C3EA6D580E90360", "37C0922345226A3F", "1C04C21C680E1A06", "2257DB4A18B89002", "29A57B6CCC63D309", "635ED9A9E78BE8B7", "18832CBE2BEF60EB", "0F875746F3CBFFEB", "0267960B7009A6FE", "4CF8F6B080B20E08", "63589E2E2A3260DB", "4289909B58FA613E", "4F757E6E858BC616", "4E1285C22D9B557A", "76FE7E46A560896E", "5286CB9C6C2B5647", "4E7C538A50C8C3FA", "2C4F48ED844DF598", "3AD0B30401A0373D", "0DDDA2B953A35A75", "60814DE496F2CF4C", "35F70FD34B5058CB", "21EAD895C66DA735", "7170B2C3E75433EF", "7D451A40DB5881FC", "5F55879B25DA11DC", "2568391D43B68216", "630CD757D7BC9A30", "57BF2DC59C865E95", "24445313BBA8FE2C", "2EFF8718EF32F8A5"]
@@ -2159,8 +2458,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: 16.75d
+			x: 11.51644736842105d
+			y: 13.625d
 		}
 		{
 			dependencies: ["0B93ABA0DB78A8BB", "3A6794A48E2178FB", "0DD883828C10E493", "7CB25754894F15CD", "049B198DE68C29DD", "5F4B4B417FA0EA31"]
@@ -2192,8 +2491,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.5d
-			y: 16.75d
+			x: 13.01644736842105d
+			y: 13.625d
 		}
 	]
 }

@@ -522,7 +522,7 @@
 				# Boost given by item charm_attack_speed
 				# Default: 0.5
 				# Range: 0.0 ~ 2.0
-				boost = 0.5
+				boost = 0.15
 
 			[cyclic.items.charms.torch]
 				# Light level limit for placing torches

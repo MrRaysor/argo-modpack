@@ -50,7 +50,7 @@ hash = "1cb37ba6999e772bb7561b59b2d53a09f6d078898f220157bf256c0863878fc6"
 
 [[files]]
 file = "config/cyclic-common.toml"
-hash = "dbca29df45eb51bf5ab7af5f304b87ad9c9032983148a785208dba1c2c999726"
+hash = "1825dddd137ce69e3bb00e8d53fb03bc1b6b4a6c5cd038e1b4f7969f04b02fd5"
 
 [[files]]
 file = "config/cyclic-loot.toml"
@@ -90,127 +90,127 @@ hash = "21f5729b316f41bcec297dd51d8f50c1bb044fa0a7ac7cdfc54c3ceec8c2747b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/abeilles.snbt"
-hash = "1f2f8c0ea6521f9116eead2ef8c7c380a704ca9a6ac3d95d7d0c5147641b63d2"
+hash = "d88646be112afc12f67cea37bbfca519daa09e43d7f54de3200a5d352d6deaf0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/accessoires.snbt"
-hash = "8eb7c5be090b42c9311d7907dd80ba5ff6e64234a890d781933497c58d0a3b05"
+hash = "45becffa069a2d0c6f057b062bdde95a35fa7e273719632b57f4028db0ab6093"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte1.snbt"
-hash = "b4be92fa6214d622d92ed6b3e17bc6da923e590fbc70ce22fe467fa2d9484855"
+hash = "347e5d50b928f4b589fc93f717ffce462e2b835662fc4b5905b9b9520ad7311f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte2.snbt"
-hash = "e447fd93505b1b0164133230a0a79cc2935190bc9142ac1f81e531e2b9ccc1a0"
+hash = "10bfdb6fae36282b2ca04f8a39a9dd24eb4034d6a10d34e4f2a6cf21119e9e96"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte3.snbt"
-hash = "48f0ea1c5609237f65cb8fc9837bceb94240a5fe85a938aa4d84e1097215a77c"
+hash = "518155755e8c666f1e6ff6a51617e3031945350352e768012648cf663187c752"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte4.snbt"
-hash = "a1d357c010c46400dd868c2c1cda361d78b62805ec26a6ac0ccfd41351f233a9"
+hash = "0b6bebdada11c619884d29c70347287e501b0bcd4457dd7016589015abe73c44"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte5.snbt"
-hash = "dc79ebb0f142337ede2d5051709f783fe4575c09a47a9d009ec182bd928705e5"
+hash = "c28fa1c4e9056767c05477acd8a332be58f9b1e91def53145ca9b32a2445b45b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte6.snbt"
-hash = "013bacf15e32e371f57c6e055da8b2fdae4e355a41f67ab7d60897f5e063b6f0"
+hash = "98d7cbcaa5c9687fc70629db6f226dbc2fc7a7801bba82bf2d89c2702c2c61b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animaux.snbt"
-hash = "c9152c9db9c46ed311a1c9617370da7aa7093de2fe5bf115fa898a3bfa23f5d9"
+hash = "6ac688190cd2c4495c4571f2b8d685d42332c687b7be6689917686335eaa55ae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "e4f8c594104a6b6292a6674d374a5b7d2683e4b484194dba87f2cefab2f5fe1f"
+hash = "c61e774f4d964539a6b7a1a8ba4b06909c2dd5e04662460e36d4482e581ab8a1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/compagnons.snbt"
-hash = "55b591d99970ef0b15b54c4402ab42c40ffd8a2c7b7eea5d0047ebeaf3a7bfc1"
+hash = "1f7a3c67d5ac03bd2863c39bb811ea2b994fed5c3a876e8d8e259b934ab725f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "ab696ebf598d549282cad4f64a4f88f626ce104863c71809e7cb69180cd2942f"
+hash = "406f2f95893cd1d71a2e80493466a0bede35f389b23ace3baf584e87cb8afec5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "7e4d42dcca4aed234384be06e86b71b65b151bd817a2923499321bbd5d9ced48"
+hash = "ff7cd50fcdde016372b8680621cfc1607a19809f9d91ed639094acb8f6815943"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/divinerpg.snbt"
-hash = "eda3e85df5de39bf241c8f002a1042ab9d7e9c0b4a3069c32ef081a43db014f8"
+hash = "5903de312d3be03950b2770ffc37026c987e5338301a1488ada16fcddd76977a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons.snbt"
-hash = "de51d5e1addd18a442913e2be9e8900209737db5f90751373c5c9c10e29cf510"
+hash = "0d82aee7bcbaea85787f364befb3a3e5873de414ebd34893bb854ad029e592da"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchantement.snbt"
-hash = "00a96d23e1eb7ff05dea33e96c2ac1b63af17ab30f481677d46207e6577e95a3"
+hash = "9a1078d9304f3cf041e2f924d5ed62d1a7396856682930958ca53a137184e4a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energie.snbt"
-hash = "a0eb68b9529c7f1a08f9e7097e1ed199b2d20ab8468f63bd9273553fa21a4198"
+hash = "c77cae7aa94865593e660ed7d5812ddcd0a2a5cd8140845797bc65f02fd97d6f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "e486c231df91edb3d195ac2a29535b87f0a4b5e8f85dad86a2c5fe5105f06827"
+hash = "d9d9c89a27c16682396d28d81e7bb98b9a40a3114692976cec5e5c2c2fe9a80d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendes.snbt"
-hash = "271ad7bfba5ed41b054d1641695a76c93ae13b379c8639bbd84cc7e785577f1b"
+hash = "e38f2f7dcf4d619f2a915fa361c26f3072974ff613c911c1fa46a76a0866acba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mahou.snbt"
-hash = "0eee6d79ea378a5a0b8e008eebec7a0f23df6e6fb7499226341b08051e836486"
+hash = "13d1052c56cce6febd52a2acc79fa54aca1f6986ff1d1db6bb46231ff81ebe70"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "368948d632bcac548cf1bf1f3eeacc2cded356bad1efa7b4f38a17c26faf6416"
+hash = "a630de7e0ca066ff0d51fbb9d6ab96e3a5db89ec15ddb9e67d169543afc19e86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mers.snbt"
-hash = "73bdc98d345865601e30da3e669d43232ee39099d15cfdb3855f3dbd99f90edd"
+hash = "34a9b9135d7b5b242eaa6056a563cc60554ca90f543760cbec3f8b1de4531e92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecolonies.snbt"
-hash = "eb26b20c057037556db5bdb63dd214082936ad50aea7f628abd668cb423a13b0"
+hash = "955d32f80b44f82a30379b7985eb7f8a407fad6c92bc99b2b537f64b05f60de9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical.snbt"
-hash = "e9a85f493ee3228977afcf9cfd2be0410c277ee3c667e6f70832bda0e32f8e36"
+hash = "e0bddbd6f65efb23cabf2dc0169ae030d372d70e6113283d771e460e2be76944"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oeuvre.snbt"
-hash = "133a7163a06598e5bb0c2ca2580b9d1be8ad75c327ffeea1dee8132a7a2a4efd"
+hash = "0d5fee32fd3d5ec60880dd7121877f4b407b5ca4d24427c04f02ba9f1ebd4826"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "a815952b3f566448462ec872129b200d041dabc0373f7365e9c6762f23f61fae"
+hash = "82b13506654511c25fbe41bf2e40ed0eb4bf8e291fdfe7dc32ba07f109273aac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/outils.snbt"
-hash = "56e197d60f20cd9456c367315f98fb70b92a855e14b74da4feb7ac73f5ccb243"
+hash = "1ac130bd084d599376e833fcec1073b9039fb66d5f25830761dd01dbf73ba83a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/portails.snbt"
-hash = "b93ba93fb941db4fe003b54f4d266043ce0623d2096c51878ef21f23ea5f9d8a"
+hash = "c68cbfabb40a9d51059823dbdf7e252aed387daecedbee4e74278bf8a17ebc52"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sift.snbt"
-hash = "42806e2feccb8f7e62b67c13ebcdf9aeb0680983baf7854bde279373c0b80b10"
+hash = "df1a5952c882efc8419f5076d1a61425d01d7a1ddd6986f0176fdb78f642d577"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stockage.snbt"
-hash = "1d944adff29eeb464bcd5d151f85baf862dc877690d19d45b1e30cd489bb9a16"
+hash = "f931acd5215cebb6249d4107057ee1c03de5c1f77b2b40a21cb4c5bf90c51ec3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trophees.snbt"
-hash = "b68c693d7921f731c773d4bf2518124d0a02d3745cdb247d6a007f02991d2965"
+hash = "3c4d25bab9e46a8c75339ed2a4a6a71e92a6c9d5137e1efa2bd0b32defbdc825"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -218,11 +218,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4640be46f59490490678d3fb2a3b92c668f6bb66ff886ce0cb60b3a33e03218d"
+hash = "f958a3c5ca6ca60f539e2f8e999fa40a3cba266ef301aae26238a2e9c89034e7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "4640be46f59490490678d3fb2a3b92c668f6bb66ff886ce0cb60b3a33e03218d"
+hash = "f958a3c5ca6ca60f539e2f8e999fa40a3cba266ef301aae26238a2e9c89034e7"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -471,6 +471,418 @@ hash = "dbb785d9adb542961afec9af92078ccee381abfbcd4dd83f22f52f4b9db5ce16"
 [[files]]
 file = "kubejs/assets/argo/textures/item/plaque_eternium.png"
 hash = "1aa8dd0df74941be94f4b41570eee73486d798a7144eb1bb72f95e434c8f122b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_100x10.png"
+hash = "b84e1437a216277744e22d1646221e11cff32f2e2c4587f4c8bf00a49b4ffec0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_104x10.png"
+hash = "6d575487b0d50eaeae62239a13a191b87d23ad0c045cf1743d46cbab7e2abd98"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_108x10.png"
+hash = "a5484aac57efc58a0d2f622bd46a03eb82f9929e76aa20fa34a78ce2f42720e4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_112x10.png"
+hash = "63a30d0c3359d8f3cfe6a4ec8f8c1181be1f2f44cec549e5e7294e3910427d0f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_116x10.png"
+hash = "fdbd552acabcf2c81ce4da9ee8751baa7eb36e286ce17a49b9de651e6765fce5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_120x10.png"
+hash = "070b2e722253f027b34f1c2e911f511ff6fa1be4a90ec2882dc6bb7e8ced1c50"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_124x10.png"
+hash = "7f62fcdb9eff40db3b7d7340cabd34137159d3049794064224d0e46144e2047d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_128x10.png"
+hash = "c9250b310130f9c5e1ff569e86d730e5050b616e8010ce906d371f6f646e73c0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_132x10.png"
+hash = "17ef0bb28d8a4e910ba125e5e1479cf1f60bd2e1b8a78de4fdf29d131fe08d07"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_136x10.png"
+hash = "04bf47b15c9101f3235c80957ff598c8529396ba25e9168efcfa04eb0617d3cd"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_140x10.png"
+hash = "4f287658d275e833ab3dba22bbc3a43edc09bffd9e7f934814b85967ae3b2d1d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_144x10.png"
+hash = "321f8f2c31756335bf225ac163c8b824b0f7842d6fae775c05739b0af6f9c03f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_152x10.png"
+hash = "c1ebe11d31167ec4952d4a5350e62ae009f1f7884c751232f8b93fa09e3ee57e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_164x10.png"
+hash = "e1430773fd0c5fe8b75ac51f910d8df608ade729df098baf69060ca987e7eed6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_168x10.png"
+hash = "8a9dbe4bf79fc21784501baf7c79769fb1365cf65b4c0e0407d99ab85b414493"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_172x10.png"
+hash = "f1987803b2b76ac8fdfffd4acd6d7a65c484f462ddad3dd93221cdddb855224f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_176x10.png"
+hash = "813535d3c5e2cdca5b132cac46d387bc8a9f6df8f911e920b93d28ebf564012a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_200x10.png"
+hash = "8d065962f1a9e281260357e87f0dbc77dd03c4f146bdb24b6750aa9c5fb7ce6e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_224x10.png"
+hash = "adf9e0fe68975d4424d365fe100013b37a396328a4920abd594ff40c2394f095"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_272x10.png"
+hash = "b47df48a5f296d16a231b45ab6333804162834d7318bdbba67d0a0b28d308fc4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_80x10.png"
+hash = "27096884801c08ff161a6707862bdb1639c9d6e6063c1cae11931c79fbbe7304"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_100x72.png"
+hash = "9be52344f465ab139c2b72425a467cfe7a06abd46b2bbe2158ac57434352c2a0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_100x92.png"
+hash = "d979af9c72f350efe85a1a2ed372471600f98389aa4cef30c3daa6a46de82d8c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x100.png"
+hash = "c6054b408dfebecec15a0bac64cbb8af07278211146a35dd88352225094517b1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x112.png"
+hash = "043b6d776954ca995b74a1bc3bde59ab5084e8c701607f9a5548d5c0cb31277d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x132.png"
+hash = "93b1ca6c0c00e7821d20faca8b2d3d3dd036ef601142ea840b3c4fdeaeac7bd0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x172.png"
+hash = "4dfff53dafd044b2b6ca230cd35fcba59111982935175fd19972b81be1057f6f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x32.png"
+hash = "4ab14e158a199076be089a6e3537f67f8ca4305c2da2f849a793ca7e94aa3904"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x52.png"
+hash = "6e471edce0f320bf6099988514bbbb8fdeecc8d44bd69ef8e518d8493f3fa19d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x72.png"
+hash = "59cc957e68603fca7851724822b96035054a17be986b751656a1d0db92b35b9f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x92.png"
+hash = "b02d33be2b3df202f2396c7f3f2d136eedba8e8912e5b4b751905e1cd6fb6821"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x112.png"
+hash = "ac0c04086156f849e320aa72d35c91f04c476308291022965e71bf294a3e3132"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x32.png"
+hash = "915ccc9f8b03c1d766456b2ef72526fcf5768ea447fe8b07d0fffe7b465e5590"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x52.png"
+hash = "433c6d44d936e50c6f1da64ee711ed4585dab67db71e1a26d23678d50aa67933"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x72.png"
+hash = "82c8b5ff6a756cba9d816e03dee0c90c406e7368545ee67e86a19355ab680502"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x80.png"
+hash = "4e8759714cbbdd20625463af6db10b1914541cc2e5b341493c8cf9d8bb8fc724"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_108x92.png"
+hash = "c3d31147927390e95dd7da36bb0924d15a15178c2c93da3107b7765ce77a57f8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_112x52.png"
+hash = "39230c2a9455d032398618399149d5238c80bb744e2e2c0fbb111865b9bfe65e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_112x92.png"
+hash = "661e7a931735eaea5ef385d1e89067742195a0b6adf5b6b44aec5a64b35ed4b6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_116x132.png"
+hash = "f44607516eae87b5b575d04f1fa5a0519636d7afbeb462e5bf12f389a123a3b7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_116x172.png"
+hash = "b93b2323c69cafbd9ceb6c5c047a54c7f2507c50a49a7a96cd96dac34ffc40dc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_116x52.png"
+hash = "447fa3bedb5b368052b883fede613e0fd8652aa51f1f251edf01ae73fa2c8828"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_116x72.png"
+hash = "b63a9013d3275e46d31af94bb6bf68d148928229bcbc4b7f9c9c8f880cf22570"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_116x92.png"
+hash = "df4b28bfb35a1622de6443396cce77ab2081949bb8d5275d3dd93f19dee56378"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_120x32.png"
+hash = "ac41d4744f3a2519b46d19bf6c084b65bf336858ee654094c421dc01d4becbbb"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_120x52.png"
+hash = "45750669fca79d9ebb36f2dc0020913f8c42db87d716914ae25ea849a7d514a5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_120x72.png"
+hash = "c6769ad1e943994aea56e423ce58a9cf4a3acf37228e846bc92864190bcff917"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_120x92.png"
+hash = "bfbbc8ae3435b1d804723155d2ad4e28e4071b959b7a946bad5b5c0f8f227314"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_124x192.png"
+hash = "b4f0429443842eec23c9b3daef0e7a3aea8d120affe3308f6c951177fe0a4384"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_124x92.png"
+hash = "7b40f4fe03693c0c64e6c1bd5cad467f4d7fd22aa198da32a3333f223cfb61f9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x112.png"
+hash = "7c7614dc0f1e11407d0c20b1450c6f0677a29c5bc4cc83228e56c9ba65fe9e1b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x132.png"
+hash = "541dd3c756d97672bc042928dff415a29209c9e01cbcca23d747b5446fff380e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x172.png"
+hash = "e9dd8347483aa80454e1c3e10e943a83a04157925cffe2667145f57c63b28878"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x192.png"
+hash = "05b97433f216c4a46a5358da2f0ff71a7c2f5e86f9d5e8157c644cc55ca41ea5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x52.png"
+hash = "8cf93e2631d49fc85e279dc42553990037749168fd8bd9dbafd3e9583234c3a5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x72.png"
+hash = "9329ba57b205305b95a734ec886c934de9cfcb9b2dfeff4d68cdb2bf7cca5a61"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x92.png"
+hash = "99c3006d9d26c2cf99ab9a5b4ea74eaf036f4f0137a5697d8aba531fb65c4912"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_132x52.png"
+hash = "8bc73213a5dcdc3205ebf4bb090c01f06ac537f84ae346059acb785f9a44b493"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_136x112.png"
+hash = "35df2241d5f2a2d8346d0ac5bc805efb590c2c6c54e5d9693d6ed73c204fd7a0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_136x132.png"
+hash = "3b567fe01fddc1439902780901118d9b6108cf2a620f204efc97b18bab6aae3d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_136x52.png"
+hash = "94a9a8204ee12f99eb7d2c8e0ca7f63584a3e15cdbbc1f1361ee894904ca8fb6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_136x80.png"
+hash = "7f6f6eff6341a3f3a09ded595e406b5cf24e734e1c20ed2666371c027ac5ead6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_136x92.png"
+hash = "c0d578b97c3b3a22d67eb611e9a74f85185af184ac35ec5e3f37d4def3288d62"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x100.png"
+hash = "bcddf5db24c49a9d1c2c945584294712906d1293bfffb39a20b4a6eaa322d6a8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x232.png"
+hash = "f166d3b447cf23a3bb00522555fef3e821660beadf1be737341a1f3b432edd98"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x32.png"
+hash = "f1b4270d36111f5b5163c00187b7c8b3e73d97d44d8c59a1fc7ac891b978f6c6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x52.png"
+hash = "3d1a10e6705fee8dc7e407c381a809ea4750342027209ff14f103de6a1efd673"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x72.png"
+hash = "3d1c98ed098a4d72bf6c869301989b6caa0933defe84cabd49f7ddb0e7f80714"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_140x92.png"
+hash = "307610ad45a6539dd273f278525ea95794085e5822aafa628c2013357ce904f1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_144x112.png"
+hash = "50521427bed427024a8933abab42ff308a1dc9c029402e6abe708e5c94bb357e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_144x92.png"
+hash = "11617c74ca4fb29462013143b07e42f5a2fce82ad57c5f35bced2a36e2cbec68"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_152x112.png"
+hash = "11350fb508ce3cd9eca2a1ba6f343ee4871dfb03ab0f7b0e4ca62d05a08ef13e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_152x152.png"
+hash = "e68852a24cc8cacb0fe59dc50d095fc37fe5496fbe372d615bfddaf38303ebf8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_152x52.png"
+hash = "31a4326e9dab21e7633a3b37b9b27d45c120513bf6548b89c67f117e0250cc0f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_152x72.png"
+hash = "033a8c65ee43b55ad5c97453b90130bf3c14974279e7bc9c977478b53ae44e72"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_152x92.png"
+hash = "3c7ea945c05218066677c492c63c9b8527cea3a11773e46a3fb3ba286f161f43"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_164x132.png"
+hash = "49b7781166b6dfade3a2d9d7264bafa24d21c84bd9b456fe174469093489d7cb"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_164x40.png"
+hash = "87b0b60fd478957718ffb7ee0dc8272c6fc041ca0e53f0bab9a0aa5a0563c373"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_164x72.png"
+hash = "c246a3f6e56f7589f4b1992091b7bedb7816f8c8e0b7e2d6ef7eccc3cef38686"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_168x52.png"
+hash = "133170bd638db1c307ef6addc22bb94fd6f7864c08f4fe4dd1be71251dc0b492"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x108.png"
+hash = "26030e9550e180628d2b3a91cd3a805f4a654373cbdc7f605fcb7732c7c01fab"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x112.png"
+hash = "8da41ab01f9a6fd9f0551c0c46f0c8d2e624e49897642dff54da4e23936ebd78"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x208.png"
+hash = "20f4ad21461d237785902fcd21f0defbe932c7ff7b57942480788b2f449f3757"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x32.png"
+hash = "15fd8111e7acfe6d863ac8231c6c1bdec8b3a9a944bd655fd1451a28a3bdbcff"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x44.png"
+hash = "010212834ee499cce0490916787e342478199a518b10f7bdb4368aa03ca30aaa"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x72.png"
+hash = "a35ae7bb748329c20d154431463baf25c72ccb8a160016843bbbe2b6705d2b96"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_172x80.png"
+hash = "26333c55ffc1713d5a0fd690c760cf4b54b01c70070a07c54307161964e0ae6b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_176x52.png"
+hash = "5d6537b24a40ca533d44e6d2fbb95909f7101a1e6628c88a0759eb0a63e08dd5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_176x72.png"
+hash = "e13ed5b77d77564a5899150992c6238090d5db828651636708f0abe8784bb333"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_200x52.png"
+hash = "74d9b76b1c0d0e1af738ec94e5c1ef5e8feb75724947227ea7813f7a629ae294"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_200x72.png"
+hash = "56c8b2f626647fa9848e23078da1994a61ac5e8ea454887e2bd672c8aff868e0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_212x40.png"
+hash = "20a10cbe8f52c32b646109d349501be6b92fc4390162d58e1d8283c5905f35dc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_224x32.png"
+hash = "90defe6a5d3e7c8c4f90d21c2a922eacc80d385631f4ead04a7f7e56cd657241"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_224x72.png"
+hash = "ea958a7949d838e186eaeda33394bd0e3c8da41d2159b956d9b307c728161b9e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_272x144.png"
+hash = "a1db5244d317c312b54400802c2ae2ee2dd69c160fbd8e1c85193a86da142751"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_272x52.png"
+hash = "84238ca75d4c3be88c29f12ff9d74ea4380471dc9a5c2ac0029e23ba453b4165"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x112.png"
+hash = "5eab2950ee7b88faa215da745855c45c70061760d064d8a31d865746a8c8f090"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x132.png"
+hash = "5d9a9472fcf6295c6f89c491cf29493d994ec4399680b954df7bba8b820fe2a1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x152.png"
+hash = "a7522c701482f05de0894df1c51bfe11f49187aa3a85a0167cd6ab363f0a433d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x32.png"
+hash = "8bfada123ff80305f09e2cbae5f2bf59de4d2015f0398d26834b89e0b935b290"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x72.png"
+hash = "c68a533fd24c997bc494286bd642dd4b0524e60eab18803266dc9f4159802a1d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_80x92.png"
+hash = "1c9cf19ce44e052be29112cea34d9a2130d9122ff9bc03888836c47adbd57eb9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/rond_124x124.png"
+hash = "441dff311ad6083d88e8240d0a888b8a61afe398f5011392e0335f9f42a16b58"
 
 [[files]]
 file = "kubejs/assets/argo_effets/lang/en_us.json"
@@ -2505,6 +2917,10 @@ file = "kubejs/server_scripts/accessoires.js"
 hash = "1812519585626bc7d5e4a41348c40a9850fab000cf2061be12b78e4fcc41ec8b"
 
 [[files]]
+file = "kubejs/server_scripts/accessoires_reglages.js"
+hash = "47edcad0bf99b2284825ae7097e2253f6d19c302b2d219ad562fadea7dad9b33"
+
+[[files]]
 file = "kubejs/server_scripts/actes.js"
 hash = "e4b845cd4ff5bc443da0a680a7c5144f05cee6e609db0e18a719f8f8998465fd"
 
@@ -2698,7 +3114,7 @@ hash = "0d7cdbb2a3b1c6538bb25fe5d51aaa90c7d02e4c396946b5ad4bab8cd37aece9"
 
 [[files]]
 file = "kubejs/server_scripts/mahou.js"
-hash = "e0d65c66ea0b69ef699d3c003c096f12462c2a27dfbe3e72bf834f5a38133c5d"
+hash = "b273eba6cc7d7532916781d8bd3ce0712c392af0e74dca7d8cb1c81cff904cb0"
 
 [[files]]
 file = "kubejs/server_scripts/mekanism_sans_qio.js"
@@ -2766,7 +3182,7 @@ hash = "09ff7c20f25936ace436ed6bfd95bc1850ec285282a32d67a1c3c231e447cec6"
 
 [[files]]
 file = "kubejs/server_scripts/sauvetages.js"
-hash = "c38f236d5fc90f24cdc9190fa31fe908f9b569c36253d6b0e3cf046e50a294c8"
+hash = "07a1b0274eaabef911861cca74d0584b1d9c107691b961cd8b3eacd4db46e287"
 
 [[files]]
 file = "kubejs/server_scripts/sceaux_l2hostility.js"

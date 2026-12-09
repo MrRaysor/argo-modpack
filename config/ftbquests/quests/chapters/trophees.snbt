@@ -7,6 +7,74 @@
 		id: "lootr:trophy"
 	}
 	id: "20723700D8375A7A"
+	images: [
+		{
+			alpha: 255
+			color: 13208122
+			corner: false
+			dev: false
+			height: 3.25d
+			id: "55576CF47EA168E7"
+			image: "argo:textures/quetes/cadre_272x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 17.0d
+			x: 8.45d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 13208122
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "6AC9C737F4ACE80E"
+			image: "argo:textures/quetes/bandeau_272x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 17.0d
+			x: 8.45d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 13208122
+			corner: false
+			dev: false
+			height: 9.0d
+			id: "59DA58C544759799"
+			image: "argo:textures/quetes/cadre_272x144.png"
+			order: -2
+			rotation: 0.0d
+			width: 17.0d
+			x: 8.45d
+			y: 9.149999999999999d
+		}
+		{
+			alpha: 255
+			color: 13208122
+			corner: false
+			dev: false
+			height: 0.6d
+			id: "2107D53BAB02B03D"
+			image: "argo:textures/quetes/bandeau_272x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 17.0d
+			x: 8.45d
+			y: 4.474999999999999d
+		}
+	]
 	order_index: 8
 	quest_links: [ ]
 	quests: [
@@ -25,8 +93,8 @@
 			]
 			shape: "hexagon"
 			tasks: [ ]
-			x: 0.0d
-			y: 0.625d
+			x: 0.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["35F32F8029E0D84D"]
@@ -57,8 +125,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 0.0d
+			x: 2.45d
+			y: 1.4249999999999998d
 		}
 		{
 			dependencies: ["31C05849ECF480AA"]
@@ -92,8 +160,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 0.625d
+			x: 3.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["0F31364CA5DA1D28"]
@@ -135,8 +203,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.5d
-			y: 0.625d
+			x: 5.45d
+			y: 2.05d
 		}
 		{
 			dependencies: ["33F7FF8160063B2C"]
@@ -170,8 +238,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: 0.625d
+			x: 6.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["5B0036CA232129FF"]
@@ -205,8 +273,8 @@
 					type: "advancement"
 				}
 			]
-			x: 7.5d
-			y: 0.625d
+			x: 8.45d
+			y: 2.05d
 		}
 		{
 			dependencies: ["359148849F8BABB9"]
@@ -240,8 +308,8 @@
 					type: "advancement"
 				}
 			]
-			x: 9.0d
-			y: 0.625d
+			x: 9.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["34BA214F3F78070D"]
@@ -275,8 +343,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.5d
-			y: 0.625d
+			x: 11.45d
+			y: 2.05d
 		}
 		{
 			dependencies: ["6086452206325582"]
@@ -310,8 +378,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 0.625d
+			x: 12.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["7C2991468D40901E"]
@@ -346,8 +414,8 @@
 					type: "advancement"
 				}
 			]
-			x: 13.5d
-			y: 0.625d
+			x: 14.45d
+			y: 2.05d
 		}
 		{
 			dependencies: ["2449F02A797F7448"]
@@ -382,8 +450,8 @@
 					type: "advancement"
 				}
 			]
-			x: 15.0d
-			y: 0.625d
+			x: 15.95d
+			y: 2.05d
 		}
 		{
 			dependencies: ["35F32F8029E0D84D"]
@@ -408,8 +476,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 1.25d
+			x: 2.45d
+			y: 2.675d
 		}
 		{
 			dependencies: ["35F32F8029E0D84D"]
@@ -434,8 +502,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 6.375d
+			x: 6.699999999999999d
+			y: 9.274999999999999d
 		}
 		{
 			dependencies: ["4B5D9742C9421210"]
@@ -461,6 +529,8 @@
 					type: "item"
 				}
 			]
+			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
 					entity: "mutantmonsters:mutant_zombie"
@@ -469,8 +539,8 @@
 					value: 1L
 				}
 			]
-			x: 1.5d
-			y: 3.875d
+			x: 8.45d
+			y: 5.899999999999999d
 		}
 		{
 			dependencies: ["4B5D9742C9421210"]
@@ -496,6 +566,8 @@
 					type: "item"
 				}
 			]
+			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
 					entity: "mutantmonsters:mutant_skeleton"
@@ -504,8 +576,8 @@
 					value: 1L
 				}
 			]
-			x: 1.5d
-			y: 5.125d
+			x: 8.45d
+			y: 7.649999999999999d
 		}
 		{
 			dependencies: ["4B5D9742C9421210"]
@@ -531,6 +603,8 @@
 					type: "item"
 				}
 			]
+			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
 					entity: "mutantmonsters:mutant_creeper"
@@ -539,8 +613,8 @@
 					value: 1L
 				}
 			]
-			x: 1.5d
-			y: 7.625d
+			x: 8.45d
+			y: 11.149999999999999d
 		}
 		{
 			dependencies: ["4B5D9742C9421210"]
@@ -566,6 +640,8 @@
 					type: "item"
 				}
 			]
+			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
 					entity: "mutantmonsters:mutant_enderman"
@@ -574,8 +650,8 @@
 					value: 1L
 				}
 			]
-			x: 1.5d
-			y: 6.375d
+			x: 8.45d
+			y: 9.399999999999999d
 		}
 		{
 			dependencies: ["5BB61D49605050EF", "533BD9CA39E058DE", "361CB131238ADEC1", "5A8C6B876121067F"]
@@ -605,8 +681,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 3.0d
-			y: 5.75d
+			x: 10.2d
+			y: 8.649999999999999d
 		}
 		{
 			dependencies: ["4B5D9742C9421210", "59B31C2D59053182"]
@@ -631,8 +707,8 @@
 					type: "advancement"
 				}
 			]
-			x: 1.5d
-			y: 8.875d
+			x: 8.45d
+			y: 12.649999999999999d
 		}
 		{
 			dependencies: ["361CB131238ADEC1"]
@@ -657,8 +733,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 7.0d
+			x: 10.2d
+			y: 9.899999999999999d
 		}
 		{
 			dependencies: ["0B3C9E99A10301F5"]
@@ -683,8 +759,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 8.25d
+			x: 10.2d
+			y: 11.149999999999999d
 		}
 		{
 			dependencies: ["0B3C9E99A10301F5"]
@@ -709,8 +785,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 9.5d
+			x: 10.2d
+			y: 12.399999999999999d
 		}
 		{
 			dependencies: ["5BB61D49605050EF"]
@@ -735,8 +811,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 3.25d
+			x: 10.2d
+			y: 6.149999999999999d
 		}
 		{
 			dependencies: ["533BD9CA39E058DE"]
@@ -761,8 +837,8 @@
 					type: "advancement"
 				}
 			]
-			x: 3.0d
-			y: 4.5d
+			x: 10.2d
+			y: 7.399999999999999d
 		}
 	]
 }

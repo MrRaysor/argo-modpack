@@ -15,7 +15,13 @@
 //   - Slime et Enderman d'Inventory Pets (coup mortel ramené à 0, puis soin, ou vie à 0,5 et téléportation) : mis de côté
 //     le temps du coup ;
 //   - prière de protection de Tombstone (Ankh of Prayer) : protection suspendue le temps du coup ;
-//   - Death Collection Eyes (Mahou Tsukai) : l'effet se dissipe pendant la recharge.
+//   - Death Collection Eyes (Mahou Tsukai) : l'effet se dissipe pendant la recharge ; la collection de morts elle-même
+//     (usages gardés sur le joueur, IMahou.getDeathCollectionUsesLeft : vie rendue par setHealth, sans l'effet) est mise
+//     à zéro le temps du coup mortel, pendant la recharge et en tout combat de boss (mahou.js, point 7), puis rendue
+//     (2026-12-09 : 13 sauvetages non refusés contre Ignis, chacun repris aussitôt par soins_combat.js : coups à répétition) ;
+//   - Charm of the Void et Ultimate Charm (Cyclic : téléportation au sommet du monde 40 blocs sous son bas) : mis de côté
+//     dès 20 blocs sous le bas du monde pendant la recharge, rendus en remontant ou à la mort (décision du 2026-12-09) ;
+//     un joueur remonté d'un coup du vide avec l'un d'eux a été sauvé.
 // Exceptés : Hardcore Revival (mise à terre, relevé par un coéquipier : règle de coopération du pack) ; Voodoo Poppet
 // (retiré de tout inventaire par tombstone_allege.js).
 // Détection : un joueur tombé à 0 de vie (ou dont le coup mortel a été annulé par le Slime ou la prière) et vivant à la
@@ -40,6 +46,8 @@ const ARGO_SV_DE_COTE_MORT = ['reliquary:phoenix_down', 'reliquary:angelheart_vi
   'the_bumblezone:essence_continuity']
 const ARGO_SV_DE_COTE_COUP = ['inventorypets:pet_slime', 'inventorypets:pet_enderman']
 const ARGO_SV_RECHARGES_OBJETS = ['artifacts:chorus_totem', 'the_bumblezone:essence_continuity', 'minecraft:totem_of_undying']
+const ARGO_SV_VIDE = ['cyclic:charm_void', 'cyclic:charm_ultimate']   // sauvent du vide (Cyclic, CharmBase.tryVoidTick)
+const ARGO_SV_VIDE_MARGE = 20   // blocs sous le bas du monde : Cyclic sauve à 40, mis de côté avant
 const ARGO_SV_MAHOU = 'mahoutsukai:death_collection_eyes'
 const ARGO_SV_MAHOU_ACTIF = Platform.isLoaded('mahoutsukai')
 
@@ -57,6 +65,7 @@ const ArgoSVArsTotem = ArgoSVArsPerk ? argoSVClasse('com.hollingsworth.arsnouvea
 const ArgoSVArsDonnees = ArgoSVArsPerk ? argoSVClasse('com.hollingsworth.arsnouveau.setup.registry.DataComponentRegistry') : null
 const ArgoSVCataclysm = Platform.isLoaded('cataclysm') ? argoSVClasse('com.github.L_Ender.cataclysm.init.ModEffect') : null
 const ArgoSVCurios = Platform.isLoaded('curios') ? argoSVClasse('top.theillusivec4.curios.api.CuriosApi') : null
+const ArgoSVMahouUtils = ARGO_SV_MAHOU_ACTIF ? argoSVClasse('stepsword.mahoutsukai.util.Utils') : null
 
 let argoSVDernier = {}     // uuid -> temps du monde du dernier sauvetage (-1 : aucun), copie de server.persistentData
 let argoSVCombat = {}      // uuid -> sauvetage déjà pris dans le combat de boss en cours
@@ -69,6 +78,8 @@ let argoSVObjetsRecharge = null
 let argoSVCharme = null    // CharmUtil de Cyclic, lu à la première mort
 let argoSVPierre = null
 let argoSVFuites = 0
+let argoSVChute = {}       // uuid -> { y, mis } : sous le bas du monde (hauteur au tick précédent, charmes mis de côté)
+let argoSVVideErreur = false
 
 const argoSVHorloge = joueur => Number(joueur.level.getLevelData().getGameTime())
 
@@ -254,6 +265,10 @@ const argoSVDefaire = (joueur, dernier) => {
     try {
       if (l.ars) argoSVArsBasculer(joueur, true)
       if (l.cursium && ArgoSVCataclysm) joueur.removeEffect(ArgoSVCataclysm.EFFECTGHOST_SICKNESS)
+      if (l.mahou && ArgoSVMahouUtils) {
+        let m = ArgoSVMahouUtils.getPlayerMahou(joueur)
+        if (m) m.setDeathCollectionUsesLeft(Number(m.getDeathCollectionUsesLeft()) + l.mahou)
+      }
       if (l.protection && ArgoSVProtection) {
         if (joueur.isAlive() && Number(joueur.getHealth()) > 0) ArgoSVProtection.setActive(joueur, true)
         else if (!dernier) argoSVLeviers[cle] = { protection: true }   // mourant : au tick suivant, s'il vit encore
@@ -400,6 +415,7 @@ NativeEvents.onEvent(ArgoSVPriorite.LOWEST, ArgoSVApres, event => {
     if (avant) argoSVIssue(j, avant)   // un second coup mortel dans le même tick : le premier a été survécu
     let refuse = argoSVRefuse(j)
     argoSVLetal[cle] = { refuse: refuse }
+    if (refuse || argoSVEnCombat(j)) argoSVMahouSuspendre(j)
     if (refuse) {
       argoSVAppliquerRecharges(j)
       argoSVDissiper(j)
@@ -412,6 +428,23 @@ NativeEvents.onEvent(ArgoSVPriorite.LOWEST, ArgoSVApres, event => {
     console.error('sauvetages (coup mortel) : ' + err)
   }
 })
+
+// Collection de morts de Mahou Tsukai : usages mis à zéro le temps du coup mortel (rendus par argoSVDefaire)
+const argoSVMahouSuspendre = joueur => {
+  if (!ArgoSVMahouUtils) return
+  let m = ArgoSVMahouUtils.getPlayerMahou(joueur)
+  if (!m) return
+  let usages = Number(m.getDeathCollectionUsesLeft())
+  if (!(usages > 0)) return
+  m.setDeathCollectionUsesLeft(0)
+  let cle = String(joueur.uuid)
+  let l = argoSVLeviers[cle] || {}
+  l.mahou = (l.mahou || 0) + usages
+  argoSVLeviers[cle] = l
+  argoSVPrevoirDefaire(joueur)
+  joueur.tell(Text.red((argoSVEnCombat(joueur) && !(argoSVReste(joueur) > 0) ? 'Face à un boss'
+    : argoSVMotif(joueur)) + ' : la collection de morts reste sans effet.'))
+}
 
 // Issue d'un coup mortel survécu : sauvetage noté, ou fuite écrite au journal s'il devait être refusé
 const argoSVIssue = (joueur, marque) => {
@@ -501,9 +534,50 @@ NativeEvents.onEvent(ArgoSVPriorite.LOW, ArgoSVMort, event => {
   }
 })
 
-// Fin du tick : coups mortels survécus (sauvetage) ; chaque seconde : recharges d'objet, Death Collection Eyes, fin de combat
+// Charmes du vide de Cyclic : mis de côté pendant la recharge dès 20 blocs sous le bas du monde ; un joueur remonté d'un
+// coup depuis 35 blocs sous ce bas, vivant et porteur d'un de ces charmes, a été sauvé (la recharge commence)
+const argoSVTientVide = joueur => {
+  if (argoSVPorte(joueur, ARGO_SV_VIDE)) return true
+  let cur = argoSVCuriosDe(joueur)
+  if (!cur) return false
+  for (let i = 0; i < cur.getSlots(); i++) {
+    if (ARGO_SV_VIDE.indexOf(String(cur.getStackInSlot(i).id)) >= 0) return true
+  }
+  return false
+}
+
+const argoSVSurveillerVide = joueur => {
+  let cle = String(joueur.uuid)
+  let bas = Number(joueur.level.getMinBuildHeight())
+  let y = Number(joueur.getY())
+  let c = argoSVChute[cle]
+  if (y < bas - ARGO_SV_VIDE_MARGE && joueur.isAlive()) {
+    if (!c) c = argoSVChute[cle] = { y: y, mis: false }
+    if (!c.mis && argoSVRefuse(joueur) && argoSVMettreDeCote(joueur, ARGO_SV_VIDE) > 0) {
+      c.mis = true
+      joueur.tell(Text.red(argoSVMotif(joueur) + ' : charme du vide sans effet.'))
+    }
+    c.y = y
+    return
+  }
+  if (!c) return
+  delete argoSVChute[cle]
+  if (c.mis) argoSVDefaire(joueur, true)
+  else if (c.y < bas - 35 && y > bas && joueur.isAlive() && argoSVTientVide(joueur)) argoSVNoter(joueur, 'Charm of the Void')
+}
+
+// Fin du tick : coups mortels survécus (sauvetage), chutes dans le vide ; chaque seconde : recharges d'objet, Death
+// Collection Eyes, fin de combat
 ServerEvents.tick(event => {
   try {
+    event.server.players.forEach(p => {
+      try {
+        argoSVSurveillerVide(p)
+      } catch (err) {
+        if (!argoSVVideErreur) console.error('sauvetages (vide) : ' + err)
+        argoSVVideErreur = true
+      }
+    })
     let lets = Object.keys(argoSVLetal)
     let coups = Object.keys(argoSVCoupAnnule)
     if (lets.length > 0 || coups.length > 0) {

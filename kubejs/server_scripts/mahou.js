@@ -19,7 +19,8 @@
 // 7. Défenses (2026-12-08, un joueur a encaissé et tué un Warden presque seul ; code lu, docs/etudes/mahou.md) : en combat
 //    de boss (soins_combat.js : boss ordinaires, Warden, dragons sauvages), l'échange d'immunité, le jardin du familier et
 //    la collection de morts se dissipent (le mod annule le coup ou la mort avant tout autre script : rien à borner après),
-//    la Replica ne se lève plus, un Rho Aias proche disparaît ; leurs parchemins sont refusés à moins de 48 blocs d'un boss
+//    la Replica ne se lève plus (une recharge jusqu'à la fin du combat, annoncée), un Rho Aias proche disparaît ; leurs
+//    parchemins sont refusés à moins de 48 blocs d'un boss
 //    ou d'un boss spécial. L'absorption (échange de dégâts) et l'armure renforcée, qui réduisent le coup sans l'annuler,
 //    sont bornées par le plancher des protections de boss_coups.js. Les soins (frontière de vie drainée, Caliburn)
 //    passent par soins_combat.js.
@@ -244,6 +245,31 @@ const argoMahouBossProche = joueur => {
   return false
 }
 
+// Replica en combat de boss : une seule recharge jusqu'à la fin du combat (reposée quand il en reste moins d'une
+// seconde) et un message la première fois. Avant le 2026-12-09, une recharge de 1,5 s reposée toutes les demi-secondes :
+// la barre repartait sans cesse, sans rien qui dise pourquoi (retour de l'hôte).
+let argoMahouReplicaFin = {}   // uuid -> tick de fin de la recharge posée
+let argoMahouReplicaObjet = null
+const argoMahouReplica = j => {
+  let cle = String(j.uuid)
+  let t = Number(j.level.getLevelData().getGameTime())
+  let posee = argoMahouReplicaFin[cle] || 0
+  if (posee - t > 20) return
+  let fin = Math.max(typeof argoSCCombat !== 'undefined' ? (argoSCCombat[cle] || 0) : 0,
+    typeof argoSCSpecial !== 'undefined' ? (argoSCSpecial[cle] || 0) : 0)
+  let duree = Math.max(60, fin - t + 20)
+  if (argoMahouReplicaObjet === null) argoMahouReplicaObjet = Item.of('mahoutsukai:replica').getItem()
+  j.getCooldowns().addCooldown(argoMahouReplicaObjet, duree)
+  argoMahouReplicaFin[cle] = t + duree
+  if (posee >= t - 100) return
+  let inv = j.getInventory()
+  for (let i = 0; i < inv.getContainerSize(); i++) {
+    if (String(inv.getItem(i).id) !== 'mahoutsukai:replica') continue
+    j.setStatusMessage(Text.gold('Face à un boss, la Replica reste en recharge jusqu\'à la fin du combat.'))
+    break
+  }
+}
+
 // Défenses du mod en combat de boss (point 7) : effets dissipés, Replica en recharge, Rho Aias proche retiré
 const argoMahouDefenses = (serveur, j) => {
   try {
@@ -256,7 +282,7 @@ const argoMahouDefenses = (serveur, j) => {
         retire = true
       }
     })
-    j.getCooldowns().addCooldown(Item.of('mahoutsukai:replica').getItem(), 30)
+    argoMahouReplica(j)
     serveur.runCommandSilent('execute at ' + j.username + ' run kill @e[type=mahoutsukai:rho_aias_entity,distance=..' + ARGO_MAHOU_PORTEE_BOSS + ']')
     if (retire) j.setStatusMessage(Text.gold('Face à un boss, cette protection se dissipe.'))
   } catch (err) {
