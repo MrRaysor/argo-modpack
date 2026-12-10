@@ -575,7 +575,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "eternal_starlight:moonring_bow"
+				id: "cataclysm:wrath_of_the_desert"
 			}
 			id: "6924773AE1F866E9"
 			tasks: [
@@ -583,7 +583,7 @@
 					id: "20BB67CA158CBF56"
 					item: {
 						count: 1
-						id: "eternal_starlight:moonring_bow"
+						id: "cataclysm:wrath_of_the_desert"
 					}
 					type: "item"
 				}

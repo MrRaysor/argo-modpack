@@ -4154,9 +4154,9 @@
 	quest.69167EFAD2FA4460.quest_desc: ["Un seul de chaque, pas deux : il n'y aurait plus de place pour vous."]
 	quest.69167EFAD2FA4460.quest_subtitle: "Défi : tous les animaux"
 	quest.69167EFAD2FA4460.title: "L'arche"
-	quest.6924773AE1F866E9.quest_desc: ["&eMoonring Bow&r d'Eternal Starlight : environ 47 par seconde avec des flèches ordinaires. Les arbalètes de Starlight (&emécanique&r, &eflétrie&r, &ede cristal&r) vont de 34 à 55 selon leur cadence ; le &eCursed Bow&r du Maledictus, vers 46.", "", "Autre choix : &eTwilight Bow&r de DivineRPG avec des &eFury Arrows&r (54,6), dans les royaumes facultatifs."]
-	quest.6924773AE1F866E9.quest_subtitle: "Environ 47 dégâts par seconde"
-	quest.6924773AE1F866E9.title: "Arc : Moonring Bow"
+	quest.6924773AE1F866E9.quest_desc: ["&eWrath of the Desert&r, le &eCursed Bow&r du Maledictus infusé : une tempête de sable par seconde de charge, environ 54 par seconde. &eLaser Gatling&r (witherite du Harbinger, de la redstone pour se recharger) : environ 52 en tir continu. &eWither Assault&r : missiles, environ 30 par seconde, ou obus de zone en se baissant.", "", "Arcs : &eTwilight Bow&r de DivineRPG avec des &eFury Arrows&r (54,6, royaumes facultatifs), &eMoonring Bow&r d'Eternal Starlight (environ 47)."]
+	quest.6924773AE1F866E9.quest_subtitle: "Environ 54 dégâts par seconde"
+	quest.6924773AE1F866E9.title: "À distance : Wrath of the Desert"
 	quest.69258B134B060359.quest_desc: ["Deux blocs sur la même fréquence n'en font qu'un : énergie, objets, liquides, gaz et chaleur passent de l'un à l'autre, quelle que soit la distance."]
 	quest.69258B134B060359.quest_subtitle: "Ici et là-bas à la fois"
 	quest.69258B134B060359.title: "L'entangloporteur quantique"

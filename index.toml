@@ -42,7 +42,7 @@ hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "566620edeab4109c07402abe71b43d49abc080001a486f06d8da4a50d02eff68"
+hash = "2a6afa9f564ab244266213eee1890ab4794fae5e90b070027f468bbd09415ee5"
 
 [[files]]
 file = "config/colonypathingedition-common.toml"
@@ -162,7 +162,7 @@ hash = "8c99216e5874ad14022c67b908c8524bc83dfd500d47a5823c186b7787cf5c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "a6300ba1c51c7959d2bfe81c559481aefa9e1c639c833a9aad0734f163ca3e3e"
+hash = "803ab772aa34dabc826eb7a07fd808c719e7602058eead29e4eb32ff68ad0a7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendes.snbt"
@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6d5d5111881e02cd87bcb67c302559b0295e9a85aa422776e52afc9bbe06d290"
+hash = "27c7b6a84bffa6ac10c7c7494482af46151c4c65c168a1302716d930ce3e4493"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "6d5d5111881e02cd87bcb67c302559b0295e9a85aa422776e52afc9bbe06d290"
+hash = "27c7b6a84bffa6ac10c7c7494482af46151c4c65c168a1302716d930ce3e4493"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -439,6 +439,586 @@ hash = "600ddd03a927702ae990f555b7a8c5da5a82db48787bd88c687693f9a2863618"
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_voile.png"
 hash = "ca205906f47422a75f43b18f6bb3aa7ba5ab80474ec847087fb3de2f076c0766"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/050000.png"
+hash = "837f4a902630afa24fa04008be4f7e4915d6d9d07c87d9e1f5ce51245d215f8b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/090000.png"
+hash = "fedc83e6972e4a2ac64f10f03b6849a3346fa7858cf2fe0eb364637b3d4189c3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/0dffef.png"
+hash = "0c6828b1efc15a43cd448916958902f3045969793fa0c7ec584dc86523d49cfd"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/110505.png"
+hash = "bcb83eed757ff3fad8dd052b3982a91e9639f8fee464382341602791f3f0796a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/140a04.png"
+hash = "c71844c6ede33774bd777d2152c55a70aa13947bc68df8c08b51d826e8f23f19"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/160606.png"
+hash = "c39cd90cbfc367a728da6e77ed004270a1ebffc6c3b30f040cd4acfec835dd00"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/170609.png"
+hash = "639a2f9a3a981e28e26f2c93145928fe1a65de33e1d64503708a364cffb857e4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/18060b.png"
+hash = "3a667635995529049390f3ac358332876c734ac48406bbbb5799919efe187a57"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/1a0a07.png"
+hash = "bfae4cc89cbb153fdbe971491f2e757c2df34e12b6e041718f39ea6a949774e2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/1c0d08.png"
+hash = "263ea8651551e188b3fb795933b77bb86bc2fd2b8476fe0b23e31e55bb44b9bb"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/1f0805.png"
+hash = "58d9c9d8b179ed0f01c087b225d6f9d7630853468b25299c8cb412c0f2743fcd"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/1f1009.png"
+hash = "128305f841a070fae0710f3252f27af2ab0c6068dd5aaf2af5d23bd3b3abe1f0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/210a06.png"
+hash = "754e95902d1ee6cf7c4d366f54585cedf9d0380f708a25b860e39c5cbc443920"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/210b06.png"
+hash = "02cfb71d1579a22c79556e8767f7aecf7e0f494d6e295f8f3b19d60bb6e93988"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/21130a.png"
+hash = "c8fcd07c68e55bcc6446f74648cbe5962965425a1ee5a7310d0efec8bbb7b3a1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/22160a.png"
+hash = "67cf36b48dcf2aba6cb02542dc47e6127b78f374fe64ce0f39e5091d581b7d67"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/240e08.png"
+hash = "7f778e555fa19b5f30cbf8ec61d7f30c0601f157de37ae098e9f5715c6ce3057"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/240f08.png"
+hash = "0a0ef4f8eac75e38589e7c3256bfb491f4d57e2a07bcd416588617df70ba0dae"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/291818.png"
+hash = "13bc0f4abb06f3ffe74b05a3706d89bcfb2b2c427d487bcd98951c828cb0f0b2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/2b1a0a.png"
+hash = "a2f02897d39e465f3b35addc1c9e214829369d9bbf51ce6f3b7a820e7fdad8f2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/2d1609.png"
+hash = "ca652311422793b0f11dd7d558e6f0b80cd3e28bb4278975133da0a4b42e3fe3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/300f06.png"
+hash = "8a935af4fceeacde87cc58097a578b625df85bd5136f3b084d133a2895e8cae1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/330e12.png"
+hash = "3c96ecace369f885dcf12453a1bcc651f56c1f5ca3c6c576221d81e8b46d07ec"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/351205.png"
+hash = "0feec5c18f9d15a017d272d77daa97eb29ec4d32413147efb40f241229552d14"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/391708.png"
+hash = "b2a931b0d4c05ecd83ce45caadfbc42ae28f05cf9b55aef1da6eb68235ec8458"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/391709.png"
+hash = "d2ef298466a5efbef385197d2a729ed87d068368250459f5c8c1b39265c8c87e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/3d0c05.png"
+hash = "b39c314b5cd4feac72151da28fa3649dba151e07ed31a897b1ae866881deadf2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/3f1306.png"
+hash = "519734f4c3a71b287f5f26afe6a9376d448283668d62e8facf3b0ebbbefb8f09"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/44171b.png"
+hash = "ce2405372edec174047b34e69662ceb2f3a37e5895e503ab38849ad7112730e2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/452217.png"
+hash = "8cc98b572805fe91186b3bb89c95f497d5ed65444364d87627264d4a0f066b2a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/4c2618.png"
+hash = "a77d9833c42b0fcd0a7ee4fbbd3a3197970f0acd2322d7cfb14ac7073e422d02"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/4d2a1d.png"
+hash = "6ee6111f093feaced9bb6c3cb07b5979e02eee46fb40515f0453e6cf30248515"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/501c21.png"
+hash = "a3d9aa262ed72a73b6c6c6e8b40a53be7af1e2d785f1a8ceca4c7309cf72800c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/502023.png"
+hash = "735673c62b374e5b7cdbb959fd4c43e81a8c75a2dc570b266e9a60630f3e8f8a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/502124.png"
+hash = "48a7b69cd0edf5497168619d17232f30281251273a35851be6e024548b904391"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/522620.png"
+hash = "b9e7c03ed37006b18cdd8691bd239b787a304bb157de4edf9553a981319adea2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/56301f.png"
+hash = "9df0ddb41b0dd9bf932ebb1d63041465a7443673a29f45bfcb48a6f5e2e3eb51"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/582525.png"
+hash = "361ebe873ea508bd588a5bcf053127309346f116a393c7b97070901c3cea09a2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/591816.png"
+hash = "3c1b2c26e0a0468e1e42830bed46e9534deaa8f3608a5b995818da9bccd2237a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/5d3420.png"
+hash = "82f9ed49fa8fafd653c30b301217ef537241c2ed482eb743690369deb6e63a55"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/5e2718.png"
+hash = "d6615d60943b39fa1a07f1aec2d2f5892630fb9f66031fa5d02d58be5c71de19"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/602c2c.png"
+hash = "79294adb25d72328ed8cdd3e4232d9224328f6c5cf8835fcf433e2608ca3aa9c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/611f1e.png"
+hash = "91b91b6f04b050db726a633377df5615271ef4108254c7508a78bd83bfc225c5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/612d2c.png"
+hash = "f4a64907d8b1aca7241f18c3afa7db3fe233a52942c7b58933a92399dc1dec78"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/612e21.png"
+hash = "4c88897d378ba00b01fccc080a8359e4c90d93775dd0202dc58f1201ab55a771"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/622e2c.png"
+hash = "0d8d64ea4a52cb42fc1f26af04ff805dab0d982f2df2ee61769da60af87c73cd"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/623226.png"
+hash = "f82675dd1f2e6f1b4281412baa54664a430915e4dfe3bd460034b7eb8af46fdc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/623728.png"
+hash = "576c4248651e8c1d21112bbda6815152b772cbdb38693e6dd53f6fced50f1ac8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/632f2d.png"
+hash = "d7d509bff9307acdd8e1175d2c5e2ddaf32b25a61ac93c0cd2216b325b54c377"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/633c2e.png"
+hash = "ee4436ce16828599093388faf868cc0ed2f2498ba73b95cf1f1b3c70fddcab0d"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/64302e.png"
+hash = "27d828d3425fba2e7ea38fadbac64b3bcebb63fd640ed6f0d9c4eb24c1c05a37"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/652d23.png"
+hash = "219ffb309c17d2f1c4f7c69dc6bfafd00d3961b4f480ed10fb2149e1c78f4151"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/653026.png"
+hash = "0898eb2cc76d7d75f40daad53e0f99e9cf0c87556e7f372a27c994df1e70a198"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/653e28.png"
+hash = "b124d57edbc42299e1f0338ebe48c56cf6e50e451feff82dd5bfcd8f442e5b19"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/6b3c21.png"
+hash = "726b991e16ea7d90a7f915351209706265123c77f9e99bfb028d5b411558262b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/6e352f.png"
+hash = "36382bbf6a92b311c6ceed3b2357448ecc588d7fa079967ceac6f90f0af72cc7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/6f3423.png"
+hash = "c1d7088ffb18becc3d0a10f9cbb9d2670870b4ae0741c94383f93989756d80c3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/714135.png"
+hash = "3857caef0a3c6af315591d3bde89e613f1ba134bf4177e69e24ed40bbd2ab6d0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/72342f.png"
+hash = "896bd507258dc24860f7e01c5217202fd937fc1c85e381735c98a162666a85ae"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/734635.png"
+hash = "a3fc0b5e677c48c7602334ec56d34008e84dcce08b00bb7c85da58ba5d34f992"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/783d31.png"
+hash = "c0c14355b7543df4f796665b367eb1b254571fc5780ea733ec27785b92dda078"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/7a4239.png"
+hash = "37489c4bd2e7c0e1575d291b278e2c3103a70e9356b6e5207a5fbf125e3cdf8b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/7d3126.png"
+hash = "ea728bb6ac61dce6525b0a74322f415ff7772f7f252ba3fb4637d888a645a17e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/82291e.png"
+hash = "d03e7722efb25dfb33cf6e87bc6df11c497ee8bc8d6f9d3a73da08bbb067bee2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/84372e.png"
+hash = "3733945dd7aa03779ab084e65905ea5188e017b0aff0309e3c23ef6359726fde"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/862b2e.png"
+hash = "187f779bbac0619d584c8a1f432e83b3714ba826c0b29bfc4648a325886300a0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/88342a.png"
+hash = "b8832adbb09bc549d6442edbdacf566ad45fec8af1a663afc622c521ead4e2dc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/8a312d.png"
+hash = "fdbeba05fa3d880ef8be120b7cafedfac057b44948afa1db8ec58632b0697440"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/8c1628.png"
+hash = "ce513014653bb52e77301312926e4730ed4cece53a1f3dd5a73f35b95629a7d8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/90352e.png"
+hash = "24fa8a1a69116cb3a89b6ac598c7827ff8eb47c256a0503eb99ae366b23ff5a7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/905045.png"
+hash = "b315022f8a5e827d9c0acca31b7ccb7003245a2b00601ce44e04794ef5bdb764"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/905145.png"
+hash = "cd94b28645fe4506ab1995b87b81edde58208ebb8dd5dee44292ef9a40f54572"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/943a2d.png"
+hash = "5a4e551dbd1f15653c3ddeca708cc671331ec6575c8303f47253add77be487e0"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/99402b.png"
+hash = "719884b0eb5f4df3dfe5fb05b6f886413f41368271a45b415aa300860df0ed94"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/9b3631.png"
+hash = "b4d58475af58064352cb171bb5550d74b8e120b3b7ccdbfffa5e2371896818d2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/a33632.png"
+hash = "c5786fddddd74d2e33be7f4715e929128344f97d0c86bc2be8aed5af848989e7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/a56550.png"
+hash = "50787a3cc1ce8fbcb5940734ef39670bae4dd2ea0d525ce7e8a4872a031a69b2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/a59a8c.png"
+hash = "5d6e4fca77a042b39b4df6d14e2f318ad51db09927ca98b3d68845109345eb25"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/aa343b.png"
+hash = "30178334527c74c624ec380d16e29b3f22cde7b145b16385198d773f2c6b195c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/aa6d12.png"
+hash = "68092c6c7772b067cac0e9ab59a6a24e985142a45114ef6b40644049eb541da7"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ba919b.png"
+hash = "185816e10c980b9b74b83011a28044829b31e02b68f3a061f7f5c88aa30bcfa6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/bd8526.png"
+hash = "d075cbf4df5cd946a713d0476c8aae1dd4fa9e89373c665c5bb31930ed1170a1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/be976c.png"
+hash = "c468be140edc1946bb4dea7991cf96487fa25b28bb31d883ba7d0be23a7376fc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/c19a6e.png"
+hash = "a476348d3ffdd02df3ad31ea2a0304ea63564c1977a3bc75c938e9f0a36716bf"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/c42c31.png"
+hash = "4c3caaadb76154172990bd760fbadf07f9aa9001e227bfd58d7e0327ee305d29"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/c59d70.png"
+hash = "13e7c4dd888466866079b60c3f8795426aa2d536295ee0b00b75356d6d34bde4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/c88160.png"
+hash = "97452b9cba62e8e30caeed27877607930911cb52a876c2a72134d28c88a1af4e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/c9a073.png"
+hash = "fc8c5c0d66003f4e55c3458ab8d9a412da23a51b4646bd2e7613130ad2349876"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/cca375.png"
+hash = "0462b179e38019283548cc154886a75a6c530f436092ff4d429fbd65c6d16119"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/cea476.png"
+hash = "a82fe4ea27bac84158bb4815166320c9e9317a4b8782b4c0b275932cc23d5273"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/d14600.png"
+hash = "87991fa837fa8a53f6560120a7bb90864de025e9a34c670807028e036cd7c689"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/d19c3b.png"
+hash = "a58b5f5974c58399e622d6ae3ba21aa5dc43648625c616130da0652b33ea75ff"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/d64800.png"
+hash = "5910a25463babe9cf05e6de0427aaaa9d4da30844b3c6b1c0a3e71d3efe980d3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/d69e4a.png"
+hash = "0bd04b6b948173aa18fb04d9cd25061128af3cd9abfeafbaea3284a4dc2a5e31"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/d94900.png"
+hash = "796727915377be3eb54f1f75c52c6b1a57e6e8f1f6d18c0ef5c4cbced0e8338f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/da4900.png"
+hash = "5dadee00df3970ccb650edf4a3cb20759b1cfb49b7f178317206502c22f7a1cb"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/dab080.png"
+hash = "f81c0a777c7ca751a312281235c700880870e12a5abf1c863a08bcce12a475f3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/dc4a00.png"
+hash = "90850c812ab8e457bc45a6d3de462d920c337096fa88010af77ecfc009876bfe"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/dd4a00.png"
+hash = "aed1eac8be2091b36006043d64fb6b51b184a6c9550f1e714ec0ab277afe360f"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/df4b00.png"
+hash = "83e1f38cccab7dc3d44026c3ce013ffbd7e3d5206f6f7b60f1bb9bd839b61086"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/dfb584.png"
+hash = "b52c90456e7f693edd426034f38445b6a5f345a4744593faa10e5340e815efa8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/dfc0b2.png"
+hash = "ba49ec57144c367e029ef48d0b3a971bf02d8cea9a08b44bad2bc0d75438306b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e04b00.png"
+hash = "36e1433e13021995e3221897e09e72b03b62e744ae89bfa01ddf799b9a62a071"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e0b584.png"
+hash = "b7432a771eb88ef9e0e4b1def977421a37569d0cde9b48e1987528c6c40605f6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e0b684.png"
+hash = "c7cdc64518fda5100f94f94cd8fbbec877ac88c53b724e5e7e9d4f24de644352"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e14b00.png"
+hash = "b66dfe466b6105e46f7d6c293c1c44490f041888a8854a9673e84e9e485d49b6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e14c00.png"
+hash = "1e6ab36198b2691eff17a705a74d7031934597c69f07b595d9d2e92e881f3932"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e1b785.png"
+hash = "287700f37fd50bd27e9de0b3b2d03b3795b02a90b1a88f7f4032cd9802e07a5b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e24c00.png"
+hash = "d4ecc34e0128d2c8bf31fa599addc91d2c4d3c193e3e74796888b91e23c25769"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e2b685.png"
+hash = "568e0aef0db1f03c997128cbbd6de8a721c61653919652a51d74448d88dff2e3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e2b785.png"
+hash = "89fdd24a97e84db68ef23a9d62a76e5021df1749f8714230f81ac670e16761ad"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e34c00.png"
+hash = "3483f01b22df807540c4f2425189b1f57b52c5a2c5861284dcba8c1b9d4f05f5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e44d00.png"
+hash = "469ac3461a1e90c929b6d429c6c6791e31b5ee3eabdcba13dd35d4e9f78f01d3"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e4b44f.png"
+hash = "d877ff223754a28654b23c1ed1ef4fe58d73cc48aa24923347359d21f06c9867"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e4b987.png"
+hash = "7d5566e19c631cf6a99e4bb81486a74d0828518ea054fbe24f09d3018f5574e5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e54d00.png"
+hash = "ed4992014476793347011f7ec295e5de2d6e2ca772f031651df3d18d5290c701"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e64d00.png"
+hash = "6e44a732f1abc05c20a8eb700291f69fd00c3c248dc004213f8a609d8ffb8964"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e6ba88.png"
+hash = "74e23488f8ca93cb553b6a178252b7ae23ba12dc21e14c5fac7935825685d143"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e6d5cd.png"
+hash = "856aba0f425b7be7b4fa9d9c6a312e6d530e089dc572d1c82ba56ccd54f78a36"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e7bb88.png"
+hash = "835a8d382945d322eddb0c104cc79c1ffef731c71e5fe921d66997f73cd3b104"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e84e00.png"
+hash = "79d799c36f064170ba5ddbebb30fc72c601ac2242805d2a53b6d63201baddfbf"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e94e00.png"
+hash = "fbb8b79f02d8dca4d07936ea9e6855d65d87ef47585cc3091cea1bcb3a668651"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/e9bc89.png"
+hash = "50dbc313201bbffcf3a63564aeb5d0bd15f01a438c8efd00614ed906f22cf095"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/eabd8a.png"
+hash = "8abcf66b34c63834c6b39860f01ca5bc66f77a6aefb76083981217df227c2636"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ebbe8b.png"
+hash = "2be83d2253ea556b5d069d0141a213ce490484b882c618fed3596516510b94b6"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ec4f00.png"
+hash = "600333a43398d2bce82c8f8d42cece913d9926e950ca4c5d619998a9cdbf28ee"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ecbf8b.png"
+hash = "d2e8bced7534761b542efbd3d2c65b7265a008348724ff92347ee8ffbabe2931"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ecc08c.png"
+hash = "a60f7075df18769265f076fa4dc47c97221d51ddc02fbb7e8c2e36e1b4aa9219"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/edc08c.png"
+hash = "7f77a0777528a60efe06b76b62c7cbc66981df32511dd42331056b2143f2a6de"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/eec18c.png"
+hash = "39d0f1a30a315489696e2fe096abaf137f653cd5b994e95832b8d14a48dbb5ae"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/eec18d.png"
+hash = "35ef1a0df55bc03e4efa0fcd2441140535defce31723d5ad12adb85184288ce2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ef5000.png"
+hash = "458a0334ef90011ca4b7d018cb1687d880cf7aca45e9eb4b49b0882dcf14c8ae"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/efc28d.png"
+hash = "f1fc7a78657a376afe571a1f9dbf3129f443b9342d2f917388c0e65bd46a3ce2"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/efeff7.png"
+hash = "331fe9fe568bd04f89150e5b357da1e8ae825ec7a23ec5e611c555fcc269065b"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f0c28e.png"
+hash = "716293275c563660623daacfc52185213915d983013e263b57371734eb467ae5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f1c38e.png"
+hash = "aa232735f9ac3e5cabe03b364256ed83302848269b02c469859ea1365a1d1012"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f7cb63.png"
+hash = "edf549248950768dbf25398b472544abe0b85b606c056b1680597233deb3651a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f9d0ad.png"
+hash = "387fb80c98ae02b06f7b89ea778f0919a185204fc8c62db1c0f1b9daafa53d86"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f9e0c5.png"
+hash = "759997acaf4c4c339a16be56b8e3409ff8c488aaad2f355d8dfc6059f66c26a8"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/f9f3dc.png"
+hash = "92905b9982af50ead61795c829cf56daa221982c163806bbefa4667d3417fde9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/fc0107.png"
+hash = "7a3235f9b8a1f74e77a66f0513d5ae300f814bbd9117efee10aebaae991ccc4a"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/fc0207.png"
+hash = "44a2064d12cef44b9285f13af09b3e77e8fece41ace32237ae61bd17ac355912"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/fdfdfd.png"
+hash = "31b097acc837d4d2c3e78a6cf07748e146a7621518c0f1fde2ebe4acfe960cb4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/ffeba5.png"
+hash = "cacd4d79b69357e9f0ad81cde1c9d57dd815e8515cd2b0d309032cb84ab68c52"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/pixel/fffcfb.png"
+hash = "530e7a5b09ce84ff955140a92721501d702e76d9942f66c48a8e489690bcc8f4"
 
 [[files]]
 file = "kubejs/assets/argo/textures/item/cle_acte1.png"
@@ -2937,6 +3517,10 @@ file = "kubejs/server_scripts/animaux.js"
 hash = "8383df3d850f32b952390b84600d40f9059a319ce913878454a9afde097bfef8"
 
 [[files]]
+file = "kubejs/server_scripts/armes_cataclysm.js"
+hash = "7562115ebcfc4d3427e62d5a5bc93ae965742bd68f97b9bebd9acd0547ea5d6a"
+
+[[files]]
 file = "kubejs/server_scripts/armes_distance.js"
 hash = "c6c02c8acf3075f895a0f1b97ffe266c114a49f02324a7a85a8d31e5486680b1"
 
@@ -3287,6 +3871,10 @@ hash = "9241987db0332c39d9b9ac0e9a2713001796224bf5c9e753cbf48de1b032289f"
 [[files]]
 file = "kubejs/startup_scripts/oeuvre.js"
 hash = "03702210a6ee64edc7db4a1f2ad30780612562b5317294423269ec1f2d73f847"
+
+[[files]]
+file = "kubejs/startup_scripts/pixels_salle.js"
+hash = "9d5a91b5f3acbad0c748d0352429312203056f65c2570415938bf183909a1de2"
 
 [[files]]
 file = "kubejs/startup_scripts/reglages_tot.js"
