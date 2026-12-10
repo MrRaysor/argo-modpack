@@ -13,12 +13,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 7.0d
+			height: 8.166666666666668d
 			id: "41D7B3E367556741"
 			image: "argo:textures/quetes/cadre_80x112.png"
 			order: -2
 			rotation: 0.0d
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 3.925d
 		}
@@ -27,7 +27,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "344B74B4784EA64E"
 			image: "argo:textures/quetes/bandeau_80x10.png"
 			order: -1
@@ -37,7 +37,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 0.24999999999999983d
 		}
@@ -46,12 +46,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 4.5d
+			height: 5.25d
 			id: "610AFF4513FF18BE"
 			image: "argo:textures/quetes/cadre_104x72.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 2.675d
 		}
@@ -60,7 +60,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "218BAD7CC9222363"
 			image: "argo:textures/quetes/bandeau_104x10.png"
 			order: -1
@@ -70,7 +70,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 0.24999999999999983d
 		}
@@ -79,12 +79,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "4B154966528A400A"
 			image: "argo:textures/quetes/cadre_104x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 8.775d
 		}
@@ -93,7 +93,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "771889EEF19BCEE1"
 			image: "argo:textures/quetes/bandeau_104x10.png"
 			order: -1
@@ -103,7 +103,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 5.7250000000000005d
 		}
@@ -112,12 +112,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "20568EC22F00A085"
 			image: "argo:textures/quetes/cadre_80x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 11.275d
 		}
@@ -126,7 +126,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "698DA05035235478"
 			image: "argo:textures/quetes/bandeau_80x10.png"
 			order: -1
@@ -136,7 +136,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 8.225d
 		}
@@ -145,12 +145,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 7.0d
+			height: 8.166666666666668d
 			id: "5A892C5162040C41"
 			image: "argo:textures/quetes/cadre_104x112.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 16.125d
 		}
@@ -159,7 +159,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "30618BDC6D87C89C"
 			image: "argo:textures/quetes/bandeau_104x10.png"
 			order: -1
@@ -169,7 +169,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.5d
+			width: 7.583333333333334d
 			x: 8.844901315789473d
 			y: 12.45d
 		}
@@ -178,12 +178,12 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "447FD66D04781D38"
 			image: "argo:textures/quetes/cadre_80x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 18.0d
 		}
@@ -192,7 +192,7 @@
 			color: 3114664
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "534E39C6C463E589"
 			image: "argo:textures/quetes/bandeau_80x10.png"
 			order: -1
@@ -202,7 +202,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 5.0d
+			width: 5.833333333333334d
 			x: 2.45d
 			y: 14.95d
 		}

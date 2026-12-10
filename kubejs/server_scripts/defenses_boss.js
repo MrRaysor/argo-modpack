@@ -230,10 +230,12 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
 // golems de Modular Golems, invocations...) garde ses soins entiers pendant les 5 premières minutes de combat de boss de
 // son maître ; ensuite, 18 % de moins par tranche de 30 s, jusqu'à 10 % (5 min 30 : 82 %, 6 min : 64 %, 6 min 30 : 46 %,
 // 7 min : 28 %, 7 min 30 et après : 10 %). Hors combat de boss, soins entiers.
-// Temps de combat du maître : chaque seconde où il est en combat de boss ou de boss spécial (soins_combat.js), ou l'un de
-// ses compagnons a échangé des coups avec un boss depuis moins de 30 s (meute loin de son maître). Il repart de zéro à la
-// mort d'un boss à 128 blocs du maître ou d'un de ses compagnons, si aucun combat ne reprend dans les 2 s, ou après
-// 5 minutes sans combat de boss.
+// Temps de combat du maître : chaque seconde où il est lui-même en combat de boss ou de boss spécial (soins_combat.js) ; il
+// repart de zéro à sa mort ou sa mise à terre (chaque tentative compte à part : l'hôte, le 2026-12-10, « le nerf de soin ne s'arrête jamais »
+// pendant un combat contre Ignis en plusieurs tentatives), après 60 s sans combat de boss, ou à la mort d'un boss à 128
+// blocs (si aucun combat ne reprend dans les 2 s). Compagnons qui se battent sans leur maître (ils échangent des coups avec
+// un boss, lui hors combat : armée laissée seule) : leur propre temps, compté seulement en son absence, remis à zéro après
+// 60 s sans coup échangé ou à la mort du boss ; même baisse.
 // Toutes les sources : l'événement de soin (effets, Healing Aura et Rejuvenation de Redomesticate, régénération et Pickup
 // Mending des golems, nourriture...) ; la vie posée directement, relevée à chaque tick comme celle des joueurs (réparations
 // des golems : Mechanic Repair Arm et matières, AbstractGolemEntity.repair écrit la vie gardée du golem sans événement ; une
@@ -243,7 +245,7 @@ const ARGO_DB_GRACE = 6000      // ticks : 5 minutes de soins entiers
 const ARGO_DB_TRANCHE = 600     // ticks : 30 s
 const ARGO_DB_BAISSE = 0.18
 const ARGO_DB_PLANCHER = 0.10
-const ARGO_DB_OUBLI = 6000      // ticks sans combat de boss avant que le compte reparte de zéro
+const ARGO_DB_OUBLI = 1200      // ticks sans combat de boss avant que le compte reparte de zéro (60 s)
 const ARGO_DB_MEUTE = 600       // ticks : combat d'une meute après son dernier échange de coups avec un boss
 const ARGO_DB_REPRISE = 40      // ticks : délai du contrôle après la mort d'un boss
 const ARGO_DB_RAYON = 64        // blocs : compagnons suivis autour d'un maître dont les soins baissent
@@ -254,6 +256,7 @@ const ArgoDBPorteur = Platform.isLoaded('modulargolems')
 let argoDBDuree = {}    // uuid du maître -> { t : ticks de combat comptés, vu : dernier tick en combat, mort : tick du
                         // contrôle d'après la mort d'un boss, part : dernière part annoncée }
 let argoDBMeute = {}    // uuid du maître -> tick de fin du combat de ses compagnons
+let argoDBMeuteDuree = {} // uuid du maître -> { t, vu } : temps de combat de ses compagnons sans lui
 let argoDBSuivis = {}   // uuid du compagnon -> { e, id, maitre, v : vie au relevé, soins : soins de l'événement depuis }
 let argoDBObjets = {}   // uuid du joueur -> { case : { id, v } } : golems rangés, vie relevée au tick d'avant leur soin
 let argoDBRetraits = { n: 0, vie: 0 }
@@ -292,11 +295,15 @@ const argoDBCombatMaitre = joueur => {
 }
 
 // Part des soins que gardent les compagnons d'un joueur (1 : soins entiers)
-const argoDBPart = joueur => {
-  if (!joueur || !argoDBCombatMaitre(joueur)) return 1
-  let d = argoDBDuree[String(joueur.uuid)]
+const argoDBPartDe = d => {
   if (!d || d.t < ARGO_DB_GRACE + ARGO_DB_TRANCHE) return 1
   return Math.max(ARGO_DB_PLANCHER, 1 - ARGO_DB_BAISSE * Math.floor((d.t - ARGO_DB_GRACE) / ARGO_DB_TRANCHE))
+}
+
+const argoDBPart = joueur => {
+  if (!joueur || !argoDBCombatMaitre(joueur)) return 1
+  let cle = String(joueur.uuid)
+  return argoDBEnCombat(joueur) ? argoDBPartDe(argoDBDuree[cle]) : argoDBPartDe(argoDBMeuteDuree[cle])
 }
 
 const argoDBSuivre = e => {
@@ -422,25 +429,38 @@ ServerEvents.tick(event => {
     event.server.players.forEach(p => {
       let cle = String(p.uuid)
       let t = argoDBHorloge(p.level)
-      let d = argoDBDuree[cle]
-      let enCombat = argoDBCombatMaitre(p)
-      if (d && d.mort !== undefined && t >= d.mort) {
-        if (enCombat) delete d.mort
-        else {
-          delete argoDBDuree[cle]
+      // Mise à terre (Hardcore Revival : la mort d'un joueur passe d'abord par là) : nouvelle tentative, comme la mort
+      try { if (typeof argoSVKO === 'function' && argoSVKO(p)) delete argoDBDuree[cle] } catch (err) { /* sans Hardcore Revival */ }
+      let lui = argoDBEnCombat(p)
+      let meute = !lui && argoDBCombatMaitre(p)   // ses compagnons se battent sans lui
+      // Compte de chacun : avance en combat, repart de zéro 2 s après la mort d'un boss sans autre combat, ou après 60 s sans
+      // combat ; compte du maître remis à zéro aussi à sa mort (gestionnaire plus bas)
+      let compter = (table, enCours) => {
+        let d = table[cle]
+        if (d && d.mort !== undefined && t >= d.mort) {
+          if (enCours) delete d.mort
+          else {
+            delete table[cle]
+            d = null
+          }
+        }
+        if (enCours) {
+          if (!d) {
+            d = { t: 0, vu: t, part: 1 }
+            table[cle] = d
+          }
+          d.t += 20
+          d.vu = t
+        } else if (d && d.mort === undefined && t - d.vu > ARGO_DB_OUBLI) {
+          delete table[cle]
           d = null
         }
+        return d
       }
-      if (!enCombat) {
-        if (d && d.mort === undefined && t - d.vu > ARGO_DB_OUBLI) delete argoDBDuree[cle]
-        return
-      }
-      if (!d) {
-        d = { t: 0, vu: t, part: 1 }
-        argoDBDuree[cle] = d
-      }
-      d.t += 20
-      d.vu = t
+      let dm = compter(argoDBMeuteDuree, meute)
+      let d = compter(argoDBDuree, lui)
+      if (!lui && !meute) return
+      if (!lui) d = dm
       let part = argoDBPart(p)
       if (part < 1) {
         p.level.getEntitiesOfClass(ArgoDBVivant, p.boundingBox.inflate(ARGO_DB_RAYON)).forEach(e => {
@@ -468,6 +488,11 @@ ServerEvents.tick(event => {
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDeathEvent'), event => {
   try {
     let b = event.getEntity()
+    // Mort du maître : nouvelle tentative, son temps de combat repart de zéro
+    if (b.isPlayer()) {
+      delete argoDBDuree[String(b.uuid)]
+      return
+    }
     if (!argoDBEstBoss(b)) return
     let t = argoDBHorloge(b.level) + ARGO_DB_REPRISE
     let maitres = {}
@@ -478,6 +503,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     Object.keys(maitres).forEach(cle => {
       delete argoDBMeute[cle]
       if (argoDBDuree[cle]) argoDBDuree[cle].mort = t
+      if (argoDBMeuteDuree[cle]) argoDBMeuteDuree[cle].mort = t
     })
   } catch (err) {
     console.error('défenses de boss (mort d\'un boss) : ' + err)

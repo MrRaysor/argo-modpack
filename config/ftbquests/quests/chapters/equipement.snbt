@@ -13,12 +13,12 @@
 			color: 6200389
 			corner: false
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "61A30EDE1B1FD8FC"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 0.0d
 		}
@@ -28,12 +28,12 @@
 			corner: false
 			dependency: "59B31C2D59053182"
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "7276BCF1A458FB30"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 2.75d
 		}
@@ -43,12 +43,12 @@
 			corner: false
 			dependency: "136523592C3D5EA6"
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "3A65DC34CBABBAFD"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 5.5d
 		}
@@ -58,12 +58,12 @@
 			corner: false
 			dependency: "45F9B0BAD723D76E"
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "35DE21CC5544A78B"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 8.25d
 		}
@@ -73,12 +73,12 @@
 			corner: false
 			dependency: "1565F70CAAE19607"
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "7FE549923D09EDB4"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 11.0d
 		}
@@ -88,12 +88,12 @@
 			corner: false
 			dependency: "1387325A67479842"
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "007020F9EC9A5D0B"
 			image: "argo:textures/quetes/cadre_212x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 13.25d
+			width: 15.458333333333334d
 			x: 5.375d
 			y: 13.75d
 		}
@@ -102,12 +102,12 @@
 			color: 9206363
 			corner: false
 			dev: false
-			height: 2.5d
+			height: 2.916666666666667d
 			id: "7D849301CC88E280"
 			image: "argo:textures/quetes/cadre_164x40.png"
 			order: -2
 			rotation: 0.0d
-			width: 10.25d
+			width: 11.958333333333334d
 			x: 3.875d
 			y: -2.75d
 		}

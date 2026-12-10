@@ -13,12 +13,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "246A1D458E30CF7B"
 			image: "argo:textures/quetes/cadre_108x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 3.3d
 		}
@@ -27,7 +27,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "37803BCC6F9591FC"
 			image: "argo:textures/quetes/bandeau_108x10.png"
 			order: -1
@@ -37,7 +37,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 0.24999999999999983d
 		}
@@ -46,12 +46,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 3.25d
+			height: 3.791666666666667d
 			id: "579AFF1B7E4B7151"
 			image: "argo:textures/quetes/cadre_152x52.png"
 			order: -2
 			rotation: 0.0d
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 2.05d
 		}
@@ -60,7 +60,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "3EAA0F72FCB9BF44"
 			image: "argo:textures/quetes/bandeau_152x10.png"
 			order: -1
@@ -70,7 +70,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 0.24999999999999983d
 		}
@@ -79,12 +79,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 4.5d
+			height: 5.25d
 			id: "54100292C74F4BD0"
 			image: "argo:textures/quetes/cadre_100x72.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 2.675d
 		}
@@ -93,7 +93,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "6A70E03385EEB511"
 			image: "argo:textures/quetes/bandeau_100x10.png"
 			order: -1
@@ -103,7 +103,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 0.24999999999999983d
 		}
@@ -112,12 +112,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 3.25d
+			height: 3.791666666666667d
 			id: "126977B7C2B5DAFA"
 			image: "argo:textures/quetes/cadre_152x52.png"
 			order: -2
 			rotation: 0.0d
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 6.2749999999999995d
 		}
@@ -126,7 +126,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "591F4262165E0FA2"
 			image: "argo:textures/quetes/bandeau_152x10.png"
 			order: -1
@@ -136,7 +136,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 4.475d
 		}
@@ -145,12 +145,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "3E936123B8BF857B"
 			image: "argo:textures/quetes/cadre_100x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 8.775d
 		}
@@ -159,7 +159,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "3D4CD30A5B27EEA5"
 			image: "argo:textures/quetes/bandeau_100x10.png"
 			order: -1
@@ -169,7 +169,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 5.7250000000000005d
 		}
@@ -178,12 +178,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "41CB30F1A815B04C"
 			image: "argo:textures/quetes/cadre_108x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 10.024999999999999d
 		}
@@ -192,7 +192,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "096110CA5B5DC01D"
 			image: "argo:textures/quetes/bandeau_108x10.png"
 			order: -1
@@ -202,7 +202,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 6.974999999999999d
 		}
@@ -211,12 +211,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 4.5d
+			height: 5.25d
 			id: "3AC253B7D8727C33"
 			image: "argo:textures/quetes/cadre_152x72.png"
 			order: -2
 			rotation: 0.0d
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 11.125d
 		}
@@ -225,7 +225,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "1C78EA6D5B5C0657"
 			image: "argo:textures/quetes/bandeau_152x10.png"
 			order: -1
@@ -235,7 +235,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 9.5d
+			width: 11.083333333333334d
 			x: 12.127631578947366d
 			y: 8.7d
 		}
@@ -244,12 +244,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "1FBE21E7FF15CC20"
 			image: "argo:textures/quetes/cadre_100x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 15.5d
 		}
@@ -258,7 +258,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "1CEF977C9065FDC1"
 			image: "argo:textures/quetes/bandeau_100x10.png"
 			order: -1
@@ -268,7 +268,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.25d
+			width: 7.291666666666667d
 			x: 20.62861842105263d
 			y: 12.45d
 		}
@@ -277,12 +277,12 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 5.75d
+			height: 6.708333333333334d
 			id: "08796D9CD946195A"
 			image: "argo:textures/quetes/cadre_108x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 16.75d
 		}
@@ -291,7 +291,7 @@
 			color: 11565630
 			corner: false
 			dev: false
-			height: 0.6d
+			height: 0.7000000000000001d
 			id: "0BBE71FD59CDAA3B"
 			image: "argo:textures/quetes/bandeau_108x10.png"
 			order: -1
@@ -301,7 +301,7 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 6.75d
+			width: 7.875000000000001d
 			x: 3.338815789473683d
 			y: 13.7d
 		}

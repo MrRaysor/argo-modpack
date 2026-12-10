@@ -13,12 +13,12 @@
 			color: 13936954
 			corner: false
 			dev: false
-			height: 7.75d
+			height: 9.041666666666668d
 			id: "54B4EA5D72ACBA83"
 			image: "argo:textures/quetes/rond_124x124.png"
 			order: -2
 			rotation: 0.0d
-			width: 7.75d
+			width: 9.041666666666668d
 			x: 0.0d
 			y: 0.0d
 		}
