@@ -362,83 +362,91 @@ hash = "421d023ae574d131b41476073e256ee91c698e349f5d2002fc54618d6dcaa3fa"
 
 [[files]]
 file = "kubejs/assets/argo/models/block/oeuvre_socle.json"
-hash = "04ee483dfb186dff27416a9171c7d4a0b2e0fb85d1a350108c37476edf2f7c30"
+hash = "40ca1f9f04e60a50a8322c240e5a97a9ba03f62ebbd6036a935e87cc210d978b"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_anneau_1.json"
-hash = "5005488bd35c939d82ddf6616abd36a721323c6c378190e399d12d60769b984e"
+hash = "fbc763d19cc6a04fd3e762a124127ddff463bd1509d0c68757ba358dbd4af841"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_anneau_2.json"
-hash = "5d208837a803d282d27f97caa154c079971100b5eb6aa9cbb1fb7059926257ce"
+hash = "2e6fd5d568b6d168cbd150e27802d65b5d66f469fee79bd1fdc5355bcd7303a7"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_anneau_3.json"
-hash = "e0f123b8e184ce9003d57b2211fbbbf2c095ce88f6837bbd0ec2688a338d8e6d"
+hash = "f434d4289eb738c30c5e9826a76eb63a1e94848dff88d03958f2212caccaea04"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_couronne.json"
-hash = "874c21d728b6d4811d29c85eba92180404689e7d36ba9092b5ab7e1fe9687583"
+hash = "0c9d84d6a404af09a644ab6ea15473912bfa0eed89e37b72cd9225947c794f91"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_nef.json"
-hash = "c8e1be6f32ef9d69ee971085ff8dd8202f69f2cc7aa51f83bf19d5b52d3bbe26"
+hash = "c721eea597ab3596a33242054b3d9e3597413dd4324251c9de9a9437eb447251"
 
 [[files]]
 file = "kubejs/assets/argo/models/item/oeuvre_vitrine.json"
-hash = "6dbad519cdc60bcfc5ef756b1691db72516e39b5b14e5ac7cf7a1ac82cd34241"
+hash = "16a61ab7117d62dab1aabc551705a6182bbf76c1538857e958131ba44bb2b2dc"
 
 [[files]]
-file = "kubejs/assets/argo/textures/block/oeuvre_anneau.png"
-hash = "5959478b130b7f02c9edbe770d73210bed357a65427ede7f4135eb4c9a3f079c"
+file = "kubejs/assets/argo/textures/block/oeuvre_bouclier.png"
+hash = "d6628117ed9ebde5db84e51c04719eaf89025b58b83d315421d07020b19e09e3"
 
 [[files]]
-file = "kubejs/assets/argo/textures/block/oeuvre_bande.png"
-hash = "f22106e9fb9e17f9643a4693ba1002ed34a272bec617808a80a1b132a7e89706"
-
-[[files]]
-file = "kubejs/assets/argo/textures/block/oeuvre_boucliers.png"
-hash = "f70736fdc6ef0d48a6fffbc235789abc3f6e91d7374cf686600be5c92632c7d7"
+file = "kubejs/assets/argo/textures/block/oeuvre_cannelure.png"
+hash = "5fac29be5c98116ff4784a4bffcbd49fcb9ed32822ca51df4338f84fe9231bcb"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_coeur.png"
-hash = "dc8658a318abf05e15580c2794b4fccc9471aec66648d4d4cc21d7a53528bf59"
+hash = "118f5da57967a0a11bf2a48b8ae3b7e109acee6ac4032b29733517c61edf7682"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_coque.png"
-hash = "607716f646af1d4827cb259fe67a1d621eb72f17cf8f87cf9843192315142a97"
+hash = "e15052b5ed6b996724590467507853be73ee1e6e7b10b22f537e425fca35deca"
 
 [[files]]
-file = "kubejs/assets/argo/textures/block/oeuvre_eclat.png"
-hash = "3e7456f3b6178f294da3ed27275eb23667db6d4ab730412db6d4b0e78ca3642e"
+file = "kubejs/assets/argo/textures/block/oeuvre_cristal.png"
+hash = "a1b59c4e50a5d1029d6bebf578b73464240fcad4e1207578870a6f12daf31d6e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_email.png"
+hash = "fdf6722a4e3a1eb0cf90ad084afc4e3b551e47d4608942c3074f6e07486a9541"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_etoile.png"
-hash = "eaa50bf2dccb3c29d56bd04749f44ed530dcf8ececc87d222d801f1199ecaeee"
+hash = "2cef4ed625b3021034f9fdcef8ef280b3173671e60f5f0c10be721c96c1c09f4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_eventail.png"
+hash = "7d5ae66df84da51c30c21152e337b6355a6fabb9fb9f9fdf16a3f926a8209bce"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_meandre.png"
-hash = "f7a73dc68e4ecacba2cc5473a27532480539dbffdb6eed958465c1811877ad12"
+hash = "e70234641386c825a071ea1888ef411c04dd13ab1b91ec7d874cae5af619a299"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_nuit.png"
-hash = "29cd9099811b63e60290470334a6965d3cb188f4cd0bb768ec2736733d9a1dad"
+hash = "d09fe1319c803e5d00f00dc66427e61939848ee9fc6e10d50518a5432d4ff9be"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_nuit_bord.png"
-hash = "695bcd8cc6aaa54016bc0a60f32829d5815df9820b98f1f3d724a642e3890fd9"
+hash = "c2846d06fde3c36b845a02c8b4527e6bfa95c586694421c1411e369248b0e611"
 
 [[files]]
-file = "kubejs/assets/argo/textures/block/oeuvre_nuit_cannelee.png"
-hash = "e292b8da19313b87ec04b7961e9c21e26d8d18cf1384e28976daf8ac382f9c41"
+file = "kubejs/assets/argo/textures/block/oeuvre_oeil.png"
+hash = "91c25d799dd85083fdde5429a3dd4cec29acdd893c60df9bb2fc20314d0e0a47"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_or.png"
-hash = "600ddd03a927702ae990f555b7a8c5da5a82db48787bd88c687693f9a2863618"
+hash = "50bc3fc5839526290db6e32621008a1f91b876efbdfe7bdc2df91494dd4cf8dd"
+
+[[files]]
+file = "kubejs/assets/argo/textures/block/oeuvre_or_grave.png"
+hash = "98770afc62d88be5406d957f33a54b23970c7b5228a10afa0a9e21bb761d790f"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/oeuvre_voile.png"
-hash = "ca205906f47422a75f43b18f6bb3aa7ba5ab80474ec847087fb3de2f076c0766"
+hash = "e0e07921c36d62833e8a69f8caa38e385021ef8ac388c4731119935ec0f4a0c4"
 
 [[files]]
 file = "kubejs/assets/argo/textures/block/pixel/050000.png"
