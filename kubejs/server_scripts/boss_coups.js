@@ -42,6 +42,16 @@
 // plein coup (ARGO_BC_COUP_ELITE : la décision portait sur les boss).
 const ARGO_BC_COUP_SANS_AIR = 72
 const ARGO_BC_SANS_AIR = /^ad_astra:((moon|mars|venus|mercury)(_orbit)?|earth_orbit|glacio_orbit)$/
+// Vethea (2026-12-10) : l'inventaire du monde réel y est échangé contre l'équipement de rêve (armures Glistening, Demonized,
+// Tormented : 20 d'armure et 16 à 24 de robustesse ; avec compétences et implants 33 et 22 à 30 ; ni potion ni Resistance) :
+// le plein coup de l'acte VI, calculé pour l'armure de cristal et Resistance II, n'y vaut rien. Deux pleins coups, un par filet :
+// avant armure 90 (à 48, armure et compétences ramenaient les coups ordinaires à 9 % de la vie, passe D du banc ; à 150, un
+// coup usait chaque pièce de 34 et l'armure cassait en plein combat, passe E) ; après armure 48, soit 25 à 27 % de la vie du
+// joueur type (64), même pour un coup qui ignore l'armure (à 150, Karos en portait un de 148 % : passe C). Les multiplicateurs
+// de chaque boss (progression/boss.json) portent ses grands coups jusqu'à ce plafond.
+const ARGO_BC_COUP_VETHEA = 90         // premier filet, avant armure
+const ARGO_BC_COUP_VETHEA_APRES = 48   // second filet, après armure
+const ARGO_BC_VETHEA = /^divinerpg:vethea$/
 
 // Armure du second filet sans les malus (2026-12-10, banc : Blazing Brand d'Ignis, -20 % d'armure et de robustesse par
 // niveau, armure à 0 au niveau V, un coup retirait 76 % de la vie) : le plafond se calcule sur l'armure de l'équipement et
@@ -176,12 +186,14 @@ const argoBCSpecial = (joueur, source) => {
   return e
 }
 
-const argoBCPleinCoup = (joueur, elite) => {
+const argoBCPleinCoup = (joueur, elite, apres) => {
   let acte = typeof ARGO_ACTE_OUVERT === 'number' ? ARGO_ACTE_OUVERT : 1
   let coup = (elite ? ARGO_BC_COUP_ELITE : ARGO_BC_COUP)[Math.max(1, Math.min(6, acte))]
   try {
     if (joueur && ARGO_BC_SANS_AIR.test(String(joueur.level.dimension))) {
       coup = Math.min(coup, elite ? ARGO_BC_COUP_ELITE_SANS_AIR : ARGO_BC_COUP_SANS_AIR)
+    } else if (joueur && !elite && ARGO_BC_VETHEA.test(String(joueur.level.dimension))) {
+      coup = apres ? ARGO_BC_COUP_VETHEA_APRES : ARGO_BC_COUP_VETHEA
     }
   } catch (err) { /* dimension illisible : plein coup de l'acte */ }
   return coup
@@ -295,7 +307,7 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
       return
     }
     let r = argoBCRapport(joueur)
-    let coup = argoBCPleinCoup(joueur, part !== 1)
+    let coup = argoBCPleinCoup(joueur, part !== 1, true)
     let armure = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR)))
     let robustesse = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR_TOUGHNESS)))
     try {

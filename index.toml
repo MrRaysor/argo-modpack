@@ -42,7 +42,7 @@ hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "722a4f5760eb982beb2d2cf3bb89e873f63e19017ca95957f31ac90d2ba51273"
+hash = "566620edeab4109c07402abe71b43d49abc080001a486f06d8da4a50d02eff68"
 
 [[files]]
 file = "config/colonypathingedition-common.toml"
@@ -2954,11 +2954,11 @@ hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "70d1aaf9920cf0b064d38df225eda4eafdbc7774e1c532b0c5e60db69715af42"
+hash = "75ec90fb408bd9b6b2408863e715d4fa72610d13a69dc239769adddfe2baf696"
 
 [[files]]
 file = "kubejs/server_scripts/boss_donnees.js"
-hash = "b6b5a839ce27fe67a4042c1c984bb91164cbe3cef4c7a1d412090c39eda1497c"
+hash = "3fb084d37937eb6dcf77d1757641b22307b01cc91c4fcd74ba8c035a2f60b9c6"
 
 [[files]]
 file = "kubejs/server_scripts/boss_joueurs.js"
