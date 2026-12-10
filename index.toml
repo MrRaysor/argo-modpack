@@ -3193,6 +3193,10 @@ file = "kubejs/server_scripts/recolte_donnees.js"
 hash = "06ddf177e9bbd85e1ffa04c3e195c6d11a2c4c578d86bc4a9e8d3aaea185ddca"
 
 [[files]]
+file = "kubejs/server_scripts/redomesticate_boss.js"
+hash = "8989dcb62c06b10f3b8154e632da0abff6b7b864bd019bfd8b1ef6f3e9e24930"
+
+[[files]]
 file = "kubejs/server_scripts/robinets_xp.js"
 hash = "09ff7c20f25936ace436ed6bfd95bc1850ec285282a32d67a1c3c231e447cec6"
 
