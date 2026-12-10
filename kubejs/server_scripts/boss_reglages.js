@@ -8,7 +8,7 @@
 //   Stellarity lit la vie de ses boss dans son réglage (config) : il reçoit la même valeur au démarrage, et la barre de boss
 //   de Stellarity suit la vie maximale (barre).
 // - Coups : chaque coup dont le boss est l'auteur (projectiles compris) compte `degats` fois ; boss_coups.js borne le haut.
-// - Soins du boss : `soins` fois (10 % : même règle que les joueurs en combat de boss).
+// - Soins du boss : `soins` fois (10 % : même règle que les joueurs en combat de boss) ; boss de Cataclysm : 10 % aussi.
 // - L2Hostility : les types réglés sont dans #l2hostility:blacklist ; un boss construit (créature ordinaire, qu'on ne peut
 //   exclure par type) perd niveau, traits et modificateurs de L2Hostility dès qu'elle les lui a donnés.
 // Essai : scripts/essais_banc/zz_essai_boss_v_vi.js.
@@ -187,10 +187,18 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
   }
 })
 
+// Boss de Cataclysm (réglés par leur configuration, sans règle ici) : soins à 10 % aussi (2026-12-10, banc : Ignis se
+// soignait de 273 en une minute en frappant, autant que les coups du joueur ; Harbinger 122)
+const ARGO_BREG_SOINS_CATACLYSM = 0.1
+
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingHealEvent'), event => {
   try {
-    let r = argoBRegRegle(event.getEntity())
+    let e = event.getEntity()
+    let r = argoBRegRegle(e)
     if (r && r.soins !== 1) event.setAmount(event.getAmount() * r.soins)
+    else if (!r && String(e.type).indexOf('cataclysm:') === 0 && typeof argoEstBoss === 'function' && argoEstBoss(e)) {
+      event.setAmount(event.getAmount() * ARGO_BREG_SOINS_CATACLYSM)
+    }
   } catch (err) {
     argoBRegErreur('soins', err)
   }

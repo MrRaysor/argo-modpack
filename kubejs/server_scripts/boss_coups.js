@@ -42,6 +42,26 @@
 // plein coup (ARGO_BC_COUP_ELITE : la décision portait sur les boss).
 const ARGO_BC_COUP_SANS_AIR = 72
 const ARGO_BC_SANS_AIR = /^ad_astra:((moon|mars|venus|mercury)(_orbit)?|earth_orbit|glacio_orbit)$/
+
+// Armure du second filet sans les malus (2026-12-10, banc : Blazing Brand d'Ignis, -20 % d'armure et de robustesse par
+// niveau, armure à 0 au niveau V, un coup retirait 76 % de la vie) : le plafond se calcule sur l'armure de l'équipement et
+// des bonus ; les malus jouent encore sous ce plafond. Calcul du jeu (AttributeInstance) sans les modificateurs négatifs.
+const argoBCSansMalus = (joueur, attribut) => {
+  let inst = joueur.getAttribute(attribut)
+  if (!inst) return 0
+  let d = Number(inst.getBaseValue())
+  let base = 0
+  let total = 1
+  inst.getModifiers().forEach(m => {
+    let v = Number(m.amount())
+    if (!(v > 0)) return
+    let op = String(m.operation()).toUpperCase()
+    if (op === 'ADD_VALUE') d += v
+    else if (op === 'ADD_MULTIPLIED_BASE') base += v
+    else total *= 1 + v
+  })
+  return Math.max(0, d * (1 + base) * total)
+}
 const ARGO_BC_PLANCHER = 0.5
 const ARGO_BC_COUP = [0, 25, 29, 38, 62, 71, 78]
 const ARGO_BC_COUP_ELITE = [0, 25, 29, 38, 47, 54, 60]
@@ -75,9 +95,34 @@ const argoBCHorloge = niveau => {
 }
 
 // Boss obligatoire auteur d'un coup reçu par un joueur, sinon null
+// Coups sans auteur pendant un combat de boss (2026-12-10, banc : gel de Permafrost, 89 % de la vie, hors des deux filets
+// faute d'auteur) : dégâts d'un mod (espace de noms autre que minecraft) ou gel, sur un joueur en combat de boss (soins_combat.js)
+// : comptés au boss suivi le plus proche (64 blocs, même monde). Chute, lave, feu, noyade et effets du jeu restent hors règle.
+const argoBCSansAuteur = (joueur, source) => {
+  let id = ''
+  try { id = String(source.typeHolder().unwrapKey().get().location()) } catch (err) { return null }
+  if (id.indexOf('minecraft:') === 0 && id !== 'minecraft:freeze') return null
+  if (typeof argoSCEnCombat !== 'function' || !argoSCEnCombat(joueur) || typeof argoSCBoss !== 'object') return null
+  let proche = null
+  let d = 64 * 64
+  Object.keys(argoSCBoss).forEach(k => {
+    let b = argoSCBoss[k]
+    try {
+      if (!b.isAlive() || String(b.level.dimension) !== String(joueur.level.dimension)) return
+      let dd = b.distanceToSqr(joueur.x, joueur.y, joueur.z)
+      if (dd < d) {
+        d = dd
+        proche = b
+      }
+    } catch (err) { /* boss parti */ }
+  })
+  return proche
+}
+
 const argoBCBoss = (joueur, source) => {
   if (!joueur.isPlayer()) return null
   let boss = typeof argoBossAuteur === 'function' ? argoBossAuteur(source) : null
+  if (!boss) boss = argoBCSansAuteur(joueur, source)
   if (!boss || boss.isPlayer() || typeof argoEstBoss !== 'function' || !argoEstBoss(boss)) return null
   if (ARGO_BC_SPECIAUX.test(String(boss.type))) return null
   return boss
@@ -253,6 +298,10 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
     let coup = argoBCPleinCoup(joueur, part !== 1)
     let armure = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR)))
     let robustesse = Math.max(0, Number(joueur.getAttributeValue(ArgoBCAttributs.ARMOR_TOUGHNESS)))
+    try {
+      armure = Math.max(armure, argoBCSansMalus(joueur, ArgoBCAttributs.ARMOR))
+      robustesse = Math.max(robustesse, argoBCSansMalus(joueur, ArgoBCAttributs.ARMOR_TOUGHNESS))
+    } catch (err) { /* attribut illisible : armure du moment */ }
     let a = Math.max(10, coup / 2)
     let plein = r * part * coup * a / (a + armure + robustesse / 2)
     // Boss : le plafond suit la Resistance du joueur touché (20 % par niveau, II au plus en combat), sinon un coup qui ignore
