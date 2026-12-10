@@ -46,7 +46,10 @@ const ARGO_PIECES_ARMURE = { helmet: 'HEAD', chestplate: 'CHEST', leggings: 'LEG
 // Seul le modificateur de base des dégâts remplacé : Mystical Agriculture ajoute ceux de ses augments au même événement,
 // qui restent. Épée en supremium éveillé (acte V) : avec l'augment Force II (+10, acte IV), 39 dégâts, 62 par seconde,
 // au-delà du plafond de 58 (revue du 2026-12-06, accord de l'hôte) ; ramenée de 29 à 27 (59 par seconde avec Force II).
-const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0 }
+// Épée en supremium (acte IV) : base ramenée de 23 à 18 (2026-12-10, principe de l'hôte : rang dans l'acte selon la
+// difficulté d'obtention ; une culture passe sous les armes des colosses) : 30,4 par seconde seule, 38,4 avec Force I,
+// 46,4 avec Force II (avant : 54,4, au-dessus de The Incinerator d'Ignis).
+const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0, 'mysticalagriculture:supremium_sword': 18.0 }
 
 // Acte IV refait (2026-12-08, revue d'équilibrage demandée par l'hôte) : les armes d'Eternal Starlight et de Cataclysm
 // gardaient l'échelle d'origine des mods (8 à 20 par seconde), sous la meilleure arme de l'acte III (36,8) : battre les
@@ -55,7 +58,11 @@ const ARGO_DEGATS_BASE = { 'mysticalagriculture:awakened_supremium_sword': 26.0 
 // (lu dans leur code) ; 36 pour le Ceraunus, lancé ; gantelets et Void Forge (acte V) à 52 ; armes d'Eternal Starlight
 // x3,8, 50 au plus (ordre entre elles gardé). Vitesse gardée ; outils, objets d'acte I et objets d'acte inconnu du
 // contrôle de progression inchangés (une arme d'acte inconnu pourrait s'obtenir plus tôt). [dégâts ajoutés, vitesse ajoutée]
+// Principe de l'hôte (2026-12-10) : le meilleur de l'acte derrière les boss les plus durs. The Incinerator (Ignis) monte
+// au plafond (58 par seconde) ; les lames des royaumes facultatifs de DivineRPG passent sous les armes des colosses (50),
+// ordre des royaumes gardé : Halite 49 (avant 57,6), Mortum 48 (52,8), Skythern 47 (49,6).
 const ARGO_ACTE4_ARMES = {
+  'divinerpg:halite_blade': [29.6, -2.4], 'divinerpg:mortum_blade': [29.0, -2.4], 'divinerpg:skythern_blade': [28.4, -2.4],
   // Oubliés relevés le 2026-12-08 (l'hôte : Sculkium Sword à 9, son armure recommandée à l'acte IV) : sculkium 48 et 45 par
   // seconde, éternium 40 (inusable). Le plancher de `progression.py echelle` les aurait trouvés.
   'l2complements:sculkium_sword': [24.3, -2.1], 'l2complements:sculkium_axe': [36.5, -2.8], 'l2complements:eternium_sword': [24.0, -2.4],
@@ -64,7 +71,7 @@ const ARGO_ACTE4_ARMES = {
   'cataclysm:gauntlet_of_maelstrom': [31.5, -2.4], 'cataclysm:infernal_forge': [49.0, -3.0],
   'cataclysm:meat_shredder': [34.7, -2.6], 'cataclysm:soul_render': [40.9, -2.95],
   'cataclysm:the_annihilator': [26.5, -2.4], 'cataclysm:the_immolator': [26.5, -2.4],
-  'cataclysm:the_incinerator': [34.7, -2.6], 'cataclysm:tidal_claws': [30.2, -2.4],
+  'cataclysm:the_incinerator': [40.4, -2.6], 'cataclysm:tidal_claws': [30.2, -2.4],
   'cataclysm:void_forge': [51.0, -3.0], 'eternal_starlight:crescent_spear': [31.4, -2.7],
   'eternal_starlight:crystal_greatsword': [33.2, -2.8], 'eternal_starlight:dagger_of_hunger': [23.7, -2.4],
   'eternal_starlight:energy_sword': [25.6, -2.4], 'eternal_starlight:glacite_axe': [35.1, -3.0],

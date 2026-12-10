@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fcd21656ec6047b386a5f56dfa0d8c004c4382f2d73dafe5a9ac564e3740d805"
+hash = "6d5d5111881e02cd87bcb67c302559b0295e9a85aa422776e52afc9bbe06d290"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "fcd21656ec6047b386a5f56dfa0d8c004c4382f2d73dafe5a9ac564e3740d805"
+hash = "6d5d5111881e02cd87bcb67c302559b0295e9a85aa422776e52afc9bbe06d290"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3266,7 +3266,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "b1cb6bf5eccc5068afa3edea6ae5c4b10d06d5e736aae90e01903e0554fd26e6"
+hash = "95b4c998b78f57c754f592e4032e3253462e5b9e170b668cb5e9b76a8b982dd8"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

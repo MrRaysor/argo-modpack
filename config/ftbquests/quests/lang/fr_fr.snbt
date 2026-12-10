@@ -3845,8 +3845,8 @@
 	quest.613A512B0D1BDFDC.quest_desc: ["Quelque part sous terre s'étend une forêt de champignons lumineux. L'endroit est beau, et rarement désert."]
 	quest.613A512B0D1BDFDC.quest_subtitle: "Des champignons pour lanternes"
 	quest.613A512B0D1BDFDC.title: "La forêt lumineuse"
-	quest.61529C08D2749765.quest_desc: ["Les armes des colosses frappent à &e50 par seconde&r : &eThe Incinerator&r (Ignis), &eInfernal Forge&r et &eMeat Shredder&r (Netherite Monstrosity), &eTidal Claws&r (Leviathan), &eAstrape&r et &eBrontes&r (Scylla). &eSoul Render&r, &eThe Annihilator&r et &eThe Immolator&r : 44, leur capacité suit l'attaque.", "", "Autres choix : &eSupremium Sword&r avec &eStrength II&r (54,4), &eHalite Blade&r des royaumes facultatifs de DivineRPG (57,6)."]
-	quest.61529C08D2749765.quest_subtitle: "50 dégâts par seconde, plus sa frappe de flammes"
+	quest.61529C08D2749765.quest_desc: ["&eThe Incinerator&r (Ignis) frappe à &e58 par seconde&r, la meilleure arme de l'acte. Les armes des autres colosses suivent à &e50&r : &eInfernal Forge&r et &eMeat Shredder&r (Netherite Monstrosity), &eTidal Claws&r (Leviathan), &eAstrape&r et &eBrontes&r (Scylla). &eSoul Render&r, &eThe Annihilator&r et &eThe Immolator&r : 44, leur capacité suit l'attaque.", "", "Autres choix, en dessous : &eHalite Blade&r (49) et &eMortum Blade&r (48) des royaumes facultatifs de DivineRPG, &eSupremium Sword&r avec &eStrength II&r (46,4)."]
+	quest.61529C08D2749765.quest_subtitle: "58 dégâts par seconde, plus sa frappe de flammes"
 	quest.61529C08D2749765.title: "Arme : The Incinerator"
 	quest.617D61B67BD9513E.quest_desc: ["Fer, or et boue rose, passés à la chambre de dissolution : le plus étrange des métaux."]
 	quest.617D61B67BD9513E.quest_subtitle: "Un métal qui rebondit"
