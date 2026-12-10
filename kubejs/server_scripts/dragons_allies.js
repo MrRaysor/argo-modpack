@@ -16,13 +16,18 @@
 //     The Sift...), sauf ceux de Modular Golems, alliés seulement avec un maître (sans maître : golems hostiles des fabriques) ;
 //   - golem d'améthyste d'Ars Nouveau ; colons de MineColonies (citoyens et gardes, visiteurs, mercenaires, chevaux de
 //     cavalerie) ; minions du Quantum Crystal Monster Pet d'Inventory Pets (des monstres par leur classe).
-// Hors règle : joueurs (combat entre joueurs inchangé), dragons sauvages, proies (bétail, animaux sans maître), villageois,
+// Bétail des chunks revendiqués (choix de l'hôte du 2026-12-10, tour 116) : tout animal non hostile dans un chunk revendiqué ou
+// à 4 blocs d'un tel chunk (argoIafRevendique, iceandfire.js) est épargné par les dragons apprivoisés comme un allié (ni chassé,
+// ni blessé, ni brûlé, gelé, repoussé ou affaibli) ; ailleurs, il reste une proie. Les proies hostiles (pillards, piglins,
+// hoglins) restent chassées partout.
+// Hors règle : joueurs (combat entre joueurs inchangé), dragons sauvages, proies hors des chunks revendiqués, villageois,
 // dégâts sans auteur au-delà du tick du coup (blocs en feu, foudre naturelle).
 // Essai : scripts/essais_banc/zz_essai_dragons_allies.js (golems et colons de tous les mods classés, sinon échec).
 const ArgoDAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const ArgoDAEnnemi = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
 const ArgoDAVivant = Java.loadClass('net.minecraft.world.entity.LivingEntity')
 const ArgoDAGolem = Java.loadClass('net.minecraft.world.entity.animal.AbstractGolem')
+const ArgoDAAnimal = Java.loadClass('net.minecraft.world.entity.animal.Animal')
 const ArgoDAProjectile = Java.loadClass('net.minecraft.world.entity.projectile.Projectile')
 const ArgoDAPartie = Java.loadClass('net.neoforged.neoforge.entity.PartEntity')
 const ArgoDADragonClasse = Java.loadClass('com.iafenvoy.iceandfire.entity.DragonBaseEntity')
@@ -86,6 +91,18 @@ const argoDAAllie = e => {
   return e instanceof ArgoDAGolem || argoDAAMaitre(e)
 }
 
+// Bétail : animal non hostile près d'un chunk revendiqué (argoIafRevendique : chunk ou 4 blocs autour, iceandfire.js)
+const argoDAAnimalPaisible = e => !!e && e instanceof ArgoDAAnimal && !(e instanceof ArgoDAEnnemi)
+const argoDABetail = e => {
+  if (!argoDAAnimalPaisible(e) || typeof argoIafRevendique !== 'function') return false
+  try {
+    return argoIafRevendique(e.level, e.x, e.y, e.z)
+  } catch (err) {
+    argoDAErreur('chunks', err)
+    return false
+  }
+}
+
 // Auteurs d'un coup : cause et entité directe, propriétaire d'un projectile, corps d'une partie (dragons en plusieurs morceaux)
 const argoDAAuteurs = source => {
   let r = []
@@ -127,7 +144,9 @@ NativeEvents.onEvent(ArgoDAPriorite.HIGHEST,
   try {
     let v = event.getEntity()
     let vDragon = argoDADragon(v)
-    if (!vDragon && !argoDAAllie(v)) return
+    let vAllie = vDragon || argoDAAllie(v)
+    let vAnimal = !vAllie && argoDAAnimalPaisible(v)
+    if (!vAllie && !vAnimal) return
     let auteurs = argoDAAuteurs(event.getSource())
     let cle = String(v.uuid)
     if (auteurs.length === 0) {
@@ -143,6 +162,8 @@ NativeEvents.onEvent(ArgoDAPriorite.HIGHEST,
       if (d) parDragon = true
       if (vDragon ? argoDAAllie(a) : d) refuse = true
     })
+    // Animal sans maître : épargné seulement près d'un chunk revendiqué (contrôlé ici, après le coup de dragon trouvé)
+    if (refuse && vAnimal && !argoDABetail(v)) refuse = false
     if (!refuse) return
     event.setCanceled(true)
     if (!parDragon) return
@@ -219,7 +240,7 @@ NativeEvents.onEvent(ArgoDAEffet, event => {
       return
     }
     if (id !== 'minecraft:weakness' || Number(effet.getAmplifier()) !== ARGO_DA_CRI.niveau) return
-    if (!argoDAAllie(e)) return
+    if (!argoDAAllie(e) && !argoDABetail(e)) return
     if (argoDACriProche(e, Number(effet.getDuration()))) event.setResult(ArgoDAEffetResultat.DO_NOT_APPLY)
   } catch (err) {
     argoDAErreur('effets', err)
@@ -232,7 +253,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     let cible = event.getNewAboutToBeSetTarget()
     if (!cible) return
     let qui = event.getEntity()
-    if ((argoDADragon(qui) && argoDAAllie(cible)) || (argoDADragon(cible) && argoDAAllie(qui))) event.setCanceled(true)
+    if (argoDADragon(qui) && (argoDAAllie(cible) || argoDABetail(cible))) event.setCanceled(true)
+    else if (argoDADragon(cible) && argoDAAllie(qui)) event.setCanceled(true)
   } catch (err) {
     argoDAErreur('cibles', err)
   }
