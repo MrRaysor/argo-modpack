@@ -1617,6 +1617,10 @@ file = "kubejs/client_scripts/parchemin.js"
 hash = "58c1c540dbf0db50ac3f91c250c7cf5e55dcd60788b4cf575b5767b6127b1626"
 
 [[files]]
+file = "kubejs/client_scripts/pixels_masquer.js"
+hash = "ff5e754b0d846052a7558f2d7d5bc29b588cbdbc9111735afb8c5fcf55b39fe8"
+
+[[files]]
 file = "kubejs/client_scripts/stellarity_jei.js"
 hash = "b64e4163a88fd60b56a3fdfc27b28cc157e5fd9e91edd2b3586a2002cd5fee5a"
 
@@ -3617,6 +3621,10 @@ file = "kubejs/server_scripts/coupes.js"
 hash = "c8b0f61f9a7e59b78aef92b8ef8acb64d38b57b636e909306d157a1eb98dd141"
 
 [[files]]
+file = "kubejs/server_scripts/create_safe_nbt.js"
+hash = "519ae12b85838ae4a381a15b92166763b3774b8fdf9f582337b09671f6731dc6"
+
+[[files]]
 file = "kubejs/server_scripts/defenses_boss.js"
 hash = "14f6e8d4bf2f3b95bd8ef4b05cdf062c3a0e4a93c8813547edd4c38828f7a635"
 
@@ -3874,7 +3882,7 @@ hash = "03702210a6ee64edc7db4a1f2ad30780612562b5317294423269ec1f2d73f847"
 
 [[files]]
 file = "kubejs/startup_scripts/pixels_salle.js"
-hash = "9d5a91b5f3acbad0c748d0352429312203056f65c2570415938bf183909a1de2"
+hash = "0cb833ed09c4b4773a8a02307dadd0c2b8fa64d586d7d79515bdb0c86275be95"
 
 [[files]]
 file = "kubejs/startup_scripts/reglages_tot.js"

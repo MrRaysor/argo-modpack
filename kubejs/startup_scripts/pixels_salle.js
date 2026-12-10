@@ -1,8 +1,6 @@
-// Blocs « pixel » de la salle des cartes (demande de l'hôte du 2026-12-10) : un bloc uni par couleur exacte des visages des
-// skins des quatre joueurs (couche de base et chapeau, skins du 2026-12-10), 145 couleurs, aucune partagée entre deux visages.
-// Sans recette ni autre source : l'hôte se les donne en créatif (le reste de la salle se bâtit en survie). Les identifiants
-// argo:pixel_<rrggbb> sont ceux du schéma de la salle (Create) : ne pas les renommer. Un skin changé avant la construction
-// change ses couleurs : refaire la liste.
+// Blocs « pixel » (demande de l'hôte du 2026-12-10) : 145 blocs décoratifs d'une couleur unie exacte. Sans recette ni autre
+// source : créatif seulement (onglet de recherche ou onglet KubeJS) ; masqués dans JEI (client_scripts/pixels_masquer.js).
+// Les identifiants argo:pixel_<rrggbb> sont repris tels quels par un schéma de Create : ne pas les renommer.
 // Textures : kubejs/assets/argo/textures/block/pixel/<rrggbb>.png (16 x 16, couleur unie exacte, opaques, vérifiées).
 // KubeJS 2101 n'a plus textureAll : modèle par modelGenerator (comme oeuvre.js).
 const ArgoPixelSon = Java.loadClass('net.minecraft.world.level.block.SoundType')
