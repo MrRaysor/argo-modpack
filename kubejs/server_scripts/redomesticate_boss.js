@@ -47,7 +47,10 @@ const argoRDBoss = e => {
 // Enchantements d'un animal : { id: niveau }
 const argoRDLire = e => {
   let r = {}
-  ArgoRDTameable.getEnchants(e).entrySet().forEach(x => { r[String(x.getKey())] = Number(x.getValue()) })
+  // Sans données du mod (chien de Doggy Talents tout juste créé, banc du 2026-12-11) : aucune liste, pas d'enchantement
+  let liste = ArgoRDTameable.getEnchants(e)
+  if (!liste) return r
+  liste.entrySet().forEach(x => { r[String(x.getKey())] = Number(x.getValue()) })
   return r
 }
 

@@ -54,6 +54,7 @@ const argoColRamener = (p, s, t) => {
   let cle = String(p.uuid)
   let dim = String(p.level.dimension)
   let sur = argoColSur[cle]
+  argoCeintureDetacher(p)  // ceinture.js : sinon Seatbelt retiendrait le joueur sur sa monture
   p.stopRiding()
   if (sur && sur[0] === dim) {
     p['teleportTo(double,double,double)'](sur[1], sur[2], sur[3])

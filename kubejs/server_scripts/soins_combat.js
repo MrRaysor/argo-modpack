@@ -101,6 +101,9 @@ NativeEvents.onEvent(ArgoSCPriorite.LOWEST,
     let cible = event.getEntity()
     let auteur = typeof argoBossAuteur === 'function' ? argoBossAuteur(event.getSource()) : null
     if (!auteur) return
+    // Boss mort (animation de mort, tirs encore en vol) : plus de combat (R5, 2026-12-11 : message des compagnons après
+    // la mort de Maledictus)
+    if (!auteur.isPlayer() && !auteur.isAlive() || !cible.isPlayer() && !cible.isAlive()) return
     let special = cible.isPlayer() ? (argoSCEstSpecial(auteur) ? auteur : null)
       : (auteur.isPlayer() && argoSCEstSpecial(cible) ? cible : null)
     if (special) {

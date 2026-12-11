@@ -1,0 +1,13 @@
+name = "Seatbelt"
+filename = "seatbelt-neoforge-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef8338b0c4444afece44ea805b005d39d95ee8cc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8047014
+project-id = 1355702

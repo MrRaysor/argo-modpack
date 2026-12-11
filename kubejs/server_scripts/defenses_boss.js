@@ -282,6 +282,20 @@ const argoDBEstBoss = e => {
   }
 }
 
+// Boss vivant à 128 blocs : l'annonce de la baisse des soins n'est faite que pendant un combat (R5, 2026-12-11 : reçue après
+// la mort de Maledictus)
+const argoDBBossVivant = joueur => {
+  try {
+    let vivant = false
+    joueur.level.getEntitiesOfClass(ArgoDBVivant, joueur.boundingBox.inflate(ARGO_DB_PORTEE)).forEach(e => {
+      if (!vivant && !e.isPlayer() && e.isAlive() && argoDBEstBoss(e)) vivant = true
+    })
+    return vivant
+  } catch (err) {
+    return true
+  }
+}
+
 // Combat de boss du maître, ou de sa meute
 const argoDBCombatMaitre = joueur => {
   if (argoDBEnCombat(joueur)) return true
@@ -368,6 +382,7 @@ NativeEvents.onEvent(ArgoDBPriorite.LOWEST, ArgoDBEntrant, event => {
     if (!auteur) return
     let compagnon = argoDBEstBoss(auteur) ? cible : (argoDBEstBoss(cible) ? auteur : null)
     if (!compagnon || compagnon.isPlayer()) return
+    if (!(compagnon === cible ? auteur : cible).isAlive()) return   // boss mort : la meute ne rentre pas en combat (R5)
     let maitre = argoDBMaitre(compagnon)
     if (!maitre) return
     argoDBMeute[String(maitre.uuid)] = argoDBHorloge(compagnon.level) + ARGO_DB_MEUTE
@@ -473,7 +488,7 @@ ServerEvents.tick(event => {
         d.part = part
         let compagnons = 0
         Object.keys(argoDBSuivis).forEach(k => { if (argoDBSuivis[k].maitre === cle) compagnons++ })
-        if (part < 1 && compagnons > 0) {
+        if (part < 1 && compagnons > 0 && argoDBBossVivant(p)) {
           p.setStatusMessage(Text.gold('Combat de boss de plus de 5 minutes : les compagnons ne gardent que '
             + Math.round(part * 100) + ' % de leurs soins.'))
         }

@@ -1613,6 +1613,10 @@ file = "kubejs/assets/pylons/lang/fr_fr.json"
 hash = "5d0e6b59117a3fd7e272e9f978231600546ba576a3a63149ee34d04305d14626"
 
 [[files]]
+file = "kubejs/assets/seatbelt/lang/fr_fr.json"
+hash = "1dcb056679ccc78b84830735d2c61717d0dcf5cba6c2959fa33c514a9fbbcc75"
+
+[[files]]
 file = "kubejs/assets/stellarity/lang/en_us.json"
 hash = "f2590b685b31844209be773b4ac37ac2a02f08657cebd2dcf7f438e9aa27bfb3"
 
@@ -1631,6 +1635,10 @@ hash = "cd67778f4211d95e04ac45a0539199a320de7f247d75cc8d53a9490666c71ec4"
 [[files]]
 file = "kubejs/client_scripts/attaque.js"
 hash = "1c1af919c0471d2dc42ba995bec32924be4f78f46e56e759fa705821a4dfe7e1"
+
+[[files]]
+file = "kubejs/client_scripts/ceinture.js"
+hash = "4ea2a30e40acf49fa9ccc11ccbc01203edabed0ec5287593aed60f0f1f0312ea"
 
 [[files]]
 file = "kubejs/client_scripts/cles_infobulles.js"
@@ -3629,6 +3637,10 @@ file = "kubejs/server_scripts/butin_donnees.js"
 hash = "aefd9492cf30cb30041923fb1c0097af1ec40245deabf7da4b6426d558d05af9"
 
 [[files]]
+file = "kubejs/server_scripts/ceinture.js"
+hash = "a39fb145286df4312e8db2d4478bd1b6274b267adcc07ed88681a6ed6889e3ad"
+
+[[files]]
 file = "kubejs/server_scripts/chargement.js"
 hash = "7719404f2e10b22878e671ee29d46a797dc06a7913fe55e060cccc044d618a9b"
 
@@ -3654,7 +3666,7 @@ hash = "78b8be4a7a3e8e26a74c0c2d911fa45096e7d082ed0e5c1b9343ebc27277ccb7"
 
 [[files]]
 file = "kubejs/server_scripts/colosses.js"
-hash = "e8ee5a356c910c8105d1374a7f9e71fae45747f7062eadafa17b939bf6eff1f2"
+hash = "8e0224cca2b004f8f557b10d4cdad46869a7c5b3001abc2b0ab8ce456dd7b153"
 
 [[files]]
 file = "kubejs/server_scripts/competences.js"
@@ -3670,7 +3682,7 @@ hash = "519ae12b85838ae4a381a15b92166763b3774b8fdf9f582337b09671f6731dc6"
 
 [[files]]
 file = "kubejs/server_scripts/defenses_boss.js"
-hash = "14f6e8d4bf2f3b95bd8ef4b05cdf062c3a0e4a93c8813547edd4c38828f7a635"
+hash = "59018edd233b8cc11c9161d29360575a06fae808e08729c61f1fce3c32200cee"
 
 [[files]]
 file = "kubejs/server_scripts/difficulte.js"
@@ -3842,7 +3854,7 @@ hash = "06ddf177e9bbd85e1ffa04c3e195c6d11a2c4c578d86bc4a9e8d3aaea185ddca"
 
 [[files]]
 file = "kubejs/server_scripts/redomesticate_boss.js"
-hash = "8989dcb62c06b10f3b8154e632da0abff6b7b864bd019bfd8b1ef6f3e9e24930"
+hash = "60235b6b8bd53d22bd3b2ade53e2b383ccd6efc0f231dfdd7d2d6636eac39aee"
 
 [[files]]
 file = "kubejs/server_scripts/robinets_xp.js"
@@ -3866,7 +3878,7 @@ hash = "2dd0d0e05af45b99efe02eaf9cb42769948e10e0a939c5b915657ae14b48d287"
 
 [[files]]
 file = "kubejs/server_scripts/soins_combat.js"
-hash = "a616d23ed79d0e8986e0e0043ad4ed6949708817041d5749461d9047ff149208"
+hash = "93ef817ca71cf531b9054811b47ebf0b6c353ad5d2bc6ea9b190f6b8fb94d4cb"
 
 [[files]]
 file = "kubejs/server_scripts/sommeil.js"
@@ -4905,6 +4917,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "b210b54498abff891f524a0ce32b7b81bfc88043604065bd4ece9e71c36427f4"
+metafile = true
+
+[[files]]
+file = "mods/seatbelt.pw.toml"
+hash = "0c6f50505cd51fab1ecd0b200346588fcb91612379d3d368cb9863ccb18134e6"
 metafile = true
 
 [[files]]
