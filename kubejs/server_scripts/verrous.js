@@ -168,6 +168,18 @@ ServerEvents.recipes(event => {
   // Bourrasque déchirante de Reliquary (vol aux plumes, acte II ; aussi dans les cités de l'End) : une gemme d'Eden au
   // lieu du bâton de blaze.
   event.replaceInput({ id: 'reliquary:rending_gale' }, 'minecraft:blaze_rod', 'divinerpg:eden_gem')
+  // Revue du vol (2026-12-11, scripts/vol.py, docs/etudes/vol.md) : trois oublis, à l'acte III comme le reste du vol.
+  // Zip Gun d'Ad Astra (propulsion à l'oxygène, deux en main pour pousser plus fort ; acier et réservoir, acte I) :
+  // une gemme d'Eden au lieu des tiges d'acier. Bloc de lévitation de Bosses of Mass Destruction (vol créatif dans une
+  // colonne de 7 x 7, acte II par l'œil ardent du Gantelet) : gemmes d'Eden au lieu des lingots d'or, comme le rituel
+  // de vol d'Ars Nouveau. Saut multiple de Cyclic (enchantement Multi-Jump : un à trois sauts en l'air sur des bottes
+  // ou un plastron, tiré de la table dès l'acte I) : retiré de la table, des échanges et du butin
+  // (data/minecraft/tags/enchantment/non_treasure.json), son livre se fabrique avec une gemme d'Eden, comme l'anneau
+  // de saut d'Ars Nouveau (tour 41) ; l'enclume le monte ensuite jusqu'au niveau III.
+  event.replaceInput({ id: 'ad_astra:zip_gun' }, '#ad_astra:steel_rods', 'divinerpg:eden_gem')
+  event.replaceInput({ id: 'bosses_of_mass_destruction:levitation_block' }, 'minecraft:gold_ingot', 'divinerpg:eden_gem')
+  event.shapeless(Item.of('minecraft:enchanted_book[stored_enchantments={levels:{"cyclic:launch":1}}]'),
+    ['minecraft:book', 'divinerpg:eden_gem', 'minecraft:rabbit_foot', 'minecraft:feather']).id('argo:livre_saut_multiple')
   // Cape du crépuscule de Reliquary (2026-11-30, coupée la veille) : dans le noir (lumière 4 au plus), aucune
   // créature ne cible le porteur, boss compris, même s'il l'attaque ; faisable dès l'acte I. Principe de
   // l'utilisateur : verrouiller par acte, pas pour toute la partie. Acte VI : lingots de calorite au lieu du fer.

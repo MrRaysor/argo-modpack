@@ -21,6 +21,19 @@
 //    planètes, Impératrice de lumière de Stellarity, un vindicateur).
 const ARGO_IAF_VOLANTS = ['iceandfire:hippogryph', 'iceandfire:amphithere', 'iceandfire:fire_dragon',
   'iceandfire:ice_dragon', 'iceandfire:lightning_dragon', 'the_bumblezone:beehemoth', 'productivebees:bumble_bee']
+// Revue du vol (2026-12-11) : la liste ne suffit pas (la Saddle Pet d'Inventory Pets fait monter n'importe quelle
+// créature, d'autres mods viendront) : toute créature vivante qui vole (sans gravité, animal ou monstre volant,
+// navigation aérienne) attend aussi l'acte III. Les sièges et véhicules (non vivants) ne sont pas concernés.
+const ArgoIafAnimalVolant = Java.loadClass('net.minecraft.world.entity.animal.FlyingAnimal')
+const ArgoIafMonstreVolant = Java.loadClass('net.minecraft.world.entity.FlyingMob')
+const ArgoIafNavVolante = Java.loadClass('net.minecraft.world.entity.ai.navigation.FlyingPathNavigation')
+const ArgoIafCreature = Java.loadClass('net.minecraft.world.entity.Mob')
+const argoIafVole = monture => {
+  if (ARGO_IAF_VOLANTS.indexOf(String(monture.type)) >= 0) return true
+  if (!monture.isLiving()) return false
+  if (monture.isNoGravity() || monture instanceof ArgoIafAnimalVolant || monture instanceof ArgoIafMonstreVolant) return true
+  return monture instanceof ArgoIafCreature && monture.getNavigation() instanceof ArgoIafNavVolante
+}
 const ArgoIafChunks = Java.loadClass('dev.ftb.mods.ftbchunks.api.FTBChunksAPI')
 const ArgoIafPosChunk = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPos')
 const ArgoIafBloc = Java.loadClass('net.minecraft.core.BlockPos')
@@ -45,7 +58,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityM
     let monture = event.getEntityBeingMounted()
     if (!joueur || !monture || !joueur.isPlayer()) return
     let type = String(monture.type)
-    if (ARGO_IAF_VOLANTS.indexOf(type) < 0) return
+    if (!argoIafVole(monture)) return
     if (!joueur.stages.has('argo_acte3')) {
       event.setCanceled(true)
       joueur.setStatusMessage(Text.gold("Les montures volantes se monteront avec la clé de l'acte II."))

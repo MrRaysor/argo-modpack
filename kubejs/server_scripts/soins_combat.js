@@ -25,10 +25,15 @@
 // de vie, sorts, objets...) ; la Saturation reste entière (consigne du 2026-12-08). Inventaire des sources : docs/etudes/soins.md.
 // Essai : scripts/essais_banc/zz_essai_soins_combat.js ; Resistance : zz_essai_boss_vie_allies.js.
 const ARGO_SC_AUTRES_HORS = 0.25
-const ARGO_SC_FAIM = 0.25
-const ARGO_SC_AUTRES = 0.10
-const ARGO_SC_FAIM_SPECIAL = 0.50
-const ARGO_SC_AUTRES_SPECIAL = 0.25
+// 2026-12-11 (demande de l'hôte : soins en combat de boss relevés « d'au moins 2x, voire x3 si ça ne permet pas de les
+// face tank gratuitement ») : x2, soit 50 % de la régénération naturelle et 20 % des autres soins. Calcul à l'acte IV
+// (compétences de soin prises, en mangeant) : ≈ 2,6 de vie par seconde contre ≈ 4,1 reçus d'un boss qui place un plein
+// coup toutes les 4 s (trois coups encaissés) ; à x3, ≈ 3,9 plus le vol de vie : le joueur ne perdrait plus. Boss
+// spéciaux : 75 % et 40 %, pour rester « un nerf, mais moins fort » (choix de l'agent).
+const ARGO_SC_FAIM = 0.50
+const ARGO_SC_AUTRES = 0.20
+const ARGO_SC_FAIM_SPECIAL = 0.75
+const ARGO_SC_AUTRES_SPECIAL = 0.40
 const ARGO_SC_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
 let argoSCSpecial = {}  // uuid du joueur -> tick de fin du combat contre un boss spécial
 const ARGO_SC_DUREE = 600   // ticks (30 s)

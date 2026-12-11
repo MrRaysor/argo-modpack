@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "27c7b6a84bffa6ac10c7c7494482af46151c4c65c168a1302716d930ce3e4493"
+hash = "9b5ab17c667abba63f7249581666cbad3f05155d838fe69cfba5535e08f9f088"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "27c7b6a84bffa6ac10c7c7494482af46151c4c65c168a1302716d930ce3e4493"
+hash = "9b5ab17c667abba63f7249581666cbad3f05155d838fe69cfba5535e08f9f088"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3405,6 +3405,10 @@ file = "kubejs/data/minecolonies/tags/entity_type/mob_attack_blacklist.json"
 hash = "2299c1db6275760fcc4a13a7c3cfed9b4a00ab39beb2849fb303a92ddf2d9d7e"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/enchantment/non_treasure.json"
+hash = "cb8f21b55bf558e83350507ecf91fe9df5256e9c334c5ed51021125090b08352"
+
+[[files]]
 file = "kubejs/data/modulargolems/modulargolems_config/materials/vanilla.json"
 hash = "4e651618c3a98b18c9bfb8b4f03c24d80ef27bd5fd912399dd222a7168b07d51"
 
@@ -3554,7 +3558,7 @@ hash = "47edcad0bf99b2284825ae7097e2253f6d19c302b2d219ad562fadea7dad9b33"
 
 [[files]]
 file = "kubejs/server_scripts/actes.js"
-hash = "e4b845cd4ff5bc443da0a680a7c5144f05cee6e609db0e18a719f8f8998465fd"
+hash = "e5b8de827d5a991f9f47c4ce3edda3c659dfbf71e236a197921c380bae922add"
 
 [[files]]
 file = "kubejs/server_scripts/animaux.js"
@@ -3582,7 +3586,7 @@ hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "75ec90fb408bd9b6b2408863e715d4fa72610d13a69dc239769adddfe2baf696"
+hash = "c21096b3e92aa2ae8a65ca115662c671fcad8aa5cca6a4bf6d1c427d6c6d3911"
 
 [[files]]
 file = "kubejs/server_scripts/boss_donnees.js"
@@ -3750,7 +3754,7 @@ hash = "5858ebafaa1ccfb0076355ac106e0b6569d52d02beb3f7182009bbaac615f764"
 
 [[files]]
 file = "kubejs/server_scripts/iceandfire.js"
-hash = "aadc6d63360bf1cef1dee1ecb85efaea1f5485bd67d8ac3b7b8dbc1837eaf96d"
+hash = "b5f372bb5635355d1013481f6dd795d22f033d661e776b1026c4941a240ba036"
 
 [[files]]
 file = "kubejs/server_scripts/legendary.js"
@@ -3779,6 +3783,10 @@ hash = "375bb9a1815d5b20fa835d9048eb1fc31362ebe3e7c77856aa6afc03d91a01b7"
 [[files]]
 file = "kubejs/server_scripts/minions_quantiques.js"
 hash = "eb63f523f02e103a19ff93ad62d6146879bd8db41d976843a846615fa7196720"
+
+[[files]]
+file = "kubejs/server_scripts/musiques_boss.js"
+hash = "21a9d6dbdcbb4bb2f7fba888d9beded9101ba774872f26877d848698c649ea93"
 
 [[files]]
 file = "kubejs/server_scripts/mutants.js"
@@ -3811,6 +3819,14 @@ hash = "d477d136ab761c604b989129e5773e9d3d9a206f80f81b4bbd81dc3191e9be6c"
 [[files]]
 file = "kubejs/server_scripts/pylones.js"
 hash = "8f7fcafd9767f6e9d0f6276ca0495921d24c6abd8b40b05550041b362fa8125d"
+
+[[files]]
+file = "kubejs/server_scripts/quetes_tuer.js"
+hash = "05df958c3a4196a0852bd02ca37e8496d7bce79152fe6ca80c5484e727781a5b"
+
+[[files]]
+file = "kubejs/server_scripts/quetes_tuer_donnees.js"
+hash = "762b9aba5717bd3199f04a59d33f13297280c00f5b121d9df86612d2137b3342"
 
 [[files]]
 file = "kubejs/server_scripts/reapparition.js"
@@ -3850,7 +3866,7 @@ hash = "2dd0d0e05af45b99efe02eaf9cb42769948e10e0a939c5b915657ae14b48d287"
 
 [[files]]
 file = "kubejs/server_scripts/soins_combat.js"
-hash = "1653d5a023764e4824277cab20257a4d9539b4123ee9265ebb66c0bbd7bc939c"
+hash = "a616d23ed79d0e8986e0e0043ad4ed6949708817041d5749461d9047ff149208"
 
 [[files]]
 file = "kubejs/server_scripts/sommeil.js"
@@ -3886,7 +3902,7 @@ hash = "27399ed3f685df6c779718daa67b3febeeeb8c75395f2f07fe063659f361b3d7"
 
 [[files]]
 file = "kubejs/server_scripts/verrous.js"
-hash = "e2f1a2fc0bfbcc4d0512cc6de97a5e0d990009e3ccdec632964031e6de0a8d43"
+hash = "e3303b5f37717f1729cff37ff2fd802874dca00afa241d3918ae95a301775376"
 
 [[files]]
 file = "kubejs/startup_scripts/aliments_cyclic.js"

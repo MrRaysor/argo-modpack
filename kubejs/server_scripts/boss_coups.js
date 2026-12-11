@@ -112,6 +112,10 @@ const argoBCSansAuteur = (joueur, source) => {
   let id = ''
   try { id = String(source.typeHolder().unwrapKey().get().location()) } catch (err) { return null }
   if (id.indexOf('minecraft:') === 0 && id !== 'minecraft:freeze') return null
+  // Hardcore Revival (2026-12-11, partie de l'hôte : face à Maledictus, un joueur à terre non relevé s'est remis debout,
+  // journal « Failed to apply knockout timeout damage ») : le coup de fin du compte à rebours (not_rescued_in_time),
+  // sans auteur et d'un mod, était compté au boss et borné à un plein coup ; il doit tuer.
+  if (id.indexOf('hardcorerevival:') === 0) return null
   if (typeof argoSCEnCombat !== 'function' || !argoSCEnCombat(joueur) || typeof argoSCBoss !== 'object') return null
   let proche = null
   let d = 64 * 64
