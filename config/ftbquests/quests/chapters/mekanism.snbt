@@ -1349,7 +1349,7 @@
 				}
 			]
 			x: 18.98815789473684d
-			y: 11.275d
+			y: 10.025d
 		}
 		{
 			dependencies: ["1C16A37AF39455AD", "43A3F1B0A51A0775"]
@@ -1372,7 +1372,7 @@
 				}
 			]
 			x: 20.48815789473684d
-			y: 11.275d
+			y: 10.65d
 		}
 		{
 			dependencies: ["109C3B05C5A631B7", "7C09053171B3253F"]
@@ -1831,7 +1831,7 @@
 			y: 12.375d
 		}
 		{
-			dependencies: ["68C32EF095AE7CF0", "27B311368973037B", "3BD6E9F27E4C4077"]
+			dependencies: ["68C32EF095AE7CF0", "3BD6E9F27E4C4077"]
 			hide_dependency_lines: true
 			id: "62488CF06290D83F"
 			rewards: [
@@ -1887,7 +1887,7 @@
 			y: 16.125d
 		}
 		{
-			dependencies: ["68C32EF095AE7CF0", "27B311368973037B"]
+			dependencies: ["68C32EF095AE7CF0"]
 			hide_dependency_lines: true
 			id: "60779DA1C96D2DD6"
 			rewards: [
@@ -1958,7 +1958,7 @@
 			y: 16.125d
 		}
 		{
-			dependencies: ["545215510440494D", "1DA9522221DD4E80"]
+			dependencies: ["545215510440494D"]
 			id: "2E39DB1ECE779197"
 			rewards: [
 				{
@@ -2005,7 +2005,7 @@
 			y: 17.375d
 		}
 		{
-			dependencies: ["2E39DB1ECE779197", "43A3F1B0A51A0775"]
+			dependencies: ["2E39DB1ECE779197", "136523592C3D5EA6"]
 			id: "4F8C0984A4D7EE97"
 			rewards: [
 				{
@@ -2028,7 +2028,7 @@
 			y: 16.75d
 		}
 		{
-			dependencies: ["4F8C0984A4D7EE97", "7C09053171B3253F"]
+			dependencies: ["4F8C0984A4D7EE97", "45F9B0BAD723D76E"]
 			id: "1A34B7FA2462497C"
 			rewards: [
 				{
@@ -2275,7 +2275,7 @@
 				}
 			]
 			x: 19.73815789473684d
-			y: 17.375d
+			y: 16.75d
 		}
 		{
 			dependencies: ["43A3F1B0A51A0775", "27B311368973037B"]

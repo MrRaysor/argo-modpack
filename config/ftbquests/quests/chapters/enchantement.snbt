@@ -79,14 +79,14 @@
 			color: 9064384
 			corner: false
 			dev: false
-			height: 3.791666666666667d
+			height: 4.666666666666667d
 			id: "4293391F46DBA0DD"
-			image: "argo:textures/quetes/cadre_128x52.png"
+			image: "argo:textures/quetes/cadre_128x64.png"
 			order: -2
 			rotation: 0.0d
 			width: 9.333333333333334d
 			x: 3.95d
-			y: 10.024999999999999d
+			y: 10.337499999999999d
 		}
 		{
 			alpha: 255
@@ -105,7 +105,7 @@
 			text_v_align: "middle"
 			width: 9.333333333333334d
 			x: 3.95d
-			y: 8.224999999999998d
+			y: 8.162499999999998d
 		}
 		{
 			alpha: 255
@@ -152,7 +152,7 @@
 			rotation: 0.0d
 			width: 9.333333333333334d
 			x: 3.95d
-			y: 14.875d
+			y: 15.5d
 		}
 		{
 			alpha: 255
@@ -171,7 +171,7 @@
 			text_v_align: "middle"
 			width: 9.333333333333334d
 			x: 3.95d
-			y: 12.45d
+			y: 13.075d
 		}
 	]
 	order_index: 21
@@ -186,7 +186,7 @@
 			id: "2A028A87746295F4"
 			linked_quest: "5017034A1A495F17"
 			x: 0.95d
-			y: 10.024999999999999d
+			y: 10.65d
 		}
 		{
 			id: "23EC34BEC5E4F158"
@@ -198,7 +198,7 @@
 			id: "2D6065D8635424E9"
 			linked_quest: "0CC762FBA44EEBB9"
 			x: 2.45d
-			y: 14.875d
+			y: 15.5d
 		}
 	]
 	quests: [
@@ -832,7 +832,7 @@
 				}
 			]
 			x: 2.45d
-			y: 9.399999999999999d
+			y: 10.025d
 		}
 		{
 			dependencies: ["2810889ECBF999B1"]
@@ -866,7 +866,7 @@
 				}
 			]
 			x: 3.95d
-			y: 9.399999999999999d
+			y: 9.4d
 		}
 		{
 			dependencies: ["2810889ECBF999B1"]
@@ -892,10 +892,11 @@
 				}
 			]
 			x: 3.95d
-			y: 10.649999999999999d
+			y: 10.65d
 		}
 		{
 			dependencies: ["5017034A1A495F17"]
+			hide_dependent_lines: true
 			icon: {
 				id: "apothic_enchanting:warden_tendril"
 			}
@@ -918,7 +919,7 @@
 				}
 			]
 			x: 2.45d
-			y: 10.649999999999999d
+			y: 11.275d
 		}
 		{
 			dependencies: ["1843DBDC02CCFAAE", "5DF586918F5D6AD0", "45F9B0BAD723D76E"]
@@ -952,7 +953,7 @@
 				}
 			]
 			x: 5.45d
-			y: 10.024999999999999d
+			y: 10.65d
 		}
 		{
 			dependencies: ["0734D396B59D016F"]
@@ -976,7 +977,7 @@
 				}
 			]
 			x: 6.95d
-			y: 10.024999999999999d
+			y: 10.65d
 		}
 		{
 			dependencies: ["1565F70CAAE19607"]
@@ -1147,7 +1148,7 @@
 				}
 			]
 			x: 3.95d
-			y: 13.625d
+			y: 14.25d
 		}
 		{
 			dependencies: ["0CC762FBA44EEBB9"]
@@ -1173,7 +1174,7 @@
 				}
 			]
 			x: 3.95d
-			y: 14.875d
+			y: 15.5d
 		}
 		{
 			icon: {
@@ -1198,7 +1199,7 @@
 				}
 			]
 			x: 3.95d
-			y: 16.125d
+			y: 16.75d
 		}
 		{
 			dependencies: ["389D03C60DA29235", "45F9B0BAD723D76E"]
@@ -1250,7 +1251,7 @@
 				}
 			]
 			x: 5.45d
-			y: 14.875d
+			y: 15.5d
 		}
 	]
 }

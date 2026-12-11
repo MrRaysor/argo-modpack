@@ -94,7 +94,7 @@ hash = "21f5729b316f41bcec297dd51d8f50c1bb044fa0a7ac7cdfc54c3ceec8c2747b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/abeilles.snbt"
-hash = "f6288b79974bdce1fe90a7d819a8986bb3b6f988e726f9c18a9142086abf2ff0"
+hash = "141ddc5622b8a81d61354a029fc4e95c0abb3695bc6cfc0c25d15fc21d681323"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/accessoires.snbt"
@@ -106,15 +106,15 @@ hash = "7095fe01a99ec099e4b4e3654e5dd9409b672fbf72769090f16356846235cc00"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte2.snbt"
-hash = "6b99a1cf33b7577ede0871a75b9ff2614d82fe34a975238817be9702c9adc71b"
+hash = "71df5ce0aa50087096094196451fed3a27acca1127ea964e9a862ac71acf7ed9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte3.snbt"
-hash = "47755f7766f7d7263bba010a9f728046ac38abbe9a8be9aef44704f4f9871b40"
+hash = "dcd8b486417210e1cab167bb3f9788314a8ff01c84b018a5eac862e2134a4231"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte4.snbt"
-hash = "7c4037925800a89ad536ccde6a8222a484ee45f6068b82223ee644ca2e58e2d1"
+hash = "90957e32c2e53eaefa3344edbebfb465baa1dff84ff7e3d481b41e47f59a4832"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte5.snbt"
@@ -122,15 +122,15 @@ hash = "f686026e060fbeced5bfc7fcf630db1be4d2a8d20dd2ab5007a0ecb0b2ecd32b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte6.snbt"
-hash = "56a7b3741cd378085af4d20c8d3cf957812d0a18c8180fb29c36cbe509486e11"
+hash = "6285796a76e30b42bcb86a1a6708b2ec20e7f92e7f24574f3d264c7eaf7a18e8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/animaux.snbt"
-hash = "187ac3055a8d7263be20f97bedd229f4cea78d5eb99dc2006a528986d28460e3"
+hash = "eab1477f7d0d0d2640c359c243be79e859ce71e121539f7ab6ebe4ef56fe561e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ars_nouveau.snbt"
-hash = "687edb28c632488cd577bd4ed7e74ee5227d77e6c920fdbf6fc04add0729d340"
+hash = "b7489912d5d77da1cec4804b73be23550c998fe9a3068fd7bffa93a897fc41ab"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/compagnons.snbt"
@@ -142,7 +142,7 @@ hash = "65b124c1bb2ebe5eb7473ae7abb998df7473893318d12c2d5c091f04afd96fe3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "c4db76fe59922b4c5507263a08183a634590a23092854bb5ab6d57331dbfc829"
+hash = "5b4d1306d8008fbc879a31d51d41d64b7f9a858c1ba11df56da6a388bee868ee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/divinerpg.snbt"
@@ -150,11 +150,11 @@ hash = "0928f81a0ef0bb1aaa51dbd2af3ca93df4817482e6f06c8fbaa07c8c474baaf5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons.snbt"
-hash = "9826354e11ab96fbe8e0dcf61342dd5620bd2a6e9fdd96da563d7e4acd3889ae"
+hash = "3cd93e2f640f0be8dd1b3a152deae2b956b10a15d1bbdde0146abbe79e25d077"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/enchantement.snbt"
-hash = "b553181e1ab13d1ebed6afa5f537bae86b30c151ae205c82d9b950731a4a5d40"
+hash = "965ff8c595bc0429c4448b49cf64911ae03aa03b80dc31c19cd6b45d86e025f4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/energie.snbt"
@@ -174,7 +174,7 @@ hash = "6f5f68a52eb980ca4b7e6824de2f65fc66d164fc616c2f4049dfafed14736ad9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "f1e2b7e9827062e2ffc9be494f8730966b6f52d73f3378a29d19f0d195040f2d"
+hash = "2a68438b781d50fba48e429e6e33500046b0e548b06cbe34b3c6b159033b1679"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mers.snbt"
@@ -186,7 +186,7 @@ hash = "e52a4ee93254e1f112cbf3d0b922a24df6f8d1548f57c31693c6032b30a7c030"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical.snbt"
-hash = "4f3324aa4b94b1fbbe0822c510aed84e714e40b57a29db07e077a11cc88d9967"
+hash = "1e7b05184e76faf71b8dd84cec6d1bd8e327465e6ce366ab995cfa083079ca0d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oeuvre.snbt"
@@ -194,7 +194,7 @@ hash = "351c587962aade8c022a2ae3df2c5da2e154872324eb0d2675a2e7f0a7ee6481"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/oritech.snbt"
-hash = "7696f486e322247a1bbcb013cb3dbcb7800a2d86549060863275a57c308f9a78"
+hash = "43085692637a7c3177696319f69ee508a8cb16a11a3f4dfee1b3474392ccd143"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/outils.snbt"
@@ -214,7 +214,7 @@ hash = "8153167b4804a0c37358e5d59ee75b4d00bc024a79c9253e9da976ef46c981af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trophees.snbt"
-hash = "b5ce02c11df6dba2e3dd59a048c55c84195660050db2f2f7e7f8084d1a531bbd"
+hash = "74a446f2cac3623e221faa0d9c4531e49563c08cf1cf283e31278bc5a84cf412"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1149,6 +1149,10 @@ file = "kubejs/assets/argo/textures/quetes/bandeau_80x10.png"
 hash = "27096884801c08ff161a6707862bdb1639c9d6e6063c1cae11931c79fbbe7304"
 
 [[files]]
+file = "kubejs/assets/argo/textures/quetes/bandeau_84x10.png"
+hash = "e059bdd6874f62c45daa5bdb3812787ae9c02949e3f154be5fe0172348ceeeb9"
+
+[[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_100x72.png"
 hash = "9be52344f465ab139c2b72425a467cfe7a06abd46b2bbe2158ac57434352c2a0"
 
@@ -1159,6 +1163,10 @@ hash = "d979af9c72f350efe85a1a2ed372471600f98389aa4cef30c3daa6a46de82d8c"
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_104x100.png"
 hash = "c6054b408dfebecec15a0bac64cbb8af07278211146a35dd88352225094517b1"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_104x104.png"
+hash = "81e11bfcbe114ae98028ab4f24a25ff3666a8e3ccdf076bd8306772161be1f20"
 
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_104x112.png"
@@ -1269,8 +1277,16 @@ file = "kubejs/assets/argo/textures/quetes/cadre_128x112.png"
 hash = "7c7614dc0f1e11407d0c20b1450c6f0677a29c5bc4cc83228e56c9ba65fe9e1b"
 
 [[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x124.png"
+hash = "9dbaf0a6e0f78d28ecf56b2f9123e3a44e15e4022952c50b444371963c3b4a29"
+
+[[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_128x132.png"
 hash = "541dd3c756d97672bc042928dff415a29209c9e01cbcca23d747b5446fff380e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x152.png"
+hash = "4a662195ab1861bfd1478cc18096cf565485a9a7ad0869952ee4666c54c2612a"
 
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_128x172.png"
@@ -1283,6 +1299,10 @@ hash = "05b97433f216c4a46a5358da2f0ff71a7c2f5e86f9d5e8157c644cc55ca41ea5"
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_128x52.png"
 hash = "8cf93e2631d49fc85e279dc42553990037749168fd8bd9dbafd3e9583234c3a5"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_128x64.png"
+hash = "0d147cbb8b781adb0d9bf66fa1da5d1dc4f7ee0078a7a9d2cfbb28857bd558b3"
 
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_128x72.png"
@@ -1471,6 +1491,18 @@ hash = "c68a533fd24c997bc494286bd642dd4b0524e60eab18803266dc9f4159802a1d"
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_80x92.png"
 hash = "1c9cf19ce44e052be29112cea34d9a2130d9122ff9bc03888836c47adbd57eb9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_84x132.png"
+hash = "e09e8716c8061e2501f73bf4abbeda3e0e5dd481a98a33fabdc29fb385636ce4"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_84x152.png"
+hash = "b3caa5bfc9552e9add913c190a67da828243592171175d2e5e069ccbb1d83cfc"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_84x92.png"
+hash = "a77d0086217c79ab36d2ff7689196306c2bc853db9a5e63e56ebf62889f8214f"
 
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/rond_124x124.png"

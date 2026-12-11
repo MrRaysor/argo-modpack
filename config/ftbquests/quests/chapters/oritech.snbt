@@ -647,7 +647,7 @@
 			y: 2.675d
 		}
 		{
-			dependencies: ["120391AACB69B93B", "6DA7D6E3D699EF9C"]
+			dependencies: ["120391AACB69B93B"]
 			icon: {
 				id: "oritech:processing_unit"
 			}
