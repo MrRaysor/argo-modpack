@@ -3578,7 +3578,7 @@ hash = "9cd720eee22a92f24aa4669b8d566637e320a016648e858cc981c0feb7733bcf"
 
 [[files]]
 file = "kubejs/server_scripts/boss_allies.js"
-hash = "a47b0ed9200479e7584c5d8da54861603fb45903a8d6e0c3d90ccc13eed4c812"
+hash = "599679f19951e009d13253781b29c8dc5d464ba87da415a097341bf196f070cb"
 
 [[files]]
 file = "kubejs/server_scripts/boss_antisoin.js"

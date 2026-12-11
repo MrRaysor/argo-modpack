@@ -53,13 +53,50 @@ const argoBAPart = (boss, source) => {
   return argoBAEstAllie(auteur) ? ARGO_BA_ALLIES : 1
 }
 
+// Réserve de dégâts des boss de Cataclysm (2026-12-11, accord de l'hôte pour FieldUtils) : champ privé damageBucket
+// de IABoss_monster et LLibrary_Boss_Monster, commun à tous les attaquants (au plus damage_cap d'un coup, rechargé de
+// dps_cap par seconde), rempli par le boss AVANT cet événement, du coup entier. Sans retour, un golem ou un tir de loin
+// usait toute la réserve pour 15 ou 20 % de dégâts, et les joueurs au contact ne passaient plus. On rend la part retirée
+// ici. FieldUtils (Apache Commons Lang, livré avec Minecraft) : getClass et la réflexion de NeoForge sont refusés aux
+// scripts. Les coups du tag cataclysm:bypasses_hurt_time n'entrent pas dans la réserve : rien à rendre.
+// Essai : scripts/essais_banc/zz_essai_reserve_cataclysm.js.
+let ArgoBAReserve = null   // { champ, classes, tag } ; false si indisponible
+const argoBAReserveInit = () => {
+  if (ArgoBAReserve !== null) return ArgoBAReserve
+  try {
+    let Cle = Java.loadClass('net.minecraft.tags.TagKey')
+    let Registres = Java.loadClass('net.minecraft.core.registries.Registries')
+    let Id = Java.loadClass('net.minecraft.resources.ResourceLocation')
+    ArgoBAReserve = {
+      champ: Java.loadClass('org.apache.commons.lang3.reflect.FieldUtils'),
+      flottant: Java.loadClass('java.lang.Float'),
+      classes: ['com.github.L_Ender.cataclysm.entity.InternalAnimationMonster.IABossMonsters.IABoss_monster',
+        'com.github.L_Ender.cataclysm.entity.AnimationMonster.BossMonsters.LLibrary_Boss_Monster'].map(n => Java.loadClass(n)),
+      tag: Cle.create(Registres.DAMAGE_TYPE, Id.parse('cataclysm:bypasses_hurt_time'))
+    }
+  } catch (err) {
+    console.error('boss_allies : réserve de Cataclysm indisponible : ' + err)
+    ArgoBAReserve = false
+  }
+  return ArgoBAReserve
+}
+const argoBARendre = (boss, source, retire) => {
+  let r = argoBAReserveInit()
+  if (!r || !(retire > 0) || !r.classes.some(c => boss instanceof c) || source.is(r.tag)) return
+  let avant = Number(r.champ.readField(boss, 'damageBucket', true))
+  r.champ.writeField(boss, 'damageBucket', r.flottant.valueOf(Math.max(0, avant - retire)), true)
+}
+
 NativeEvents.onEvent(ArgoBAPriorite.HIGH,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
   try {
     let montant = event.getAmount()
     if (!(montant > 0)) return
     let part = argoBAPart(event.getEntity(), event.getSource())
-    if (part < 1) event.setAmount(montant * part)
+    if (part < 1) {
+      event.setAmount(montant * part)
+      argoBARendre(event.getEntity(), event.getSource(), montant * (1 - part))
+    }
   } catch (err) {
     console.error('boss_allies : ' + err)
   }
