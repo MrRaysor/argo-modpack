@@ -695,7 +695,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:awakened_supremium_sword"
+				id: "cataclysm:gauntlet_of_maelstrom"
 			}
 			id: "78CBB846DC2A09A8"
 			tasks: [
@@ -703,7 +703,7 @@
 					id: "5EE899BD1E37E411"
 					item: {
 						count: 1
-						id: "mysticalagriculture:awakened_supremium_sword"
+						id: "cataclysm:gauntlet_of_maelstrom"
 					}
 					type: "item"
 				}
@@ -716,7 +716,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:awakened_supremium_crossbow"
+				id: "cataclysm:void_assault_shoulder_weapon"
 			}
 			id: "042A1C873DDACA36"
 			tasks: [
@@ -724,7 +724,7 @@
 					id: "5E608DDC4829503D"
 					item: {
 						count: 1
-						id: "mysticalagriculture:awakened_supremium_crossbow"
+						id: "cataclysm:void_assault_shoulder_weapon"
 					}
 					type: "item"
 				}
@@ -737,7 +737,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:awakened_supremium_chestplate"
+				id: "legendary_monsters:annihilator_chestplate"
 			}
 			id: "243A72158C5E36E9"
 			tasks: [
@@ -745,7 +745,7 @@
 					id: "46683111A5D67A9B"
 					item: {
 						count: 1
-						id: "mysticalagriculture:awakened_supremium_chestplate"
+						id: "legendary_monsters:annihilator_chestplate"
 					}
 					type: "item"
 				}
@@ -849,7 +849,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "divinerpg:twilight_bow"
+				id: "divinerpg:arksiane_bow"
 			}
 			id: "6A8FCD6C82C8E192"
 			tasks: [
@@ -857,7 +857,7 @@
 					id: "24C3866707C14494"
 					item: {
 						count: 1
-						id: "divinerpg:twilight_bow"
+						id: "divinerpg:arksiane_bow"
 					}
 					type: "item"
 				}

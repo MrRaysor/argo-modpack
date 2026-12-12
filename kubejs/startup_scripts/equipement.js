@@ -101,9 +101,20 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
   let armure = ARGO_EMERAUDE_ARMURE[id]
   // Armes et armures oubliées relevées dans la bande de leur acte (tour 94) : tables générées par scripts/armes_oubliees.py
   // (armes_oubliees_donnees.js, chargé avant ce script)
-  let outil = ARGO_EMERAUDE_OUTILS[id] || ARGO_ACTE4_ARMES[id]
+  // Actes V et VI par difficulté d'obtention (2026-12-11, tours 133-134) : tables générées par scripts/armes_difficulte.py
+  // (armes_difficulte_donnees.js), prioritaires sur les précédentes
+  let difficulte = typeof ARGO_ARMES_DIFFICULTE !== 'undefined' ? ARGO_ARMES_DIFFICULTE[id] : undefined
+  let armureDifficulte = typeof ARGO_ARMURES_DIFFICULTE !== 'undefined' ? ARGO_ARMURES_DIFFICULTE[id] : undefined
+  let outil = difficulte || ARGO_EMERAUDE_OUTILS[id] || ARGO_ACTE4_ARMES[id]
     || (typeof ARGO_ARMES_OUBLIEES !== 'undefined' ? ARGO_ARMES_OUBLIEES[id] : undefined)
   let oubliee = typeof ARGO_ARMURES_OUBLIEES !== 'undefined' ? ARGO_ARMURES_OUBLIEES[id] : undefined
+  if (armureDifficulte !== undefined) {
+    // [points d'armure, emplacement, nom de pièce] : points remplacés, robustesse et autres attributs d'origine gardés
+    event.removeAllModifiersFor(ArgoAttributs.ARMOR)
+    event.addModifier(ArgoAttributs.ARMOR, new ArgoModificateur(ArgoId.withDefaultNamespace('armor.' + armureDifficulte[2]),
+      armureDifficulte[0], ArgoOperation.ADD_VALUE), ArgoEmplacements[armureDifficulte[1]])
+    return
+  }
   let slot = null
   let cle = null
   let base = ARGO_DEGATS_BASE[id]

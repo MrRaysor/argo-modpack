@@ -40,7 +40,10 @@
 // retire 28 % / 0,6 de sa vie à travers son armure (survie.md : IV 49 de vie, 43/20 ; V 58, 48/19 ; VI 64, 48/30 ; combinaison
 // 37/26) : IV 62, V 71, VI 78, planètes sans air 72. Actes I à III (passés) inchangés. Les créatures d'élite gardent l'ancien
 // plein coup (ARGO_BC_COUP_ELITE : la décision portait sur les boss).
-const ARGO_BC_COUP_SANS_AIR = 72
+// Armures des actes V et VI relevées le 2026-12-11 (difficulté d'obtention, docs/etudes/armes-actes-5-6.md) : joueur type V
+// 59/21 (Annihilator 47/16), VI 66,1/30 (Crystal 53,1/24), combinaison 66,1/26 (jet suit 53,1/20) ; même calcul : V 76, VI 86,
+// planètes sans air 85 (au lieu de 71, 78, 72).
+const ARGO_BC_COUP_SANS_AIR = 85
 const ARGO_BC_SANS_AIR = /^ad_astra:((moon|mars|venus|mercury)(_orbit)?|earth_orbit|glacio_orbit)$/
 // Vethea (2026-12-10) : l'inventaire du monde réel y est échangé contre l'équipement de rêve (armures Glistening, Demonized,
 // Tormented : 20 d'armure et 16 à 24 de robustesse ; avec compétences et implants 33 et 22 à 30 ; ni potion ni Resistance) :
@@ -50,7 +53,9 @@ const ARGO_BC_SANS_AIR = /^ad_astra:((moon|mars|venus|mercury)(_orbit)?|earth_or
 // joueur type (64), même pour un coup qui ignore l'armure (à 150, Karos en portait un de 148 % : passe C). Les multiplicateurs
 // de chaque boss (progression/boss.json) portent ses grands coups jusqu'à ce plafond.
 const ARGO_BC_COUP_VETHEA = 90         // premier filet, avant armure
-const ARGO_BC_COUP_VETHEA_APRES = 48   // second filet, après armure
+// Armures de rêve relevées le 2026-12-11 (classe facile de l'acte VI, protection 62,2 à 62,8 : avec compétences et implants
+// 63,8 à 67,2 d'armure et 22 à 30 de robustesse) : 60 au lieu de 48 pour garder 26 % de la vie du joueur type.
+const ARGO_BC_COUP_VETHEA_APRES = 60   // second filet, après armure
 const ARGO_BC_VETHEA = /^divinerpg:vethea$/
 
 // Armure du second filet sans les malus (2026-12-10, banc : Blazing Brand d'Ignis, -20 % d'armure et de robustesse par
@@ -73,7 +78,7 @@ const argoBCSansMalus = (joueur, attribut) => {
   return Math.max(0, d * (1 + base) * total)
 }
 const ARGO_BC_PLANCHER = 0.5
-const ARGO_BC_COUP = [0, 25, 29, 38, 62, 71, 78]
+const ARGO_BC_COUP = [0, 25, 29, 38, 62, 76, 86]
 const ARGO_BC_COUP_ELITE = [0, 25, 29, 38, 47, 54, 60]
 const ARGO_BC_COUP_ELITE_SANS_AIR = 52
 const ARGO_BC_VIE = [0, 26, 30, 40, 49, 58, 64]

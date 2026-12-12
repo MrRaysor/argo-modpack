@@ -41,6 +41,24 @@ const ARGO_DIST_ARCS = {
   'eternal_starlight:starfall_longbow': 3.5, 'eternal_starlight:moonring_bow': 3.5, 'eternal_starlight:glistering_bow': 3.5,
   'eternal_starlight:crystal_crossbow': 3.5, 'eternal_starlight:mechanical_crossbow': 3.5, 'eternal_starlight:wilted_crossbow': 3.5
 }
+// Ce relèvement ne vaut que pour les flèches ordinaires (2026-12-11) : les flèches de DivineRPG et d'Ice and Fire sont aussi
+// dans minecraft:arrows, et x3,5 s'ajoutait à leur propre force (Fury Arrow : ~100 par seconde à l'acte IV, plafond 58).
+const ARGO_DIST_ORDINAIRES = { 'minecraft:arrow': true, 'minecraft:spectral_arrow': true }
+// Paires lanceur → entité de la flèche : facteur qui remplace celui de la flèche (actes V et VI, classe de difficulté
+// d'obtention, docs/etudes/armes-actes-5-6.md). Bloc écrit par `py -3.13 -I scripts/armes_distance.py generer` : ne pas
+// l'éditer à la main.
+// --- début des paires générées ---
+const ARGO_DIST_PAIRES = {
+  'divinerpg:arksiane_bow': {'divinerpg:darven_arrow': 1.051, 'divinerpg:eden_arrow': 1.051, 'divinerpg:ender_arrow': 1.051, 'divinerpg:ever_arrow': 0.473, 'divinerpg:fury_arrow': 0.631, 'divinerpg:hunter_arrow': 1.051, 'divinerpg:icicle_arrow': 1.051, 'divinerpg:inferno_arrow': 1.051, 'divinerpg:karos_arrow': 1.051, 'divinerpg:pardimal_arrow': 1.051, 'divinerpg:shadow_arrow': 1.051, 'divinerpg:snowstorm_arrow': 1.051, 'divinerpg:soulfire_arrow': 0.894, 'divinerpg:teaker_arrow': 1.051, 'divinerpg:wildwood_arrow': 0.631, 'iceandfire:amphithere_arrow': 1.051, 'iceandfire:dragon_arrow': 0.631, 'iceandfire:hydra_arrow': 0.631, 'iceandfire:sea_serpent_arrow': 0.894, 'iceandfire:stymphalian_arrow': 0.841, 'minecraft:arrow': 1.051},
+  'divinerpg:darven_bow': {'divinerpg:darven_arrow': 1.539, 'divinerpg:eden_arrow': 1.539, 'divinerpg:ender_arrow': 1.539, 'divinerpg:ever_arrow': 0.693, 'divinerpg:fury_arrow': 0.924, 'divinerpg:hunter_arrow': 1.539, 'divinerpg:icicle_arrow': 1.539, 'divinerpg:inferno_arrow': 1.539, 'divinerpg:karos_arrow': 1.539, 'divinerpg:pardimal_arrow': 1.539, 'divinerpg:shadow_arrow': 1.539, 'divinerpg:snowstorm_arrow': 1.539, 'divinerpg:soulfire_arrow': 1.309, 'divinerpg:teaker_arrow': 1.539, 'divinerpg:wildwood_arrow': 0.924, 'iceandfire:amphithere_arrow': 1.539, 'iceandfire:dragon_arrow': 0.924, 'iceandfire:hydra_arrow': 0.924, 'iceandfire:sea_serpent_arrow': 1.309, 'iceandfire:stymphalian_arrow': 1.232, 'minecraft:arrow': 1.539},
+  'divinerpg:ender_bow': {'divinerpg:darven_arrow': 1.659, 'divinerpg:eden_arrow': 1.659, 'divinerpg:ender_arrow': 1.659, 'divinerpg:ever_arrow': 0.672, 'divinerpg:fury_arrow': 0.995, 'divinerpg:hunter_arrow': 1.659, 'divinerpg:icicle_arrow': 1.659, 'divinerpg:inferno_arrow': 1.659, 'divinerpg:karos_arrow': 1.659, 'divinerpg:pardimal_arrow': 1.659, 'divinerpg:shadow_arrow': 1.659, 'divinerpg:snowstorm_arrow': 1.659, 'divinerpg:soulfire_arrow': 1.41, 'divinerpg:teaker_arrow': 1.659, 'divinerpg:wildwood_arrow': 0.995, 'iceandfire:amphithere_arrow': 1.659, 'iceandfire:dragon_arrow': 0.995, 'iceandfire:hydra_arrow': 0.995, 'iceandfire:sea_serpent_arrow': 1.41, 'iceandfire:stymphalian_arrow': 1.327, 'minecraft:arrow': 1.659},
+  'divinerpg:halite_bow': {'divinerpg:ever_arrow': 0.449},
+  'divinerpg:heliosis_bow': {'divinerpg:darven_arrow': 1.111, 'divinerpg:eden_arrow': 1.111, 'divinerpg:ender_arrow': 1.111, 'divinerpg:ever_arrow': 0.5, 'divinerpg:fury_arrow': 0.666, 'divinerpg:hunter_arrow': 1.111, 'divinerpg:icicle_arrow': 1.111, 'divinerpg:inferno_arrow': 1.111, 'divinerpg:karos_arrow': 1.111, 'divinerpg:pardimal_arrow': 1.111, 'divinerpg:shadow_arrow': 1.111, 'divinerpg:snowstorm_arrow': 1.111, 'divinerpg:soulfire_arrow': 0.944, 'divinerpg:teaker_arrow': 1.111, 'divinerpg:wildwood_arrow': 0.666, 'iceandfire:amphithere_arrow': 1.111, 'iceandfire:dragon_arrow': 0.666, 'iceandfire:hydra_arrow': 0.666, 'iceandfire:sea_serpent_arrow': 0.944, 'iceandfire:stymphalian_arrow': 0.888, 'minecraft:arrow': 1.111},
+  'divinerpg:karos_bow': {'divinerpg:darven_arrow': 1.177, 'divinerpg:eden_arrow': 1.177, 'divinerpg:ender_arrow': 1.177, 'divinerpg:ever_arrow': 0.529, 'divinerpg:fury_arrow': 0.706, 'divinerpg:hunter_arrow': 1.177, 'divinerpg:icicle_arrow': 1.177, 'divinerpg:inferno_arrow': 1.177, 'divinerpg:karos_arrow': 1.177, 'divinerpg:pardimal_arrow': 1.177, 'divinerpg:shadow_arrow': 1.177, 'divinerpg:snowstorm_arrow': 1.177, 'divinerpg:soulfire_arrow': 1.0, 'divinerpg:teaker_arrow': 1.177, 'divinerpg:wildwood_arrow': 0.706, 'iceandfire:amphithere_arrow': 1.177, 'iceandfire:dragon_arrow': 0.706, 'iceandfire:hydra_arrow': 0.706, 'iceandfire:sea_serpent_arrow': 1.0, 'iceandfire:stymphalian_arrow': 0.941, 'minecraft:arrow': 1.177},
+  'divinerpg:teaker_bow': {'divinerpg:darven_arrow': 1.857, 'divinerpg:eden_arrow': 1.857, 'divinerpg:ender_arrow': 1.857, 'divinerpg:ever_arrow': 0.836, 'divinerpg:fury_arrow': 1.114, 'divinerpg:hunter_arrow': 1.857, 'divinerpg:icicle_arrow': 1.857, 'divinerpg:inferno_arrow': 1.857, 'divinerpg:karos_arrow': 1.857, 'divinerpg:pardimal_arrow': 1.857, 'divinerpg:shadow_arrow': 1.857, 'divinerpg:snowstorm_arrow': 1.857, 'divinerpg:soulfire_arrow': 1.579, 'divinerpg:teaker_arrow': 1.857, 'divinerpg:wildwood_arrow': 1.114, 'iceandfire:amphithere_arrow': 1.857, 'iceandfire:dragon_arrow': 1.114, 'iceandfire:hydra_arrow': 1.114, 'iceandfire:sea_serpent_arrow': 1.579, 'iceandfire:stymphalian_arrow': 1.486, 'minecraft:arrow': 1.857},
+  'divinerpg:twilight_bow': {'divinerpg:ever_arrow': 0.424}
+}
+// --- fin des paires générées ---
 // Arme de DivineRPG : ticks de recharge entre deux tirs
 const ARGO_DIST_RECHARGES = {
   'divinerpg:golden_fury': 12
@@ -126,10 +144,13 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     let source = event.getSource()
     let direct = source.immediate
     if (!direct) return
-    let facteur = ARGO_DIST_FACTEURS[String(direct.type)] || 1
+    let type = String(direct.type)
+    let facteur = ARGO_DIST_FACTEURS[type] || 1
     if (direct instanceof ArgoDistFlecheJeu) {
       let lanceur = String(direct.persistentData.getString('argo_arc'))
-      if (ARGO_DIST_ARCS[lanceur]) facteur *= ARGO_DIST_ARCS[lanceur]
+      let paires = ARGO_DIST_PAIRES[lanceur]
+      if (paires && paires[type] !== undefined) facteur = paires[type]
+      else if (ARGO_DIST_ARCS[lanceur] && ARGO_DIST_ORDINAIRES[type]) facteur *= ARGO_DIST_ARCS[lanceur]
     }
     if (facteur === 1) return
     let auteur = source.actual
@@ -140,7 +161,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
   }
 })
 
-// Lanceur noté sur la flèche d'un joueur à son entrée dans le monde (arcs d'ARGO_DIST_ARCS, main droite puis gauche)
+// Lanceur noté sur la flèche d'un joueur à son entrée dans le monde (arcs d'ARGO_DIST_ARCS et d'ARGO_DIST_PAIRES, main
+// droite puis gauche)
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {
   try {
     if (event.getLevel().isClientSide()) return
@@ -150,7 +172,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJ
     if (!tireur || !tireur.isPlayer()) return
     let main = String(tireur.mainHandItem.id)
     let autre = String(tireur.offHandItem.id)
-    let lanceur = ARGO_DIST_ARCS[main] ? main : (ARGO_DIST_ARCS[autre] ? autre : '')
+    let note = id => ARGO_DIST_ARCS[id] || ARGO_DIST_PAIRES[id]
+    let lanceur = note(main) ? main : (note(autre) ? autre : '')
     if (lanceur) f.persistentData.putString('argo_arc', lanceur)
   } catch (err) {
     argoDistErreur('lanceur', err)

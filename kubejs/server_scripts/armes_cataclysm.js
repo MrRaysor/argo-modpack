@@ -18,7 +18,11 @@
 // (au banc, l'explosion x4,4 a tué le joueur qui tirait sur une cible à 6 blocs).
 // Le filet des joueurs (plafond_joueurs.js : 1,5 fois le plafond de l'acte par seconde) borne toujours le tout.
 const ArgoCATAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
-const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 5.0, 'cataclysm:void_rune': 4.4 }
+// Actes V et VI par difficulté d'obtention (2026-12-11, docs/etudes/armes-actes-5-6.md) : Void Assault facile (Void Core d'un
+// Ender Golem ordinaire), haut de la tranche facile à distance de l'acte V (57,4 à 61,6 sur un géant) : x1,281 a donné 64,9
+// au banc (essai-armes du 2026-12-11), effet non linéaire ; x1,19 sur les deux : 62,6 (cible fine 49,3 aux deux essais, l'obus
+// y plafonne) ; runes seules ramenées à 4,9 : 57,2 sur un géant, 41,5 sur une cible fine (banc, troisième essai).
+const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 5.95, 'cataclysm:void_rune': 4.9 }
 // Coups d'un joueur qui traversent l'invulnérabilité de coup (le multiplicateur reste à 1 hors de ARGO_CATA_VIDE)
 const ARGO_CATA_TRAVERSE = { 'cataclysm:void_howitzer': true, 'cataclysm:wither_smoke_effect': true }
 const ARGO_CATA_VIDE_RECHARGE = 60

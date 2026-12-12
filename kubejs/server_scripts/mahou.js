@@ -10,7 +10,7 @@
 //    égarent ; bâton de désorientation, Rétribution, Marbre et échange de place refusés à moins de 48 blocs d'un boss.
 // 4. Dégâts : ce qu'un joueur inflige par Mahou Tsukai (armes du mod en main, Emrys en main gauche, Autorité
 //    empruntée, projectiles et entités du mod) à une même cible en une seconde ne dépasse pas le plafond des armes de
-//    l'acte ouvert (I 16, II 29, III 37, IV et V 58, VI 84 : ARGO_GOLEM_PLAFONDS, golems_plafond.js).
+//    l'acte ouvert (I 16, II 29, III 37, IV 58, V 70, VI 84 : ARGO_GOLEM_PLAFONDS, golems_plafond.js).
 // 5. Projection : une copie se dissipe dix minutes après sa première apparition dans un inventaire, et ce qui en sort
 //    à l'établi (deux copies combinées, copie et objet réparés ensemble) devient une copie qui se dissipe avec elle.
 // 6. Chunks revendiqués : le mod casse les blocs (rayon du bâton, ensevelissement...) par un faux joueur qu'il annonce
@@ -365,7 +365,7 @@ const argoMahouOrigine = source => {
 }
 
 const argoMahouPermis = (auteur, cible, montant) => {
-  let plafonds = typeof ARGO_GOLEM_PLAFONDS !== 'undefined' ? ARGO_GOLEM_PLAFONDS : [0, 16, 29, 37, 58, 58, 84]
+  let plafonds = typeof ARGO_GOLEM_PLAFONDS !== 'undefined' ? ARGO_GOLEM_PLAFONDS : [0, 16, 29, 37, 58, 70, 84]
   let plafond = plafonds[argoMahouActe()]
   let t = argoMahouHorloge(cible.level)
   let cle = String(auteur.uuid) + '|' + String(cible.uuid)

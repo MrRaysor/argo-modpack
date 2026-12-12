@@ -26,7 +26,7 @@ const argoPJHorloge = niveau => {
 // Montant permis pour ce coup : seau à jetons par joueur et par cible (débit : facteur x plafond par seconde)
 const argoPJPermis = (joueur, cible, montant, facteur) => {
   let acte = typeof ARGO_ACTE_OUVERT === 'number' ? ARGO_ACTE_OUVERT : 1
-  let plafonds = typeof ARGO_GOLEM_PLAFONDS !== 'undefined' ? ARGO_GOLEM_PLAFONDS : [0, 16, 29, 37, 58, 58, 84]
+  let plafonds = typeof ARGO_GOLEM_PLAFONDS !== 'undefined' ? ARGO_GOLEM_PLAFONDS : [0, 16, 29, 37, 58, 70, 84]
   let debit = plafonds[Math.max(1, Math.min(6, acte))] * facteur
   let capacite = debit * ARGO_PJ_RESERVE
   let t = argoPJHorloge(cible.level)

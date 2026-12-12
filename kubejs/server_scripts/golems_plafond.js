@@ -7,7 +7,8 @@
 // l'acier de dragon, la force mécanique de Create (+20 % par niveau avec du carburant), le conduit (+20 % dans l'eau),
 // les bonus contre certaines créatures, les potions. Ici, la somme des dégâts bruts (avant armure) qu'un golem inflige
 // à une même cible en une seconde ne dépasse pas le plafond de l'acte ouvert : I 16, II 29, III 37, IV et V 58, VI 84.
-const ARGO_GOLEM_PLAFONDS = [0, 16, 29, 37, 58, 58, 84]
+// Acte V relevé de 58 à 70 le 2026-12-11 (réponse 2 de l'hôte, tour 134 ; scripts/armes_distance.py, PLAFOND_ACTE)
+const ARGO_GOLEM_PLAFONDS = [0, 16, 29, 37, 58, 70, 84]
 const ARGO_GOLEM_FENETRE = 20
 let argoGolemFrappes = {}
 let argoGolemNombre = 0

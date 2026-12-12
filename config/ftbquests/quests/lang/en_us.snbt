@@ -389,9 +389,9 @@
 	quest.04109222AF755F0C.quest_desc: ["Des pierres terrestres, nées des éclats que gardent les vers des déserts."]
 	quest.04109222AF755F0C.quest_subtitle: "Le sable et la roche"
 	quest.04109222AF755F0C.title: "Armure terrestre"
-	quest.042A1C873DDACA36.quest_desc: ["&eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r : 48,4 par seconde ; avec des &eFury Arrows&r, 45,4."]
-	quest.042A1C873DDACA36.quest_subtitle: "48,4 dégâts par seconde"
-	quest.042A1C873DDACA36.title: "Arbalète : Awakened Supremium Crossbow"
+	quest.042A1C873DDACA36.quest_desc: ["&eVoid Assault&r (Wither Assault et Void Core d'un Ender Golem) : obus du vide et runes, environ 57 par seconde sur une grosse cible, 42 sur une petite.", "", "Arcs : &eEnder Bow&r avec des &eFury Arrows&r, 57,3 par seconde ; &eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r, 48,4."]
+	quest.042A1C873DDACA36.quest_subtitle: "Environ 57 dégâts par seconde"
+	quest.042A1C873DDACA36.title: "À distance : Void Assault"
 	quest.042C8699C4EF13AC.quest_desc: ["Six merveilles accomplies, six éclats en main. Il ne manque plus que les étoiles."]
 	quest.042C8699C4EF13AC.quest_subtitle: "La moitié du chemin des douze"
 	quest.042C8699C4EF13AC.title: "Six merveilles"
@@ -1628,9 +1628,9 @@
 	quest.24274302A0281867.quest_desc: ["Eden semble paisible, mais ses archers solaires et ses bêtes n'aiment pas les visiteurs. Le cori faible n'est que le premier d'une lignée : ses aînés attendent plus loin."]
 	quest.24274302A0281867.quest_subtitle: "Le bestiaire d'Eden"
 	quest.24274302A0281867.title: "Les êtres de lumière"
-	quest.243A72158C5E36E9.quest_desc: ["Ensemble en &eAwakened Supremium&r : 36 d'armure et 14 de robustesse, et il accepte des augments.", "", "Autre choix : l'armure de l'&eAnnihilator&r de Legendary Monsters (31/16)."]
-	quest.243A72158C5E36E9.quest_subtitle: "36 d'armure, 14 de robustesse"
-	quest.243A72158C5E36E9.title: "Armure : Awakened Supremium"
+	quest.243A72158C5E36E9.quest_desc: ["Ensemble de l'&eAnnihilator&r (Legendary Monsters) : 47 d'armure et 16 de robustesse, la meilleure de l'acte ; il faut plusieurs éclats de portail de l'Obliterator.", "", "Autres choix : l'armure angélique, puis celles de l'autel maudit de l'End ; l'&eAwakened Supremium&r (36/14) accepte des augments."]
+	quest.243A72158C5E36E9.quest_subtitle: "47 d'armure, 16 de robustesse"
+	quest.243A72158C5E36E9.title: "Armure : Annihilator"
 	quest.2442159FA6D45D31.quest_desc: ["Terre, paille, poudre d'os et chair pourrie : posé au sol, ce compost se décompose, plus vite au soleil, près de l'eau et des champignons."]
 	quest.2442159FA6D45D31.quest_subtitle: "De la terre qui travaille"
 	quest.2442159FA6D45D31.title: "Le compost"
@@ -2600,8 +2600,8 @@
 	quest.3FA2E85F00D62311.quest_desc: ["Dissipez une sorcière à moitié morte : il en reste un éclat. Le charme, posé sur un chaudron, y installe une Wixie qui fabrique ce que vous lui montrez avec les coffres voisins, potions comprises. Son charme demande un alambic : le Nether d'abord."]
 	quest.3FA2E85F00D62311.quest_subtitle: "L'artisane du chaudron"
 	quest.3FA2E85F00D62311.title: "La Wixie"
-	quest.3FAD6EE914E06624.quest_desc: ["Ensemble en &eCrystal&r de Cyclic : 35 d'armure et 24 de robustesse, la meilleure protection du jeu."]
-	quest.3FAD6EE914E06624.quest_subtitle: "35 d'armure, 24 de robustesse"
+	quest.3FAD6EE914E06624.quest_desc: ["Ensemble en &eCrystal&r de Cyclic : 53 d'armure et 24 de robustesse, la meilleure protection du jeu."]
+	quest.3FAD6EE914E06624.quest_subtitle: "53 d'armure, 24 de robustesse"
 	quest.3FAD6EE914E06624.title: "Armure : Crystal"
 	quest.3FBF74D92612A49E.quest_desc: ["Des éclats de cristal de miel en font un bouclier, que l'enclume renforce à force de réparations. Les haches en viennent à bout."]
 	quest.3FBF74D92612A49E.quest_subtitle: "Du miel qui arrête les coups"
@@ -4208,9 +4208,9 @@
 	quest.6A86A8836442DC3B.quest_desc: ["Au cœur des deltas se dresse un château de basalte. Son roi ne quitte jamais son trône."]
 	quest.6A86A8836442DC3B.quest_subtitle: "Facultatif"
 	quest.6A86A8836442DC3B.title: "Le château de basalte"
-	quest.6A8FCD6C82C8E192.quest_desc: ["&eTwilight Bow&r avec des &eEver Arrows&r : 78,4 par seconde. Avec le &eHalite Bow&r : 74,1."]
-	quest.6A8FCD6C82C8E192.quest_subtitle: "78,4 dégâts par seconde avec des Ever Arrows"
-	quest.6A8FCD6C82C8E192.title: "Arc : Twilight Bow"
+	quest.6A8FCD6C82C8E192.quest_desc: ["&eArksiane Bow&r de Vethea avec des &eEver Arrows&r : 73,9 par seconde. Les autres arcs de Vethea suivent (68,9 à 73,3) ; l'&eEnder Bow&r ou le &eTwilight Bow&r avec des &eEver Arrows&r : 73,9 aussi."]
+	quest.6A8FCD6C82C8E192.quest_subtitle: "73,9 dégâts par seconde avec des Ever Arrows"
+	quest.6A8FCD6C82C8E192.title: "Arc : Arksiane Bow"
 	quest.6ABC7509E217436B.quest_desc: ["La centrifugeuse motorisée, deux améliorations de temps et l'œuf inactif en son cœur : la plus rapide de toutes."]
 	quest.6ABC7509E217436B.quest_subtitle: "Un cœur de dragon"
 	quest.6ABC7509E217436B.title: "Centrifugeuse chauffée"
@@ -4715,9 +4715,9 @@
 	quest.78C7AF9B584F54C2.quest_desc: ["Votre coffre de l'Ender, sans jamais le poser."]
 	quest.78C7AF9B584F54C2.quest_subtitle: "Coffre de l'Ender de poche"
 	quest.78C7AF9B584F54C2.title: "Le coffre d'ailleurs"
-	quest.78CBB846DC2A09A8.quest_desc: ["&eAwakened Supremium Sword&r avec &eStrength II&r : 37 par coup, 59,2 par seconde, au plafond de l'acte.", "", "Autres choix : les gantelets de l'Ender Guardian (&eGauntlet of Guard&r, &eof Bulwark&r, &eof Maelstrom&r) et la &eVoid Forge&r, à 52 par seconde, avec leurs capacités."]
-	quest.78CBB846DC2A09A8.quest_subtitle: "59,2 dégâts par seconde avec Strength II"
-	quest.78CBB846DC2A09A8.title: "Arme : Awakened Supremium Sword"
+	quest.78CBB846DC2A09A8.quest_desc: ["&eGauntlet of Maelstrom&r : le gantelet de l'Ender Guardian infusé du souffle de l'Ancient Remnant, 70 par seconde, au plafond de l'acte.", "", "Autres choix : l'&eEarthdive Spear&r (69,9), puis les armes des boss de l'acte, vers 66 ; une arme faite sans boss reste vers 58 à 62. Plus une arme demande de boss, plus elle frappe fort."]
+	quest.78CBB846DC2A09A8.quest_subtitle: "70 dégâts par seconde"
+	quest.78CBB846DC2A09A8.title: "Arme : Gauntlet of Maelstrom"
 	quest.78EA88F78DD66FF1.quest_desc: ["Cinq huttes, cinq troupeaux. Les bâtiments ne viennent pas avec leurs bêtes : à vous de les mener à leur enclos."]
 	quest.78EA88F78DD66FF1.quest_subtitle: "Poules, vaches, cochons, lapins, moutons"
 	quest.78EA88F78DD66FF1.title: "Tous les éleveurs"
