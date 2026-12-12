@@ -118,7 +118,7 @@
       "modulargolems:sweep": 2.0
     },
     "cataclysm:cursium": {
-      "modulargolems:attack": 40.0,
+      "modulargolems:attack": 43.6,
       "modulargolems:dynamic_reduction": 2.0,
       "modulargolems:knockback_resistance": 0.5,
       "modulargolems:max_health": 390.0,
@@ -133,7 +133,7 @@
       "modulargolems:sweep": 2.0
     },
     "cataclysm:ignitium": {
-      "modulargolems:attack": 30.0,
+      "modulargolems:attack": 42.4,
       "modulargolems:dynamic_reduction": 2.0,
       "modulargolems:knockback_resistance": 1.5,
       "modulargolems:max_health": 450.0,
@@ -141,7 +141,7 @@
       "modulargolems:sweep": 2.0
     },
     "cataclysm:storm": {
-      "modulargolems:attack": 20.0,
+      "modulargolems:attack": 37.8,
       "modulargolems:dynamic_reduction": 2.0,
       "modulargolems:knockback_resistance": 0.5,
       "modulargolems:max_health": 390.0,
@@ -149,7 +149,7 @@
       "modulargolems:sweep": 2.0
     },
     "cataclysm:witherite": {
-      "modulargolems:attack": 30.0,
+      "modulargolems:attack": 41.0,
       "modulargolems:dynamic_reduction": 2.0,
       "modulargolems:knockback_resistance": 1.0,
       "modulargolems:max_health": 390.0,

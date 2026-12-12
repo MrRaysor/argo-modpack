@@ -62,7 +62,7 @@
         {
          "attribute": "minecraft:generic.armor",
          "id": "minecraft:armor.boots",
-         "amount": 6.63,
+         "amount": 6.7,
          "operation": "add_value",
          "slot": "feet"
         },

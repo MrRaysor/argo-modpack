@@ -42,7 +42,7 @@ hash = "45c76473b5578bda050d285a55bd5be91a8fc26284f3ea0f34a5696b4438cc95"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "233df6b16959dcadb5f88587c808f64d3781a2ada1dc87ce51040da8955c008f"
+hash = "b7ff0afd739db62740e1a5bb0184a8e02e0729fba7f28be889c12d1c14aca2c7"
 
 [[files]]
 file = "config/colonypathingedition-common.toml"
@@ -162,7 +162,7 @@ hash = "8c99216e5874ad14022c67b908c8524bc83dfd500d47a5823c186b7787cf5c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "1022ba39f26c9ba451240e8795c55ca90967ab412d0e8b7b34b76dae11201638"
+hash = "68fb8aa7c6b8eacb13c7559a05453f7035daf920deab05e21343d644a0446027"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendes.snbt"
@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa7f28cb60ff70db809a93b5992635e596294ba622c04999c167aa76c56b1fa2"
+hash = "7e8f49e8a691cbd98df3e0625e0557bab681747bdb8a4378a4d078658e19b522"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "aa7f28cb60ff70db809a93b5992635e596294ba622c04999c167aa76c56b1fa2"
+hash = "7e8f49e8a691cbd98df3e0625e0557bab681747bdb8a4378a4d078658e19b522"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3130,11 +3130,11 @@ hash = "d269f4bd47ade4c88595877a2ce6f0203bca34df64b8293d6e5384de9adb3c8e"
 
 [[files]]
 file = "kubejs/data/cataclysm/modulargolems_config/materials/cataclysm.json"
-hash = "6409fe95ccccfce5db83dabd4f238cf2f95cb66059ad99fedf029a15775f85d7"
+hash = "b55d6d34ed49ba7f0c3c2149955278fe21f2f3fba12138ab5ff53067d13f5f85"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/andesite_alloy.json"
-hash = "e04de97cf48292d0b7a53e145acef9f8595de1c29cfcb47e4cfd1591c67065a7"
+hash = "3e7073e0ed6efc4fbdd48837a0387e58588d2bf6d33c13d79644d2fd584fdd20"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/brass.json"
@@ -3142,15 +3142,15 @@ hash = "56d3768b49029c4275fbfe73102ab71bc85846996bcc5d6b16006c933f36e807"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/cardboard.json"
-hash = "db8800256332d1367a26f2535adc388f738e6c41ed5cbe7c508caec50ae6e879"
+hash = "74874e1ef6a5a644f52a1a303161745a2f6c4534f7fa589d0263d53c14aaa465"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/chocolate.json"
-hash = "db66b2f15ff69036fdc8eb42fd204b4b8e58893f6265da85182e5d2f218c1c54"
+hash = "c71c95da8fbaa70729002b4c5cb9597fb53a188232b12bdbfc2a767e8f89a251"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/railway.json"
-hash = "267b62a43196dd1eba65b92346759dca63a37551eb94e9671b5f938c9867f008"
+hash = "2dda5c5023508c87ee21c619ab2ba456c6e7191a1e5c8f00d51dbe971300f4f8"
 
 [[files]]
 file = "kubejs/data/create/modulargolems_config/materials/zinc.json"
@@ -3270,15 +3270,15 @@ hash = "ecbb511ecdf518dc8c28cb149c2c35019873a87f11f013dd1cb45fff15eb48b7"
 
 [[files]]
 file = "kubejs/data/iceandfire/modulargolems_config/materials/fire_dragonsteel.json"
-hash = "dc2993cd2e82cf269e0fdff48783f11c97abd944bc439e48fabc863800979ec0"
+hash = "4f07d941d0acb8863209a0b6d79317a9a983990323da2b7e8be332acb21fde08"
 
 [[files]]
 file = "kubejs/data/iceandfire/modulargolems_config/materials/ice_dragonsteel.json"
-hash = "e083fefc31dc20acb1cebcc5f6d6bdca368249072f3803512a6a4c77fbae4f50"
+hash = "9b2369417cb64fb810aee7a7ae74b26eb878ab3447a89e76e86e14fdcb8a2452"
 
 [[files]]
 file = "kubejs/data/iceandfire/modulargolems_config/materials/lightning_dragonsteel.json"
-hash = "2c42086db33f33183175d9ae48620e5e3812ed0fe883e1d031463d2aa2755a9c"
+hash = "95fc97fc9f495332bd0f47477b4eab1769b7f8208436a44a4d073c14a11520b4"
 
 [[files]]
 file = "kubejs/data/iceandfire/neoforge/biome_modifier/troll.json"
@@ -3330,11 +3330,11 @@ hash = "03adefad9dd20a55ee481244dce48815a4011cf9cec9baaa9fc8400dd261e894"
 
 [[files]]
 file = "kubejs/data/l2complements/modulargolems_config/materials/eternium.json"
-hash = "aa59a784210faf2c12ec0f9f3191a3e49cc8b0ce95fecdb8b875ef7c341bb20c"
+hash = "1b4d3d97c366a5ea939d70aa79b0b8880d4e1a48b4d4901ccd6fb488a6dfc1ea"
 
 [[files]]
 file = "kubejs/data/l2complements/modulargolems_config/materials/poseidite.json"
-hash = "ee6a305ad9671e2105372b70a69d608d1c09456f2d2a42c30975d2bbf42c126c"
+hash = "01af89fae905d85ca9a1f0cf232d252de895fe1397981b2251d4d082a9eaa2c6"
 
 [[files]]
 file = "kubejs/data/l2complements/modulargolems_config/materials/shulkerate.json"
@@ -3342,7 +3342,7 @@ hash = "99a50a17ca326d8c6f2218f5c55cfafcd47a6a33ba9fa0952374316cc1093927"
 
 [[files]]
 file = "kubejs/data/l2complements/modulargolems_config/materials/totemic_gold.json"
-hash = "1648d672f4019e51a27740d772aa0a0590cdfad2e59902bb3fd9c09d743b6d8b"
+hash = "a51fce1462734c81b8d61334abb27c2a64787971033f5c5957c8bcf1290f3962"
 
 [[files]]
 file = "kubejs/data/l2damagetracker/tags/damage_type/ignore_scaling.json"
@@ -3369,6 +3369,10 @@ file = "kubejs/data/l2hostility/l2hostility_config/entity/bosses.json"
 hash = "2481748dc9e368e79f1063e00c05d2fb1bfac11ea2243c26399429daec66832c"
 
 [[files]]
+file = "kubejs/data/l2hostility/modulargolems_config/materials/chaotic.json"
+hash = "306f959b40b2dfc0836be630a743c632331ad89a8a9c8fe5ec8395c0b872be62"
+
+[[files]]
 file = "kubejs/data/l2hostility/modulargolems_config/materials/miraculous.json"
 hash = "7fbb407b5ecec13bab7d21d2f1383052f1b7a22f2e585eb3249778a077eafc1f"
 
@@ -3386,11 +3390,11 @@ hash = "06cb5ef55ba10d5ad9069c2733eeba14b145d8accdd72c6db3954b9a047b9604"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/modulargolems_config/materials/cloud.json"
-hash = "bac81512470905bee63a8496217ecf7b29b2a1f71f10e5df701e827c0e0b377d"
+hash = "f55b8f665315787ec558d9a3fc53526ef47349f55839fa179ca57f1f1c8d106f"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/modulargolems_config/materials/molten_metal.json"
-hash = "97df018fbcaab9efb739c49c4421f01605bd63a34a6110b98303b8e6c9fc30e0"
+hash = "24f52e8ccb47ed294394dfc69d265619db1bccb74ea331e0fc7ae64d04127c06"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/modulargolems_config/materials/obliterator.json"
@@ -3398,7 +3402,7 @@ hash = "b6b6e3352514b4666468dbc74662d95d2ab4ab90b273946311e5148000c5d28c"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/modulargolems_config/materials/paladin.json"
-hash = "9f96ddeeb3e67d1a106d2d99893284791d76f8d05ef9eaa76fc649b8414b3335"
+hash = "b73a52a99a328db0370e6155ccca77270f4ce63715fb2717deaf8979f76112e9"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/neoforge/biome_modifier/bomber.json"
@@ -3430,7 +3434,7 @@ hash = "cb8f21b55bf558e83350507ecf91fe9df5256e9c334c5ed51021125090b08352"
 
 [[files]]
 file = "kubejs/data/modulargolems/modulargolems_config/materials/vanilla.json"
-hash = "4e651618c3a98b18c9bfb8b4f03c24d80ef27bd5fd912399dd222a7168b07d51"
+hash = "243c01e80783f2ba1450a4c15615fdf94c99c35037c0a6d563648f3d1b372fa3"
 
 [[files]]
 file = "kubejs/data/modulargolems/tags/entity_type/friendly.json"
@@ -3558,67 +3562,67 @@ hash = "f3d0542cc7383fa295592cbc545c5d7ec43ef41f21709e89249e1e690047dfc1"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/chorus_champion/boots.json"
-hash = "a633036de188c40b0fc97d41a93c4491503f25fe93644b83f42407402794d61f"
+hash = "804a7cfd1e6c863d01594dca48888273331528089f1114091ca9eb5bd1152bc6"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/chorus_champion/chestplate.json"
-hash = "0290b8085ef5a65730f4b8a2079ace5fcc30338e2750bb90aa19a569e91bde9a"
+hash = "1e0f0145dd159b980fbd8f5097ded5069f94327ce6b64245d72ed939cf99f968"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/chorus_champion/helmet.json"
-hash = "a6e5fd4ce97f8813b3831a1414543e5f16b807b2e7251b20ec12a916494efb84"
+hash = "673aa14304a20e7b5ca01316180425ccfc8e322664e507abef7cf9a562cec7fc"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/chorus_champion/leggings.json"
-hash = "eaa1828ce373dab5f7716312f643772dcabb59224a5a9798dc21c21cbd3df33f"
+hash = "5c9b0cd848737bb67df2d625533a1a836f6c73f8f294a7be3cf85c89356faf6c"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/floral/boots.json"
-hash = "f8a2534743a17ccb14605300d99db6fbe67097eba516ba6e3554116742569234"
+hash = "5da888fa3d04517b9e7b7f900305bf2e3b3f525d49c7d7d4895bfbc3bc7d24b1"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/floral/chestplate.json"
-hash = "029c015d09501dcbac19132f7ea504a1baf254e3bbdcb5e33cc93aefaebb9fe1"
+hash = "6981e2011c16da8dd1f5abbf33c70f955c878bcaccb1cfcc71c466f90c6fe64f"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/floral/helmet.json"
-hash = "8bb5736465a1f30981ab1e80c09736ac3b961fe8d3597a3c38db9d5c1a1dabfb"
+hash = "1485aaa62830063075aece0ee6d48c017f6b443d2fd60f6389a9f3a2c08e6eed"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/floral/leggings.json"
-hash = "df42a166539afdbcfb60a8f84bb1aeda81e874b0ff002116684efb929ac70cee"
+hash = "b18eea1fdb6512d67184612990845a8b035f980a1ad13ffe605bf36bb63b579d"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/hallowed/boots.json"
-hash = "1867b13671a52652f7d2f17bfc516fbf85edaf101288a768d706061e83775c64"
+hash = "90566b0096adc4f6cb6d8b6bf8f208e9dc9cb7d1190ec9daa445aa2f14817174"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/hallowed/chestplate.json"
-hash = "3861c29f84e30bece95ca4b251972d544182a52413fb268a21f3de39f29f5149"
+hash = "dfcf258fb6f02d8a007abeaa7d982c3bb8eed6f81c796a674f94fb14db7056f0"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/hallowed/helmet.json"
-hash = "d83d1eca7d1b5053c0ecf6f34822921b49c9da411552ef868b71251270805ab9"
+hash = "8dc612c88677eec0eb41755ed5511e36b47482cba98dc17d553b2591a3d36c36"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/hallowed/leggings.json"
-hash = "d2acd34ef6c26d7e6002106c35023f36e09d68e57ffe41b66f0b0fc4192b5fe8"
+hash = "256cf0c56747cb0b0b2d7cae84519ffb998321fb301db61efe2ce8676a3c32d7"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/shulker/boots.json"
-hash = "189bda79ca98b870acde1459e58149a4f0d31d15addb17329e509543f2976bca"
+hash = "9cd444a66a9f96776be518e629b01d38dce1e06a5c901b438e4d0975738bb8ea"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/shulker/chestplate.json"
-hash = "2368302a2180c83bd103c312e65b36711ddc100e94b8c61d8b269fcb2fa78b89"
+hash = "ae788d660eedb88624f1e3639a57ad668e4275299aee2d6dffd076906e5004de"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/shulker/helmet.json"
-hash = "3ee153d4ebcdde46f12cb56da0670c9d00f4c111a972ae6e84c3a0e1b042f973"
+hash = "d78c397f543b3f741fdd9cc86c2d00321e00c16e69a0062d2a560a46b99f404f"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/armor/shulker/leggings.json"
-hash = "2b15365a09bccbd6fb4a490b4793508c9384f72d5d902119f77c7f2c03287e8e"
+hash = "19b722a79d603ac4931adf19a00c4bb6bdb06d274e8e7ae969e52ac3b822df1c"
 
 [[files]]
 file = "kubejs/data/stellarity/loot_table/items/chorus_dagger.json"
@@ -3694,11 +3698,11 @@ hash = "8383df3d850f32b952390b84600d40f9059a319ce913878454a9afde097bfef8"
 
 [[files]]
 file = "kubejs/server_scripts/armes_cataclysm.js"
-hash = "37c5249f7758c433fadd84cad229d71a1d350366a3a141c4445b65257f9932db"
+hash = "879319c484b2db559d5d6fb57c9af3fc48f717a015d93427cb060c1b406ca5c6"
 
 [[files]]
 file = "kubejs/server_scripts/armes_distance.js"
-hash = "ec861f6b609483e1fc82ee3db404ab9f20d7b458360824b21c9460575b400d69"
+hash = "fe9676cce1799070024a52287f21f7848b0ed6bbf70d0d124f703a43844d7a00"
 
 [[files]]
 file = "kubejs/server_scripts/armes_golems.js"
@@ -3714,7 +3718,7 @@ hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "bdd01d1b7fc60c7ac40b950472ba36cfecb81721efe7cf9cb6194ea8bcb42ec4"
+hash = "e4b50a5a129cf22a2f85a382c71663c86e995e8153510fa9c50cb2c7e6698e03"
 
 [[files]]
 file = "kubejs/server_scripts/boss_donnees.js"
@@ -4042,7 +4046,7 @@ hash = "bd89c65ab596917c6f506e77ef062fa7f9cee7e183ea64e955bc26ebabd3ba4e"
 
 [[files]]
 file = "kubejs/startup_scripts/armes_difficulte_donnees.js"
-hash = "1d23812c81bdc4e977b9db8dbf5a84c4aa0cadca3e1e6756c88a0b29ec999cb6"
+hash = "630ecc16932d0b3e8cd16ae0afc2b951ac5cf11514ff0fa0515dcf12c032017a"
 
 [[files]]
 file = "kubejs/startup_scripts/armes_oubliees_donnees.js"
@@ -4058,7 +4062,7 @@ hash = "70f0f9ea770ab4f4b765e3f7eaa553c791b4e8c41b356d22089cdadb260f556c"
 
 [[files]]
 file = "kubejs/startup_scripts/equipement.js"
-hash = "6bef468afd3b9e49669eed61f820aee729188f35d9785c36c258bdec1eaa756c"
+hash = "f9f1a16d437f0ad55fe81c838b600e2c40f8b41fadf1e91a7479ae693f777040"
 
 [[files]]
 file = "kubejs/startup_scripts/golems_armes.js"

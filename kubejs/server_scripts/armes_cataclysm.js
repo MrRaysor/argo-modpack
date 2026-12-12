@@ -22,10 +22,13 @@ const ArgoCATAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 // Ender Golem ordinaire), haut de la tranche facile à distance de l'acte V (57,4 à 61,6 sur un géant) : x1,281 a donné 64,9
 // au banc (essai-armes du 2026-12-11), effet non linéaire ; x1,19 sur les deux : 62,6 (cible fine 49,3 aux deux essais, l'obus
 // y plafonne) ; runes seules ramenées à 4,9 : 57,2 sur un géant, 41,5 sur une cible fine (banc, troisième essai).
-const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 5.95, 'cataclysm:void_rune': 4.9 }
+// 2026-12-12 (docs/etudes/armes-actes-1-4.md) : Void Assault difficile (Wither Assault : witherite du Harbinger), tranche
+// 62,3 à 66,5 : obus x6,25 et runes x5,5 donnaient 58,2 sur un géant, obus x7,2 encore 57,7 (rogné) ; recharge 60 -> 52 :
+// 63,2 sur un géant, 46,1 sur une cible fine (banc). Wither Assault (missiles 154, Laser 6,4, Wrath 20 : cataclysm-common.toml).
+const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 6.25, 'cataclysm:void_rune': 5.5 }
 // Coups d'un joueur qui traversent l'invulnérabilité de coup (le multiplicateur reste à 1 hors de ARGO_CATA_VIDE)
 const ARGO_CATA_TRAVERSE = { 'cataclysm:void_howitzer': true, 'cataclysm:wither_smoke_effect': true }
-const ARGO_CATA_VIDE_RECHARGE = 60
+const ARGO_CATA_VIDE_RECHARGE = 52
 let argoCATAVideObjet = null
 let argoCATAErreur = false
 

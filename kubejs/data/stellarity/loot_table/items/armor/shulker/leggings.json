@@ -75,7 +75,7 @@
         {
          "attribute": "minecraft:generic.armor",
          "id": "minecraft:armor.leggings",
-         "amount": 13.26,
+         "amount": 13.23,
          "operation": "add_value",
          "slot": "legs"
         },

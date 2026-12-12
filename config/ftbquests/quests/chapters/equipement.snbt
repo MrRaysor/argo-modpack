@@ -139,7 +139,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:prudentium_sword"
+				id: "legendary_monsters:resurrected_javelin"
 			}
 			id: "3305A763EA97BCF9"
 			tasks: [
@@ -147,7 +147,7 @@
 					id: "6EB66D87BA762587"
 					item: {
 						count: 1
-						id: "mysticalagriculture:prudentium_sword"
+						id: "legendary_monsters:resurrected_javelin"
 					}
 					type: "item"
 				}
@@ -272,7 +272,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:tertium_sword"
+				id: "divinerpg:divine_sword"
 			}
 			id: "6ED71035379F424B"
 			tasks: [
@@ -280,7 +280,7 @@
 					id: "52D344718CC1182A"
 					item: {
 						count: 1
-						id: "mysticalagriculture:tertium_sword"
+						id: "divinerpg:divine_sword"
 					}
 					type: "item"
 				}
@@ -314,7 +314,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "mysticalagriculture:tertium_chestplate"
+				id: "divinerpg:divine_chestplate"
 			}
 			id: "456582E949B7DE2B"
 			tasks: [
@@ -322,7 +322,7 @@
 					id: "4996594AC8AB0F1D"
 					item: {
 						count: 1
-						id: "mysticalagriculture:tertium_chestplate"
+						id: "divinerpg:divine_chestplate"
 					}
 					type: "item"
 				}
@@ -413,7 +413,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "iceandfire:dragonsteel_fire_sword"
+				id: "divinerpg:icicle_dagger"
 			}
 			id: "310E993BF22BE485"
 			tasks: [
@@ -421,7 +421,7 @@
 					id: "4351B96F7316332B"
 					item: {
 						count: 1
-						id: "iceandfire:dragonsteel_fire_sword"
+						id: "divinerpg:icicle_dagger"
 					}
 					type: "item"
 				}

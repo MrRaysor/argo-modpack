@@ -78,8 +78,10 @@ const argoBCSansMalus = (joueur, attribut) => {
   return Math.max(0, d * (1 + base) * total)
 }
 const ARGO_BC_PLANCHER = 0.5
-const ARGO_BC_COUP = [0, 25, 29, 38, 62, 76, 86]
-const ARGO_BC_COUP_ELITE = [0, 25, 29, 38, 47, 54, 60]
+// Actes I à III recalculés le 2026-12-12 (armures de ces actes baissées, docs/etudes/armes-actes-1-4.md ; joueur type I 18,7/8,
+// II 20,9/12, III 25,2/12) : 23, 27, 36 au lieu de 25, 29, 38 ; élites de ces actes de même. Calcul : survie.py type.
+const ARGO_BC_COUP = [0, 23, 27, 36, 62, 76, 86]
+const ARGO_BC_COUP_ELITE = [0, 23, 27, 36, 47, 54, 60]
 const ARGO_BC_COUP_ELITE_SANS_AIR = 52
 const ARGO_BC_VIE = [0, 26, 30, 40, 49, 58, 64]
 const ARGO_BC_RECHARGE = 30   // ticks pour un plein coup

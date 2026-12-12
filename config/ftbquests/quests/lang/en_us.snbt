@@ -980,7 +980,7 @@
 	quest.147319B57E8FE47F.quest_desc: ["Huit morceaux d'Apalachia pour le plastron : la première armure des royaumes profonds."]
 	quest.147319B57E8FE47F.quest_subtitle: "Le violet des hauteurs"
 	quest.147319B57E8FE47F.title: "Armure d'Apalachia"
-	quest.147C394D01D6FC5F.quest_desc: ["&eGolden Fury&r de DivineRPG : environ 28 par seconde, un tir toutes les 12 ticks.", "", "Autre choix : un arc ordinaire ou l'&eElectric Bow&r de Mekanism avec des &eSoulfire Arrows&r (25 par seconde)."]
+	quest.147C394D01D6FC5F.quest_desc: ["&eGolden Fury&r de DivineRPG : environ 28 par seconde, un tir toutes les 12 ticks. Quatre Fury Fire, une par victoire sur le &eKing of Scorchers&r.", "", "Une seule victoire : &eSoulfire Bow&r (environ 27). Sans boss : arcs de tertium et arc infernal."]
 	quest.147C394D01D6FC5F.quest_subtitle: "Environ 28 dégâts par seconde"
 	quest.147C394D01D6FC5F.title: "Arc : Golden Fury"
 	quest.1481DE2831682C6F.quest_desc: ["Chaque simulation rend une prédiction généralisée, et parfois celle de la créature, d'autant plus souvent que le modèle est précis."]
@@ -1175,8 +1175,8 @@
 	quest.18F1B39DDDB0602C.quest_desc: ["Le module de portée le plus grand d'Industrial Foregoing. Il compte parmi les composants de la clé."]
 	quest.18F1B39DDDB0602C.quest_subtitle: "Facultatif : Industrial Foregoing"
 	quest.18F1B39DDDB0602C.title: "Portée maximale"
-	quest.190B22C344C5AF1E.quest_desc: ["Ensemble en &eDragonsteel&r : 27 d'armure et 12 de robustesse.", "", "Même protection sans dragon : &eRefined Obsidian&r de Mekanism Tools (27/12), &eWildwood&r de DivineRPG (26/14), &eImperium&r (27/11, accepte des augments)."]
-	quest.190B22C344C5AF1E.quest_subtitle: "27 d'armure, 12 de robustesse"
+	quest.190B22C344C5AF1E.quest_desc: ["Ensemble en &eDragonsteel&r : 25 d'armure et 12 de robustesse, le haut de l'acte III. La forge de dragon demande les écailles d'un dragon vaincu. Les écailles de dragon font aussi une armure, à peine en dessous.", "", "Sans boss : &eRefined Obsidian&r de Mekanism Tools, &eWildwood&r de DivineRPG, &eImperium&r (accepte des augments)."]
+	quest.190B22C344C5AF1E.quest_subtitle: "25 d'armure, 12 de robustesse"
 	quest.190B22C344C5AF1E.title: "Armure : Dragonsteel"
 	quest.1914B3B0D5235219.quest_desc: ["Il pousse ce que vous lui désignez vers le bloc d'à côté : un four, une machine, un coffre. Avec une amélioration de régulation, il s'arrête dès que la cible en a assez."]
 	quest.1914B3B0D5235219.quest_subtitle: "Du réseau vers le monde"
@@ -1241,8 +1241,8 @@
 	quest.1AE50FC704BE1AF5.quest_desc: ["Les huit colosses de Cataclysm, les gardiens de Starlight, les boss de la surface et du Nether, le Warden, le Wither, un dragon de chaque élément, et deux victoires sur la Bête de l'End."]
 	quest.1AE50FC704BE1AF5.quest_subtitle: "Merveille du combat"
 	quest.1AE50FC704BE1AF5.title: "Le Panthéon"
-	quest.1AF31915A464D78B.quest_desc: ["&ePrudentium Bow&r de Mystical Agriculture, avec des &eAmphithere Arrows&r d'Ice and Fire : environ 16 par seconde.", "", "Autre choix : &eShadow Bow&r de DivineRPG (16 par seconde). Au clic droit maintenu, l'arc tire seul à chaque pleine charge."]
-	quest.1AF31915A464D78B.quest_subtitle: "Environ 16 dégâts par seconde"
+	quest.1AF31915A464D78B.quest_desc: ["&ePrudentium Bow&r de Mystical Agriculture : environ 14 par seconde.", "", "Autres choix au même niveau : &eShadow Bow&r de DivineRPG, lance-flammes de Mekanism. Au clic droit maintenu, l'arc tire seul à chaque pleine charge."]
+	quest.1AF31915A464D78B.quest_subtitle: "Environ 14 dégâts par seconde"
 	quest.1AF31915A464D78B.title: "Arc : Prudentium Bow"
 	quest.1B112F6283C7039E.quest_desc: ["Huit Starlight Flowers autour d'une perle de l'Ender : l'œil ouvre une carte du ciel et vous mène aux structures et aux biomes de Starlight. Il ne voit rien hors de cette dimension."]
 	quest.1B112F6283C7039E.quest_subtitle: "L'œil qui cherche"
@@ -2081,9 +2081,9 @@
 	quest.3103CFBB76AAA485.quest_desc: ["Posé sous la terre, il pousse la première plante au-dessus de lui. Ils s'empilent : une colonne d'accélérateurs sous chaque culture précieuse ne sera pas de trop."]
 	quest.3103CFBB76AAA485.quest_subtitle: "Sous la terre"
 	quest.3103CFBB76AAA485.title: "Accélérateur de pousse"
-	quest.310E993BF22BE485.quest_desc: ["&eFire, Ice ou Lightning Dragonsteel Sword&r : 23 par coup, 36,8 par seconde, avec brûlure, gel ou foudre. Il faut le sang du dragon de l'élément.", "", "Même niveau sans dragon : &eWildwood Blade&r et &eIcicle Dagger&r de DivineRPG."]
-	quest.310E993BF22BE485.quest_subtitle: "36,8 dégâts par seconde, plus un effet"
-	quest.310E993BF22BE485.title: "Arme : Dragonsteel Sword"
+	quest.310E993BF22BE485.quest_desc: ["&eIcicle Dagger&r de DivineRPG : 36 par seconde. &eKitra&r ne la lâche qu'une fois sur deux.", "", "Une seule victoire, sur un dragon : &eFire, Ice ou Lightning Dragonsteel Sword&r, 35 par seconde avec brûlure, gel ou foudre. Sans boss : &eWildwood Blade&r et &eImperium Sword&r avec un &eStrength I Augment&r, 32,6."]
+	quest.310E993BF22BE485.quest_subtitle: "36 dégâts par seconde"
+	quest.310E993BF22BE485.title: "Arme : Icicle Dagger"
 	quest.314D119E9D0F793B.quest_desc: ["Un tronc, un arbre, un instant."]
 	quest.314D119E9D0F793B.quest_subtitle: "Tronçonneuse"
 	quest.314D119E9D0F793B.title: "Timber !"
@@ -2138,9 +2138,9 @@
 	quest.32E8344C8EA83208.quest_desc: ["On l'appelle la griffe de l'Ender. Personne ne sait quelle bête l'a laissée là, ni si elle reviendra la chercher."]
 	quest.32E8344C8EA83208.quest_subtitle: "Une bête disparue ?"
 	quest.32E8344C8EA83208.title: "La griffe de l'Ender"
-	quest.3305A763EA97BCF9.quest_desc: ["&ePrudentium Sword&r de Mystical Agriculture : 10 par coup, au plafond de l'acte I.", "", "Autres choix au même niveau : &ePirate Saber&r (pirates du navire du Kraken, rare), &eCorrupted Maul&r de DivineRPG (coup plus lourd, plus lent)."]
+	quest.3305A763EA97BCF9.quest_desc: ["&eResurrected Javelin&r de Legendary Monsters : deux Metal Debris du &eBeheaded Knight&r, soit deux victoires. 16 par seconde, au plafond de l'acte I ; la &eShattered Greatsword&r (mêmes débris) suit à 15,4.", "", "Une victoire sur un boss suffit pour 14 à 15 par seconde : &eKraken Trident&r, &eHulk Hammer&r, &eMonstrous Anchor&r. Sans boss : &ePrudentium Sword&r, &ePirate Saber&r ou &eCorrupted Maul&r, 14 par seconde."]
 	quest.3305A763EA97BCF9.quest_subtitle: "16 dégâts par seconde, au plafond de l'acte"
-	quest.3305A763EA97BCF9.title: "Arme : Prudentium Sword"
+	quest.3305A763EA97BCF9.title: "Arme : Resurrected Javelin"
 	quest.3366A77D70FD1CFB.quest_desc: ["Chacun arrive en ce monde avec un vieux cahier en poche. Tout Ars Nouveau y est écrit, page par page : quand une quête se tait, il parle."]
 	quest.3366A77D70FD1CFB.quest_subtitle: "Tout commence par une lecture"
 	quest.3366A77D70FD1CFB.title: "Le cahier usé"
@@ -2714,8 +2714,8 @@
 	quest.425A47682B0E81F5.quest_desc: ["La lumière y est douce. Pas ses archers."]
 	quest.425A47682B0E81F5.quest_subtitle: "On n'y est plus les bienvenus"
 	quest.425A47682B0E81F5.title: "Le jardin d'Eden"
-	quest.427DE88761943103.quest_desc: ["&eSnowstorm Bow&r avec des &eEden Arrows&r : 38,6 par seconde, le meilleur tir de l'acte. Avec des &eWildwood Arrows&r ou des &eDragonbone Arrows&r : 38.", "", "Contre un groupe, l'&eInferno Bow&r tire des rafales de 9 flèches."]
-	quest.427DE88761943103.quest_subtitle: "38,6 dégâts par seconde"
+	quest.427DE88761943103.quest_desc: ["&eSnowstorm Bow&r avec des &eEden Arrows&r : 32,6 par seconde, le meilleur tir de l'acte, comme le &eSoulfire Bow&r avec les mêmes flèches.", "", "Contre un groupe, l'&eInferno Bow&r tire des rafales de 9 flèches."]
+	quest.427DE88761943103.quest_subtitle: "32,6 dégâts par seconde"
 	quest.427DE88761943103.title: "Arc : Snowstorm Bow"
 	quest.4289909B58FA613E.quest_desc: ["Autour de vous, le temps traîne. Les boss, eux, ont rendez-vous."]
 	quest.4289909B58FA613E.quest_subtitle: "Trou noir de poche"
@@ -2825,9 +2825,9 @@
 	quest.4562FD492DD110DE.quest_desc: ["Seul, ce rituel appelle quelques Wilden pour un temps. Une pointe, une corne et une aile en offrande, et c'est la Chimère qui répond."]
 	quest.4562FD492DD110DE.quest_subtitle: "Appeler la meute"
 	quest.4562FD492DD110DE.title: "L'invocation sauvage"
-	quest.456582E949B7DE2B.quest_desc: ["Ensemble en &eTertium&r : 26 d'armure et 10 de robustesse, le haut de l'acte II.", "", "Autres choix : &eDivine&r de DivineRPG (24/12), &eBedrock&r (23/12), &eNetherite&r (20/12)."]
-	quest.456582E949B7DE2B.quest_subtitle: "26 d'armure, 10 de robustesse"
-	quest.456582E949B7DE2B.title: "Armure : Tertium"
+	quest.456582E949B7DE2B.quest_desc: ["Ensemble &eDivine&r de DivineRPG : 21 d'armure et 12 de robustesse, le haut de l'acte II. Ses 24 Divine Stones demandent de nombreuses victoires sur le Watcher et l'Ancient Entity.", "", "Sans boss : &eTertium&r (19/10), &eBedrock&r de DivineRPG, &eNetherite&r (16/12)."]
+	quest.456582E949B7DE2B.quest_subtitle: "21 d'armure, 12 de robustesse"
+	quest.456582E949B7DE2B.title: "Armure : Divine"
 	quest.45E4A504B6A2B4C1.quest_desc: ["À l'acte III, le plafond monte à &e37 dégâts par seconde&r. L'acier de dragon, les implants d'Oritech et un dragon apprivoisé sont les grands progrès de l'acte."]
 	quest.45E4A504B6A2B4C1.quest_subtitle: "Plafond : 37 dégâts par seconde"
 	quest.45E4A504B6A2B4C1.title: "Acte III : les royaumes"
@@ -3845,7 +3845,7 @@
 	quest.613A512B0D1BDFDC.quest_desc: ["Quelque part sous terre s'étend une forêt de champignons lumineux. L'endroit est beau, et rarement désert."]
 	quest.613A512B0D1BDFDC.quest_subtitle: "Des champignons pour lanternes"
 	quest.613A512B0D1BDFDC.title: "La forêt lumineuse"
-	quest.61529C08D2749765.quest_desc: ["&eThe Incinerator&r (Ignis) frappe à &e58 par seconde&r, la meilleure arme de l'acte. Les armes des autres colosses suivent à &e50&r : &eInfernal Forge&r et &eMeat Shredder&r (Netherite Monstrosity), &eTidal Claws&r (Leviathan), &eAstrape&r et &eBrontes&r (Scylla). &eSoul Render&r, &eThe Annihilator&r et &eThe Immolator&r : 44, leur capacité suit l'attaque.", "", "Autres choix, en dessous : &eHalite Blade&r (49) et &eMortum Blade&r (48) des royaumes facultatifs de DivineRPG, &eSupremium Sword&r avec &eStrength II&r (46,4)."]
+	quest.61529C08D2749765.quest_desc: ["&eThe Incinerator&r frappe à &e58 par seconde&r, la meilleure arme de l'acte : ses lingots d'ignitium se gagnent en battant &eIgnis&r encore et encore. Les armes qui demandent plusieurs victoires ou plusieurs boss suivent à 56-57 : &eBrontes&r, &eThe Immolator&r, &eEnergy Sword&r, &eCrescent Spear&r, armes &eGlistering&r du Gatekeeper.", "", "Une seule victoire : 54 à 55 (&eInfernal Forge&r, &eMeat Shredder&r, &eTidal Claws&r, &eAstrape&r, &eHalite Blade&r, &eMoonring Greatsword&r). Sans boss : &eSculkium Sword&r, &eMortum Blade&r, 48."]
 	quest.61529C08D2749765.quest_subtitle: "58 dégâts par seconde, plus sa frappe de flammes"
 	quest.61529C08D2749765.title: "Arme : The Incinerator"
 	quest.617D61B67BD9513E.quest_desc: ["Fer, or et boue rose, passés à la chambre de dissolution : le plus étrange des métaux."]
@@ -3890,8 +3890,8 @@
 	quest.62488CF06290D83F.quest_desc: ["Quatre pièces de netherite refaites en machines. Seules, elles protègent ; garnies de modules, elles respirent sous l'eau, voient la nuit, courent plus vite."]
 	quest.62488CF06290D83F.quest_subtitle: "Une armure qui pense"
 	quest.62488CF06290D83F.title: "La MekaSuit"
-	quest.62532705620F7733.quest_desc: ["Bras en &eacier de dragon&r (23 d'attaque) : la foudre appelle des éclairs, le feu enflamme et repousse, la glace gèle. Corps conseillé : sculk, avec deux &eMechanic Repair Arms&r."]
-	quest.62532705620F7733.quest_subtitle: "23 d'attaque par bras, avec un effet"
+	quest.62532705620F7733.quest_desc: ["Bras en &eacier de dragon&r (21 d'attaque) : la foudre appelle des éclairs, le feu enflamme et repousse, la glace gèle. Corps conseillé : sculk, avec deux &eMechanic Repair Arms&r."]
+	quest.62532705620F7733.quest_subtitle: "21 d'attaque par bras, avec un effet"
 	quest.62532705620F7733.title: "Golem : bras en acier de dragon"
 	quest.626415F5D3693118.quest_desc: ["Au fond d'une usine souterraine, le Harbinger est éteint : une étoile du Nether le réveille. Il alterne lasers et missiles ; un tir sur quatre est son rayon de mort, le plus dangereux. Les EMP de l'usine l'étourdissent, et passé la moitié de sa vie, les flèches ne le touchent plus."]
 	quest.626415F5D3693118.quest_subtitle: "L'Ancient Factory"
@@ -3992,8 +3992,8 @@
 	quest.64A297B39018D31D.quest_desc: ["Elle ne s'arrête que quand vous tombez. Le serveur retient votre record.", "", "Seuls les coups des joueurs comptent, et l'équipe n'a que trois morts. À faire : tenir dix vagues."]
 	quest.64A297B39018D31D.quest_subtitle: "Combien de vagues ?"
 	quest.64A297B39018D31D.title: "La nuit sans fin"
-	quest.64AD3860C620DE36.quest_desc: ["Ensemble complet en &ePrudentium&r : 23 d'armure et 8 de robustesse, le haut de l'acte I.", "", "Même protection : l'armure en écailles de &eSea Serpent&r (Ice and Fire). Juste en dessous : &eElite Realmite&r et &eCorrupted&r de DivineRPG (22/8)."]
-	quest.64AD3860C620DE36.quest_subtitle: "23 d'armure, 8 de robustesse"
+	quest.64AD3860C620DE36.quest_desc: ["Ensemble en &ePrudentium&r : 16 d'armure et 8 de robustesse, le haut des armures sans boss de l'acte I. Même protection : écailles de &eSea Serpent&r (Ice and Fire).", "", "Plus solide, au prix de deux victoires sur l'&eInfernal Dragon&r de Block Factory : son crâne et les pièces en os de dragon (19 d'armure, 8 de robustesse)."]
+	quest.64AD3860C620DE36.quest_subtitle: "16 d'armure, 8 de robustesse"
 	quest.64AD3860C620DE36.title: "Armure : Prudentium"
 	quest.64D476318B0ABC64.quest_desc: ["L'étagère à abeilles déchaîne le hasard (le quanta), au prix d'une grosse part d'éterna ; celle à melons le calme un peu. De quoi régler la table au lieu de la subir."]
 	quest.64D476318B0ABC64.quest_subtitle: "Le chaos et son remède"
@@ -4154,8 +4154,8 @@
 	quest.69167EFAD2FA4460.quest_desc: ["Un seul de chaque, pas deux : il n'y aurait plus de place pour vous."]
 	quest.69167EFAD2FA4460.quest_subtitle: "Défi : tous les animaux"
 	quest.69167EFAD2FA4460.title: "L'arche"
-	quest.6924773AE1F866E9.quest_desc: ["&eWrath of the Desert&r, le &eCursed Bow&r du Maledictus infusé : une tempête de sable par seconde de charge, environ 54 par seconde. &eLaser Gatling&r (witherite du Harbinger, de la redstone pour se recharger) : environ 52 en tir continu. &eWither Assault&r : missiles, environ 30 par seconde, ou obus de zone en se baissant.", "", "Arcs : &eTwilight Bow&r de DivineRPG avec des &eFury Arrows&r (54,6, royaumes facultatifs), &eMoonring Bow&r d'Eternal Starlight (environ 47)."]
-	quest.6924773AE1F866E9.quest_subtitle: "Environ 54 dégâts par seconde"
+	quest.6924773AE1F866E9.quest_desc: ["&eWrath of the Desert&r, le &eCursed Bow&r du Maledictus infusé avec le butin de l'&eAncient Remnant&r : une tempête de sable par seconde de charge, environ 58 par seconde. &eTwilight Bow&r de DivineRPG avec des &eFury Arrows&r : autant.", "", "Une seule victoire : &eLaser Gatling&r (environ 55 en tir continu), &eHalite Bow&r, missiles du &eWither Assault&r (environ 53), &eMoonring Bow&r."]
+	quest.6924773AE1F866E9.quest_subtitle: "Environ 58 dégâts par seconde"
 	quest.6924773AE1F866E9.title: "À distance : Wrath of the Desert"
 	quest.69258B134B060359.quest_desc: ["Deux blocs sur la même fréquence n'en font qu'un : énergie, objets, liquides, gaz et chaleur passent de l'un à l'autre, quelle que soit la distance."]
 	quest.69258B134B060359.quest_subtitle: "Ici et là-bas à la fois"
@@ -4337,9 +4337,9 @@
 	quest.6EC87220D3130276.quest_desc: ["Pyramide, sphère, cylindre : il bâtit la forme choisie avec l'énergie et les blocs qu'on lui donne."]
 	quest.6EC87220D3130276.quest_subtitle: "Sphères et pyramides"
 	quest.6EC87220D3130276.title: "Le constructeur de formes"
-	quest.6ED71035379F424B.quest_desc: ["&eTertium Sword&r avec un &eStrength I Augment&r (+5 dégâts) : 18 par coup, 28,8 par seconde.", "", "Même niveau : &eSandslash&r de DivineRPG. Juste en dessous : &eDivine Sword&r (24 par seconde)."]
-	quest.6ED71035379F424B.quest_subtitle: "28,8 dégâts par seconde"
-	quest.6ED71035379F424B.title: "Arme : Tertium Sword + Strength I"
+	quest.6ED71035379F424B.quest_desc: ["&eDivine Sword&r de DivineRPG : 29 par seconde. Ses quatre Divine Stones demandent 36 éclats, que le &eWatcher&r et l'&eAncient Entity&r lâchent 3 à 6 par victoire : il faut les vaincre plusieurs fois.", "", "Juste en dessous : &eFlaming Fury&r (deux King of Scorchers), puis 26 à 27,5 pour une seule victoire (&eSandslash&r, &eKnight Sword&r, armes de Legendary Monsters). Sans boss : &eTertium Sword&r avec un &eStrength I Augment&r, 25,5."]
+	quest.6ED71035379F424B.quest_subtitle: "29 dégâts par seconde, au plafond de l'acte"
+	quest.6ED71035379F424B.title: "Arme : Divine Sword"
 	quest.6F082904233C6FC3.quest_desc: ["La magie d'Ars Nouveau s'écrit sort par sort, dans un grimoire. Le premier est modeste ; les suivants le sont moins."]
 	quest.6F082904233C6FC3.quest_subtitle: "Un sort à la fois"
 	quest.6F082904233C6FC3.title: "Le grimoire du novice"
@@ -4478,7 +4478,7 @@
 	quest.71EFDA50E9A87222.quest_desc: ["Ils sont nés dans votre sommeil. Ils aimeraient y retourner, avec vous."]
 	quest.71EFDA50E9A87222.quest_subtitle: "Vous rêvez les yeux ouverts"
 	quest.71EFDA50E9A87222.title: "Les cauchemars de Vethea"
-	quest.71F98646409BB6C8.quest_desc: ["Ensemble en &eIgnitium&r (butin d'Ignis) : 32 d'armure et 16 de robustesse, la meilleure protection de l'acte.", "", "Autres choix : &eSculkium&r (30/16, plus rapide), &eCursium&r (28/16, fait revivre une fois toutes les 6 minutes), &eEternium&r (20/40, presque inusable)."]
+	quest.71F98646409BB6C8.quest_desc: ["Ensemble en &eIgnitium&r : 32 d'armure et 16 de robustesse, la meilleure protection de l'acte, au prix de plusieurs victoires sur &eIgnis&r.", "", "Juste en dessous : &eHalite&r de DivineRPG (trois boss de ses royaumes), &eCursium&r (fait revivre une fois toutes les 6 minutes). Sans boss : &eEternium&r (presque inusable) et &eSculkium&r (plus rapide)."]
 	quest.71F98646409BB6C8.quest_subtitle: "32 d'armure, 16 de robustesse"
 	quest.71F98646409BB6C8.title: "Armure : Ignitium"
 	quest.71FF0D71DCE95C65.quest_desc: ["Une station au bord de la voie, des bogies faits de boîtiers de train posés sur le rail, des contrôles à l'avant : assemblez, et le convoi s'ébranle. D'une base à l'autre, rien ne va plus vite au sol."]
@@ -4973,8 +4973,8 @@
 	quest.7F38E5DB58CA7458.quest_desc: ["Les cultures de ressources montent à leur cinquième palier, nourri par les fragments de l'acte IV : Soul Dew des Tangled de Starlight, ou fragments de Skythern et d'Apalachia. L'essence de supremium compte parmi les productions de la clé."]
 	quest.7F38E5DB58CA7458.quest_subtitle: "Le cinquième palier"
 	quest.7F38E5DB58CA7458.title: "Essence de supremium"
-	quest.7F475CA7CACDC58E.quest_desc: ["Corps et jambes en &eéternium&r : 1 000 de vie et invulnérable (sauf au vide), mais ignoré des monstres. Bras en &ecursium&r (40 d'attaque, avec les attaques du Maledictus) : avec l'Attack Upgrade V et une arme de golem, environ 55 par coup.", "", "Pour encaisser les coups à la place des joueurs, un corps à grosse vie (sculk) avec ses bras réparateurs reste préférable."]
-	quest.7F475CA7CACDC58E.quest_subtitle: "Invulnérable, environ 55 par coup"
+	quest.7F475CA7CACDC58E.quest_desc: ["Corps et jambes en &eéternium&r : 1 000 de vie et invulnérable (sauf au vide), mais ignoré des monstres. Bras en &ecursium&r (43,6 d'attaque, avec les attaques du Maledictus) : avec l'Attack Upgrade V et une arme de golem, environ 58 par coup, au plafond de l'acte.", "", "Pour encaisser les coups à la place des joueurs, un corps à grosse vie (sculk) avec ses bras réparateurs reste préférable."]
+	quest.7F475CA7CACDC58E.quest_subtitle: "Invulnérable, environ 58 par coup"
 	quest.7F475CA7CACDC58E.title: "Golem : éternium et cursium"
 	quest.7F4DEBAD845B00AF.quest_desc: ["Gardez-la dans la barre : juste avant chaque repas, elle répare tout ce qui est abîmé. Il lui faut un lingot de fer."]
 	quest.7F4DEBAD845B00AF.quest_subtitle: "Des outils toujours neufs"

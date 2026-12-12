@@ -75,7 +75,7 @@
         {
          "attribute": "minecraft:generic.armor",
          "id": "minecraft:armor.chestplate",
-         "amount": 17.68,
+         "amount": 17.58,
          "operation": "add_value",
          "slot": "chest"
         },

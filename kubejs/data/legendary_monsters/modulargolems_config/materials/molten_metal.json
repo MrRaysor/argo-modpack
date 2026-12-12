@@ -20,7 +20,7 @@
   },
   "stats": {
     "legendary_monsters:molten_metal": {
-      "modulargolems:attack": 4.0,
+      "modulargolems:attack": 2.7,
       "modulargolems:attack_knockback": 1.0,
       "modulargolems:max_health": 100.0,
       "modulargolems:sweep": 2.0

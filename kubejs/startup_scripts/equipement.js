@@ -101,25 +101,35 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
   let armure = ARGO_EMERAUDE_ARMURE[id]
   // Armes et armures oubliées relevées dans la bande de leur acte (tour 94) : tables générées par scripts/armes_oubliees.py
   // (armes_oubliees_donnees.js, chargé avant ce script)
-  // Actes V et VI par difficulté d'obtention (2026-12-11, tours 133-134) : tables générées par scripts/armes_difficulte.py
-  // (armes_difficulte_donnees.js), prioritaires sur les précédentes
+  // Actes I à VI par difficulté d'obtention (2026-12-11 et 2026-12-12, tours 133-134) : tables générées par
+  // scripts/armes_difficulte.py (armes_difficulte_donnees.js), prioritaires sur les précédentes
   let difficulte = typeof ARGO_ARMES_DIFFICULTE !== 'undefined' ? ARGO_ARMES_DIFFICULTE[id] : undefined
   let armureDifficulte = typeof ARGO_ARMURES_DIFFICULTE !== 'undefined' ? ARGO_ARMURES_DIFFICULTE[id] : undefined
   let outil = difficulte || ARGO_EMERAUDE_OUTILS[id] || ARGO_ACTE4_ARMES[id]
     || (typeof ARGO_ARMES_OUBLIEES !== 'undefined' ? ARGO_ARMES_OUBLIEES[id] : undefined)
   let oubliee = typeof ARGO_ARMURES_OUBLIEES !== 'undefined' ? ARGO_ARMURES_OUBLIEES[id] : undefined
+  // Vie retirée au sculkium avant toute sortie (2026-12-12 : la branche des armures par difficulté sortait avant)
+  if (ARGO_SANS_VIE.test(id)) event.removeAllModifiersFor(ArgoAttributs.MAX_HEALTH)
+  let pieceArmure = id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
   if (armureDifficulte !== undefined) {
     // [points d'armure, emplacement, nom de pièce] : points remplacés, robustesse et autres attributs d'origine gardés
     event.removeAllModifiersFor(ArgoAttributs.ARMOR)
     event.addModifier(ArgoAttributs.ARMOR, new ArgoModificateur(ArgoId.withDefaultNamespace('armor.' + armureDifficulte[2]),
       armureDifficulte[0], ArgoOperation.ADD_VALUE), ArgoEmplacements[armureDifficulte[1]])
+    // Robustesse ramenée à celle du diamant (émeraude de Cyclic, armures de l'acte I : tables ci-dessus) gardée sous les
+    // points par difficulté (2026-12-12 : la sortie anticipée rendait leur robustesse d'origine)
+    if (armure || (pieceArmure && ARGO_ROBUSTESSE_ACTE1.indexOf(pieceArmure[1]) >= 0)) {
+      event.removeAllModifiersFor(ArgoAttributs.ARMOR_TOUGHNESS)
+      event.addModifier(ArgoAttributs.ARMOR_TOUGHNESS, new ArgoModificateur(ArgoId.withDefaultNamespace('armor.' + armureDifficulte[2]),
+        2.0, ArgoOperation.ADD_VALUE), ArgoEmplacements[armureDifficulte[1]])
+      if (armure) event.removeAllModifiersFor(ArgoAttributs.KNOCKBACK_RESISTANCE)
+    }
     return
   }
   let slot = null
   let cle = null
   let base = ARGO_DEGATS_BASE[id]
   let piece = armure || outil ? null : id.match(/^(.+)_(helmet|chestplate|leggings|boots)$/)
-  if (ARGO_SANS_VIE.test(id)) event.removeAllModifiersFor(ArgoAttributs.MAX_HEALTH)
   if (oubliee !== undefined && piece) {
     // Points d'armure de la pièce remplacés ; robustesse et autres attributs d'origine gardés
     event.removeAllModifiersFor(ArgoAttributs.ARMOR)
@@ -127,7 +137,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
       oubliee, ArgoOperation.ADD_VALUE), ArgoEmplacements[ARGO_PIECES_ARMURE[piece[2]]])
     return
   }
-  if (base !== undefined) {
+  // Valeur par difficulté d'obtention prioritaire sur les dégâts de base de Mystical Agriculture (2026-12-12, actes I à IV)
+  if (base !== undefined && difficulte === undefined) {
     cle = ArgoId.withDefaultNamespace('base_attack_damage')
     event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_DAMAGE, cle)
     event.addModifier(ArgoAttributs.ATTACK_DAMAGE, new ArgoModificateur(cle, base, ArgoOperation.ADD_VALUE), ArgoEmplacements.MAINHAND)
@@ -154,8 +165,17 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.ItemAttributeM
     event.addModifier(ArgoAttributs.ARMOR, new ArgoModificateur(cle, armure[2], ArgoOperation.ADD_VALUE), slot)
     event.addModifier(ArgoAttributs.ARMOR_TOUGHNESS, new ArgoModificateur(cle, 2.0, ArgoOperation.ADD_VALUE), slot)
   } else if (outil) {
-    event.removeAllModifiersFor(ArgoAttributs.ATTACK_DAMAGE)
-    event.removeAllModifiersFor(ArgoAttributs.ATTACK_SPEED)
+    if (id.indexOf('mysticalagriculture:') === 0) {
+      // Augments de Mystical Agriculture (ajoutés au même événement) gardés : seuls les modificateurs de base remplacés
+      // (2026-12-12, épées de Mystical Agriculture des actes I à IV par difficulté d'obtention)
+      event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_DAMAGE,
+        ArgoId.withDefaultNamespace('base_attack_damage'))
+      event['removeModifier(net.minecraft.core.Holder,net.minecraft.resources.ResourceLocation)'](ArgoAttributs.ATTACK_SPEED,
+        ArgoId.withDefaultNamespace('base_attack_speed'))
+    } else {
+      event.removeAllModifiersFor(ArgoAttributs.ATTACK_DAMAGE)
+      event.removeAllModifiersFor(ArgoAttributs.ATTACK_SPEED)
+    }
     event.addModifier(ArgoAttributs.ATTACK_DAMAGE, new ArgoModificateur(ArgoId.withDefaultNamespace('base_attack_damage'),
       outil[0], ArgoOperation.ADD_VALUE), ArgoEmplacements.MAINHAND)
     event.addModifier(ArgoAttributs.ATTACK_SPEED, new ArgoModificateur(ArgoId.withDefaultNamespace('base_attack_speed'),
