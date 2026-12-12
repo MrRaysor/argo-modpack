@@ -28,13 +28,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.296
+     "value": 0.241
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.059
+     "value": 0.048
     }
    ],
    "rewards": [
@@ -80,13 +80,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.429
+     "value": 0.368
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.086
+     "value": 0.074
     }
    ],
    "rewards": [
@@ -132,13 +132,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.358
+     "value": 0.3
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.072
+     "value": 0.06
     }
    ],
    "rewards": [
@@ -184,13 +184,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.444
+     "value": 0.383
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.089
+     "value": 0.077
     }
    ],
    "rewards": [

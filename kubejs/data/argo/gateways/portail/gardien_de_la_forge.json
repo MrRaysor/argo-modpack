@@ -7,13 +7,18 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:freeze",
+     "entity": "cataclysm:draugr",
      "count": 3
     },
     {
      "type": "gateways:standard",
+     "entity": "eternal_starlight:freeze",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
      "entity": "eternal_starlight:grimstone_golem",
-     "count": 2
+     "count": 1
     }
    ],
    "max_wave_time": 1200,
@@ -23,25 +28,30 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.022
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.204
     }
    ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
-     "entity": "eternal_starlight:freeze",
+     "entity": "cataclysm:draugr",
      "rolls": 3
     },
     {
      "type": "gateways:entity_loot",
+     "entity": "eternal_starlight:freeze",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
      "entity": "eternal_starlight:grimstone_golem",
-     "rolls": 2
+     "rolls": 1
     }
    ]
   },
@@ -49,13 +59,18 @@
    "entities": [
     {
      "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
      "entity": "eternal_starlight:freeze",
-     "count": 4
+     "count": 2
     },
     {
      "type": "gateways:standard",
      "entity": "eternal_starlight:grimstone_golem",
-     "count": 2
+     "count": 1
     }
    ],
    "max_wave_time": 1600,
@@ -65,25 +80,30 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.247
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.249
     }
    ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
+     "entity": "cataclysm:draugr",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
      "entity": "eternal_starlight:freeze",
-     "rolls": 4
+     "rolls": 2
     },
     {
      "type": "gateways:entity_loot",
      "entity": "eternal_starlight:grimstone_golem",
-     "rolls": 2
+     "rolls": 1
     }
    ]
   },
@@ -91,8 +111,13 @@
    "entities": [
     {
      "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
      "entity": "eternal_starlight:freeze",
-     "count": 5
+     "count": 2
     },
     {
      "type": "gateways:standard",
@@ -107,20 +132,25 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.407
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.281
     }
    ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
+     "entity": "cataclysm:draugr",
+     "rolls": 3
+    },
+    {
+     "type": "gateways:entity_loot",
      "entity": "eternal_starlight:freeze",
-     "rolls": 5
+     "rolls": 2
     },
     {
      "type": "gateways:entity_loot",
@@ -133,10 +163,16 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:permafrost",
+     "entity": "cataclysm:aptrgangr",
      "count": 1,
      "desc": "argo.portail.champion.gardien_de_la_forge",
      "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 2.412
+      },
       {
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.knockback_resistance",
@@ -151,8 +187,13 @@
     },
     {
      "type": "gateways:standard",
+     "entity": "cataclysm:draugr",
+     "count": 1
+    },
+    {
+     "type": "gateways:standard",
      "entity": "eternal_starlight:freeze",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -165,8 +206,13 @@
    "rewards": [
     {
      "type": "gateways:entity_loot",
+     "entity": "cataclysm:draugr",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
      "entity": "eternal_starlight:freeze",
-     "rolls": 2
+     "rolls": 1
     },
     {
      "type": "gateways:entity_loot",

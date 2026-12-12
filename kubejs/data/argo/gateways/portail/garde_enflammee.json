@@ -8,7 +8,7 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:flameborn_warrior",
-     "count": 2
+     "count": 3
     },
     {
      "type": "gateways:standard",
@@ -36,7 +36,7 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:flameborn_warrior",
-     "count": 3
+     "count": 4
     },
     {
      "type": "gateways:standard",
@@ -51,6 +51,20 @@
    ],
    "max_wave_time": 1800,
    "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.101
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.02
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -64,7 +78,7 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:flameborn_warrior",
-     "count": 4
+     "count": 5
     },
     {
      "type": "gateways:standard",
@@ -102,11 +116,25 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:flame_drifter",
-     "count": 1
+     "count": 2
     }
    ],
    "max_wave_time": 2600,
    "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.114
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.023
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -127,7 +155,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 4.694
+       "value": 5.806
       },
       {
        "type": "gateways:attribute",

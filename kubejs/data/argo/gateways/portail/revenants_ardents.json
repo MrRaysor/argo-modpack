@@ -7,18 +7,13 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "cataclysm:ignited_revenant",
-     "count": 3
-    },
-    {
-     "type": "gateways:standard",
      "entity": "minecraft:blaze",
-     "count": 2
+     "count": 4
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:wither_skeleton",
-     "count": 1
+     "count": 2
     }
    ],
    "max_wave_time": 1400,
@@ -28,13 +23,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.235
+     "value": 1.265
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.047
+     "value": 0.253
     }
    ],
    "rewards": [
@@ -49,18 +44,13 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "cataclysm:ignited_revenant",
-     "count": 3
-    },
-    {
-     "type": "gateways:standard",
      "entity": "minecraft:blaze",
-     "count": 3
+     "count": 5
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:wither_skeleton",
-     "count": 1
+     "count": 2
     }
    ],
    "max_wave_time": 1800,
@@ -70,13 +60,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.361
+     "value": 1.496
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.072
+     "value": 0.299
     }
    ],
    "rewards": [
@@ -91,18 +81,13 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "cataclysm:ignited_revenant",
-     "count": 4
-    },
-    {
-     "type": "gateways:standard",
      "entity": "minecraft:blaze",
-     "count": 3
+     "count": 6
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:wither_skeleton",
-     "count": 2
+     "count": 3
     }
    ],
    "max_wave_time": 2200,
@@ -112,13 +97,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.294
+     "value": 1.373
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.059
+     "value": 0.275
     }
    ],
    "rewards": [
@@ -133,18 +118,13 @@
    "entities": [
     {
      "type": "gateways:standard",
-     "entity": "cataclysm:ignited_revenant",
-     "count": 4
-    },
-    {
-     "type": "gateways:standard",
      "entity": "minecraft:blaze",
-     "count": 4
+     "count": 7
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:wither_skeleton",
-     "count": 2
+     "count": 3
     }
    ],
    "max_wave_time": 2600,
@@ -154,13 +134,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.377
+     "value": 1.524
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.075
+     "value": 0.305
     }
    ],
    "rewards": [
@@ -183,7 +163,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 3.928
+       "value": -0.12
       },
       {
        "type": "gateways:attribute",
@@ -199,13 +179,8 @@
     },
     {
      "type": "gateways:standard",
-     "entity": "cataclysm:ignited_revenant",
-     "count": 2
-    },
-    {
-     "type": "gateways:standard",
      "entity": "minecraft:blaze",
-     "count": 1
+     "count": 3
     },
     {
      "type": "gateways:standard",

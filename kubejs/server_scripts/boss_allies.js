@@ -7,6 +7,14 @@
 // Réduction appliquée avant les plafonds (priorité HIGH ; plafond_joueurs.js et golems_plafond.js agissent à LOWEST).
 // Le combat au corps à corps du joueur reste entier : c'est lui qui prend les coups du boss.
 // Essai : scripts/essais_banc/zz_essai_boss_allies.js.
+// Réserve par seconde des golems et compagnons (2026-12-12, deux golems de witherite de l'hôte qui abattaient Ignis seuls) : le
+// Death Beam de Modular Golems (rayon du Harbinger) touche à chaque tick et ignore l'armure ; les flèches de Maledictus
+// (maledictio_sagitta) passent l'invulnérabilité de coup et la réserve de dégâts de Cataclysm. -85 % par coup ne retenait rien :
+// copie du monde de l'hôte, ses deux golems (attaque 77) retiraient 2,2 PV/s à Ignis, quand le meilleur joueur en retire 3,4
+// (873 en 256 s, borné par la réserve de Cataclysm). Désormais, la vie qu'un même golem ou compagnon retire à un boss en une
+// seconde ne dépasse pas 15 % de ce que retire le meilleur joueur : vie max du boss x 0,15 / 256 (règle des 256 s ; Ignis
+// 0,5 PV/s), mesurée après armure (LivingDamageEvent.Pre), quels que soient la cadence, l'armure ignorée ou le mod.
+// Essai : scripts/essais_banc/zz_essai_golems_boss.js.
 // Dragon de l'End (2026-12-09, « sauf Warden et dragons » de l'hôte) : boss volant, qu'on ne touche à moins de 6 blocs que
 // posé sur le portail ; le reste du combat se mène à l'arc, comme le veut le jeu (cristaux à abattre, corps qui ne prend
 // qu'un quart des coups). Hors de la règle de distance ; golems et compagnons gardent la leur.
@@ -17,6 +25,10 @@ const ARGO_BA_PORTEE = 6
 const ARGO_BA_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
 const ARGO_BA_MODS = /^(modulargolems|golemoverhaul|minecolonies|touhou_little_maid):/
 const ArgoBAGolem = Java.loadClass('net.minecraft.world.entity.animal.AbstractGolem')
+const ARGO_BA_FENETRE = 20   // ticks de la réserve des alliés
+const ARGO_BA_DUREE = 256    // secondes pour tuer un boss seul au mieux équipé (docs/etudes/equilibrage.md, « Boss »)
+let argoBAReserves = {}      // allié|boss -> { t, somme }
+let argoBANombre = 0
 const ArgoBAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 
 // Golem ou compagnon : créature non joueur d'un mod de golems, de colons ou de servantes, golem du jeu, ou créature à maître
@@ -87,6 +99,32 @@ const argoBARendre = (boss, source, retire) => {
   r.champ.writeField(boss, 'damageBucket', r.flottant.valueOf(Math.max(0, avant - retire)), true)
 }
 
+// Vie qu'un golem ou compagnon peut encore retirer à ce boss dans sa fenêtre d'une seconde (null : pas un allié)
+const argoBAReserveAllie = (boss, source, perte) => {
+  let auteur = argoBossAuteur(source)
+  if (!auteur || auteur.isPlayer() || !argoBAEstAllie(auteur)) return null
+  let reserve = ARGO_BA_ALLIES * Number(boss.getMaxHealth()) / ARGO_BA_DUREE
+  let t = Number(boss.level.getLevelData().getGameTime())
+  let cle = String(auteur.uuid) + '|' + String(boss.uuid)
+  let f = argoBAReserves[cle]
+  if (!f || t - f.t >= ARGO_BA_FENETRE || t < f.t) {
+    if (!f) argoBANombre++
+    f = { t: t, somme: 0 }
+    argoBAReserves[cle] = f
+  }
+  let permis = Math.max(0, Math.min(perte, reserve - f.somme))
+  f.somme += permis
+  if (argoBANombre > 400) {
+    let garde = {}
+    argoBANombre = 0
+    Object.keys(argoBAReserves).forEach(k => {
+      if (t - argoBAReserves[k].t < ARGO_BA_FENETRE) { garde[k] = argoBAReserves[k]; argoBANombre++ }
+    })
+    argoBAReserves = garde
+  }
+  return permis
+}
+
 NativeEvents.onEvent(ArgoBAPriorite.HIGH,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
   try {
@@ -99,5 +137,24 @@ NativeEvents.onEvent(ArgoBAPriorite.HIGH,
     }
   } catch (err) {
     console.error('boss_allies : ' + err)
+  }
+})
+
+// Réserve des alliés sur la vie retirée (après armure et invulnérabilité de coup) ; la part retirée est rendue à la réserve de
+// Cataclysm (approchée : elle compte avant armure)
+NativeEvents.onEvent(ArgoBAPriorite.LOW,
+  Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre'), event => {
+  try {
+    let boss = event.getEntity()
+    let perte = Number(event.getNewDamage())
+    if (!(perte > 0) || boss.isPlayer() || typeof argoEstBoss !== 'function' || !argoEstBoss(boss)) return
+    if (ARGO_BA_SPECIAUX.test(String(boss.type))) return
+    let source = event.getContainer().getSource()
+    let permis = argoBAReserveAllie(boss, source, perte)
+    if (permis === null || permis >= perte) return
+    event.setNewDamage(permis)
+    argoBARendre(boss, source, perte - permis)
+  } catch (err) {
+    console.error('boss_allies (réserve des alliés) : ' + err)
   }
 })

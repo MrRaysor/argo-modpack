@@ -12,7 +12,7 @@
     },
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "count": 1
     }
    ],
@@ -23,13 +23,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.718
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.344
     }
    ],
    "rewards": [
@@ -40,7 +40,7 @@
     },
     {
      "type": "gateways:entity_loot",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "rolls": 1
     }
    ]
@@ -54,7 +54,7 @@
     },
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "count": 2
     }
    ],
@@ -65,13 +65,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.995
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.399
     }
    ],
    "rewards": [
@@ -82,7 +82,7 @@
     },
     {
      "type": "gateways:entity_loot",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "rolls": 2
     }
    ]
@@ -96,7 +96,7 @@
     },
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "count": 2
     }
    ],
@@ -107,13 +107,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 2.0
+     "value": 1.847
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.4
+     "value": 0.369
     }
    ],
    "rewards": [
@@ -124,7 +124,7 @@
     },
     {
      "type": "gateways:entity_loot",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "rolls": 2
     }
    ]
@@ -138,7 +138,7 @@
     },
     {
      "type": "gateways:standard",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "count": 2
     }
    ],
@@ -166,7 +166,7 @@
     },
     {
      "type": "gateways:entity_loot",
-     "entity": "eternal_starlight:tangled_skull",
+     "entity": "eternal_starlight:lonestar_skeleton",
      "rolls": 2
     }
    ]
@@ -185,7 +185,7 @@
   },
   {
    "type": "gateways:entity_loot",
-   "entity": "eternal_starlight:tangled_skull",
+   "entity": "eternal_starlight:lonestar_skeleton",
    "rolls": 7
   }
  ],
