@@ -434,7 +434,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "divinerpg:snowstorm_bow"
+				id: "divinerpg:sound_of_whales"
 			}
 			id: "427DE88761943103"
 			tasks: [
@@ -442,7 +442,7 @@
 					id: "3C836AC7B078F24A"
 					item: {
 						count: 1
-						id: "divinerpg:snowstorm_bow"
+						id: "divinerpg:sound_of_whales"
 					}
 					type: "item"
 				}
@@ -849,7 +849,7 @@
 			hide_dependency_lines: true
 			hide_until_deps_complete: true
 			icon: {
-				id: "divinerpg:arksiane_bow"
+				id: "divinerpg:everfright"
 			}
 			id: "6A8FCD6C82C8E192"
 			tasks: [
@@ -857,7 +857,7 @@
 					id: "24C3866707C14494"
 					item: {
 						count: 1
-						id: "divinerpg:arksiane_bow"
+						id: "divinerpg:everfright"
 					}
 					type: "item"
 				}

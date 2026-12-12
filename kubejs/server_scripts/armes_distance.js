@@ -50,24 +50,30 @@ const ARGO_DIST_ORDINAIRES = { 'minecraft:arrow': true, 'minecraft:spectral_arro
 // l'éditer à la main.
 // --- début des paires générées ---
 const ARGO_DIST_PAIRES = {
+  'cataclysm:cursed_bow': {'divinerpg:ever_arrow': 0.3884},
+  'divinerpg:amthirmis_bow': {'divinerpg:darven_arrow': 1.734, 'divinerpg:eden_arrow': 1.734, 'divinerpg:ender_arrow': 1.734, 'divinerpg:ever_arrow': 0.78, 'divinerpg:fury_arrow': 1.041, 'divinerpg:hunter_arrow': 1.734, 'divinerpg:icicle_arrow': 1.734, 'divinerpg:inferno_arrow': 1.734, 'divinerpg:karos_arrow': 1.734, 'divinerpg:pardimal_arrow': 1.734, 'divinerpg:shadow_arrow': 1.734, 'divinerpg:snowstorm_arrow': 1.734, 'divinerpg:soulfire_arrow': 1.474, 'divinerpg:teaker_arrow': 1.734, 'divinerpg:wildwood_arrow': 1.041, 'iceandfire:amphithere_arrow': 1.734, 'iceandfire:dragon_arrow': 1.041, 'iceandfire:hydra_arrow': 1.041, 'iceandfire:sea_serpent_arrow': 1.474, 'iceandfire:stymphalian_arrow': 1.387, 'minecraft:arrow': 1.734},
   'divinerpg:arksiane_bow': {'divinerpg:darven_arrow': 1.051, 'divinerpg:eden_arrow': 1.051, 'divinerpg:ender_arrow': 1.051, 'divinerpg:ever_arrow': 0.473, 'divinerpg:fury_arrow': 0.631, 'divinerpg:hunter_arrow': 1.051, 'divinerpg:icicle_arrow': 1.051, 'divinerpg:inferno_arrow': 1.051, 'divinerpg:karos_arrow': 1.051, 'divinerpg:pardimal_arrow': 1.051, 'divinerpg:shadow_arrow': 1.051, 'divinerpg:snowstorm_arrow': 1.051, 'divinerpg:soulfire_arrow': 0.894, 'divinerpg:teaker_arrow': 1.051, 'divinerpg:wildwood_arrow': 0.631, 'iceandfire:amphithere_arrow': 1.051, 'iceandfire:dragon_arrow': 0.631, 'iceandfire:hydra_arrow': 0.631, 'iceandfire:sea_serpent_arrow': 0.894, 'iceandfire:stymphalian_arrow': 0.841, 'minecraft:arrow': 1.051},
-  'divinerpg:darven_bow': {'divinerpg:darven_arrow': 1.539, 'divinerpg:eden_arrow': 1.539, 'divinerpg:ender_arrow': 1.539, 'divinerpg:ever_arrow': 0.693, 'divinerpg:fury_arrow': 0.924, 'divinerpg:hunter_arrow': 1.539, 'divinerpg:icicle_arrow': 1.539, 'divinerpg:inferno_arrow': 1.539, 'divinerpg:karos_arrow': 1.539, 'divinerpg:pardimal_arrow': 1.539, 'divinerpg:shadow_arrow': 1.539, 'divinerpg:snowstorm_arrow': 1.539, 'divinerpg:soulfire_arrow': 1.309, 'divinerpg:teaker_arrow': 1.539, 'divinerpg:wildwood_arrow': 0.924, 'iceandfire:amphithere_arrow': 1.539, 'iceandfire:dragon_arrow': 0.924, 'iceandfire:hydra_arrow': 0.924, 'iceandfire:sea_serpent_arrow': 1.309, 'iceandfire:stymphalian_arrow': 1.232, 'minecraft:arrow': 1.539},
+  'divinerpg:cermile_bow': {'divinerpg:darven_arrow': 1.463, 'divinerpg:eden_arrow': 1.463, 'divinerpg:ender_arrow': 1.463, 'divinerpg:ever_arrow': 0.658, 'divinerpg:fury_arrow': 0.878, 'divinerpg:hunter_arrow': 1.463, 'divinerpg:icicle_arrow': 1.463, 'divinerpg:inferno_arrow': 1.463, 'divinerpg:karos_arrow': 1.463, 'divinerpg:pardimal_arrow': 1.463, 'divinerpg:shadow_arrow': 1.463, 'divinerpg:snowstorm_arrow': 1.463, 'divinerpg:soulfire_arrow': 1.243, 'divinerpg:teaker_arrow': 1.463, 'divinerpg:wildwood_arrow': 0.878, 'iceandfire:amphithere_arrow': 1.463, 'iceandfire:dragon_arrow': 0.878, 'iceandfire:hydra_arrow': 0.878, 'iceandfire:sea_serpent_arrow': 1.243, 'iceandfire:stymphalian_arrow': 1.17, 'minecraft:arrow': 1.463},
+  'divinerpg:darven_bow': {'divinerpg:darven_arrow': 1.581, 'divinerpg:eden_arrow': 1.581, 'divinerpg:ender_arrow': 1.581, 'divinerpg:ever_arrow': 0.712, 'divinerpg:fury_arrow': 0.949, 'divinerpg:hunter_arrow': 1.581, 'divinerpg:icicle_arrow': 1.581, 'divinerpg:inferno_arrow': 1.581, 'divinerpg:karos_arrow': 1.581, 'divinerpg:pardimal_arrow': 1.581, 'divinerpg:shadow_arrow': 1.581, 'divinerpg:snowstorm_arrow': 1.581, 'divinerpg:soulfire_arrow': 1.344, 'divinerpg:teaker_arrow': 1.581, 'divinerpg:wildwood_arrow': 0.949, 'iceandfire:amphithere_arrow': 1.581, 'iceandfire:dragon_arrow': 0.949, 'iceandfire:hydra_arrow': 0.949, 'iceandfire:sea_serpent_arrow': 1.344, 'iceandfire:stymphalian_arrow': 1.265, 'minecraft:arrow': 1.581},
   'divinerpg:eden_bow': {'divinerpg:darven_arrow': 0.966, 'divinerpg:eden_arrow': 0.966, 'divinerpg:ender_arrow': 0.966, 'divinerpg:ever_arrow': 0.435, 'divinerpg:fury_arrow': 0.58, 'divinerpg:hunter_arrow': 0.966, 'divinerpg:icicle_arrow': 0.966, 'divinerpg:inferno_arrow': 0.966, 'divinerpg:karos_arrow': 0.966, 'divinerpg:pardimal_arrow': 0.966, 'divinerpg:shadow_arrow': 0.966, 'divinerpg:snowstorm_arrow': 0.966, 'divinerpg:soulfire_arrow': 0.821, 'divinerpg:teaker_arrow': 0.966, 'divinerpg:wildwood_arrow': 0.58, 'iceandfire:amphithere_arrow': 0.966, 'iceandfire:dragon_arrow': 0.58, 'iceandfire:hydra_arrow': 0.58, 'iceandfire:sea_serpent_arrow': 0.821, 'iceandfire:stymphalian_arrow': 0.773, 'minecraft:arrow': 0.966},
   'divinerpg:ender_bow': {'divinerpg:darven_arrow': 1.72, 'divinerpg:eden_arrow': 1.72, 'divinerpg:ender_arrow': 1.72, 'divinerpg:ever_arrow': 0.672, 'divinerpg:fury_arrow': 1.032, 'divinerpg:hunter_arrow': 1.72, 'divinerpg:icicle_arrow': 1.72, 'divinerpg:inferno_arrow': 1.72, 'divinerpg:karos_arrow': 1.72, 'divinerpg:pardimal_arrow': 1.72, 'divinerpg:shadow_arrow': 1.72, 'divinerpg:snowstorm_arrow': 1.72, 'divinerpg:soulfire_arrow': 1.462, 'divinerpg:teaker_arrow': 1.72, 'divinerpg:wildwood_arrow': 1.032, 'iceandfire:amphithere_arrow': 1.72, 'iceandfire:dragon_arrow': 1.032, 'iceandfire:hydra_arrow': 1.032, 'iceandfire:sea_serpent_arrow': 1.462, 'iceandfire:stymphalian_arrow': 1.376, 'minecraft:arrow': 1.72},
-  'divinerpg:halite_bow': {'divinerpg:darven_arrow': 1.066, 'divinerpg:eden_arrow': 1.066, 'divinerpg:ender_arrow': 1.066, 'divinerpg:ever_arrow': 0.449, 'divinerpg:fury_arrow': 0.639, 'divinerpg:hunter_arrow': 1.066, 'divinerpg:icicle_arrow': 1.066, 'divinerpg:inferno_arrow': 1.066, 'divinerpg:karos_arrow': 1.066, 'divinerpg:pardimal_arrow': 1.066, 'divinerpg:shadow_arrow': 1.066, 'divinerpg:snowstorm_arrow': 1.066, 'divinerpg:soulfire_arrow': 0.906, 'divinerpg:teaker_arrow': 1.066, 'divinerpg:wildwood_arrow': 0.639, 'iceandfire:amphithere_arrow': 1.066, 'iceandfire:dragon_arrow': 0.639, 'iceandfire:hydra_arrow': 0.639, 'iceandfire:sea_serpent_arrow': 0.906, 'iceandfire:stymphalian_arrow': 0.853, 'minecraft:arrow': 1.066},
-  'divinerpg:heliosis_bow': {'divinerpg:darven_arrow': 1.111, 'divinerpg:eden_arrow': 1.111, 'divinerpg:ender_arrow': 1.111, 'divinerpg:ever_arrow': 0.5, 'divinerpg:fury_arrow': 0.666, 'divinerpg:hunter_arrow': 1.111, 'divinerpg:icicle_arrow': 1.111, 'divinerpg:inferno_arrow': 1.111, 'divinerpg:karos_arrow': 1.111, 'divinerpg:pardimal_arrow': 1.111, 'divinerpg:shadow_arrow': 1.111, 'divinerpg:snowstorm_arrow': 1.111, 'divinerpg:soulfire_arrow': 0.944, 'divinerpg:teaker_arrow': 1.111, 'divinerpg:wildwood_arrow': 0.666, 'iceandfire:amphithere_arrow': 1.111, 'iceandfire:dragon_arrow': 0.666, 'iceandfire:hydra_arrow': 0.666, 'iceandfire:sea_serpent_arrow': 0.944, 'iceandfire:stymphalian_arrow': 0.888, 'minecraft:arrow': 1.111},
+  'divinerpg:everfright': {'divinerpg:darven_arrow': 1.134, 'divinerpg:eden_arrow': 1.134, 'divinerpg:ender_arrow': 1.134, 'divinerpg:ever_arrow': 0.51, 'divinerpg:fury_arrow': 0.68, 'divinerpg:hunter_arrow': 1.134, 'divinerpg:icicle_arrow': 1.134, 'divinerpg:inferno_arrow': 1.134, 'divinerpg:karos_arrow': 1.134, 'divinerpg:pardimal_arrow': 1.134, 'divinerpg:shadow_arrow': 1.134, 'divinerpg:snowstorm_arrow': 1.134, 'divinerpg:soulfire_arrow': 0.964, 'divinerpg:teaker_arrow': 1.134, 'divinerpg:wildwood_arrow': 0.68, 'iceandfire:amphithere_arrow': 1.134, 'iceandfire:dragon_arrow': 0.68, 'iceandfire:hydra_arrow': 0.68, 'iceandfire:sea_serpent_arrow': 0.964, 'iceandfire:stymphalian_arrow': 0.907, 'minecraft:arrow': 1.134},
+  'divinerpg:halite_bow': {'divinerpg:darven_arrow': 1.05, 'divinerpg:eden_arrow': 1.05, 'divinerpg:ender_arrow': 1.05, 'divinerpg:ever_arrow': 0.449, 'divinerpg:fury_arrow': 0.63, 'divinerpg:hunter_arrow': 1.05, 'divinerpg:icicle_arrow': 1.05, 'divinerpg:inferno_arrow': 1.05, 'divinerpg:karos_arrow': 1.05, 'divinerpg:pardimal_arrow': 1.05, 'divinerpg:shadow_arrow': 1.05, 'divinerpg:snowstorm_arrow': 1.05, 'divinerpg:soulfire_arrow': 0.893, 'divinerpg:teaker_arrow': 1.05, 'divinerpg:wildwood_arrow': 0.63, 'iceandfire:amphithere_arrow': 1.05, 'iceandfire:dragon_arrow': 0.63, 'iceandfire:hydra_arrow': 0.63, 'iceandfire:sea_serpent_arrow': 0.893, 'iceandfire:stymphalian_arrow': 0.84, 'minecraft:arrow': 1.05},
+  'divinerpg:heliosis_bow': {'divinerpg:darven_arrow': 1.115, 'divinerpg:eden_arrow': 1.115, 'divinerpg:ender_arrow': 1.115, 'divinerpg:ever_arrow': 0.502, 'divinerpg:fury_arrow': 0.669, 'divinerpg:hunter_arrow': 1.115, 'divinerpg:icicle_arrow': 1.115, 'divinerpg:inferno_arrow': 1.115, 'divinerpg:karos_arrow': 1.115, 'divinerpg:pardimal_arrow': 1.115, 'divinerpg:shadow_arrow': 1.115, 'divinerpg:snowstorm_arrow': 1.115, 'divinerpg:soulfire_arrow': 0.948, 'divinerpg:teaker_arrow': 1.115, 'divinerpg:wildwood_arrow': 0.669, 'iceandfire:amphithere_arrow': 1.115, 'iceandfire:dragon_arrow': 0.669, 'iceandfire:hydra_arrow': 0.669, 'iceandfire:sea_serpent_arrow': 0.948, 'iceandfire:stymphalian_arrow': 0.892, 'minecraft:arrow': 1.115},
   'divinerpg:hunter_bow': {'divinerpg:darven_arrow': 0.934, 'divinerpg:eden_arrow': 0.934, 'divinerpg:ender_arrow': 0.934, 'divinerpg:ever_arrow': 0.42, 'divinerpg:fury_arrow': 0.561, 'divinerpg:hunter_arrow': 0.934, 'divinerpg:icicle_arrow': 0.934, 'divinerpg:inferno_arrow': 0.934, 'divinerpg:karos_arrow': 0.934, 'divinerpg:pardimal_arrow': 0.934, 'divinerpg:shadow_arrow': 0.934, 'divinerpg:snowstorm_arrow': 0.934, 'divinerpg:soulfire_arrow': 0.794, 'divinerpg:teaker_arrow': 0.934, 'divinerpg:wildwood_arrow': 0.561, 'iceandfire:amphithere_arrow': 0.934, 'iceandfire:dragon_arrow': 0.561, 'iceandfire:hydra_arrow': 0.561, 'iceandfire:sea_serpent_arrow': 0.794, 'iceandfire:stymphalian_arrow': 0.747, 'minecraft:arrow': 0.934},
   'divinerpg:icicle_bow': {'divinerpg:darven_arrow': 0.966, 'divinerpg:eden_arrow': 0.966, 'divinerpg:ender_arrow': 0.966, 'divinerpg:ever_arrow': 0.435, 'divinerpg:fury_arrow': 0.58, 'divinerpg:hunter_arrow': 0.966, 'divinerpg:icicle_arrow': 0.966, 'divinerpg:inferno_arrow': 0.966, 'divinerpg:karos_arrow': 0.966, 'divinerpg:pardimal_arrow': 0.966, 'divinerpg:shadow_arrow': 0.966, 'divinerpg:snowstorm_arrow': 0.966, 'divinerpg:soulfire_arrow': 0.821, 'divinerpg:teaker_arrow': 0.966, 'divinerpg:wildwood_arrow': 0.58, 'iceandfire:amphithere_arrow': 0.966, 'iceandfire:dragon_arrow': 0.58, 'iceandfire:hydra_arrow': 0.58, 'iceandfire:sea_serpent_arrow': 0.821, 'iceandfire:stymphalian_arrow': 0.773, 'minecraft:arrow': 0.966},
-  'divinerpg:karos_bow': {'divinerpg:darven_arrow': 1.177, 'divinerpg:eden_arrow': 1.177, 'divinerpg:ender_arrow': 1.177, 'divinerpg:ever_arrow': 0.529, 'divinerpg:fury_arrow': 0.706, 'divinerpg:hunter_arrow': 1.177, 'divinerpg:icicle_arrow': 1.177, 'divinerpg:inferno_arrow': 1.177, 'divinerpg:karos_arrow': 1.177, 'divinerpg:pardimal_arrow': 1.177, 'divinerpg:shadow_arrow': 1.177, 'divinerpg:snowstorm_arrow': 1.177, 'divinerpg:soulfire_arrow': 1.0, 'divinerpg:teaker_arrow': 1.177, 'divinerpg:wildwood_arrow': 0.706, 'iceandfire:amphithere_arrow': 1.177, 'iceandfire:dragon_arrow': 0.706, 'iceandfire:hydra_arrow': 0.706, 'iceandfire:sea_serpent_arrow': 1.0, 'iceandfire:stymphalian_arrow': 0.941, 'minecraft:arrow': 1.177},
+  'divinerpg:karos_bow': {'divinerpg:darven_arrow': 1.188, 'divinerpg:eden_arrow': 1.188, 'divinerpg:ender_arrow': 1.188, 'divinerpg:ever_arrow': 0.535, 'divinerpg:fury_arrow': 0.713, 'divinerpg:hunter_arrow': 1.188, 'divinerpg:icicle_arrow': 1.188, 'divinerpg:inferno_arrow': 1.188, 'divinerpg:karos_arrow': 1.188, 'divinerpg:pardimal_arrow': 1.188, 'divinerpg:shadow_arrow': 1.188, 'divinerpg:snowstorm_arrow': 1.188, 'divinerpg:soulfire_arrow': 1.01, 'divinerpg:teaker_arrow': 1.188, 'divinerpg:wildwood_arrow': 0.713, 'iceandfire:amphithere_arrow': 1.188, 'iceandfire:dragon_arrow': 0.713, 'iceandfire:hydra_arrow': 0.713, 'iceandfire:sea_serpent_arrow': 1.01, 'iceandfire:stymphalian_arrow': 0.95, 'minecraft:arrow': 1.188},
+  'divinerpg:pardimal_bow': {'divinerpg:darven_arrow': 1.351, 'divinerpg:eden_arrow': 1.351, 'divinerpg:ender_arrow': 1.351, 'divinerpg:ever_arrow': 0.608, 'divinerpg:fury_arrow': 0.811, 'divinerpg:hunter_arrow': 1.351, 'divinerpg:icicle_arrow': 1.351, 'divinerpg:inferno_arrow': 1.351, 'divinerpg:karos_arrow': 1.351, 'divinerpg:pardimal_arrow': 1.351, 'divinerpg:shadow_arrow': 1.351, 'divinerpg:snowstorm_arrow': 1.351, 'divinerpg:soulfire_arrow': 1.149, 'divinerpg:teaker_arrow': 1.351, 'divinerpg:wildwood_arrow': 0.811, 'iceandfire:amphithere_arrow': 1.351, 'iceandfire:dragon_arrow': 0.811, 'iceandfire:hydra_arrow': 0.811, 'iceandfire:sea_serpent_arrow': 1.149, 'iceandfire:stymphalian_arrow': 1.081, 'minecraft:arrow': 1.351},
+  'divinerpg:quadrotic_bow': {'divinerpg:darven_arrow': 1.256, 'divinerpg:eden_arrow': 1.256, 'divinerpg:ender_arrow': 1.256, 'divinerpg:ever_arrow': 0.565, 'divinerpg:fury_arrow': 0.754, 'divinerpg:hunter_arrow': 1.256, 'divinerpg:icicle_arrow': 1.256, 'divinerpg:inferno_arrow': 1.256, 'divinerpg:karos_arrow': 1.256, 'divinerpg:pardimal_arrow': 1.256, 'divinerpg:shadow_arrow': 1.256, 'divinerpg:snowstorm_arrow': 1.256, 'divinerpg:soulfire_arrow': 1.068, 'divinerpg:teaker_arrow': 1.256, 'divinerpg:wildwood_arrow': 0.754, 'iceandfire:amphithere_arrow': 1.256, 'iceandfire:dragon_arrow': 0.754, 'iceandfire:hydra_arrow': 0.754, 'iceandfire:sea_serpent_arrow': 1.068, 'iceandfire:stymphalian_arrow': 1.005, 'minecraft:arrow': 1.256},
   'divinerpg:shadow_bow': {'divinerpg:darven_arrow': 0.86, 'divinerpg:eden_arrow': 0.86, 'divinerpg:ender_arrow': 0.86, 'divinerpg:ever_arrow': 0.387, 'divinerpg:fury_arrow': 0.516, 'divinerpg:hunter_arrow': 0.86, 'divinerpg:icicle_arrow': 0.86, 'divinerpg:inferno_arrow': 0.86, 'divinerpg:karos_arrow': 0.86, 'divinerpg:pardimal_arrow': 0.86, 'divinerpg:shadow_arrow': 0.86, 'divinerpg:snowstorm_arrow': 0.86, 'divinerpg:soulfire_arrow': 0.731, 'divinerpg:teaker_arrow': 0.86, 'divinerpg:wildwood_arrow': 0.516, 'iceandfire:amphithere_arrow': 0.86, 'iceandfire:dragon_arrow': 0.516, 'iceandfire:hydra_arrow': 0.516, 'iceandfire:sea_serpent_arrow': 0.731, 'iceandfire:stymphalian_arrow': 0.688, 'minecraft:arrow': 0.859},
   'divinerpg:snowstorm_bow': {'divinerpg:darven_arrow': 0.845, 'divinerpg:eden_arrow': 0.844, 'divinerpg:ender_arrow': 0.845, 'divinerpg:ever_arrow': 0.38, 'divinerpg:fury_arrow': 0.507, 'divinerpg:hunter_arrow': 0.845, 'divinerpg:icicle_arrow': 0.845, 'divinerpg:inferno_arrow': 0.845, 'divinerpg:karos_arrow': 0.845, 'divinerpg:pardimal_arrow': 0.845, 'divinerpg:shadow_arrow': 0.845, 'divinerpg:snowstorm_arrow': 0.845, 'divinerpg:soulfire_arrow': 0.718, 'divinerpg:teaker_arrow': 0.845, 'divinerpg:wildwood_arrow': 0.507, 'iceandfire:amphithere_arrow': 0.845, 'iceandfire:dragon_arrow': 0.507, 'iceandfire:hydra_arrow': 0.507, 'iceandfire:sea_serpent_arrow': 0.718, 'iceandfire:stymphalian_arrow': 0.676, 'minecraft:arrow': 0.845},
   'divinerpg:soulfire_bow': {'divinerpg:darven_arrow': 1.064, 'divinerpg:eden_arrow': 0.963, 'divinerpg:ender_arrow': 1.064, 'divinerpg:ever_arrow': 0.479, 'divinerpg:fury_arrow': 0.638, 'divinerpg:hunter_arrow': 1.064, 'divinerpg:icicle_arrow': 1.064, 'divinerpg:inferno_arrow': 1.064, 'divinerpg:karos_arrow': 1.064, 'divinerpg:pardimal_arrow': 1.064, 'divinerpg:shadow_arrow': 1.064, 'divinerpg:snowstorm_arrow': 1.064, 'divinerpg:soulfire_arrow': 0.904, 'divinerpg:teaker_arrow': 1.064, 'divinerpg:wildwood_arrow': 0.59, 'iceandfire:amphithere_arrow': 1.064, 'iceandfire:dragon_arrow': 0.59, 'iceandfire:hydra_arrow': 0.638, 'iceandfire:sea_serpent_arrow': 0.904, 'iceandfire:stymphalian_arrow': 0.851, 'minecraft:arrow': 1.064},
-  'divinerpg:teaker_bow': {'divinerpg:darven_arrow': 1.857, 'divinerpg:eden_arrow': 1.857, 'divinerpg:ender_arrow': 1.857, 'divinerpg:ever_arrow': 0.836, 'divinerpg:fury_arrow': 1.114, 'divinerpg:hunter_arrow': 1.857, 'divinerpg:icicle_arrow': 1.857, 'divinerpg:inferno_arrow': 1.857, 'divinerpg:karos_arrow': 1.857, 'divinerpg:pardimal_arrow': 1.857, 'divinerpg:shadow_arrow': 1.857, 'divinerpg:snowstorm_arrow': 1.857, 'divinerpg:soulfire_arrow': 1.579, 'divinerpg:teaker_arrow': 1.857, 'divinerpg:wildwood_arrow': 1.114, 'iceandfire:amphithere_arrow': 1.857, 'iceandfire:dragon_arrow': 1.114, 'iceandfire:hydra_arrow': 1.114, 'iceandfire:sea_serpent_arrow': 1.579, 'iceandfire:stymphalian_arrow': 1.486, 'minecraft:arrow': 1.857},
-  'divinerpg:twilight_bow': {'divinerpg:darven_arrow': 1.062, 'divinerpg:eden_arrow': 1.062, 'divinerpg:ender_arrow': 1.062, 'divinerpg:ever_arrow': 0.424, 'divinerpg:fury_arrow': 0.637, 'divinerpg:hunter_arrow': 1.062, 'divinerpg:icicle_arrow': 1.062, 'divinerpg:inferno_arrow': 1.062, 'divinerpg:karos_arrow': 1.062, 'divinerpg:pardimal_arrow': 1.062, 'divinerpg:shadow_arrow': 1.062, 'divinerpg:snowstorm_arrow': 1.062, 'divinerpg:soulfire_arrow': 0.903, 'divinerpg:teaker_arrow': 1.062, 'divinerpg:wildwood_arrow': 0.637, 'iceandfire:amphithere_arrow': 1.062, 'iceandfire:dragon_arrow': 0.637, 'iceandfire:hydra_arrow': 0.637, 'iceandfire:sea_serpent_arrow': 0.903, 'iceandfire:stymphalian_arrow': 0.85, 'minecraft:arrow': 1.062},
+  'divinerpg:teaker_bow': {'divinerpg:darven_arrow': 1.927, 'divinerpg:eden_arrow': 1.927, 'divinerpg:ender_arrow': 1.927, 'divinerpg:ever_arrow': 0.867, 'divinerpg:fury_arrow': 1.156, 'divinerpg:hunter_arrow': 1.927, 'divinerpg:icicle_arrow': 1.927, 'divinerpg:inferno_arrow': 1.927, 'divinerpg:karos_arrow': 1.927, 'divinerpg:pardimal_arrow': 1.927, 'divinerpg:shadow_arrow': 1.927, 'divinerpg:snowstorm_arrow': 1.927, 'divinerpg:soulfire_arrow': 1.638, 'divinerpg:teaker_arrow': 1.927, 'divinerpg:wildwood_arrow': 1.156, 'iceandfire:amphithere_arrow': 1.927, 'iceandfire:dragon_arrow': 1.156, 'iceandfire:hydra_arrow': 1.156, 'iceandfire:sea_serpent_arrow': 1.638, 'iceandfire:stymphalian_arrow': 1.542, 'minecraft:arrow': 1.927},
+  'divinerpg:twilight_bow': {'divinerpg:darven_arrow': 1.06, 'divinerpg:eden_arrow': 1.06, 'divinerpg:ender_arrow': 1.06, 'divinerpg:ever_arrow': 0.424, 'divinerpg:fury_arrow': 0.636, 'divinerpg:hunter_arrow': 1.06, 'divinerpg:icicle_arrow': 1.06, 'divinerpg:inferno_arrow': 1.06, 'divinerpg:karos_arrow': 1.06, 'divinerpg:pardimal_arrow': 1.06, 'divinerpg:shadow_arrow': 1.06, 'divinerpg:snowstorm_arrow': 1.06, 'divinerpg:soulfire_arrow': 0.901, 'divinerpg:teaker_arrow': 1.06, 'divinerpg:wildwood_arrow': 0.636, 'iceandfire:amphithere_arrow': 1.06, 'iceandfire:dragon_arrow': 0.636, 'iceandfire:hydra_arrow': 0.636, 'iceandfire:sea_serpent_arrow': 0.901, 'iceandfire:stymphalian_arrow': 0.848, 'minecraft:arrow': 1.06},
   'divinerpg:wildwood_bow': {'divinerpg:darven_arrow': 0.936, 'divinerpg:eden_arrow': 0.936, 'divinerpg:ender_arrow': 0.936, 'divinerpg:ever_arrow': 0.421, 'divinerpg:fury_arrow': 0.562, 'divinerpg:hunter_arrow': 0.936, 'divinerpg:icicle_arrow': 0.936, 'divinerpg:inferno_arrow': 0.936, 'divinerpg:karos_arrow': 0.936, 'divinerpg:pardimal_arrow': 0.936, 'divinerpg:shadow_arrow': 0.936, 'divinerpg:snowstorm_arrow': 0.936, 'divinerpg:soulfire_arrow': 0.796, 'divinerpg:teaker_arrow': 0.936, 'divinerpg:wildwood_arrow': 0.562, 'iceandfire:amphithere_arrow': 0.936, 'iceandfire:dragon_arrow': 0.562, 'iceandfire:hydra_arrow': 0.562, 'iceandfire:sea_serpent_arrow': 0.796, 'iceandfire:stymphalian_arrow': 0.749, 'minecraft:arrow': 0.936},
-  'eternal_starlight:glistering_bow': {'divinerpg:darven_arrow': 1.897, 'divinerpg:eden_arrow': 1.897, 'divinerpg:ender_arrow': 1.897, 'divinerpg:ever_arrow': 0.803, 'divinerpg:fury_arrow': 1.138, 'divinerpg:hunter_arrow': 1.897, 'divinerpg:icicle_arrow': 1.897, 'divinerpg:inferno_arrow': 1.897, 'divinerpg:karos_arrow': 1.897, 'divinerpg:pardimal_arrow': 1.897, 'divinerpg:shadow_arrow': 1.897, 'divinerpg:snowstorm_arrow': 1.897, 'divinerpg:soulfire_arrow': 1.612, 'divinerpg:teaker_arrow': 1.897, 'divinerpg:wildwood_arrow': 1.138, 'iceandfire:amphithere_arrow': 1.897, 'iceandfire:dragon_arrow': 1.138, 'iceandfire:hydra_arrow': 1.138, 'iceandfire:sea_serpent_arrow': 1.612, 'iceandfire:stymphalian_arrow': 1.517, 'minecraft:arrow': 6.638},
+  'eternal_starlight:glistering_bow': {'divinerpg:darven_arrow': 1.893, 'divinerpg:eden_arrow': 1.893, 'divinerpg:ender_arrow': 1.893, 'divinerpg:ever_arrow': 0.803, 'divinerpg:fury_arrow': 1.136, 'divinerpg:hunter_arrow': 1.893, 'divinerpg:icicle_arrow': 1.893, 'divinerpg:inferno_arrow': 1.893, 'divinerpg:karos_arrow': 1.893, 'divinerpg:pardimal_arrow': 1.893, 'divinerpg:shadow_arrow': 1.893, 'divinerpg:snowstorm_arrow': 1.893, 'divinerpg:soulfire_arrow': 1.609, 'divinerpg:teaker_arrow': 1.893, 'divinerpg:wildwood_arrow': 1.136, 'iceandfire:amphithere_arrow': 1.893, 'iceandfire:dragon_arrow': 1.136, 'iceandfire:hydra_arrow': 1.136, 'iceandfire:sea_serpent_arrow': 1.609, 'iceandfire:stymphalian_arrow': 1.515, 'minecraft:arrow': 6.627},
   'eternal_starlight:moonring_bow': {'divinerpg:darven_arrow': 1.72, 'divinerpg:eden_arrow': 1.72, 'divinerpg:ender_arrow': 1.72, 'divinerpg:ever_arrow': 0.774, 'divinerpg:fury_arrow': 1.032, 'divinerpg:hunter_arrow': 1.72, 'divinerpg:icicle_arrow': 1.72, 'divinerpg:inferno_arrow': 1.72, 'divinerpg:karos_arrow': 1.72, 'divinerpg:pardimal_arrow': 1.72, 'divinerpg:shadow_arrow': 1.72, 'divinerpg:snowstorm_arrow': 1.72, 'divinerpg:soulfire_arrow': 1.462, 'divinerpg:teaker_arrow': 1.72, 'divinerpg:wildwood_arrow': 1.032, 'iceandfire:amphithere_arrow': 1.72, 'iceandfire:dragon_arrow': 1.032, 'iceandfire:hydra_arrow': 1.032, 'iceandfire:sea_serpent_arrow': 1.462, 'iceandfire:stymphalian_arrow': 1.376, 'minecraft:arrow': 6.02},
-  'eternal_starlight:wilted_crossbow': {'divinerpg:darven_arrow': 1.496, 'divinerpg:eden_arrow': 1.496, 'divinerpg:ender_arrow': 1.496, 'divinerpg:ever_arrow': 0.659, 'divinerpg:fury_arrow': 0.897, 'divinerpg:hunter_arrow': 1.496, 'divinerpg:icicle_arrow': 1.496, 'divinerpg:inferno_arrow': 1.496, 'divinerpg:karos_arrow': 1.496, 'divinerpg:pardimal_arrow': 1.496, 'divinerpg:shadow_arrow': 1.496, 'divinerpg:snowstorm_arrow': 1.496, 'divinerpg:soulfire_arrow': 1.271, 'divinerpg:teaker_arrow': 1.496, 'divinerpg:wildwood_arrow': 0.897, 'iceandfire:amphithere_arrow': 1.496, 'iceandfire:dragon_arrow': 0.897, 'iceandfire:hydra_arrow': 0.897, 'iceandfire:sea_serpent_arrow': 1.271, 'iceandfire:stymphalian_arrow': 1.197, 'minecraft:arrow': 5.235},
+  'eternal_starlight:wilted_crossbow': {'divinerpg:darven_arrow': 1.49, 'divinerpg:eden_arrow': 1.49, 'divinerpg:ender_arrow': 1.49, 'divinerpg:ever_arrow': 0.659, 'divinerpg:fury_arrow': 0.894, 'divinerpg:hunter_arrow': 1.49, 'divinerpg:icicle_arrow': 1.49, 'divinerpg:inferno_arrow': 1.49, 'divinerpg:karos_arrow': 1.49, 'divinerpg:pardimal_arrow': 1.49, 'divinerpg:shadow_arrow': 1.49, 'divinerpg:snowstorm_arrow': 1.49, 'divinerpg:soulfire_arrow': 1.267, 'divinerpg:teaker_arrow': 1.49, 'divinerpg:wildwood_arrow': 0.894, 'iceandfire:amphithere_arrow': 1.49, 'iceandfire:dragon_arrow': 0.894, 'iceandfire:hydra_arrow': 0.894, 'iceandfire:sea_serpent_arrow': 1.267, 'iceandfire:stymphalian_arrow': 1.192, 'minecraft:arrow': 5.215},
   'iceandfire:dragonbone_bow': {'divinerpg:darven_arrow': 0.966, 'divinerpg:eden_arrow': 0.966, 'divinerpg:ender_arrow': 0.966, 'divinerpg:ever_arrow': 0.435, 'divinerpg:fury_arrow': 0.58, 'divinerpg:hunter_arrow': 0.966, 'divinerpg:icicle_arrow': 0.966, 'divinerpg:inferno_arrow': 0.966, 'divinerpg:karos_arrow': 0.966, 'divinerpg:pardimal_arrow': 0.966, 'divinerpg:shadow_arrow': 0.966, 'divinerpg:snowstorm_arrow': 0.966, 'divinerpg:soulfire_arrow': 0.821, 'divinerpg:teaker_arrow': 0.966, 'divinerpg:wildwood_arrow': 0.58, 'iceandfire:amphithere_arrow': 0.966, 'iceandfire:dragon_arrow': 0.58, 'iceandfire:hydra_arrow': 0.58, 'iceandfire:sea_serpent_arrow': 0.821, 'iceandfire:stymphalian_arrow': 0.773, 'minecraft:arrow': 0.966},
   'mysticalagriculture:imperium_bow': {'divinerpg:darven_arrow': 0.966, 'divinerpg:eden_arrow': 0.966, 'divinerpg:ender_arrow': 0.966, 'divinerpg:ever_arrow': 0.435, 'divinerpg:fury_arrow': 0.58, 'divinerpg:hunter_arrow': 0.966, 'divinerpg:icicle_arrow': 0.966, 'divinerpg:inferno_arrow': 0.966, 'divinerpg:karos_arrow': 0.966, 'divinerpg:pardimal_arrow': 0.966, 'divinerpg:shadow_arrow': 0.966, 'divinerpg:snowstorm_arrow': 0.966, 'divinerpg:soulfire_arrow': 0.821, 'divinerpg:teaker_arrow': 0.966, 'divinerpg:wildwood_arrow': 0.58, 'iceandfire:amphithere_arrow': 0.966, 'iceandfire:dragon_arrow': 0.58, 'iceandfire:hydra_arrow': 0.58, 'iceandfire:sea_serpent_arrow': 0.821, 'iceandfire:stymphalian_arrow': 0.773, 'minecraft:arrow': 0.966},
   'mysticalagriculture:imperium_crossbow': {'divinerpg:darven_arrow': 0.917, 'divinerpg:eden_arrow': 0.917, 'divinerpg:ender_arrow': 0.917, 'divinerpg:ever_arrow': 0.413, 'divinerpg:fury_arrow': 0.55, 'divinerpg:hunter_arrow': 0.917, 'divinerpg:icicle_arrow': 0.917, 'divinerpg:inferno_arrow': 0.917, 'divinerpg:karos_arrow': 0.917, 'divinerpg:pardimal_arrow': 0.917, 'divinerpg:shadow_arrow': 0.917, 'divinerpg:snowstorm_arrow': 0.917, 'divinerpg:soulfire_arrow': 0.78, 'divinerpg:teaker_arrow': 0.917, 'divinerpg:wildwood_arrow': 0.55, 'iceandfire:amphithere_arrow': 0.917, 'iceandfire:dragon_arrow': 0.55, 'iceandfire:hydra_arrow': 0.55, 'iceandfire:sea_serpent_arrow': 0.78, 'iceandfire:stymphalian_arrow': 0.734, 'minecraft:arrow': 0.917},
@@ -77,6 +83,73 @@ const ARGO_DIST_PAIRES = {
   'mysticalagriculture:prudentium_crossbow': {'divinerpg:darven_arrow': 0.893, 'divinerpg:eden_arrow': 0.893, 'divinerpg:ender_arrow': 0.893, 'divinerpg:ever_arrow': 0.402, 'divinerpg:fury_arrow': 0.536, 'divinerpg:hunter_arrow': 0.893, 'divinerpg:icicle_arrow': 0.893, 'divinerpg:inferno_arrow': 0.893, 'divinerpg:karos_arrow': 0.893, 'divinerpg:pardimal_arrow': 0.893, 'divinerpg:shadow_arrow': 0.893, 'divinerpg:snowstorm_arrow': 0.893, 'divinerpg:soulfire_arrow': 0.759, 'divinerpg:teaker_arrow': 0.893, 'divinerpg:wildwood_arrow': 0.536, 'iceandfire:amphithere_arrow': 0.893, 'iceandfire:dragon_arrow': 0.536, 'iceandfire:hydra_arrow': 0.536, 'iceandfire:sea_serpent_arrow': 0.759, 'iceandfire:stymphalian_arrow': 0.715, 'minecraft:arrow': 0.893}
 }
 // --- fin des paires générées ---
+// Armes à projectile propre (DivineRPG, Cursed Bow, Seeds Launcher ; plan-armes-tir.md, 2026-12-12) : facteur de dégâts par arme,
+// noté sur le projectile à son entrée dans le monde (arme en main du joueur, ou objet lancé lui-même) ; il multiplie celui de
+// l'entité (ARGO_DIST_FACTEURS), posé sur les dégâts de base du projectile quand il en a (DivineRPG), sinon à l'impact.
+// Bloc écrit par `py -3.13 -I scripts/armes_distance.py generer` : ne pas l'éditer à la main.
+// Coût d'arcana par usage (champ arcanaConsumedUse) et recharge (champ cooldown) réglés quand le facteur seul porterait un coup
+// au-dessus du plafond de l'acte : la cadence monte, chaque coup reste sous ce plafond.
+// --- début des armes générées ---
+const ARGO_DIST_ARMES = {
+  'cataclysm:cursed_bow': 0.95,
+  'divinerpg:amthirmis_cannon': 17.25,
+  'divinerpg:amthirmis_staff': 17.25,
+  'divinerpg:arksiane_cannon': 1.9472,
+  'divinerpg:arksiane_staff': 1.9472,
+  'divinerpg:cermile_cannon': 6.92,
+  'divinerpg:cermile_staff': 6.92,
+  'divinerpg:corrupted_cannon': 0.9382,
+  'divinerpg:darven_cannon': 10.6308,
+  'divinerpg:darven_staff': 10.6308,
+  'divinerpg:eversight': 1.919,
+  'divinerpg:halite_blitz': 1.7273,
+  'divinerpg:halite_phaser': 3.1056,
+  'divinerpg:halite_slicer': 1.8933,
+  'divinerpg:heliosis_cannon': 3.0022,
+  'divinerpg:heliosis_staff': 3.0022,
+  'divinerpg:karos_cannon': 3.9714,
+  'divinerpg:karos_staff': 3.9714,
+  'divinerpg:meriks_missile': 5.772,
+  'divinerpg:meteor_mash': 1.2242,
+  'divinerpg:pardimal_cannon': 5.544,
+  'divinerpg:pardimal_staff': 5.544,
+  'divinerpg:quadrotic_cannon': 4.4127,
+  'divinerpg:quadrotic_staff': 4.4127,
+  'divinerpg:sound_of_whales': 2.814,
+  'divinerpg:staff_of_starlight': 4.2846,
+  'divinerpg:teaker_cannon': 27.56,
+  'divinerpg:teaker_staff': 27.56
+}
+const ARGO_DIST_ARCANA = {
+  'divinerpg:amthirmis_cannon': 6.0,
+  'divinerpg:amthirmis_staff': 6.0,
+  'divinerpg:arksiane_cannon': 5.0,
+  'divinerpg:arksiane_staff': 5.0,
+  'divinerpg:cermile_cannon': 6.0,
+  'divinerpg:cermile_staff': 6.0,
+  'divinerpg:darven_cannon': 6.0,
+  'divinerpg:darven_staff': 6.0,
+  'divinerpg:eversight': 5.0,
+  'divinerpg:heliosis_cannon': 6.0,
+  'divinerpg:heliosis_staff': 6.0,
+  'divinerpg:karos_cannon': 6.0,
+  'divinerpg:karos_staff': 6.0,
+  'divinerpg:meriks_missile': 5.0,
+  'divinerpg:meteor_mash': 5.0,
+  'divinerpg:pardimal_cannon': 6.0,
+  'divinerpg:pardimal_staff': 6.0,
+  'divinerpg:quadrotic_cannon': 6.0,
+  'divinerpg:quadrotic_staff': 6.0,
+  'divinerpg:staff_of_starlight': 5.0,
+  'divinerpg:teaker_cannon': 6.0,
+  'divinerpg:teaker_staff': 6.0
+}
+const ARGO_DIST_RECHARGES_TIR = {
+  'divinerpg:halite_phaser': 20,
+  'divinerpg:meteor_mash': 20,
+  'divinerpg:staff_of_starlight': 20
+}
+// --- fin des armes générées ---
 // Arme de DivineRPG : ticks de recharge entre deux tirs
 const ARGO_DIST_RECHARGES = {
   'divinerpg:golden_fury': 12
@@ -95,6 +168,8 @@ const ArgoDistPosChunk = Java.loadClass('dev.ftb.mods.ftblibrary.math.ChunkDimPo
 const ArgoDistBloc = Java.loadClass('net.minecraft.core.BlockPos')
 const ArgoDistFentes = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 const ArgoDistFlecheJeu = Java.loadClass('net.minecraft.world.entity.projectile.AbstractArrow')
+const ArgoDistProjectile = Java.loadClass('net.minecraft.world.entity.projectile.Projectile')
+const ArgoDistLance = Java.loadClass('net.minecraft.world.entity.projectile.ThrowableItemProjectile')
 
 // Une exception dans un gestionnaire d'événement natif ferait tomber le serveur : rattrapée, écrite une fois
 const argoDistErreurs = {}
@@ -164,7 +239,16 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     if (!direct) return
     let type = String(direct.type)
     let facteur = ARGO_DIST_FACTEURS[type] || 1
-    if (direct instanceof ArgoDistFlecheJeu) {
+    let arme = direct.persistentData.contains('argo_arme') ? String(direct.persistentData.getString('argo_arme')) : ''
+    // Projectile à base déjà réglée : seule son explosion (Meteor Mash, grenades) prend encore le facteur à l'impact
+    if (!arme && direct.persistentData.contains('argo_arme_base') && String(source.getType()).indexOf('explosion') === 0) {
+      arme = String(direct.persistentData.getString('argo_arme_base'))
+    }
+    // Arme à projectile propre : son facteur s'ajoute à celui de l'entité (flèches du Cursed Bow : fury x 0,6 x celui de l'arc),
+    // sauf paire arc x flèche (facteur absolu, plus bas)
+    let pairesArme = arme && direct instanceof ArgoDistFlecheJeu ? ARGO_DIST_PAIRES[arme] : null
+    if (arme && ARGO_DIST_ARMES[arme] !== undefined && !(pairesArme && pairesArme[type] !== undefined)) facteur *= ARGO_DIST_ARMES[arme]
+    else if (direct instanceof ArgoDistFlecheJeu) {
       let lanceur = String(direct.persistentData.getString('argo_arc'))
       let paires = ARGO_DIST_PAIRES[lanceur]
       if (paires && paires[type] !== undefined) facteur = paires[type]
@@ -195,6 +279,39 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJ
     if (lanceur) f.persistentData.putString('argo_arc', lanceur)
   } catch (err) {
     argoDistErreur('lanceur', err)
+  }
+})
+
+// Arme notée sur tout projectile d'un joueur tenant une arme d'ARGO_DIST_ARMES (main droite puis gauche) ; objet lancé (lame,
+// disque, dissipateur, grenade) : l'objet du projectile lui-même, la pile en main pouvant être vide après le dernier lancer
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {
+  try {
+    if (event.getLevel().isClientSide()) return
+    let p = event.getEntity()
+    if (!(p instanceof ArgoDistProjectile) || p.persistentData.contains('argo_arme')) return
+    let tireur = p.getOwner()
+    if (!tireur || !tireur.isPlayer()) return
+    let arme = ''
+    if (p instanceof ArgoDistLance) {
+      let id = String(p.getItem().id)
+      if (ARGO_DIST_ARMES[id] !== undefined) arme = id
+    }
+    if (!arme) {
+      let main = String(tireur.mainHandItem.id)
+      let autre = String(tireur.offHandItem.id)
+      arme = ARGO_DIST_ARMES[main] !== undefined ? main : (ARGO_DIST_ARMES[autre] !== undefined ? autre : '')
+    }
+    if (!arme) return
+    // Projectile de DivineRPG à dégâts de base (DivineThrowableProjectile : canons, blitz, bâtons...) : facteur posé sur sa base,
+    // ses dégâts étant parfois portés au nom du joueur (source « arcana » des bâtons) ; sinon, à l'impact (gestionnaire ci-dessus)
+    // (pas les flèches : DivineRPG pose leurs dégâts à l'impact, la base y serait remplacée)
+    if (!(p instanceof ArgoDistFlecheJeu) && typeof p.baseDamage === 'number') {
+      p.baseDamage = p.baseDamage * ARGO_DIST_ARMES[arme]
+      p.persistentData.putString('argo_arme', '')
+      p.persistentData.putString('argo_arme_base', arme)
+    } else p.persistentData.putString('argo_arme', arme)
+  } catch (err) {
+    argoDistErreur('arme', err)
   }
 })
 
@@ -273,6 +390,54 @@ ServerEvents.tick(event => {
   })
 })
 
+// Arcana par usage des armes de DivineRPG (ItemRangedWeapon.arcanaConsumedUse)
+Object.keys(ARGO_DIST_ARCANA).forEach(id => {
+  if (id === 'divinerpg:meriks_missile') return  // coût dans son code : rendu au tir (plus bas)
+  try {
+    let objet = ArgoDistReg.ITEM.get(ArgoDistId.parse(id))
+    if (typeof objet.arcanaConsumedUse !== 'number') throw new Error('pas de champ arcanaConsumedUse')
+    objet.arcanaConsumedUse = ARGO_DIST_ARCANA[id]
+  } catch (err) {
+    console.error('armes_distance : arcana de ' + id + ' : ' + err)
+  }
+})
+
+// Merik's Missile : coût écrit dans son code (50 x charge, plein dégât dès 7 ticks, soit 17,5). Le coût réglé
+// (ARGO_DIST_ARCANA, pour 17,5 d'origine) se rend au tick suivant le tir, en proportion de l'arcana dépensée : charge relevée à
+// la fin de l'usage (LivingEntityUseItemEvent.Stop, avant releaseUsing).
+const ArgoDistArcana = Java.loadClass('divinerpg.attachments.Arcana')
+const argoDistCharges = {}
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingEntityUseItemEvent$Stop'), event => {
+  try {
+    let e = event.getEntity()
+    if (!e.isPlayer() || e.level.isClientSide() || ARGO_DIST_ARCANA['divinerpg:meriks_missile'] === undefined) return
+    if (String(event.getItem().id) !== 'divinerpg:meriks_missile') return
+    argoDistCharges[String(e.uuid)] = Math.min(1, (72000 - Number(event.getDuration())) / 20)
+  } catch (err) {
+    argoDistErreur('missile', err)
+  }
+})
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {
+  try {
+    if (event.getLevel().isClientSide()) return
+    let p = event.getEntity()
+    if (String(p.type) !== 'divinerpg:meriks_missile') return
+    let tireur = p.getOwner()
+    let cout = ARGO_DIST_ARCANA['divinerpg:meriks_missile']
+    if (!tireur || !tireur.isPlayer() || cout === undefined) return
+    let charge = argoDistCharges[String(tireur.uuid)]
+    delete argoDistCharges[String(tireur.uuid)]
+    if (!(charge >= 0.2)) return
+    let rendu = 50 * charge * Math.max(0, 1 - cout / 17.5)
+    tireur.server.scheduleInTicks(1, () => {
+      try { ArgoDistArcana.modifyAmount(tireur, rendu) } catch (err) { argoDistErreur('missile', err) }
+    })
+  } catch (err) {
+    argoDistErreur('missile', err)
+  }
+})
+
+Object.keys(ARGO_DIST_RECHARGES_TIR).forEach(id => { ARGO_DIST_RECHARGES[id] = ARGO_DIST_RECHARGES_TIR[id] })
 Object.keys(ARGO_DIST_RECHARGES).forEach(id => {
   let objet = null
   try {

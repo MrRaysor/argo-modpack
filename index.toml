@@ -162,7 +162,7 @@ hash = "8c99216e5874ad14022c67b908c8524bc83dfd500d47a5823c186b7787cf5c65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "68fb8aa7c6b8eacb13c7559a05453f7035daf920deab05e21343d644a0446027"
+hash = "2f0f012aed43ba05ef966c3a24c148763fc1090ae544010cc62beab5e610ee90"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/legendes.snbt"
@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7e8f49e8a691cbd98df3e0625e0557bab681747bdb8a4378a4d078658e19b522"
+hash = "768322eb86835f38f53c608473675f953058253f28c7ecd8aa935291098850f6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "7e8f49e8a691cbd98df3e0625e0557bab681747bdb8a4378a4d078658e19b522"
+hash = "768322eb86835f38f53c608473675f953058253f28c7ecd8aa935291098850f6"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3702,7 +3702,7 @@ hash = "879319c484b2db559d5d6fb57c9af3fc48f717a015d93427cb060c1b406ca5c6"
 
 [[files]]
 file = "kubejs/server_scripts/armes_distance.js"
-hash = "fe9676cce1799070024a52287f21f7848b0ed6bbf70d0d124f703a43844d7a00"
+hash = "bb364f1766c3e5f979b85634105e9e5e575f3967f9539d6a01278fed86bdd3f4"
 
 [[files]]
 file = "kubejs/server_scripts/armes_golems.js"

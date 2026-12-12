@@ -2714,9 +2714,9 @@
 	quest.425A47682B0E81F5.quest_desc: ["La lumière y est douce. Pas ses archers."]
 	quest.425A47682B0E81F5.quest_subtitle: "On n'y est plus les bienvenus"
 	quest.425A47682B0E81F5.title: "Le jardin d'Eden"
-	quest.427DE88761943103.quest_desc: ["&eSnowstorm Bow&r avec des &eEden Arrows&r : 32,6 par seconde, le meilleur tir de l'acte, comme le &eSoulfire Bow&r avec les mêmes flèches.", "", "Contre un groupe, l'&eInferno Bow&r tire des rafales de 9 flèches."]
-	quest.427DE88761943103.quest_subtitle: "32,6 dégâts par seconde"
-	quest.427DE88761943103.title: "Arc : Snowstorm Bow"
+	quest.427DE88761943103.quest_desc: ["&eSound of Whales&r de DivineRPG : environ 36 par seconde, un tir par seconde. &eKitra&r en lâche un une fois sur deux.", "", "Sans boss : &eSnowstorm Bow&r ou &eSoulfire Bow&r avec des &eEden Arrows&r (32,6). Contre un groupe, l'&eInferno Bow&r tire des rafales de 9 flèches."]
+	quest.427DE88761943103.quest_subtitle: "Environ 36 dégâts par seconde"
+	quest.427DE88761943103.title: "À distance : Sound of Whales"
 	quest.4289909B58FA613E.quest_desc: ["Autour de vous, le temps traîne. Les boss, eux, ont rendez-vous."]
 	quest.4289909B58FA613E.quest_subtitle: "Trou noir de poche"
 	quest.4289909B58FA613E.title: "Tout finit par y tomber"
@@ -4208,9 +4208,9 @@
 	quest.6A86A8836442DC3B.quest_desc: ["Au cœur des deltas se dresse un château de basalte. Son roi ne quitte jamais son trône."]
 	quest.6A86A8836442DC3B.quest_subtitle: "Facultatif"
 	quest.6A86A8836442DC3B.title: "Le château de basalte"
-	quest.6A8FCD6C82C8E192.quest_desc: ["&eArksiane Bow&r de Vethea avec des &eEver Arrows&r : 73,9 par seconde. Les autres arcs de Vethea suivent (68,9 à 73,3) ; l'&eEnder Bow&r ou le &eTwilight Bow&r avec des &eEver Arrows&r : 73,9 aussi."]
-	quest.6A8FCD6C82C8E192.quest_subtitle: "73,9 dégâts par seconde avec des Ever Arrows"
-	quest.6A8FCD6C82C8E192.title: "Arc : Arksiane Bow"
+	quest.6A8FCD6C82C8E192.quest_desc: ["&eEverfright&r, arme Ever de &eLady Luna&r (une chance sur cinq par victoire), avec des &eEver Arrows&r : 84 par seconde. L'&eEversight&r, autre arme Ever : environ 81.", "", "Sans boss : arcs de Vethea avec des &eEver Arrows&r (71,4 pour le teaker à 73,9 pour l'arksiane), canons et bâtons de Vethea (environ 69 à 70, un tir par seconde environ, au rythme de l'arcana)."]
+	quest.6A8FCD6C82C8E192.quest_subtitle: "84 dégâts par seconde avec des Ever Arrows"
+	quest.6A8FCD6C82C8E192.title: "Arc : Everfright"
 	quest.6ABC7509E217436B.quest_desc: ["La centrifugeuse motorisée, deux améliorations de temps et l'œuf inactif en son cœur : la plus rapide de toutes."]
 	quest.6ABC7509E217436B.quest_subtitle: "Un cœur de dragon"
 	quest.6ABC7509E217436B.title: "Centrifugeuse chauffée"
