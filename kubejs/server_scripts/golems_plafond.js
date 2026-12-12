@@ -49,7 +49,10 @@ const argoGolemPermis = (auteur, cible, montant) => {
     argoGolemFrappes[cle] = f
   }
   let permis = Math.max(0, Math.min(montant, plafond - f.somme))
-  f.somme += permis
+  // Fenêtre remplie seulement par la part qui porte (coups_invulnerabilite.js, 2026-12-12 : un coup bloqué par l'invulnérabilité
+  // de coup de la cible la remplissait sans rien porter)
+  if (typeof argoIVAttendre === 'function') argoIVAttendre(cible, permis, part => { f.somme += part })
+  else f.somme += permis
   if (argoGolemNombre > 400) argoGolemNettoyer(t)
   return permis
 }

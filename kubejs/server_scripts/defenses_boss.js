@@ -205,25 +205,9 @@ ServerEvents.tick(event => {
   }
 })
 
-// Effets qui figent un boss sur place, posés par des sorts ou des objets de joueur : refusés sur les boss (comme les
-// effets de Mahou Tsukai, mahou.js) : Snared d'Ars Nouveau (Glyph of Snare), Paralyze de Cyclic, Incarceration de L2
-// Complements, Frozen d'Ice and Fire (acier de dragon de glace, souffle des dragons de glace apprivoisés), Paralyzed de
-// Bumblezone. Stun de Cataclysm et effets de Legendary Monsters laissés : leurs boss s'en servent eux-mêmes.
-const ARGO_DB_FIGEANTS = ['ars_nouveau:snared', 'cyclic:stun', 'l2complements:incarceration', 'iceandfire:frozen',
-  'the_bumblezone:paralyzed']
-const ArgoDBResultat = Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable$Result')
-
-NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.MobEffectEvent$Applicable'), event => {
-  try {
-    let instance = event.getEffectInstance()
-    if (!instance || typeof argoEstBoss !== 'function') return
-    let effet = String(instance.getEffect().unwrapKey().get().location())
-    if (ARGO_DB_FIGEANTS.indexOf(effet) < 0 || !argoEstBoss(event.getEntity())) return
-    event.setResult(ArgoDBResultat.DO_NOT_APPLY)
-  } catch (err) {
-    console.error('défenses de boss (effets) : ' + err)
-  }
-})
+// Effets qui figent un boss (Snared d'Ars Nouveau, Paralyze de Cyclic, Incarceration de L2 Complements, Frozen d'Ice and
+// Fire, Paralyzed de Bumblezone ; 0.3.25) : depuis le 2026-12-12, capacites_boss.js refuse aux boss tout effet nuisible venu
+// du camp des joueurs (règle dynamique) et ces effets-là compris.
 
 // Soins des compagnons en combat de boss, progressifs (règle de l'hôte du 2026-12-10, qui remplace le dixième fixe du
 // tour 108) : un compagnon (créature dont le maître est un joueur : animaux apprivoisés et de Redomesticate, dragons,

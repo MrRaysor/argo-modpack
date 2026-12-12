@@ -12,6 +12,7 @@
 // au niveau imposé (70 ou 100 au moins, jamais atteint par une région avant la fin du jeu) les perd et L2Hostility la
 // réinitialise au niveau de sa région. Vie ramenée à la même part du nouveau maximum. Une créature déjà remise ou apparue
 // depuis n'est plus touchée : ses traits ne sont pas retirés à chaque chargement.
+// Depuis le 2026-12-12, la même remise vaut pour tout boss réglé par type (ARGO_BOSS_REGLAGES, boss_donnees.js).
 // Essai : scripts/essais_banc/zz_essai_boss_l2h.js.
 const ARGO_BL_BOSS = ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:the_harbinger', 'cataclysm:the_leviathan',
   'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian',
@@ -58,7 +59,8 @@ const argoBLRetirer = e => {
 // Remet la créature sans les bonus de L2Hostility dus aux anciens réglages ; rend un bilan, ou null si rien à faire
 const argoBLRemettre = e => {
   let id = String(e.type)
-  let boss = ARGO_BL_BOSS.indexOf(id) >= 0
+  // Tout boss réglé par type (boss_donnees.js) aussi : les 28 boss des actes I à III réglés le 2026-12-12 en gardaient les bonus
+  let boss = ARGO_BL_BOSS.indexOf(id) >= 0 || (typeof ARGO_BOSS_REGLAGES === 'object' && !!ARGO_BOSS_REGLAGES[id])
   let seuil = ARGO_BL_ELITES[id]
   if (!boss && !seuil) return null
   let opt = ArgoBLMiscs.MOB.type().getExisting(e)

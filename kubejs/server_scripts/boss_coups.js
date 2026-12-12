@@ -57,6 +57,20 @@ const ARGO_BC_COUP_VETHEA = 90         // premier filet, avant armure
 // 63,8 à 67,2 d'armure et 22 à 30 de robustesse) : 60 au lieu de 48 pour garder 26 % de la vie du joueur type.
 const ARGO_BC_COUP_VETHEA_APRES = 60   // second filet, après armure
 const ARGO_BC_VETHEA = /^divinerpg:vethea$/
+// Plancher après l'armure (2026-12-12, plan de fin de l'équilibrage, point 1) : l'ensemble Tormented de DivineRPG multiplie
+// chaque coup reçu par 0,348 en LivingDamageEvent.Pre (ArmorAbilitiesEvent, code lu ; Glistening 0,7, Demonized 0,625 ; effet
+// PROJECTILE_PROTECTION 0,34 contre les projectiles), après l'armure et hors du plancher d'avant l'armure : les quatre boss de
+// Vethea ne retiraient que 18 % de la vie en Tormented (cinq coups encaissés). Même règle qu'avant l'armure : les protections des
+// mods ne retirent pas plus de la moitié de ce qui reste d'un coup de boss, d'élite ou de boss spécial après l'armure et les
+// effets du jeu (relevé en priorité HIGHEST, plancher en LOWEST avant le second filet). Sauvetages laissés à sauvetages.js :
+// coup mortel ramené à 0 ou à 1 de vie (Last Stand de Cyclic, Slime de poche), prière de Tombstone.
+const ARGO_BC_PLANCHER_APRES = 0.5
+// Usure de l'armure de rêve (2026-12-12) : un grand coup de boss (90 avant armure) usait chaque pièce de 22 (un quart du coup,
+// règle du jeu) : le casque Glistening (385) cassait au 18e. Un combat entier en encaisse jusqu'à ~46 (64 de vie et 2,6 de
+// vie par seconde en mangeant pendant 256 s, docs/etudes/equilibrage.md, « Régénération », pour des coups de 16) : à Vethea,
+// un coup de boss use chaque pièce de rêve de 8 au plus (48 grands coups pour le casque Glistening, 61 pour le Tormented).
+const ARGO_BC_USURE_VETHEA = 8
+const ARGO_BC_ARMURE_REVE = /^divinerpg:(degraded|finished|glistening|demonized|tormented)_(helmet|mask|hood|chestplate|leggings|boots)$/
 
 // Armure du second filet sans les malus (2026-12-10, banc : Blazing Brand d'Ignis, -20 % d'armure et de robustesse par
 // niveau, armure à 0 au niveau V, un coup retirait 76 % de la vie) : le plafond se calcule sur l'armure de l'équipement et
@@ -90,6 +104,7 @@ const ARGO_BC_ELITE = 0.59
 const ARGO_BC_ELITE_VIE = 100
 const ArgoBCAttributs = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 const ArgoBCPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
+const ArgoBCSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
 const ArgoBCResistance = Java.loadClass('net.minecraft.world.effect.MobEffects').DAMAGE_RESISTANCE
 const ArgoBCEnnemi = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
 const ArgoBCTypes = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ENTITY_TYPE
@@ -210,8 +225,10 @@ const argoBCPleinCoup = (joueur, elite, apres) => {
   return coup
 }
 
-// Prend au plus `montant` dans la réserve `cle` (pleine à `plein`, rechargée en ARGO_BC_RECHARGE ticks) ; rend la part permise
-const argoBCPrendre = (soldes, cle, t, plein, montant) => {
+// Prend au plus `montant` dans la réserve `cle` (pleine à `plein`, rechargée en ARGO_BC_RECHARGE ticks) ; rend la part permise.
+// Avec `cible` (premier filet, avant l'invulnérabilité de coup ; 2026-12-12) : réserve entamée seulement par la part qui porte
+// (coups_invulnerabilite.js), un coup bloqué par l'invulnérabilité du joueur ne la vide plus.
+const argoBCPrendre = (soldes, cle, t, plein, montant, cible) => {
   let f = soldes[cle]
   if (!f || t < f.t) {
     if (!f) argoBCNombre++
@@ -222,7 +239,8 @@ const argoBCPrendre = (soldes, cle, t, plein, montant) => {
     f.t = t
   }
   let permis = Math.max(0, Math.min(montant, f.solde))
-  f.solde -= permis
+  if (cible && typeof argoIVAttendre === 'function') argoIVAttendre(cible, permis, part => { f.solde -= part })
+  else f.solde -= permis
   if (argoBCNombre > 400) {
     let n = 0
     ;[argoBCSoldes, argoBCSoldes2].forEach(s => {
@@ -275,7 +293,7 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
     }
     if (boss && montant > 0) {
       let cle = String(boss.uuid) + '|' + String(joueur.uuid)
-      let permis = argoBCPrendre(argoBCSoldes, cle, argoBCHorloge(joueur.level), argoBCPleinCoup(joueur), montant)
+      let permis = argoBCPrendre(argoBCSoldes, cle, argoBCHorloge(joueur.level), argoBCPleinCoup(joueur), montant, joueur)
       if (permis < montant) {
         montant = permis
         change = true
@@ -295,14 +313,52 @@ ServerEvents.tick(event => {
   argoBCPlanchers = {}
 })
 
+// Coup après l'armure et les effets du jeu, avant les autres mods (plancher après l'armure)
+let argoBCApres = {}   // uuid du joueur -> { t, m, a }
+NativeEvents.onEvent(ArgoBCPriorite.HIGHEST,
+  Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre'), event => {
+  try {
+    let joueur = event.getEntity()
+    if (!joueur.isPlayer()) return
+    let source = event.getContainer().getSource()
+    let auteur = argoBCBoss(joueur, source) || argoBCElite(joueur, source) || argoBCSpecial(joueur, source)
+    if (!auteur) return
+    argoBCApres[String(joueur.uuid)] = { t: argoBCHorloge(joueur.level), m: Number(event.getNewDamage()), a: String(auteur.uuid) }
+  } catch (err) {
+    console.error('boss_coups (après armure, relevé) : ' + err)
+  }
+})
+
+// Plancher après l'armure : relève un coup qu'un mod a réduit de plus de moitié, sauf un sauvetage
+const argoBCPlancherApres = (event, joueur, auteur) => {
+  let cle = String(joueur.uuid)
+  let rel = argoBCApres[cle]
+  delete argoBCApres[cle]
+  if (!rel || rel.t !== argoBCHorloge(joueur.level) || rel.a !== String(auteur.uuid)) return
+  let montant = Number(event.getNewDamage())
+  let plancher = rel.m * ARGO_BC_PLANCHER_APRES
+  if (!(montant < plancher)) return
+  let absorption = Number(joueur.getAbsorptionAmount())
+  let vie = Number(joueur.getHealth()) + absorption
+  let restant = vie - montant
+  if (rel.m >= vie && (montant <= 0 || (restant >= 0.4 + absorption && restant <= 1.01 + absorption))) return
+  if (typeof argoSVProtPrete === 'object' && argoSVProtPrete[cle]) return
+  event.setNewDamage(plancher)
+  let type = String(auteur.type) + ' (après armure)'
+  argoBCPlanchers[type] = (argoBCPlanchers[type] || 0) + 1
+}
+
 // Second filet : vie retirée, après l'armure et les multiplicateurs de L2DamageTracker
 NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre'), event => {
   try {
+    let joueur = event.getEntity()
+    if (!joueur.isPlayer()) return
+    let source = event.getContainer().getSource()
+    let auteur = argoBCBoss(joueur, source) || argoBCElite(joueur, source) || argoBCSpecial(joueur, source)
+    if (auteur) argoBCPlancherApres(event, joueur, auteur)
     let montant = event.getNewDamage()
     if (!(montant > 0)) return
-    let joueur = event.getEntity()
-    let source = event.getContainer().getSource()
     let boss = argoBCBoss(joueur, source)
     let part = 1
     if (!boss) {
@@ -340,5 +396,26 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
     if (permis !== montant) event.setNewDamage(permis)
   } catch (err) {
     console.error('boss_coups (après armure) : ' + err)
+  }
+})
+
+// Usure de l'armure de rêve par un coup de boss à Vethea : ARGO_BC_USURE_VETHEA par pièce au plus (ArmorHurtEvent de NeoForge,
+// valeur par pièce : un quart du coup avant armure, 1 au moins)
+NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
+  Java.loadClass('net.neoforged.neoforge.event.entity.living.ArmorHurtEvent'), event => {
+  try {
+    let joueur = event.getEntity()
+    if (!joueur.isPlayer() || !ARGO_BC_VETHEA.test(String(joueur.level.dimension))) return
+    if (!argoBCBoss(joueur, event.getDamageSource())) return
+    ;['HEAD', 'CHEST', 'LEGS', 'FEET'].forEach(nom => {
+      let slot = ArgoBCSlot[nom]
+      if (!event.getArmorMap().containsKey(slot)) return
+      let usure = event.getNewDamage(slot)
+      if ( !(Number(usure) > ARGO_BC_USURE_VETHEA)) return
+      if (!ARGO_BC_ARMURE_REVE.test(String(event.getArmorItemStack(slot).getItem().id))) return
+      event.setNewDamage(slot, ARGO_BC_USURE_VETHEA)
+    })
+  } catch (err) {
+    console.error('boss_coups (usure de rêve) : ' + err)
   }
 })

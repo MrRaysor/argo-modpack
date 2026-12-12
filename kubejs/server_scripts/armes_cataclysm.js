@@ -25,10 +25,13 @@ const ArgoCATAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 // 2026-12-12 (docs/etudes/armes-actes-1-4.md) : Void Assault difficile (Wither Assault : witherite du Harbinger), tranche
 // 62,3 à 66,5 : obus x6,25 et runes x5,5 donnaient 58,2 sur un géant, obus x7,2 encore 57,7 (rogné) ; recharge 60 -> 52 :
 // 63,2 sur un géant, 46,1 sur une cible fine (banc). Wither Assault (missiles 154, Laser 6,4, Wrath 20 : cataclysm-common.toml).
-const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 6.25, 'cataclysm:void_rune': 5.5 }
+// 2026-12-12 (coups_invulnerabilite.js) : ce rognage venait du filet des joueurs, vidé par les runes bloquées par l'invulnérabilité
+// de coup ; sans lui, 83 sur un géant et 54,9 sur une cible fine (au-dessus du plafond de l'acte V) : recharge rendue à 60, obus
+// x5,6 et runes x4,9 (banc plus bas, MESUREES d'armes_distance.py).
+const ARGO_CATA_VIDE = { 'cataclysm:void_howitzer': 5.6, 'cataclysm:void_rune': 4.9 }
 // Coups d'un joueur qui traversent l'invulnérabilité de coup (le multiplicateur reste à 1 hors de ARGO_CATA_VIDE)
 const ARGO_CATA_TRAVERSE = { 'cataclysm:void_howitzer': true, 'cataclysm:wither_smoke_effect': true }
-const ARGO_CATA_VIDE_RECHARGE = 52
+const ARGO_CATA_VIDE_RECHARGE = 60
 let argoCATAVideObjet = null
 let argoCATAErreur = false
 

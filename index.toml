@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "768322eb86835f38f53c608473675f953058253f28c7ecd8aa935291098850f6"
+hash = "5665d8c0caf16f2abb8ffa279319bef05c9eeeca6349ac0a86ae66213a3657df"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "768322eb86835f38f53c608473675f953058253f28c7ecd8aa935291098850f6"
+hash = "5665d8c0caf16f2abb8ffa279319bef05c9eeeca6349ac0a86ae66213a3657df"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3378,7 +3378,7 @@ hash = "7fbb407b5ecec13bab7d21d2f1383052f1b7a22f2e585eb3249778a077eafc1f"
 
 [[files]]
 file = "kubejs/data/l2hostility/tags/entity_type/blacklist.json"
-hash = "1b2b2089be974989bb33bfc16bea10f63a4341d91f4a8a269d9a8102a2d04c97"
+hash = "70bee29f300d21868c2e45661955f8451e5c8c7ffe477769f03f6454f0855c8b"
 
 [[files]]
 file = "kubejs/data/legendary_monsters/advancement/legendary_monsters_root.json"
@@ -3698,11 +3698,11 @@ hash = "8383df3d850f32b952390b84600d40f9059a319ce913878454a9afde097bfef8"
 
 [[files]]
 file = "kubejs/server_scripts/armes_cataclysm.js"
-hash = "879319c484b2db559d5d6fb57c9af3fc48f717a015d93427cb060c1b406ca5c6"
+hash = "a1248ba6591162db19a8dfee83c23743c3080c38ec0203e68ee6e73cc7d3bf60"
 
 [[files]]
 file = "kubejs/server_scripts/armes_distance.js"
-hash = "bb364f1766c3e5f979b85634105e9e5e575f3967f9539d6a01278fed86bdd3f4"
+hash = "8786fb7a6bc17a6f39823abde075cc00f511eedb45c7ab8238be69279957807d"
 
 [[files]]
 file = "kubejs/server_scripts/armes_golems.js"
@@ -3718,11 +3718,11 @@ hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "e4b50a5a129cf22a2f85a382c71663c86e995e8153510fa9c50cb2c7e6698e03"
+hash = "06c71090311e16a4bc208d976596784491a7d802edcf542b1e31134d424ba5d3"
 
 [[files]]
 file = "kubejs/server_scripts/boss_donnees.js"
-hash = "b7df165657c8403d9cf6d98c419f38998247b3effd57210bc5df0b8fc48b3892"
+hash = "ada84a05b603d129cab21ae1b7007cc23c442084a486ba5492c0ef1a2dfeede8"
 
 [[files]]
 file = "kubejs/server_scripts/boss_joueurs.js"
@@ -3730,7 +3730,7 @@ hash = "10d37e99ecac010dbd1fc402b3a458e1867af00dbc07c3501b6ceec2b66c2bd4"
 
 [[files]]
 file = "kubejs/server_scripts/boss_l2hostility.js"
-hash = "2b5fad51f2b66a7f626dafb8fe9900c4202c79500ae41315804fd08451f061d0"
+hash = "3b8deddd6143f7f239a943909e2b714d16e6db68774d86663e3748073cba496c"
 
 [[files]]
 file = "kubejs/server_scripts/boss_reglages.js"
@@ -3759,6 +3759,10 @@ hash = "1333d529502e22d5ad3f0b8718d0a9aeca3d01911ff7a36ab9e0a331571c0a56"
 [[files]]
 file = "kubejs/server_scripts/butin_donnees.js"
 hash = "aefd9492cf30cb30041923fb1c0097af1ec40245deabf7da4b6426d558d05af9"
+
+[[files]]
+file = "kubejs/server_scripts/capacites_boss.js"
+hash = "473ded5a193366101797136d79d1a80662ff81f6eabe36d733f4d9667b72802d"
 
 [[files]]
 file = "kubejs/server_scripts/ceinture.js"
@@ -3801,12 +3805,16 @@ file = "kubejs/server_scripts/coupes.js"
 hash = "c8b0f61f9a7e59b78aef92b8ef8acb64d38b57b636e909306d157a1eb98dd141"
 
 [[files]]
+file = "kubejs/server_scripts/coups_invulnerabilite.js"
+hash = "d0bbc12952a8d59b8f4cc43b5de75267263b04e1f2bee959f76017c48bfb1432"
+
+[[files]]
 file = "kubejs/server_scripts/create_safe_nbt.js"
 hash = "519ae12b85838ae4a381a15b92166763b3774b8fdf9f582337b09671f6731dc6"
 
 [[files]]
 file = "kubejs/server_scripts/defenses_boss.js"
-hash = "59018edd233b8cc11c9161d29360575a06fae808e08729c61f1fce3c32200cee"
+hash = "a5fcfa43b23ea5edcddc6c77f88d019f4e1639d110ba725d3606408a4c0b9ff3"
 
 [[files]]
 file = "kubejs/server_scripts/difficulte.js"
@@ -3858,7 +3866,7 @@ hash = "cc9e1288c8ca8604316ad36b59cc70f56c1efb463057838baee3d078f2f5d467"
 
 [[files]]
 file = "kubejs/server_scripts/golems_plafond.js"
-hash = "b3d4faad72be5f55ea481f47e3a44e3799c4a87fc696b8aadeeff7b5e87265a1"
+hash = "1e0889f16f2ba332442ac754d6dd542d553854608a65ea891545c0b81a86bf48"
 
 [[files]]
 file = "kubejs/server_scripts/golems_portes.js"
@@ -3942,7 +3950,7 @@ hash = "e0be3a68331769ef44b05a0f0c1e5c74d418c710f506b84643b595b8f861f2e5"
 
 [[files]]
 file = "kubejs/server_scripts/plafond_joueurs.js"
-hash = "23d1811bafe6b42ac46bc9d2686264abf025161f21b8a3e0677f5ad09068f525"
+hash = "3dac9c1b9a0ac4fd0f5a7fe2f009c2960303aee2ad91d96ed5bed1dc830b6e78"
 
 [[files]]
 file = "kubejs/server_scripts/portails.js"

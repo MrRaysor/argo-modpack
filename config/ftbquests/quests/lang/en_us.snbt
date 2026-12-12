@@ -389,7 +389,7 @@
 	quest.04109222AF755F0C.quest_desc: ["Des pierres terrestres, nées des éclats que gardent les vers des déserts."]
 	quest.04109222AF755F0C.quest_subtitle: "Le sable et la roche"
 	quest.04109222AF755F0C.title: "Armure terrestre"
-	quest.042A1C873DDACA36.quest_desc: ["&eVoid Assault&r (Wither Assault et Void Core d'un Ender Golem) : obus du vide et runes, environ 57 par seconde sur une grosse cible, 42 sur une petite.", "", "Arcs : &eEnder Bow&r avec des &eFury Arrows&r, 57,3 par seconde ; &eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r, 48,4."]
+	quest.042A1C873DDACA36.quest_desc: ["&eVoid Assault&r (Wither Assault et Void Core d'un Ender Golem) : obus du vide et runes, environ 64 par seconde sur une grosse cible, 49 sur une petite.", "", "Arcs : &eEnder Bow&r avec des &eFury Arrows&r, 57,3 par seconde ; &eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r, 48,4."]
 	quest.042A1C873DDACA36.quest_subtitle: "Environ 57 dégâts par seconde"
 	quest.042A1C873DDACA36.title: "À distance : Void Assault"
 	quest.042C8699C4EF13AC.quest_desc: ["Six merveilles accomplies, six éclats en main. Il ne manque plus que les étoiles."]

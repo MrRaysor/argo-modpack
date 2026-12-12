@@ -7,6 +7,8 @@
 // enchantements, potions, objets obtenus trop tôt ou d'acte inconnu. Dégâts bruts (avant armure), comme les plafonds.
 // Les coups bridés sont comptés par objet en main et type de dégâts, et résumés toutes les 5 minutes dans le journal
 // (« plafond des joueurs : … ») : ce qui dépasse en vraie partie se repère et se corrige à la source.
+// Invulnérabilité de coup (2026-12-12) : la réserve n'est entamée que par la part d'un coup qui porte (coups_invulnerabilite.js) ;
+// avant, un tir bloqué par l'invulnérabilité de la cible la vidait sans rien porter.
 // Compagnons (créatures à maître : loups, servantes, dragons apprivoisés...), hors golems de Modular Golems, déjà bornés
 // par golems_plafond.js : leur propre réserve, au plafond de l'acte sans marge de critique (même règle que les golems).
 const ARGO_PJ_FACTEUR = 1.5
@@ -41,7 +43,9 @@ const argoPJPermis = (joueur, cible, montant, facteur) => {
     f.t = t
   }
   let permis = Math.max(0, Math.min(montant, f.solde))
-  f.solde -= permis
+  // Réserve entamée seulement par la part qui porte (coups_invulnerabilite.js, 2026-12-12) ; sans ce script, tout de suite
+  if (typeof argoIVAttendre === 'function') argoIVAttendre(cible, permis, part => { f.solde -= part })
+  else f.solde -= permis
   if (argoPJNombre > 400) {
     // Une entrée sans coup depuis 2 s a son seau plein : l'oublier revient au même
     let garde = {}
@@ -114,7 +118,9 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
     let permis = argoPJPermis(auteur, cible, montant, facteur)
     if (permis >= montant) return
     event.setAmount(permis)
-    argoPJCompter(auteur, source, montant - permis)
+    // Compté seulement si le coup porte (un coup bloqué par l'invulnérabilité n'a rien perdu au filet)
+    if (typeof argoIVAttendre === 'function') argoIVAttendre(cible, 0, () => argoPJCompter(auteur, source, montant - permis))
+    else argoPJCompter(auteur, source, montant - permis)
   } catch (err) {
     console.error('plafond des joueurs : ' + err)
   }
