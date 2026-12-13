@@ -1,0 +1,33 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": 3,
+   "entries": [
+    {
+     "type": "minecraft:loot_table",
+     "value": "argo:hordes/acte2"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 16
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

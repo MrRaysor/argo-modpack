@@ -106,7 +106,7 @@ hash = "7095fe01a99ec099e4b4e3654e5dd9409b672fbf72769090f16356846235cc00"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte2.snbt"
-hash = "71df5ce0aa50087096094196451fed3a27acca1127ea964e9a862ac71acf7ed9"
+hash = "c6dff6250edaa45a805b1d53789ec4ed84ea46c55e5472d8df7b8d1deec19e25"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/acte3.snbt"
@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a58d441bc2bef849798d46ea49d9ba8fce72763c57b5b80db526b7030cedac43"
+hash = "cf6946a010861e7b492772aae78179fcf8d91d6733c7e5dca1ddd5b644f4b20c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "a58d441bc2bef849798d46ea49d9ba8fce72763c57b5b80db526b7030cedac43"
+hash = "cf6946a010861e7b492772aae78179fcf8d91d6733c7e5dca1ddd5b644f4b20c"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -354,11 +354,11 @@ hash = "40451ee889c6796ea870097dc73f6bec4be1a67955eaab2a7a34f6ad45cdf6e7"
 
 [[files]]
 file = "kubejs/assets/argo/lang/en_us.json"
-hash = "ecb5da9c79a2987ec8e02bd2bbf574a4b0a957b4b988a927e11db0b74bdea28a"
+hash = "8a9a358309b59835650feb5b32364c4eab2d41f46ab6a67f06f7632381cd3abb"
 
 [[files]]
 file = "kubejs/assets/argo/lang/fr_fr.json"
-hash = "ecbd886e5d1b78b7823df318b7224d8b4513cbe0f17028e2786715c735219747"
+hash = "e5bd85d1f0d6e92934891d8e98c6fb711255d311d0e7bbf124a93be18c1fc5d9"
 
 [[files]]
 file = "kubejs/assets/argo/models/block/oeuvre_socle.json"
@@ -1049,6 +1049,26 @@ file = "kubejs/assets/argo/textures/item/cle_acte5.png"
 hash = "d6aa5ca1b0e879450ada120a7cda9671a55bbd5fb9dbb8b124f058b0b6c6d8b0"
 
 [[files]]
+file = "kubejs/assets/argo/textures/item/cor_horde_acte2.png"
+hash = "2faf01a3ff705ed8de64c74a53b2453310419d0fef75796133f9260f74149f42"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/cor_horde_acte3.png"
+hash = "7b681c4b1dbcce4928b91e5e2023bd088e33198ce179bac87d850b0dbd9d6b6c"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/cor_horde_acte4.png"
+hash = "8d638299965b6f12ac0cd1cc65292864ab308d19cbd8265291ce7147d706446e"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/cor_horde_acte5.png"
+hash = "f57dfbcd332d18f43f37fd5a71cf218905847f09b4b138b8bdf6bd58a50a3989"
+
+[[files]]
+file = "kubejs/assets/argo/textures/item/cor_horde_acte6.png"
+hash = "e3370d89b614b1c6b2cb3f433633d264dd3f39b5d99bc093bb80c94332e88d3f"
+
+[[files]]
 file = "kubejs/assets/argo/textures/item/eclat_oeuvre.png"
 hash = "0e64bcdece505a32f1aaac864f8cb829532799145fcd06bfea721bef2c3c74ad"
 
@@ -1151,6 +1171,10 @@ hash = "27096884801c08ff161a6707862bdb1639c9d6e6063c1cae11931c79fbbe7304"
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/bandeau_84x10.png"
 hash = "e059bdd6874f62c45daa5bdb3812787ae9c02949e3f154be5fe0172348ceeeb9"
+
+[[files]]
+file = "kubejs/assets/argo/textures/quetes/cadre_100x172.png"
+hash = "e412e6f357d20dc5bb90c40011a3fdfd01f1d569e5c60d794b7bce633d70d30f"
 
 [[files]]
 file = "kubejs/assets/argo/textures/quetes/cadre_100x72.png"
@@ -2199,6 +2223,26 @@ hash = "7ce037e985c91724b779a76b6f2f7a5cd822aebdb6d38f501d6c32069620d6da"
 [[files]]
 file = "kubejs/data/argo/loot_table/hordes/acte6.json"
 hash = "502bdbbaadd7eaea328198e37c63b3861f89aac84b685298d44bba208bf79875"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/nuit/acte2.json"
+hash = "58f0a0bb2ca035ccdd300f341ba1ac3a6776a39b78861db6b1ab093b5f4b686e"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/nuit/acte3.json"
+hash = "a30eb05784a8c193037ab74b249e24c4e9fa12610323597592316a4fd1fb7a16"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/nuit/acte4.json"
+hash = "3b8f2e51af78de1c9fbe2cbe68eab25caac89edbb52f734bb4cab9952417451b"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/nuit/acte5.json"
+hash = "9b2556fb2d2533443f77fe2eb119da2efd38b758a01b03bb67d395ac667c7390"
+
+[[files]]
+file = "kubejs/data/argo/loot_table/nuit/acte6.json"
+hash = "7550d7dbece80c11f67590a3a8bbf14de635b34b1027d758bc4865115fa7b5ee"
 
 [[files]]
 file = "kubejs/data/argo/loot_table/portails/acte1/camp_des_pillards.json"
@@ -3882,7 +3926,7 @@ hash = "f8cbf58055535f0a0924105da92b706bfebf7e07cd1b7519785f0cf46c3e0c20"
 
 [[files]]
 file = "kubejs/server_scripts/hordes.js"
-hash = "727cc2cff4f0218b1833468c4d5b07a7aba403ffcd77608fdc5844f7bc52a61b"
+hash = "9fcf56454804a86adf7c8ff901a4329bda5f2e005dc260a98b6ddaaf25f57922"
 
 [[files]]
 file = "kubejs/server_scripts/hordes_acte1.js"
@@ -3939,6 +3983,10 @@ hash = "364018178f6acd81414cc6fb95bed795c9a09485bf140d7c15d915c8f88d6103"
 [[files]]
 file = "kubejs/server_scripts/mystical.js"
 hash = "0e2bd1e5bce5a04790d2ce8f877c4e14e45b0aa6a4671bf01df8a183b3b212fa"
+
+[[files]]
+file = "kubejs/server_scripts/nuit_horde.js"
+hash = "e80a7fe190340aecff5737a607b3b6ed1dcf0fbbe67bfb618e8462d3ad13b5eb"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"
@@ -4079,6 +4127,10 @@ hash = "36e9f4c39d1b6a359add1216f8d88c1f3bfb3d367c44fe1a1625661a42a81d8b"
 [[files]]
 file = "kubejs/startup_scripts/golems_eternium.js"
 hash = "9241987db0332c39d9b9ac0e9a2713001796224bf5c9e753cbf48de1b032289f"
+
+[[files]]
+file = "kubejs/startup_scripts/nuit_horde.js"
+hash = "935c02e53d4b08d21c4bc1812f75e6ce451411d42cea556a525d29a947e28cfc"
 
 [[files]]
 file = "kubejs/startup_scripts/oeuvre.js"

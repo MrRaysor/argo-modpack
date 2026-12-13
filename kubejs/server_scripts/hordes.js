@@ -7,7 +7,8 @@
 //   traduites par le client, dans kubejs/assets/argo/lang).
 // - Récompense : à la fin naturelle de sa horde, un joueur qui a tué au moins ARGO_HORDES_SEUIL créatures de horde
 //   (de n'importe quelle horde : l'équipe se défend ensemble ; celles de ses compagnons comptent pour lui) reçoit
-//   le butin de son acte (table « argo:hordes/acteN ») et de l'expérience. Arrêt par commande : rien.
+//   le butin de son acte (table « argo:hordes/acteN ») et de l'expérience. Arrêt par commande, horde d'une nuit de horde
+//   (nuit_horde.js) : rien ici.
 // - Créature de horde : marquée ici à son apparition (donnée « argo_horde » de l'entité). La marque du mod n'est pas
 //   fiable : son fournisseur garde une seule instance par type de créature, liée à la première rencontrée
 //   (HordeSpawn.Provider, 1.6.3f), si bien que toutes les créatures d'un type partagent la même marque.
@@ -85,8 +86,9 @@ EntityEvents.death(event => {
 
 NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeEndEvent'), event => {
   try {
-    if (event.wasCommand()) return
     let joueur = event.getPlayer()
+    // Horde d'une nuit de horde (nuit_horde.js) : sa récompense est celle de la nuit, donnée à l'aube
+    if (event.wasCommand() || String(joueur.persistentData.getString('argo_nuit_horde'))) return
     let acte = argoHordesActe(joueur)
     let regle = ARGO_HORDES[acte]
     let tues = joueur.persistentData.getInt('argo_hordes_tues')
