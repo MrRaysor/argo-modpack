@@ -1,10 +1,10 @@
 // Nuit de horde (demande de l'hôte, 2026-12-12, docs/cadrage.md ; règles : docs/etudes/hordes.md, « Nuit de horde »).
 // Un cor de la horde (argo:cor_horde_acteN, actes II à VI) sonné dans le monde normal fait tomber la nuit ; jusqu'à l'aube,
 // chaque joueur présent dans le monde normal a sa horde de The Hordes (table de l'acte du cor), qui le traque où qu'il soit.
-// - Quota d'équipe : créatures de la nuit tuées par un joueur ou par son compagnon à ses côtés (OwnableEntity : golems,
-//   servantes, dragons, animaux ; maître à moins de 16 blocs de la créature : sur la copie du monde de l'hôte, les golems
-//   de sa ville tuaient 70 % de sa horde pendant qu'il restait dans sa base), ni par les tourelles ni par les blocs pièges
-//   (faux joueurs). Part de chaque participant, réduite pour
+// - Quota d'équipe (décompte voulu par l'hôte le 2026-12-13 : la défense de la base fait partie du jeu) : créature de la nuit
+//   tuée par un joueur, 1 ; par un compagnon (OwnableEntity : golems, servantes, dragons, animaux, à toute distance de son
+//   maître) ou par une tourelle de Mekanism Turrets, 1/3 ; par un bloc piège ou un faux joueur, 0. Compte tenu en tiers
+//   (entiers : aucune erreur d'arrondi), affiché arrondi à l'entier inférieur. Part de chaque participant, réduite pour
 //   qui arrive en cours de nuit. Compte sur une barre de boss.
 // - Victoire : aube, quota atteint, au moins un participant jamais mort : butin de la nuit (argo:nuit/acteN), expérience,
 //   marque du serveur argo_nuit_acteN, et aux actes IV et V le sceau argo:sceau_acteN_nuit (chantier A) à qui n'est jamais mort.
@@ -43,8 +43,9 @@ const ARGO_NUIT = {
   derniere: 14,          // numéro de la dernière vague (à 7 min), immense : FINALE fois vagueDebut, plus un champion
   finale: 3,
   champion: 10,          // un champion tué compte pour autant de créatures
+  porteeChemin: 90,     // portée de suivi ajoutée (celle du mod : +75) : un chemin plus long que la portée est refusé
+  noeuds: 16,            // budget de la recherche de chemin multiplié (fixé à la création : portée de base x 16 noeuds)
   plafond: 40,           // créatures de la nuit en vie à moins de 160 blocs d'un participant, au plus, avant une vague
-  portee: 16,            // blocs : une créature tuée par un compagnon compte si son maître est aussi près d'elle
   vieChampion: 3         // vie du champion : multipliée par 1 + ce nombre
 }
 // Par acte : quota d'un participant présent toute la nuit, expérience de la victoire, champion de la dernière vague
@@ -124,12 +125,12 @@ const argoNuitBarre = serveur => {
   let quota = argoNuitQuota(etat)
   let reste = Math.max(0, Math.ceil((ARGO_NUIT.duree - argoNuitEcoule(serveur)) / 20))
   let temps = Math.floor(reste / 60) + ':' + ('0' + (reste % 60)).slice(-2)
-  let nom = JSON.stringify({ translate: 'argo.nuit.barre', with: [String(etat.tues), String(quota), temps] })
+  let nom = JSON.stringify({ translate: 'argo.nuit.barre', with: [String(argoNuitTues(etat)), String(quota), temps] })
   serveur.runCommandSilent('bossbar add ' + ARGO_NUIT_BARRE + ' ""')
   serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' name ' + nom)
-  serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' color ' + (etat.tues >= quota ? 'green' : 'red'))
+  serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' color ' + (argoNuitAtteint(etat) ? 'green' : 'red'))
   serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' max ' + quota)
-  serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' value ' + Math.min(etat.tues, quota))
+  serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' value ' + Math.min(argoNuitTues(etat), quota))
   serveur.runCommandSilent('bossbar set ' + ARGO_NUIT_BARRE + ' players @a')
 }
 
@@ -185,7 +186,7 @@ const argoNuitSonner = (joueur, acteCor) => {
   niveau.setDayTime(heure)
   argoNuitEtat = {
     id: String(argoNuitHorloge(niveau)), acte: acteCor, depart: argoNuitHorloge(niveau), heure: heure, jour: jour,
-    tues: 0, participants: [], sonneur: String(joueur.username)
+    tiers: 0, participants: [], sonneur: String(joueur.username)
   }
   serveur.players.forEach(p => { if (argoNuitDansLeMonde(p)) argoNuitAjouter(serveur, p) })
   argoNuitEcrire(serveur)
@@ -231,7 +232,7 @@ const argoNuitFinir = (serveur, victoire, raison) => {
   let morts = 0
   etat.participants.forEach(x => { if (x.mort) morts++ })
   serveur.tell(argoNuitTexte(victoire ? 'argo.nuit.victoire' : 'argo.nuit.defaite.' + raison,
-    [etat.tues, quota, morts + '/' + etat.participants.length])[victoire ? 'gold' : 'red']())
+    [argoNuitTues(etat), quota, morts + '/' + etat.participants.length])[victoire ? 'gold' : 'red']())
   if (victoire) {
     serveur.persistentData.putBoolean('argo_nuit_acte' + etat.acte, true)
     let dus = String(serveur.persistentData.getString('argo_nuit_dus'))
@@ -252,7 +253,7 @@ const argoNuitFinir = (serveur, victoire, raison) => {
   } catch (err) {
     console.error('nuit de horde (calendrier) : ' + err)
   }
-  argoNuitDire((victoire ? 'victoire' : 'défaite (' + raison + ')') + ', acte ' + etat.acte + ', ' + etat.tues + '/' + quota
+  argoNuitDire((victoire ? 'victoire' : 'défaite (' + raison + ')') + ', acte ' + etat.acte + ', ' + (argoNuitTiers(etat) / 3).toFixed(1) + '/' + quota
     + ' tuées, ' + morts + '/' + etat.participants.length + ' morts, ' + retirees + ' créatures retirées')
 }
 
@@ -287,7 +288,7 @@ const argoNuitSeconde = serveur => {
     return
   }
   if (argoNuitEcoule(serveur) >= ARGO_NUIT.duree) {
-    let victoire = etat.tues >= argoNuitQuota(etat) && etat.participants.some(x => !x.mort)
+    let victoire = argoNuitAtteint(etat) && etat.participants.some(x => !x.mort)
     argoNuitFinir(serveur, victoire, 'quota')
     return
   }
@@ -418,6 +419,7 @@ const argoNuitChampion = (joueur, x, y, z) => {
     champion.setHealth(champion.getMaxHealth())
   }
   joueur.serverLevel().addFreshEntity(champion)
+  argoNuitTraque(champion)
   // Lueur toute la nuit (setGlowingTag est invisible pour KubeJS)
   champion.addEffect(new ArgoNuitEffet(ArgoNuitEffets.GLOWING, ARGO_NUIT.duree, 0, false, false))
   // Le mod lui donne sa traque du joueur, comme aux autres créatures de la horde
@@ -435,6 +437,15 @@ const argoNuitChampionSecours = joueur => {
   argoNuitChampion(joueur, x + 0.5, y, z + 0.5)
 }
 
+// Recherche de chemin des créatures de la nuit (2026-12-13, base de l'hôte : escalier en colimaçon à 24 blocs sous terre) :
+// avec les réglages du mod, 0 chemin depuis le haut de l'escalier ; avec ceux-ci, 7 sur 7 jusqu'à 75 blocs
+const argoNuitTraque = creature => {
+  creature.getNavigation().setMaxVisitedNodesMultiplier(ARGO_NUIT.noeuds)
+  let suivi = creature.getAttribute(ArgoNuitAttributs.FOLLOW_RANGE)
+  if (suivi && !suivi.hasModifier(ArgoNuitId.parse('argo:nuit_traque'))) suivi.addPermanentModifier(new ArgoNuitModif(
+    ArgoNuitId.parse('argo:nuit_traque'), ARGO_NUIT.porteeChemin, ArgoNuitOperation.ADD_VALUE))
+}
+
 // Créature de la nuit : marquée ; à la dernière vague, la première est accompagnée du champion de l'acte
 NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpawnEntityEvent'), event => {
   try {
@@ -443,6 +454,7 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpa
     if (!etat || String(joueur.persistentData.getString('argo_nuit_horde')) !== etat.id) return
     let creature = event.getEntity()
     creature.persistentData.putString('argo_nuit', etat.id)
+    argoNuitTraque(creature)
     // Position de la créature lue au tick suivant (encore 0 0 0 pendant l'événement, vu au banc)
     if (joueur.persistentData.getBoolean('argo_nuit_champion')) joueur.server.scheduleInTicks(1, () => {
       try {
@@ -456,7 +468,12 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpa
   }
 })
 
-// Créature de la nuit tuée : comptée si l'auteur est un joueur réel ou le compagnon d'un joueur
+// Compte de la nuit, en tiers de créature (joueur 3, compagnon ou tourelle 1) ; « tues » des nuits d'avant la 0.3.48
+const argoNuitTiers = etat => (etat.tiers === undefined ? 3 * (etat.tues || 0) : etat.tiers)
+const argoNuitTues = etat => Math.floor(argoNuitTiers(etat) / 3)
+const argoNuitAtteint = etat => argoNuitTiers(etat) >= 3 * argoNuitQuota(etat)
+
+// Créature de la nuit tuée : 1 par un joueur réel, 1/3 par un compagnon ou une tourelle, 0 autrement
 EntityEvents.death(event => {
   try {
     let victime = event.entity
@@ -464,15 +481,14 @@ EntityEvents.death(event => {
     let etat = argoNuitLire(event.server)
     if (!etat || String(victime.persistentData.getString('argo_nuit')) !== etat.id) return
     let type = String(event.source.getType())
-    if (type.indexOf('mekanism_turrets') === 0) return
     let auteur = event.source.actual
-    let compagnon = auteur instanceof ArgoNuitProprio && !(auteur instanceof ArgoNuitJoueur)
-    if (compagnon) auteur = auteur.getOwner()
-    if (!(auteur instanceof ArgoNuitJoueur) || auteur instanceof ArgoNuitFaux) return
-    // Compagnon : seulement aux côtés de son maître (une garnison de golems autour d'un abri ne gagne pas la nuit à sa place)
-    if (compagnon && (String(auteur.level.dimension) !== String(victime.level.dimension)
-        || auteur.distanceToSqr(victime.getX(), victime.getY(), victime.getZ()) > ARGO_NUIT.portee * ARGO_NUIT.portee)) return
-    etat.tues += victime.persistentData.getBoolean('argo_nuit_champion') ? ARGO_NUIT.champion : 1
+    let tiers = 0
+    if (type.indexOf('mekanism_turrets') === 0) tiers = 1
+    else if (auteur instanceof ArgoNuitJoueur) tiers = auteur instanceof ArgoNuitFaux ? 0 : 3
+    else if (auteur instanceof ArgoNuitProprio && auteur.getOwnerUUID()) tiers = 1
+    if (tiers === 0) return
+    let valeur = victime.persistentData.getBoolean('argo_nuit_champion') ? ARGO_NUIT.champion : 1
+    etat.tiers = argoNuitTiers(etat) + tiers * valeur
   } catch (err) {
     console.error('nuit de horde (créature tuée) : ' + err)
   }

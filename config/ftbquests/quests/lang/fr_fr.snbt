@@ -4703,7 +4703,7 @@
 	quest.7871D5CDE2BEC78E.quest_desc: ["Des éclats de glace des planètes froides, ou de la glace bleue : le congélateur cryo en tire un carburant si dense qu'un seau suffit à un lancement."]
 	quest.7871D5CDE2BEC78E.quest_subtitle: "Facultatif : un seau suffit"
 	quest.7871D5CDE2BEC78E.title: "Le carburant cryo"
-	quest.7877785CC7A20E2A.quest_desc: ["Un cor taillé dans une corne de chèvre, cerclé des matières de l'acte. Sonné dans le monde normal, il fait tomber la nuit et lâche sur chaque joueur présent une horde qui le traque jusqu'à l'aube. Ni lit ni rituel n'abrègent cette nuit, et se terrer ne sert à rien : seules comptent les créatures abattues, par l'équipe et par ses compagnons à ses côtés.", "", "Assez de créatures tuées avant le jour, et au moins un joueur resté debout toute la nuit : le butin est là. Chaque acte a son cor."]
+	quest.7877785CC7A20E2A.quest_desc: ["Un cor taillé dans une corne de chèvre, cerclé des matières de l'acte. Sonné dans le monde normal, il fait tomber la nuit et lâche sur chaque joueur présent une horde qui le traque jusqu'à l'aube. Ni lit ni rituel n'abrègent cette nuit. Seules comptent les créatures abattues : pleinement sous les coups de l'équipe, pour un tiers sous ceux de ses compagnons et de ses tourelles, pour rien dans les pièges.", "", "Assez de créatures tuées avant le jour, et au moins un joueur resté debout toute la nuit : le butin est là. Chaque acte a son cor."]
 	quest.7877785CC7A20E2A.quest_subtitle: "Facultatif : une nuit à tenir"
 	quest.7877785CC7A20E2A.title: "Le cor de la horde"
 	quest.789ECEEB363CDC07.quest_desc: ["Diamant, œil, œil : des flammes noires naissent où vous regardez. Elles ne brûlent pas les blocs, mais rongent qui les traverse."]

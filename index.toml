@@ -222,11 +222,11 @@ hash = "3cf55bcf44d6a9f48512a862f0740b2d6ab2984b803e412b3ad9f11633af348e"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cf6946a010861e7b492772aae78179fcf8d91d6733c7e5dca1ddd5b644f4b20c"
+hash = "e04744c5fcee06cdab0f559907d9a997627e31b97dfbf30e9f6ee5a1ae4f7e1d"
 
 [[files]]
 file = "config/ftbquests/quests/lang/fr_fr.snbt"
-hash = "cf6946a010861e7b492772aae78179fcf8d91d6733c7e5dca1ddd5b644f4b20c"
+hash = "e04744c5fcee06cdab0f559907d9a997627e31b97dfbf30e9f6ee5a1ae4f7e1d"
 
 [[files]]
 file = "config/hardcorerevival-common.toml"
@@ -3986,7 +3986,7 @@ hash = "0e2bd1e5bce5a04790d2ce8f877c4e14e45b0aa6a4671bf01df8a183b3b212fa"
 
 [[files]]
 file = "kubejs/server_scripts/nuit_horde.js"
-hash = "e80a7fe190340aecff5737a607b3b6ed1dcf0fbbe67bfb618e8462d3ad13b5eb"
+hash = "022c936a13d807436641062ecd5ff5d185aa814ecb0830bee9434c31620b21b0"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"
