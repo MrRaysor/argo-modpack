@@ -3986,7 +3986,7 @@ hash = "0e2bd1e5bce5a04790d2ce8f877c4e14e45b0aa6a4671bf01df8a183b3b212fa"
 
 [[files]]
 file = "kubejs/server_scripts/nuit_horde.js"
-hash = "022c936a13d807436641062ecd5ff5d185aa814ecb0830bee9434c31620b21b0"
+hash = "d9d4db1a858f0ef79ee9f3298b6a8b0d295a8556476b07a4c5640cafa50c8804"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"

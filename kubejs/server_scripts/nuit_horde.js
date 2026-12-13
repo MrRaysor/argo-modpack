@@ -3,7 +3,7 @@
 // chaque joueur présent dans le monde normal a sa horde de The Hordes (table de l'acte du cor), qui le traque où qu'il soit.
 // - Quota d'équipe (décompte voulu par l'hôte le 2026-12-13 : la défense de la base fait partie du jeu) : créature de la nuit
 //   tuée par un joueur, 1 ; par un compagnon (OwnableEntity : golems, servantes, dragons, animaux, à toute distance de son
-//   maître) ou par une tourelle de Mekanism Turrets, 1/3 ; par un bloc piège ou un faux joueur, 0. Compte tenu en tiers
+//   maître ; golem construit par un joueur sans maître enregistré : Golem Overhaul, golem de fer) ou par une tourelle de Mekanism Turrets, 1/3 ; par un bloc piège ou un faux joueur, 0. Compte tenu en tiers
 //   (entiers : aucune erreur d'arrondi), affiché arrondi à l'entier inférieur. Part de chaque participant, réduite pour
 //   qui arrive en cours de nuit. Compte sur une barre de boss.
 // - Victoire : aube, quota atteint, au moins un participant jamais mort : butin de la nuit (argo:nuit/acteN), expérience,
@@ -29,6 +29,7 @@ const ArgoNuitEffet = Java.loadClass('net.minecraft.world.effect.MobEffectInstan
 const ArgoNuitEffets = Java.loadClass('net.minecraft.world.effect.MobEffects')
 const ArgoNuitHauteur = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const ArgoNuitMob = Java.loadClass('net.minecraft.world.entity.Mob')
+const ArgoNuitGolem = Java.loadClass('net.minecraft.world.entity.animal.AbstractGolem')
 const ArgoNuitObjets = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries').ITEM
 const ArgoNuitAttributs = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 const ArgoNuitModif = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
@@ -486,6 +487,8 @@ EntityEvents.death(event => {
     if (type.indexOf('mekanism_turrets') === 0) tiers = 1
     else if (auteur instanceof ArgoNuitJoueur) tiers = auteur instanceof ArgoNuitFaux ? 0 : 3
     else if (auteur instanceof ArgoNuitProprio && auteur.getOwnerUUID()) tiers = 1
+    // Golems construits par un joueur sans maître enregistré (Golem Overhaul, golem de fer) : compagnons aussi
+    else if (auteur instanceof ArgoNuitGolem && auteur.isPlayerCreated && auteur.isPlayerCreated()) tiers = 1
     if (tiers === 0) return
     let valeur = victime.persistentData.getBoolean('argo_nuit_champion') ? ARGO_NUIT.champion : 1
     etat.tiers = argoNuitTiers(etat) + tiers * valeur
