@@ -1,11 +1,14 @@
-// Clés d'acte (docs/progression.md, « La clé d'un acte » ; docs/quetes.md, « Clés d'acte »). Chaque clé se fabrique
-// avec trois apports, chacun au choix entre plusieurs objets (aucun mod n'est obligatoire) : le butin d'un boss de
-// l'acte, un composant de machine et une production de ferme ou de magie. Clic droit : l'acte suivant s'ouvre pour tout
+// Clés d'acte (docs/progression.md, « La clé d'un acte » ; docs/quetes.md, « Clés d'acte »). Clés I à III : trois
+// apports, chacun au choix entre plusieurs objets (aucun mod n'est obligatoire) : le butin d'un boss de l'acte, un
+// composant de machine et une production de ferme ou de magie. Clés IV et V (2026-12-13, docs/etudes/plan-sceaux.md) :
+// le butin d'un boss et trois sceaux différents de l'acte sur cinq (startup_scripts/sceaux_acte.js), dans n'importe
+// quel ordre : une recette sans forme par trio, dix par clé, si bien que deux sceaux identiques ne font rien. Clic droit : l'acte suivant s'ouvre pour tout
 // le serveur (équipe partagée) ; les joueurs présents reçoivent son étape (`argo_acte2`...), ceux qui se connectent plus
 // tard aussi. L'étape ouvre les dimensions de l'acte (dimensions.js) et la récolte de ses matières (recolte.js, même
 // mémoire du serveur : `argo_ouvert_<étape>`).
 // Boss à battre (demande de l'hôte du 2026-12-08 : des clés bien plus dures) : une clé ne tourne que si tous les boss de
-// l'acte ont été battus, pas un seul au choix (`boss` ; pour l'End, les sept colosses de Cataclysm). Ce sont les boss des
+// l'acte ont été battus, pas un seul au choix (`boss`), ou `requis` d'entre eux s'il est donné : pour l'End, quatre des
+// sept colosses de Cataclysm (2026-12-13 : le combat reste obligatoire sans être l'unique objectif). Ce sont les boss des
 // quêtes « Les boss de l'acte » (quetes/acteN.toml) : `scripts/quetes.py verifier` échoue si les deux listes divergent.
 // Un boss compte pour tout le serveur dès qu'il meurt avec un joueur à moins de 100 blocs (mémoire du serveur :
 // `argo_battu_<boss>`) ; les victoires d'avant cette règle sont reprises des statistiques de chaque joueur, à sa connexion
@@ -21,11 +24,14 @@ let ARGO_CLES = {
     boss: ['divinerpg:sunstorm', 'divinerpg:termasect'] },
   'argo:cle_acte4': { etape: 'argo_acte5', message: "L'End s'ouvre : la clé de l'acte IV a été tournée par ",
     boss: ['cataclysm:ignis', 'cataclysm:netherite_monstrosity', 'cataclysm:the_harbinger', 'cataclysm:the_leviathan',
-      'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla'] },
+      'cataclysm:ancient_remnant', 'cataclysm:maledictus', 'cataclysm:scylla'], requis: 4 },
   'argo:cle_acte5': { etape: 'argo_acte6', message: "Les planètes s'ouvrent : la clé de l'acte V a été tournée par ",
     boss: ['minecraft:ender_dragon', 'bosses_of_mass_destruction:obsidilith'] }
 }
 const ARGO_CLES_PORTEE = 100
+const ARGO_SCEAUX_DOMAINES = ['energie', 'exploration', 'nuit', 'contrats', 'recolte']
+// Bordure des clés à sceaux : deux objets de l'acte, comme avant
+const ARGO_CLES_SCEAUX = { 4: 'minecraft:ender_eye', 5: 'minecraft:end_stone' }
 let argoClesBoss = null   // boss de toutes les clés (ensemble, rempli à la première utilisation)
 
 const argoClesEstBoss = id => {
@@ -140,6 +146,9 @@ ServerEvents.tags('item', event => {
   event.add('argo:composant_acte5', ['mekanism:pellet_antimatter', 'powah:capacitor_nitro'])
   event.add('argo:production_acte5', ['mysticalagradditions:insanium_essence', 'minecraft:chorus_fruit',
     'minecraft:shulker_shell'])
+  // Composants et productions des actes IV et V : hors des clés depuis les sceaux (2026-12-13), gardés pour les cors de
+  // la horde (nuit_horde.js). Sceaux de chaque acte : contrôles, quêtes et essais.
+  ;[4, 5].forEach(acte => event.add('argo:sceaux_acte' + acte, ARGO_SCEAUX_DOMAINES.map(d => 'argo:sceau_acte' + acte + '_' + d)))
 })
 
 ServerEvents.recipes(event => {
@@ -152,12 +161,18 @@ ServerEvents.recipes(event => {
   event.shaped('argo:cle_acte3', [' B ', 'PCP', 'G G'], {
     B: '#argo:butin_boss_acte3', C: '#argo:composant_acte3', P: '#argo:production_acte3', G: 'divinerpg:eden_gem'
   }).id('argo:cle_acte3')
-  event.shaped('argo:cle_acte4', [' B ', 'PCP', 'E E'], {
-    B: '#argo:butin_boss_acte4', C: '#argo:composant_acte4', P: '#argo:production_acte4', E: 'minecraft:ender_eye'
-  }).id('argo:cle_acte4')
-  event.shaped('argo:cle_acte5', [' B ', 'PCP', 'S S'], {
-    B: '#argo:butin_boss_acte5', C: '#argo:composant_acte5', P: '#argo:production_acte5', S: 'minecraft:end_stone'
-  }).id('argo:cle_acte5')
+  // Clés IV et V : butin d'un boss, trois sceaux différents (dix trios sur cinq), deux objets de bordure ; sans forme,
+  // l'ordre des sceaux ne compte pas. Identifiants argo:cle_acteN_<d1>_<d2>_<d3>.
+  Object.keys(ARGO_CLES_SCEAUX).forEach(acte => {
+    let D = ARGO_SCEAUX_DOMAINES
+    for (let i = 0; i < D.length; i++) for (let j = i + 1; j < D.length; j++) for (let k = j + 1; k < D.length; k++) {
+      let s = 'argo:sceau_acte' + acte + '_'
+      event.shapeless('argo:cle_acte' + acte, ['#argo:butin_boss_acte' + acte, s + D[i], s + D[j], s + D[k],
+        ARGO_CLES_SCEAUX[acte], ARGO_CLES_SCEAUX[acte]]).id('argo:cle_acte' + acte + '_' + D[i] + '_' + D[j] + '_' + D[k])
+    }
+  })
+  // Sceau de récolte (chiffrage : docs/serveur-eteint.md) : aucune recette, des quêtes à remise d'une production de l'acte
+  // en grande quantité (de l'ordre d'un tiroir plein de Storage Drawers), écran de tâche alimenté par tuyau.
 })
 
 function argoOuvrirActe(serveur, etape) {
@@ -180,8 +195,15 @@ function argoUtiliserCle(joueur, pile, serveur) {
   }
   serveur.players.forEach(p => argoClesReprendre(serveur, p))
   let manque = argoClesManquants(serveur, cle)
-  if (manque.length > 0) {
-    joueur.tell(Text.red('La clé ne tourne pas : il reste ' + manque.length + " boss de l'acte à battre (" + manque.join(', ') + ').'))
+  let requis = cle.requis || cle.boss.length
+  let battus = cle.boss.length - manque.length
+  if (battus < requis) {
+    if (requis === cle.boss.length) {
+      joueur.tell(Text.red('La clé ne tourne pas : il reste ' + manque.length + " boss de l'acte à battre (" + manque.join(', ') + ').'))
+    } else {
+      joueur.tell(Text.red('La clé ne tourne pas : ' + battus + ' boss battus sur les ' + requis + ' requis parmi ' + cle.boss.length
+        + ' (encore à battre, au choix : ' + manque.join(', ') + ').'))
+    }
     return false
   }
   argoOuvrirActe(serveur, cle.etape)

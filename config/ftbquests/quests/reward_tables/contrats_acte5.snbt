@@ -1,0 +1,57 @@
+{
+	id: "3EDF18C5DBABBF7B"
+	loot_size: 1
+	rewards: [
+		{
+			id: "6B8FA3F0EA364A48"
+			item: {
+				count: 2
+				id: "minecraft:shulker_shell"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "388C996E99A6BFB8"
+			item: {
+				count: 6
+				id: "minecraft:ender_pearl"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "715468A39A081960"
+			item: {
+				count: 32
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "3459F3BF51136D7F"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/enderman"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "43504EC7588F7B9F"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/shulker"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

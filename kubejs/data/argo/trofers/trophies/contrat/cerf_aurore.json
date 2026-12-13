@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.cerf_aurore",
+    "color": "#8FD3E8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "eternal_starlight:aurora_deer"
+  },
+  "display": {
+    "scale": 0.35
+  },
+  "colors": {
+    "base": "#1E3A4A",
+    "accent": "#8FD3E8"
+  }
+}

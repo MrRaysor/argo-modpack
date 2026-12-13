@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.shulker",
+    "color": "#C79AC7"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:shulker"
+  },
+  "display": {
+    "scale": 0.5
+  },
+  "colors": {
+    "base": "#3A243A",
+    "accent": "#C79AC7"
+  }
+}

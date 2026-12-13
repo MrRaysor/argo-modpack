@@ -1,0 +1,1248 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "contrats"
+	group: "3C8E26B719BE2D22"
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "3471E51145AAE326"
+	images: [
+		{
+			alpha: 255
+			color: 10124111
+			corner: false
+			dev: false
+			height: 5.25d
+			id: "465C3C1B0D8C4A4D"
+			image: "argo:textures/quetes/cadre_120x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.6266447368421044d
+			y: 2.675d
+		}
+		{
+			alpha: 255
+			color: 10124111
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "488078A847F4758E"
+			image: "argo:textures/quetes/bandeau_120x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.75d
+			x: 3.6266447368421044d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 10124111
+			corner: false
+			dev: false
+			height: 5.25d
+			id: "14E912E105B5A198"
+			image: "argo:textures/quetes/cadre_120x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.75d
+			x: 3.6266447368421044d
+			y: 8.149999999999999d
+		}
+		{
+			alpha: 255
+			color: 10124111
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "2BCC93729992027C"
+			image: "argo:textures/quetes/bandeau_120x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.75d
+			x: 3.6266447368421044d
+			y: 5.724999999999999d
+		}
+	]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:nightfall_spider_eye"
+			}
+			id: "4AEB90E2D540EF09"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "00B48544C0F7DEE0"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "55A4D8F8FDB1256A"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "23DB0B6389EE1898"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:lonestar_skeleton"
+					id: "534918FD84D11D51"
+					type: "kill"
+					value: 20L
+				}
+				{
+					entity: "eternal_starlight:nightfall_spider"
+					id: "32D6258D28D0C6A9"
+					type: "kill"
+					value: 20L
+				}
+				{
+					entity: "eternal_starlight:seeker"
+					id: "3AF5F0647A934EE3"
+					type: "kill"
+					value: 8L
+				}
+			]
+			x: 1.3766447368421046d
+			y: 1.4249999999999998d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:koboleton_bone"
+			}
+			id: "0AE59E18A37CD911"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "468EB11EE578E3C5"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "465848FB9784D06E"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "4EA3B4A357C65309"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					id: "17F5502B209B837C"
+					structure: "cataclysm:cursed_pyramid"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:koboleton"
+					id: "6AD6D47E9F485A20"
+					type: "kill"
+					value: 30L
+				}
+			]
+			x: 2.8766447368421044d
+			y: 1.4249999999999998d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:yeti_spawn_egg"
+			}
+			id: "28542ADF3E25ACEE"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "36C33D2D55E0465E"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "45CDDB6CE321F579"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "0C3FB944744C6198"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					entity: "eternal_starlight:yeti"
+					id: "76EB3033174825B9"
+					type: "kill"
+					value: 3L
+				}
+			]
+			x: 4.376644736842104d
+			y: 1.4249999999999998d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:luminofish"
+			}
+			id: "04D02F050154C980"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "1297D2534B764593"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "245E4EFD40959F21"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "61169ABE30CE0574"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16
+					id: "6E342DB2E1EA4462"
+					item: {
+						count: 1
+						id: "eternal_starlight:luminofish"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32
+					id: "3110643CDBC8FD7B"
+					item: {
+						count: 1
+						id: "eternal_starlight:rookfish"
+					}
+					type: "item"
+				}
+			]
+			x: 5.876644736842104d
+			y: 1.4249999999999998d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:cooked_aurora_deer_steak"
+			}
+			id: "182629E9CA4862AB"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "143BE5B5A5B5F67F"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "0C1FEF8AC59DC3FF"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "61C269ABC6FB6BEE"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 48
+					id: "69D6730E360A15A1"
+					item: {
+						count: 1
+						id: "eternal_starlight:cooked_aurora_deer_steak"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16
+					id: "49F2CD913B74B3E6"
+					item: {
+						count: 1
+						id: "eternal_starlight:pungency_stew"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16
+					id: "5AC2A0E2292DA977"
+					item: {
+						count: 1
+						id: "eternal_starlight:bouldershroom_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 1.3766447368421046d
+			y: 2.675d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:rookfish_skewer"
+			}
+			id: "2A97B72CED2D12D2"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "546982603094336E"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "5AD43D1C36B078CD"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "228E4A50ABCC44DF"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32
+					id: "10A00BE445178AB0"
+					item: {
+						count: 1
+						id: "eternal_starlight:rookfish_skewer"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64
+					id: "0BD5856BA82D7628"
+					item: {
+						count: 1
+						id: "eternal_starlight:roasted_forgotten_nocturnal_millet"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8766447368421044d
+			y: 2.675d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mekanism:alloy_atomic"
+			}
+			id: "294D5A1A72C69E18"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "4645B8C9F556999F"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "37E8D6308DC2DD84"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "431A2DE32CE674C2"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64
+					id: "3AA7D51920C88398"
+					item: {
+						count: 1
+						id: "mekanism:alloy_atomic"
+					}
+					type: "item"
+				}
+			]
+			x: 4.376644736842104d
+			y: 2.675d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "mysticalagriculture:supremium_essence"
+			}
+			id: "7EB7570809643816"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "2BEE2A9D237E56E1"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "14244EAB23E5B7B7"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "4BABC7AD263D5B5D"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 192
+					id: "54115F4E0BB26693"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 5.876644736842104d
+			y: 2.675d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:golem_steel_ingot"
+			}
+			id: "65D21818B12EF782"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "1AC06C4900B9336B"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "51461DB138EBC25C"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "055153E246E57FA4"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 32
+					id: "0D02CA721E890074"
+					item: {
+						count: 1
+						id: "eternal_starlight:golem_steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32
+					id: "1B2DF0A73EFE9F6C"
+					item: {
+						count: 1
+						id: "eternal_starlight:thermal_springstone_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.3766447368421046d
+			y: 3.925d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:deepsilver_ingot"
+			}
+			id: "09E07B87DF784661"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "052E9D5C9F3D40A4"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "7AFC13E4F0FB6397"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "29788B53157FEF39"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64
+					id: "73447C620EE4153D"
+					item: {
+						count: 1
+						id: "eternal_starlight:deepsilver_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8
+					id: "044C969B57450F54"
+					item: {
+						count: 1
+						id: "eternal_starlight:starlit_diamond"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8766447368421044d
+			y: 3.925d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "eternal_starlight:seeking_eye"
+			}
+			id: "03E56A2E74C92BC5"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "5A5C0E3FB9ECD889"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "01DFF5DEC8017AA0"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "103BA0E0723DC616"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					biome: "eternal_starlight:crystallized_desert"
+					id: "354D06D10DADF062"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:permafrost_peaks"
+					id: "01ACD795EE62F2A9"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:dark_swamp"
+					id: "6AC1CC8829752A75"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:scarlet_forest"
+					id: "012C6AC33C5F49C9"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:torreya_forest"
+					id: "668AE07D02FF00FC"
+					type: "biome"
+				}
+				{
+					biome: "eternal_starlight:the_abyss"
+					id: "2B1476931CB39731"
+					type: "biome"
+				}
+			]
+			x: 4.376644736842104d
+			y: 3.925d
+		}
+		{
+			can_repeat: true
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:monstrous_horn"
+			}
+			id: "106D62EE598D6DFE"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "401C775C3B97B97B"
+					table_id: 5832653030776895601L
+					type: "choice"
+				}
+				{
+					id: "3B56A0577FAA3D7A"
+					type: "xp"
+					xp: 400
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte4_contrats"
+					}
+					id: "37BBC4E773B1CE98"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					id: "1CDC10B8D1E37CC7"
+					structure: "cataclysm:frosted_prison"
+					type: "structure"
+				}
+				{
+					id: "4A5336BF5BC623B9"
+					structure: "cataclysm:ancient_factory"
+					type: "structure"
+				}
+				{
+					id: "7305C1E60DDD3C39"
+					structure: "cataclysm:acropolis"
+					type: "structure"
+				}
+			]
+			x: 5.876644736842104d
+			y: 3.925d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "2D8F473E56644BD8"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "78452EADD63AF208"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "0D66E31315BDC186"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "618215E1EA12AB88"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					entity: "minecraft:enderman"
+					id: "56CA381A05F5A2C7"
+					type: "kill"
+					value: 96L
+				}
+			]
+			x: 1.3766447368421046d
+			y: 6.8999999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:shulker_shell"
+			}
+			id: "7C5F7E9C616F15E6"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "0DACF434B5773BC0"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "365DADF022C04CF8"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "7C9030818DDC3BDE"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					id: "7EAFCC392C013184"
+					structure: "minecraft:end_city"
+					type: "structure"
+				}
+				{
+					entity: "minecraft:shulker"
+					id: "49CA8199BCC6BC41"
+					type: "kill"
+					value: 24L
+				}
+			]
+			x: 2.8766447368421044d
+			y: 6.8999999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "cataclysm:ender_guardian_spawn_egg"
+			}
+			id: "3A174E65AC1E1456"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "74B0E86F0D707FE3"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "7327A701FD0CA55F"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "528CEFD949396728"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					id: "1474BA413571E8B7"
+					structure: "cataclysm:ruined_citadel"
+					type: "structure"
+				}
+				{
+					entity: "cataclysm:endermaptera"
+					id: "6407A6022820A24C"
+					type: "kill"
+					value: 16L
+				}
+			]
+			x: 4.376644736842104d
+			y: 6.8999999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:tropical_fish"
+			}
+			id: "6FB32768FDA3B0AF"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "28093A4253A469CC"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "0A2C195E1D9CBDA2"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "1940641BC749F329"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 12
+					id: "6382D6850BBBD3E3"
+					item: {
+						components: {
+							"minecraft:custom_data": {
+								stellarity.special_item: "ender_koi"
+							}
+						}
+						count: 1
+						id: "minecraft:tropical_fish"
+					}
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: 5.876644736842104d
+			y: 6.8999999999999995d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:popped_chorus_fruit"
+			}
+			id: "5CFAE0F478E74AE8"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "5FEE3515DCD99962"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "3CA2F57A3D173726"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "51F361EBD6041614"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 192
+					id: "4F8375E80C940509"
+					item: {
+						count: 1
+						id: "minecraft:popped_chorus_fruit"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8
+					id: "519AEBFBF41B322A"
+					item: {
+						count: 1
+						id: "cyclic:apple_chorus"
+					}
+					type: "item"
+				}
+			]
+			x: 1.3766447368421046d
+			y: 8.149999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "66E5961F3B81F193"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "398561E5D8F6EA33"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "4DA76CE5F3892FD3"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "72F63362FF9F4153"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 256
+					id: "32DC2F05B4DAB765"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8766447368421044d
+			y: 8.149999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:purpur_block"
+			}
+			id: "3DBCE1B69AF1DD55"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "296586270CB1293D"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "63A4AB191D20E3AE"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "68BB52152993DE07"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 1024
+					id: "76060ABDDAB0C4BC"
+					item: {
+						count: 1
+						id: "minecraft:purpur_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.376644736842104d
+			y: 8.149999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "l2complements:shulkerate_ingot"
+			}
+			id: "1943B26C951A16AF"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "40FB5AF677D1E0BF"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "3011FC9FA24AC4D8"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "4B5C7A4DAA1E13AA"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16
+					id: "56E228221EA09EC0"
+					item: {
+						count: 1
+						id: "l2complements:shulkerate_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 5.876644736842104d
+			y: 8.149999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "powah:crystal_nitro"
+			}
+			id: "4F010B7FBAA74291"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "5F9711687903077F"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "487A66DA5C783DA3"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "54807E2ECC6275ED"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64
+					id: "580D959323CA37DE"
+					item: {
+						count: 1
+						id: "powah:crystal_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 1.3766447368421046d
+			y: 9.399999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:dragon_breath"
+			}
+			id: "093E5387270BD552"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "1005A2505A6CF5FA"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "632219CBCAA5A278"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "151B0CE3FFD435D7"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 24
+					id: "2CDA523F1908283C"
+					item: {
+						count: 1
+						id: "minecraft:dragon_breath"
+					}
+					type: "item"
+				}
+			]
+			x: 2.8766447368421044d
+			y: 9.399999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:end_stone"
+			}
+			id: "035AED3101061DF4"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "38052AA4D24592CF"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "6DEE48D8172DB0D8"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "716F111A44B5C335"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					biome: "stellarity:the_hallow"
+					id: "0464ED3B17F105C8"
+					type: "biome"
+				}
+				{
+					biome: "stellarity:crystal_crags"
+					id: "6C62B21072B8A07F"
+					type: "biome"
+				}
+				{
+					biome: "stellarity:flesh_tundra"
+					id: "07AE6690FA4612F8"
+					type: "biome"
+				}
+				{
+					biome: "stellarity:frosted_valley"
+					id: "254BAD50E801A472"
+					type: "biome"
+				}
+				{
+					biome: "stellarity:prismarine_forest"
+					id: "00B06248E4AD0109"
+					type: "biome"
+				}
+				{
+					biome: "stellarity:warped_marsh"
+					id: "0C026B98A2DACBF7"
+					type: "biome"
+				}
+			]
+			x: 4.376644736842104d
+			y: 9.399999999999999d
+		}
+		{
+			can_repeat: true
+			dependencies: ["1565F70CAAE19607"]
+			hide_until_deps_complete: true
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "552EF6280DF9F1C0"
+			repeat_cooldown: 72000
+			rewards: [
+				{
+					id: "3E2B8061D050C1A4"
+					table_id: 4530366988231098235L
+					type: "choice"
+				}
+				{
+					id: "0E0EBCD23C79A327"
+					type: "xp"
+					xp: 600
+				}
+				{
+					icon: {
+						id: "argo:sceau_acte5_contrats"
+					}
+					id: "372FA2B0023FBA70"
+					type: "custom"
+				}
+			]
+			tasks: [
+				{
+					id: "3B97730DEE1DB361"
+					structure: "stellarity:village"
+					type: "structure"
+				}
+				{
+					id: "5F4FD8EFE7076BAE"
+					structure: "stellarity:chapel_of_light"
+					type: "structure"
+				}
+				{
+					id: "4ABF3695CDF4B78D"
+					structure: "stellarity:fishing_hut"
+					type: "structure"
+				}
+				{
+					id: "3FF7A7A2C91BBE9C"
+					structure: "stellarity:shipwreck/normal"
+					type: "structure"
+				}
+			]
+			x: 5.876644736842104d
+			y: 9.399999999999999d
+		}
+	]
+}

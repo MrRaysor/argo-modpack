@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.koboleton",
+    "color": "#D8B26A"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "cataclysm:koboleton"
+  },
+  "display": {
+    "scale": 0.4
+  },
+  "colors": {
+    "base": "#4A3A1E",
+    "accent": "#D8B26A"
+  }
+}

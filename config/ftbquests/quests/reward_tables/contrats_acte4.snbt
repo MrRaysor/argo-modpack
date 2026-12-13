@@ -1,0 +1,66 @@
+{
+	id: "50F1BF075D8FF871"
+	loot_size: 1
+	rewards: [
+		{
+			id: "54A2CCDA3274EB82"
+			item: {
+				count: 4
+				id: "eternal_starlight:soul_dew"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "483BF150CD0E3358"
+			item: {
+				count: 4
+				id: "eternal_starlight:deepsilver_ingot"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "47A25EBE38070ECC"
+			item: {
+				count: 1
+				id: "eternal_starlight:starlit_diamond"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "1F0B939E419EA98E"
+			item: {
+				count: 24
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "6B7B56C163698AD0"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/cerf_aurore"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "0FAB8A27052FDD60"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/koboleton"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

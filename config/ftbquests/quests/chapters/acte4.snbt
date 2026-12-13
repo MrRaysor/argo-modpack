@@ -48,11 +48,11 @@
 			dev: false
 			height: 7.875000000000001d
 			id: "0D4B99C09521903F"
-			image: "argo:textures/quetes/cadre_172x108.png"
+			image: "argo:textures/quetes/cadre_120x108.png"
 			order: -2
 			rotation: 0.0d
-			width: 12.541666666666668d
-			x: 16.724835526315786d
+			width: 8.749999999999998d
+			x: 15.026644736842101d
 			y: 3.8d
 		}
 		{
@@ -62,7 +62,7 @@
 			dev: false
 			height: 0.7000000000000001d
 			id: "724096E17824966E"
-			image: "argo:textures/quetes/bandeau_172x10.png"
+			image: "argo:textures/quetes/bandeau_120x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -70,8 +70,8 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 12.541666666666668d
-			x: 16.724835526315786d
+			width: 8.749999999999998d
+			x: 15.026644736842101d
 			y: 0.24999999999999983d
 		}
 		{
@@ -79,14 +79,14 @@
 			color: 8086217
 			corner: false
 			dev: false
-			height: 15.166666666666666d
+			height: 15.166666666666668d
 			id: "16EECB41512DDF18"
-			image: "argo:textures/quetes/cadre_172x208.png"
+			image: "argo:textures/quetes/cadre_112x208.png"
 			order: -2
 			rotation: 0.0d
-			width: 12.541666666666668d
-			x: 5.324999999999999d
-			y: 10.649999999999999d
+			width: 8.166666666666668d
+			x: 22.843583131066808d
+			y: 6.925000000000001d
 		}
 		{
 			alpha: 255
@@ -95,7 +95,7 @@
 			dev: false
 			height: 0.7000000000000001d
 			id: "7694EEC6C094928A"
-			image: "argo:textures/quetes/bandeau_172x10.png"
+			image: "argo:textures/quetes/bandeau_112x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -103,9 +103,9 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 12.541666666666668d
-			x: 5.324999999999999d
-			y: 3.9750000000000005d
+			width: 8.166666666666668d
+			x: 22.843583131066808d
+			y: 0.24999999999999983d
 		}
 		{
 			alpha: 255
@@ -118,8 +118,8 @@
 			order: -2
 			rotation: 0.0d
 			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 10.4d
+			x: 5.324999999999999d
+			y: 6.4d
 		}
 		{
 			alpha: 255
@@ -137,8 +137,8 @@
 			text_shadow: true
 			text_v_align: "middle"
 			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 7.9750000000000005d
+			x: 5.324999999999999d
+			y: 3.9750000000000005d
 		}
 		{
 			alpha: 255
@@ -147,12 +147,12 @@
 			dev: false
 			height: 2.3333333333333335d
 			id: "2D8F298E818F7065"
-			image: "argo:textures/quetes/cadre_172x32.png"
+			image: "argo:textures/quetes/cadre_120x32.png"
 			order: -2
 			rotation: 0.0d
-			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 14.625d
+			width: 8.749999999999998d
+			x: 15.026644736842101d
+			y: 9.149999999999999d
 		}
 		{
 			alpha: 255
@@ -161,7 +161,7 @@
 			dev: false
 			height: 0.7000000000000001d
 			id: "287934D2ACF590C8"
-			image: "argo:textures/quetes/bandeau_172x10.png"
+			image: "argo:textures/quetes/bandeau_120x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -169,23 +169,23 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 13.45d
+			width: 8.749999999999998d
+			x: 15.026644736842101d
+			y: 7.974999999999999d
 		}
 		{
 			alpha: 255
 			color: 8086217
 			corner: false
 			dev: false
-			height: 5.833333333333334d
-			id: "2CB5B3D61B9D095F"
-			image: "argo:textures/quetes/cadre_172x80.png"
+			height: 5.25d
+			id: "49CC03061FB87954"
+			image: "argo:textures/quetes/cadre_172x72.png"
 			order: -2
 			rotation: 0.0d
 			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 19.1d
+			x: 5.324999999999999d
+			y: 11.875d
 		}
 		{
 			alpha: 255
@@ -193,7 +193,7 @@
 			corner: false
 			dev: false
 			height: 0.7000000000000001d
-			id: "076B2CD452575E29"
+			id: "153CD13C720D2C34"
 			image: "argo:textures/quetes/bandeau_172x10.png"
 			order: -1
 			rotation: 0.0d
@@ -203,8 +203,41 @@
 			text_shadow: true
 			text_v_align: "middle"
 			width: 12.541666666666668d
-			x: 16.724835526315786d
-			y: 16.425d
+			x: 5.324999999999999d
+			y: 9.45d
+		}
+		{
+			alpha: 255
+			color: 8086217
+			corner: false
+			dev: false
+			height: 11.083333333333334d
+			id: "2FCD5BBF58C3D59D"
+			image: "argo:textures/quetes/cadre_120x152.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.749999999999998d
+			x: 15.026644736842101d
+			y: 15.875d
+		}
+		{
+			alpha: 255
+			color: 8086217
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "7E81E940F5790E3A"
+			image: "argo:textures/quetes/bandeau_120x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.749999999999998d
+			x: 15.026644736842101d
+			y: 10.95d
 		}
 	]
 	order_index: 4
@@ -416,7 +449,7 @@
 					type: "item"
 				}
 			]
-			x: 14.224835526315786d
+			x: 12.526644736842101d
 			y: 6.175000000000001d
 		}
 		{
@@ -461,7 +494,7 @@
 					value: 1L
 				}
 			]
-			x: 15.724835526315786d
+			x: 14.026644736842101d
 			y: 6.175000000000001d
 		}
 		{
@@ -496,7 +529,7 @@
 					type: "item"
 				}
 			]
-			x: 17.224835526315786d
+			x: 15.526644736842101d
 			y: 6.175000000000001d
 		}
 		{
@@ -520,7 +553,7 @@
 					type: "structure"
 				}
 			]
-			x: 14.224835526315786d
+			x: 12.526644736842101d
 			y: 2.5500000000000003d
 		}
 		{
@@ -565,7 +598,7 @@
 					value: 1L
 				}
 			]
-			x: 15.974835526315786d
+			x: 14.276644736842101d
 			y: 1.6750000000000003d
 		}
 		{
@@ -591,7 +624,7 @@
 					value: 1L
 				}
 			]
-			x: 15.974835526315786d
+			x: 14.276644736842101d
 			y: 3.1750000000000003d
 		}
 		{
@@ -622,7 +655,7 @@
 					type: "item"
 				}
 			]
-			x: 17.724835526315786d
+			x: 16.0266447368421d
 			y: 3.1750000000000003d
 		}
 		{
@@ -648,7 +681,7 @@
 					type: "advancement"
 				}
 			]
-			x: 19.224835526315786d
+			x: 17.5266447368421d
 			y: 3.1750000000000003d
 		}
 		{
@@ -672,7 +705,7 @@
 					type: "structure"
 				}
 			]
-			x: 14.224835526315786d
+			x: 12.526644736842101d
 			y: 3.8000000000000003d
 		}
 		{
@@ -717,7 +750,7 @@
 					value: 1L
 				}
 			]
-			x: 15.974835526315786d
+			x: 14.276644736842101d
 			y: 4.675000000000001d
 		}
 		{
@@ -740,8 +773,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.834706342617401d
-			y: 10.65d
+			x: 20.353289473684207d
+			y: 6.925d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -790,8 +823,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 5.4d
+			x: 22.843583131066804d
+			y: 1.6749999999999998d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -840,8 +873,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 7.15d
+			x: 22.843583131066804d
+			y: 3.425d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -890,8 +923,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 8.9d
+			x: 22.843583131066804d
+			y: 5.175d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -940,8 +973,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 10.65d
+			x: 22.843583131066804d
+			y: 6.925d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -990,8 +1023,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 12.4d
+			x: 22.843583131066804d
+			y: 8.675d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -1040,8 +1073,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 14.15d
+			x: 22.843583131066804d
+			y: 10.425d
 		}
 		{
 			dependencies: ["230B325164BA4CF9"]
@@ -1090,8 +1123,8 @@
 					value: 1L
 				}
 			]
-			x: 5.324999999999999d
-			y: 15.9d
+			x: 22.843583131066804d
+			y: 12.175d
 		}
 		{
 			dependencies: ["18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
@@ -1160,8 +1193,8 @@
 					value: 1L
 				}
 			]
-			x: 7.815293657382598d
-			y: 10.65d
+			x: 25.333876788449402d
+			y: 6.925d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1194,8 +1227,8 @@
 					type: "dimension"
 				}
 			]
-			x: 15.224835526315788d
-			y: 10.4d
+			x: 3.8249999999999993d
+			y: 6.4d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
@@ -1227,8 +1260,8 @@
 					type: "item"
 				}
 			]
-			x: 16.724835526315786d
-			y: 9.15d
+			x: 5.324999999999999d
+			y: 5.15d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
@@ -1260,8 +1293,8 @@
 					type: "item"
 				}
 			]
-			x: 16.724835526315786d
-			y: 10.4d
+			x: 5.324999999999999d
+			y: 6.4d
 		}
 		{
 			dependencies: ["6C54D99BB31CF72C"]
@@ -1293,8 +1326,8 @@
 					type: "dimension"
 				}
 			]
-			x: 16.724835526315786d
-			y: 11.65d
+			x: 5.324999999999999d
+			y: 7.65d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
@@ -1326,8 +1359,8 @@
 					type: "item"
 				}
 			]
-			x: 18.224835526315786d
-			y: 9.15d
+			x: 6.824999999999999d
+			y: 5.15d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
@@ -1359,8 +1392,8 @@
 					type: "item"
 				}
 			]
-			x: 18.224835526315786d
-			y: 10.4d
+			x: 6.824999999999999d
+			y: 6.4d
 		}
 		{
 			dependencies: ["3BC14B89152E71CD"]
@@ -1392,8 +1425,8 @@
 					type: "dimension"
 				}
 			]
-			x: 18.224835526315786d
-			y: 11.65d
+			x: 6.824999999999999d
+			y: 7.65d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1426,8 +1459,8 @@
 					type: "dimension"
 				}
 			]
-			x: 15.974835526315786d
-			y: 14.625d
+			x: 14.276644736842101d
+			y: 9.149999999999999d
 		}
 		{
 			dependencies: ["36FEBAC586A4C35B"]
@@ -1459,8 +1492,8 @@
 					type: "item"
 				}
 			]
-			x: 17.474835526315786d
-			y: 14.625d
+			x: 15.776644736842101d
+			y: 9.149999999999999d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1491,8 +1524,8 @@
 					type: "item"
 				}
 			]
-			x: 14.974835526315786d
-			y: 20.35d
+			x: 4.574999999999999d
+			y: 13.125d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1523,8 +1556,8 @@
 					type: "item"
 				}
 			]
-			x: 14.974835526315786d
-			y: 18.225d
+			x: 4.574999999999999d
+			y: 11.25d
 		}
 		{
 			dependencies: ["4C70FFA569F9B876"]
@@ -1546,8 +1579,8 @@
 					type: "item"
 				}
 			]
-			x: 16.474835526315786d
-			y: 17.6d
+			x: 6.074999999999999d
+			y: 10.625d
 		}
 		{
 			dependencies: ["4C70FFA569F9B876"]
@@ -1571,8 +1604,8 @@
 					type: "item"
 				}
 			]
-			x: 16.474835526315786d
-			y: 18.85d
+			x: 6.074999999999999d
+			y: 11.875d
 		}
 		{
 			dependencies: ["45F9B0BAD723D76E"]
@@ -1597,12 +1630,267 @@
 					type: "item"
 				}
 			]
-			x: 16.474835526315786d
-			y: 20.35d
+			x: 6.074999999999999d
+			y: 13.125d
+		}
+		{
+			dependencies: ["7F38E5DB58CA7458"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:netherite_essence"
+			}
+			id: "7CEB01F7D7709877"
+			rewards: [
+				{
+					id: "7D0585821BF4E117"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_recolte"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 260000
+					id: "49674782F6F3AB6C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:netherite_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 12.125d
+		}
+		{
+			dependencies: ["0C525C2628FB5C10"]
+			hide_dependency_lines: true
+			icon: {
+				id: "eternal_starlight:lunaris_cactus_fruit"
+			}
+			id: "62554884E3C21D55"
+			rewards: [
+				{
+					id: "0ABD1556B463843F"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_recolte"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 300000
+					id: "4FAF685BAC8326A7"
+					item: {
+						count: 1
+						id: "eternal_starlight:lunaris_cactus_fruit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 13.375d
+		}
+		{
+			dependencies: ["7CEB01F7D7709877", "62554884E3C21D55"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "argo:sceau_acte4_recolte"
+			}
+			id: "2F4971068BCFCBB2"
+			rewards: [
+				{
+					id: "6281AE524AAA0FDC"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "4966624043B571BA"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_recolte"
+					}
+					type: "item"
+				}
+			]
+			x: 14.026644736842103d
+			y: 12.75d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte4_energie"
+			}
+			id: "65D550717D7877F1"
+			rewards: [
+				{
+					id: "5A50BE3438F65611"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "62F4E7484D2D6338"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_energie"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 14.625d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte4_exploration"
+			}
+			id: "0917E18CBD49A57C"
+			rewards: [
+				{
+					id: "4827D5B2161E27BD"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "450864FD16F5EC0E"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_exploration"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 15.875d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte4_nuit"
+			}
+			id: "2C2F7E649C3C9AA3"
+			rewards: [
+				{
+					id: "4372623CB80108FE"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "75CC85508C55B69D"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_nuit"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 17.125d
+		}
+		{
+			dependencies: ["45F9B0BAD723D76E"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte4_contrats"
+			}
+			id: "2E06B8977184CCA0"
+			rewards: [
+				{
+					id: "032E20F139F47033"
+					type: "xp"
+					xp: 1500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:exploration 2"
+					id: "7276B650C54652FE"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7B217E2D5B05DC77"
+					item: {
+						count: 1
+						id: "argo:sceau_acte4_contrats"
+					}
+					type: "item"
+				}
+			]
+			x: 12.526644736842103d
+			y: 18.375d
+		}
+		{
+			dependencies: ["2F4971068BCFCBB2", "65D550717D7877F1", "0917E18CBD49A57C", "2C2F7E649C3C9AA3", "2E06B8977184CCA0"]
+			icon: {
+				id: "argo:sceau_acte4_recolte"
+			}
+			id: "265F87E16F51906A"
+			min_required_dependencies: 3
+			rewards: [
+				{
+					id: "2852C164A8DE72E8"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1BD554012EA2DAC7"
+					type: "checkmark"
+				}
+			]
+			x: 15.526644736842103d
+			y: 15.25d
 		}
 		{
 			dependencies: ["18373411BE8EC2A1", "00D7AE15D6225CA4", "626415F5D3693118", "6F9338975E3A6AD6", "561AA072CFB9C6D0", "6C67DBF6FC2830F9", "4F7C9405281B05FA"]
 			hide_dependency_lines: true
+			icon: {
+				id: "cataclysm:monstrous_horn"
+			}
+			id: "1B79B596A345AE9D"
+			min_required_dependencies: 4
+			rewards: [
+				{
+					id: "229B2BD88B6968AF"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "1F9360B7C0E6C460"
+					type: "checkmark"
+				}
+			]
+			x: 12.526644736842103d
+			y: 19.625d
+		}
+		{
+			dependencies: ["1B79B596A345AE9D", "265F87E16F51906A"]
 			icon: {
 				id: "argo:cle_acte4"
 			}
@@ -1714,8 +2002,8 @@
 					type: "item"
 				}
 			]
-			x: 18.224835526315786d
-			y: 20.35d
+			x: 17.2766447368421d
+			y: 15.875d
 		}
 	]
 }

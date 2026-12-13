@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.enderman",
+    "color": "#B565E0"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:enderman"
+  },
+  "display": {
+    "scale": 0.3
+  },
+  "colors": {
+    "base": "#1A0F24",
+    "accent": "#B565E0"
+  }
+}

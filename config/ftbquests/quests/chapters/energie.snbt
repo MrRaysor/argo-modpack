@@ -273,7 +273,7 @@
 			y: 9.95d
 		}
 	]
-	order_index: 15
+	order_index: 16
 	quest_links: [
 		{
 			id: "3D23312A66664FFC"
