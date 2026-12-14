@@ -4125,6 +4125,10 @@ file = "kubejs/server_scripts/portails.js"
 hash = "0c6b196f8259922aa1aacce731a24c1c6433cc01fcfe052fff6d395c331d619f"
 
 [[files]]
+file = "kubejs/server_scripts/powah_liaison.js"
+hash = "af8e3f095a31fea84213dbe7ecda647bfee6a049b534cb2a874ee9ec40490545"
+
+[[files]]
 file = "kubejs/server_scripts/protection.js"
 hash = "d477d136ab761c604b989129e5773e9d3d9a206f80f81b4bbd81dc3191e9be6c"
 
@@ -4166,7 +4170,7 @@ hash = "07a1b0274eaabef911861cca74d0584b1d9c107691b961cd8b3eacd4db46e287"
 
 [[files]]
 file = "kubejs/server_scripts/sceau_energie.js"
-hash = "1c83598c7f547da74a0644f0aec072d0f94b8c6a64f0857bb2b34b048d0afe3f"
+hash = "ef9de7cb273a4c526d06a6c2f9c71ec69c7f25934c6eb57b8fc2cbd0423bbd84"
 
 [[files]]
 file = "kubejs/server_scripts/sceau_exploration.js"
