@@ -3874,7 +3874,7 @@ hash = "a1b38884d2400b2f293b8ceab0743d858bfb879a70581b899533b14993357744"
 
 [[files]]
 file = "kubejs/server_scripts/boss_coups.js"
-hash = "0c6948e1f4aa22313ef5e5fd2a83434fab82dd68f59385a2f4b7a699904d37ce"
+hash = "f489be9121ec0fa4dd31d90944714fc8c1dc96d98136d72f39a901ad31c8824c"
 
 [[files]]
 file = "kubejs/server_scripts/boss_donnees.js"
@@ -4106,7 +4106,7 @@ hash = "0e2bd1e5bce5a04790d2ce8f877c4e14e45b0aa6a4671bf01df8a183b3b212fa"
 
 [[files]]
 file = "kubejs/server_scripts/nuit_horde.js"
-hash = "d9d4db1a858f0ef79ee9f3298b6a8b0d295a8556476b07a4c5640cafa50c8804"
+hash = "967a90a2bb8090c5b0711285b3e32b348d3d9700289cbf8c8697f675444b56bf"
 
 [[files]]
 file = "kubejs/server_scripts/oeuvre.js"

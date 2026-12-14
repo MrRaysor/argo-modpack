@@ -39,24 +39,40 @@ const ARGO_NUIT = {
   debut: 13000,          // heure du jour posée au son du cor (tombée de la nuit)
   duree: 10000,          // jusqu'à l'aube (heure 23000) : 8 min 20 s, la nuit du jeu de base
   intervalle: 600,       // ticks entre deux vagues (réglage du mod)
-  vagueDebut: 8,         // créatures de la première vague, avant la réduction du mod à plusieurs joueurs
-  vagueHaut: 16,         // créatures de l'avant-dernière vague
+  vagueDebut: 16,        // créatures de la première vague, avant la réduction du mod à plusieurs joueurs (8 avant le 2026-12-14)
+  vagueHaut: 32,         // créatures de l'avant-dernière vague (16 avant le 2026-12-14)
   derniere: 14,          // numéro de la dernière vague (à 7 min), immense : FINALE fois vagueDebut, plus un champion
   finale: 3,
   champion: 10,          // un champion tué compte pour autant de créatures
   porteeChemin: 90,     // portée de suivi ajoutée (celle du mod : +75) : un chemin plus long que la portée est refusé
   noeuds: 16,            // budget de la recherche de chemin multiplié (fixé à la création : portée de base x 16 noeuds)
-  plafond: 40,           // créatures de la nuit en vie à moins de 160 blocs d'un participant, au plus, avant une vague
-  vieChampion: 3         // vie du champion : multipliée par 1 + ce nombre
+  // Créatures de la nuit en vie à moins de 160 blocs d'un participant, au plus, avant une vague : plafond, plus plafondAutre par
+  // autre participant à moins de 160 blocs (avant le 2026-12-14 : 40 pour toute l'équipe groupée ; TPS, docs/etudes/hordes.md)
+  plafond: 50,
+  plafondAutre: 25,
+  vieChampion: 3,        // vie du champion : multipliée par 1 + ce nombre
+  vieMax: 2,             // vie d'une créature de la nuit (hors champion) : au plus vieMax fois la vie plancher de l'acte
+  sbires: 8              // sbires (créatures invoquées par celles de la nuit) en vie à 32 blocs, au plus
 }
-// Par acte : quota d'un participant présent toute la nuit, expérience de la victoire, champion de la dernière vague
+// Par acte : quota d'un participant présent toute la nuit, expérience de la victoire, champion de la dernière vague, niveau de
+// L2Hostility imposé aux créatures de la nuit et vie plancher (demande de l'hôte du 2026-12-14 : horde « bien trop faible et trop
+// peu nombreuse »). Règles, contrôlées par scripts/hordes.py :
+// - niveau : celui des royaumes de l'acte (Nether 15, III 20, IV 30, End 40, planètes 50 ; docs/ETAT.md), pas celui du monde normal ;
+// - vie : 3 s de combat du joueur type de l'acte (dégâts des portails : 70 % du plafond de l'acte x 1,25, scripts/portails.py),
+//   au plus VIE_MAX fois ce plancher (banc du 2026-12-14 : à l'acte V, Basilisk et Megalith à 930 s'entassaient, 8 tuées en 100 s) ;
+// - quota : 55 % de la nuit en combat, au temps moyen par créature de la table (vie, niveau, dureté mesurée des portails).
 const ARGO_NUIT_ACTES = {
-  2: { quota: 60, xp: 600, champion: 'eternalnether:wither_skeleton_knight' },
-  3: { quota: 60, xp: 1000, champion: 'iceandfire:dread_knight' },
-  4: { quota: 60, xp: 1600, champion: 'cataclysm:aptrgangr' },
-  5: { quota: 60, xp: 2400, champion: 'divinerpg:megalith' },
-  6: { quota: 60, xp: 3200, champion: 'ad_astra:star_crawler' }
+  2: { quota: 135, xp: 600, champion: 'eternalnether:wither_skeleton_knight', niveau: 15, vie: 75 },
+  3: { quota: 60, xp: 1000, champion: 'iceandfire:dread_knight', niveau: 20, vie: 98 },
+  4: { quota: 90, xp: 1600, champion: 'cataclysm:aptrgangr', niveau: 30, vie: 154 },
+  5: { quota: 75, xp: 2400, champion: 'divinerpg:megalith', niveau: 40, vie: 184 },
+  6: { quota: 75, xp: 3200, champion: 'ad_astra:star_crawler', niveau: 50, vie: 221 }
 }
+// Traits de L2Hostility retirés aux créatures de la nuit : ceux que les portails refusent (portails.py), plus ceux qui créent des
+// créatures hors de la nuit (ni comptées ni retirées à l'aube)
+const ARGO_NUIT_TRAITS_EXCLUS = ['l2hostility:moonwalk', 'l2hostility:gravity', 'l2hostility:invisible', 'l2hostility:arena',
+  'l2hostility:dispell', 'l2hostility:split', 'l2hostility:master']
+const ArgoNuitL2H = Java.loadClass('dev.xkmc.l2hostility.init.registrate.LHMiscs')
 const ARGO_NUIT_MONDE = 'minecraft:overworld'
 const ARGO_NUIT_BARRE = 'argo:nuit_de_horde'
 let argoNuitEtat = null      // copie de serveur.persistentData « argo_nuit » (JSON), null hors d'une nuit
@@ -382,7 +398,12 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSta
     // tue garde des vagues entières, une équipe qui laisse s'entasser n'en reçoit pas plus
     let vivantes = joueur.serverLevel().getEntitiesOfClass(ArgoNuitMob, joueur.getBoundingBox().inflate(160)).stream()
       .filter(e => e.isAlive() && e.persistentData.contains('argo_nuit')).count()
-    compte = Math.min(compte, ARGO_NUIT.plafond - Number(vivantes))
+    let proches = 0
+    joueur.server.players.forEach(p => {
+      if (String(p.uuid) !== String(joueur.uuid) &&argoNuitDansLeMonde(p) && argoNuitParticipant(etat, String(p.uuid))
+        && joueur.distanceToSqr(p.getX(), p.getY(), p.getZ()) <= 160 * 160) proches++
+    })
+    compte = Math.min(compte, ARGO_NUIT.plafond + ARGO_NUIT.plafondAutre * proches - Number(vivantes))
     if (n === ARGO_NUIT.derniere) {
       joueur.persistentData.putBoolean('argo_nuit_champion', true)
       joueur.server.scheduleInTicks(40, () => {
@@ -413,13 +434,14 @@ const argoNuitChampion = (joueur, x, y, z) => {
   champion.setCustomName(argoNuitTexte('argo.nuit.champion'))
   champion.setCustomNameVisible(true)
   champion.setPersistenceRequired()
+  joueur.serverLevel().addFreshEntity(champion)
+  argoNuitRenforcer(champion, etat.acte)
   let vie = champion.getAttribute(ArgoNuitAttributs.MAX_HEALTH)
   if (vie) {
     vie.addPermanentModifier(new ArgoNuitModif(ArgoNuitId.parse('argo:nuit_champion'), ARGO_NUIT.vieChampion,
       ArgoNuitOperation.ADD_MULTIPLIED_TOTAL))
     champion.setHealth(champion.getMaxHealth())
   }
-  joueur.serverLevel().addFreshEntity(champion)
   argoNuitTraque(champion)
   // Lueur toute la nuit (setGlowingTag est invisible pour KubeJS)
   champion.addEffect(new ArgoNuitEffet(ArgoNuitEffets.GLOWING, ARGO_NUIT.duree, 0, false, false))
@@ -447,7 +469,34 @@ const argoNuitTraque = creature => {
     ArgoNuitId.parse('argo:nuit_traque'), ARGO_NUIT.porteeChemin, ArgoNuitOperation.ADD_VALUE))
 }
 
-// Créature de la nuit : marquée ; à la dernière vague, la première est accompagnée du champion de l'acte
+// Niveau de L2Hostility de l'acte (au lieu de celui du monde normal, où la nuit se joue), traits exclus retirés, vie plancher de
+// l'acte, filet des élites (étiquette lue par boss_coups.js : au plus ~1/6 de la vie du joueur type par coup). Même méthode que
+// portails.js : modificateurs de L2Hostility retirés (argoBLRetirer, boss_l2hostility.js), puis reinit au niveau voulu (la
+// difficulté propre au joueur le plus proche s'y ajoute, comme partout).
+const argoNuitRenforcer = (creature, acte) => {
+  let regle = ARGO_NUIT_ACTES[acte]
+  if (!creature.isAlive() || !regle) return
+  creature.addTag('argo_nuit_vague')
+  let cap = ArgoNuitL2H.MOB.type().getOrCreate(creature)
+  if (cap.isInitialized() && typeof argoBLRetirer === 'function') argoBLRetirer(creature)
+  cap.reinit(creature, regle.niveau, false)
+  let traits = cap.traits.keySet().toArray()
+  for (let i = 0; i < traits.length; i++) {
+    if (ARGO_NUIT_TRAITS_EXCLUS.indexOf(String(traits[i])) >= 0) cap.removeTrait(traits[i])
+  }
+  cap.syncToClient(creature)
+  let vie = creature.getAttribute(ArgoNuitAttributs.MAX_HEALTH)
+  let id = ArgoNuitId.parse('argo:nuit_vie')
+  let cible = Math.min(Math.max(Number(creature.getMaxHealth()), regle.vie), regle.vie * ARGO_NUIT.vieMax)
+  if (vie && !vie.hasModifier(id) && Math.abs(cible - Number(creature.getMaxHealth())) > 0.5) {
+    vie.addPermanentModifier(new ArgoNuitModif(id, cible / Number(creature.getMaxHealth()) - 1,
+      ArgoNuitOperation.ADD_MULTIPLIED_TOTAL))
+  }
+  creature.setHealth(creature.getMaxHealth())
+}
+
+// Créature de la nuit : marquée, renforcée au tick suivant (dans le monde, à sa place) ; à la dernière vague, la première est
+// accompagnée du champion de l'acte
 NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpawnEntityEvent'), event => {
   try {
     let joueur = event.getPlayer()
@@ -456,6 +505,14 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpa
     let creature = event.getEntity()
     creature.persistentData.putString('argo_nuit', etat.id)
     argoNuitTraque(creature)
+    let acte = etat.acte
+    joueur.server.scheduleInTicks(1, () => {
+      try {
+        argoNuitRenforcer(creature, acte)
+      } catch (err) {
+        console.error('nuit de horde (renfort) : ' + err)
+      }
+    })
     // Position de la créature lue au tick suivant (encore 0 0 0 pendant l'événement, vu au banc)
     if (joueur.persistentData.getBoolean('argo_nuit_champion')) joueur.server.scheduleInTicks(1, () => {
       try {
@@ -466,6 +523,93 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeSpa
     })
   } catch (err) {
     console.error('nuit de horde (apparition) : ' + err)
+  }
+})
+
+// Créature de la nuit transformée (Pygro Brute d'Ad Astra en zombified pygro dans le monde normal, banc du 2026-12-14 ; zombie
+// noyé...) : la nouvelle garde la nuit (compte, retrait à l'aube, traque, renfort), sinon elle sortait du jeu de la nuit
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingConversionEvent$Post'), event => {
+  try {
+    let avant = event.getEntity()
+    let id = String(avant.persistentData.getString('argo_nuit'))
+    if (!id) return
+    let etat = argoNuitLire(avant.server)
+    if (!etat || etat.id !== id) return
+    let apres = event.getOutcome()
+    apres.persistentData.putString('argo_nuit', id)
+    apres.persistentData.putBoolean('argo_horde', true)
+    if (avant.persistentData.getBoolean('argo_nuit_champion')) apres.persistentData.putBoolean('argo_nuit_champion', true)
+    argoNuitTraque(apres)
+    argoNuitRenforcer(apres, etat.acte)
+  } catch (err) {
+    console.error('nuit de horde (transformation) : ' + err)
+  }
+})
+
+// Créature née d'une créature de la nuit (banc du 2026-12-14 : sbires de la Dread Lich, qui portent l'identifiant de leur maître ;
+// tangled_skull d'Eternal Starlight ; sans filet, coups jusqu'à 30 % de la vie, jamais retirés à l'aube) : sbire de la nuit. Pendant
+// une nuit, toute créature hostile qui apparaît dans le monde normal à 3 blocs au plus d'une créature de la nuit (vivante ou
+// mourante), ou dont le maître en est une. Lue au tick suivant (maître et position posés autour de l'apparition). Filet des
+// élites, traque, retrait à l'aube ; ni renfort ni compte (banc du 2026-12-14, acte III : sbires renforcés, 8,8 PV/s reçus au
+// lieu de 2,5, et une Lich devenait une source de quota sans fin).
+const ArgoNuitEnnemi = Java.loadClass('net.minecraft.world.entity.monster.Enemy')
+const argoNuitParent = (e, id) => {
+  try {
+    let m = e.getCommander ? e.getCommander() : null
+    if (m && String(m.persistentData.getString('argo_nuit')) === id) return true
+  } catch (err) { /* sans maître lisible */ }
+  return e.level.getEntitiesOfClass(ArgoNuitMob, e.getBoundingBox().inflate(3)).stream()
+    .anyMatch(x => x !== e && String(x.persistentData.getString('argo_nuit')) === id)
+}
+EntityEvents.spawned(event => {
+  try {
+    let e = event.entity
+    if (!e || e.isPlayer() || !(e instanceof ArgoNuitEnnemi) || String(e.level.dimension) !== ARGO_NUIT_MONDE) return
+    let etat = argoNuitLire(event.server)
+    if (!etat || e.persistentData.contains('argo_nuit')) return
+    let id = etat.id
+    // Transformation sans l'événement de NeoForge (Pygro Brute d'Ad Astra : convertTo puis retrait ; banc du 2026-12-14) :
+    // l'ancienne créature est encore là, à la même place, quand la nouvelle entre dans le monde
+    let ancienne = e.level.getEntitiesOfClass(ArgoNuitMob, e.getBoundingBox().inflate(0.3)).stream()
+      .filter(x => String(x.persistentData.getString('argo_nuit')) === id && String(x.type) !== String(e.type)).findFirst()
+    if (ancienne.isPresent()) {
+      let a = ancienne.get()
+      e.persistentData.putString('argo_nuit', id)
+      e.persistentData.putBoolean('argo_horde', true)
+      if (a.persistentData.getBoolean('argo_nuit_champion')) e.persistentData.putBoolean('argo_nuit_champion', true)
+      if (a.persistentData.getBoolean('argo_nuit_sbire')) e.persistentData.putBoolean('argo_nuit_sbire', true)
+      event.server.scheduleInTicks(1, () => {
+        try {
+          argoNuitTraque(e)
+          if (e.persistentData.getBoolean('argo_nuit_sbire')) e.addTag('argo_nuit_vague')
+          else argoNuitRenforcer(e, etat.acte)
+        } catch (err) {
+          console.error('nuit de horde (transformation) : ' + err)
+        }
+      })
+      return
+    }
+    event.server.scheduleInTicks(1, () => {
+      try {
+        if (!e.isAlive() || e.persistentData.contains('argo_nuit') || !argoNuitParent(e, id)) return
+        // Au plus ARGO_NUIT.sbires sbires en vie à 32 blocs (banc, acte III : la Lich portait les coups reçus à 18 % de la vie par
+        // seconde, plus qu'aux actes IV et V) ; les suivants sont retirés
+        let sbires = e.level.getEntitiesOfClass(ArgoNuitMob, e.getBoundingBox().inflate(32)).stream()
+          .filter(x => x.isAlive() && x.persistentData.getBoolean('argo_nuit_sbire')).count()
+        if (Number(sbires) >= ARGO_NUIT.sbires) {
+          e.discard()
+          return
+        }
+        e.persistentData.putString('argo_nuit', id)
+        e.persistentData.putBoolean('argo_nuit_sbire', true)
+        e.addTag('argo_nuit_vague')
+        argoNuitTraque(e)
+      } catch (err) {
+        console.error('nuit de horde (invocation) : ' + err)
+      }
+    })
+  } catch (err) {
+    console.error('nuit de horde (invocation) : ' + err)
   }
 })
 
@@ -481,6 +625,7 @@ EntityEvents.death(event => {
     if (!victime || victime.isPlayer()) return
     let etat = argoNuitLire(event.server)
     if (!etat || String(victime.persistentData.getString('argo_nuit')) !== etat.id) return
+    if (victime.persistentData.getBoolean('argo_nuit_sbire')) return
     let type = String(event.source.getType())
     let auteur = event.source.actual
     let tiers = 0

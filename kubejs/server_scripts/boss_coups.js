@@ -166,9 +166,10 @@ const argoBCBoss = (joueur, source) => {
 
 // Créature d'élite (hostile, sans maître, hors boss, 100 de vie de base ou #argo:elites) ; jugée une fois par type.
 // Toute créature d'une vague de portail aussi (étiquette argo_portail_vague, posée par portails.js ; 2026-12-12, banc : koboleton à
-// 63 % de la vie du joueur type de l'acte IV, squelette lonestar à 35 %) : jugée à part, pas par son type.
+// 63 % de la vie du joueur type de l'acte IV, squelette lonestar à 35 %) : jugée à part, pas par son type. Créature d'une nuit de
+// horde de même (étiquette argo_nuit_vague, nuit_horde.js : niveau de L2Hostility des royaumes de l'acte, 2026-12-14).
 const argoBCEstElite = e => {
-  if (e.tags && e.tags.contains('argo_portail_vague')) return true
+  if (e.tags && (e.tags.contains('argo_portail_vague') || e.tags.contains('argo_nuit_vague'))) return true
   let id = String(e.type)
   if (id in argoBCElites) return argoBCElites[id]
   let oui = false
