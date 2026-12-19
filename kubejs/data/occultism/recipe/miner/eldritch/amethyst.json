@@ -1,0 +1,14 @@
+{
+  "type": "occultism:miner",
+  "ingredient": {
+    "tag": "occultism:miners/eldritch"
+  },
+  "result": {
+    "type": "occultism:weighted_item",
+    "stack": {
+      "count": 9,
+      "id": "minecraft:amethyst_shard"
+    },
+    "weight": 90
+  }
+}

@@ -22,6 +22,9 @@
 //   - Charm of the Void et Ultimate Charm (Cyclic : téléportation au sommet du monde 40 blocs sous son bas) : mis de côté
 //     dès 20 blocs sous le bas du monde pendant la recharge, rendus en remontant ou à la mort (décision du 2026-12-09) ;
 //     un joueur remonté d'un coup du vide avec l'un d'eux a été sauvé.
+//   - familier gardien d'Occultism (annule la mort : 1 de vie, Regeneration II 10 s, Absorption II, un membre perdu ; porté
+//     dans l'anneau des familiers ou à côté) : désactivé dans les réglages de familiers du joueur le temps du coup mortel
+//     (FamiliarSettingsData, que lit son gestionnaire), réactivé au tick suivant (chantier F, 2026-12-17).
 // Exceptés : Hardcore Revival (mise à terre, relevé par un coéquipier : règle de coopération du pack) ; Voodoo Poppet
 // (retiré de tout inventaire par tombstone_allege.js).
 // Détection : un joueur tombé à 0 de vie (ou dont le coup mortel a été annulé par le Slime ou la prière) et vivant à la
@@ -131,8 +134,8 @@ const argoSVRefuse = joueur => argoSVReste(joueur) > 0 || (argoSVCombat[String(j
 
 const argoSVMotif = joueur => {
   let reste = argoSVReste(joueur)
-  return reste > 0 ? 'Sauvetages en recharge (encore ' + Math.max(1, Math.ceil(reste / 1200)) + ' min)'
-    : 'Un seul sauvetage par combat de boss'
+  return reste > 0 ? Text.translatable('argo.msg.sauvetage.recharge', String(Math.max(1, Math.ceil(reste / 1200))))
+    : Text.translatable('argo.msg.sauvetage.un_par_combat')
 }
 
 // Effacement (essai de banc, commande d'opérateur)
@@ -167,7 +170,7 @@ const argoSVNoter = (joueur, origine) => {
   argoSVAppliquerRecharges(joueur)
   argoSVDissiper(joueur)
   if (typeof argoSCIgnorer === 'function') argoSCIgnorer(joueur)
-  joueur.tell(Text.gold('Sauvé de la mort : plus aucun sauvetage pendant 10 minutes.'))
+  joueur.tell(Text.translatable('argo.msg.sauvetage.sauve').gold())
   console.info('sauvetages : ' + joueur.username + ' sauvé (' + origine + ')')
 }
 
@@ -333,7 +336,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     let j = event.getEntity()
     if (!j.isPlayer() || !argoSVRefuse(j)) return
     event.setCanceled(true)
-    j.tell(Text.red(argoSVMotif(j) + ' : le totem reste sans effet.'))
+    j.tell(Text.translatable('argo.msg.sauvetage.totem', argoSVMotif(j)).red())
   } catch (err) {
     console.error('sauvetages (totem) : ' + err)
   }
@@ -386,7 +389,7 @@ NativeEvents.onEvent(ArgoSVPriorite.HIGHEST, ArgoSVAvant, event => {
       ArgoSVProtection.setActive(j, false)
       argoSVLevier(j, 'protection')
       argoSVPrevoirDefaire(j)
-      j.tell(Text.red(argoSVMotif(j) + ' : la prière de protection reste sans effet.'))
+      j.tell(Text.translatable('argo.msg.sauvetage.priere', argoSVMotif(j)).red())
     } else {
       argoSVProtPrete[String(j.uuid)] = true
     }
@@ -416,11 +419,12 @@ NativeEvents.onEvent(ArgoSVPriorite.LOWEST, ArgoSVApres, event => {
     let refuse = argoSVRefuse(j)
     argoSVLetal[cle] = { refuse: refuse }
     if (refuse || argoSVEnCombat(j)) argoSVMahouSuspendre(j)
+    if (refuse) argoSVGardienSuspendre(j)
     if (refuse) {
       argoSVAppliquerRecharges(j)
       argoSVDissiper(j)
       if (argoSVMettreDeCote(j, ARGO_SV_DE_COTE_MORT) > 0) {
-        j.tell(Text.red(argoSVMotif(j) + ' : les objets de sauvetage restent sans effet.'))
+        j.tell(Text.translatable('argo.msg.sauvetage.objets', argoSVMotif(j)).red())
         argoSVPrevoirDefaire(j)
       }
     }
@@ -428,6 +432,45 @@ NativeEvents.onEvent(ArgoSVPriorite.LOWEST, ArgoSVApres, event => {
     console.error('sauvetages (coup mortel) : ' + err)
   }
 })
+
+// Familier gardien d'Occultism : désactivé le temps du coup mortel pendant la recharge, réactivé au tick suivant ; noté dans les
+// données du serveur jusque-là, pour être rendu à la reconnexion si le joueur part dans le tick même (réglage enregistré éteint)
+const ARGO_SV_GARDIEN = 'argo_gardien_suspendu_'
+let ArgoSVOccDonnees = null
+let ArgoSVOccEntites = null
+try {
+  ArgoSVOccDonnees = Java.loadClass('com.klikli_dev.occultism.registry.OccultismDataStorage')
+  ArgoSVOccEntites = Java.loadClass('com.klikli_dev.occultism.registry.OccultismEntities')
+} catch (err) { /* Occultism absent */ }
+const argoSVGardienSuspendre = joueur => {
+  if (!ArgoSVOccDonnees) return
+  let reglages = joueur.getData(ArgoSVOccDonnees.FAMILIAR_SETTINGS.get())
+  let gardien = ArgoSVOccEntites.GUARDIAN_FAMILIAR.get()
+  if (!reglages || !reglages.isFamiliarEnabled(gardien)) return
+  let serveur = joueur.server
+  let cle = String(joueur.uuid)
+  serveur.persistentData.putBoolean(ARGO_SV_GARDIEN + cle, true)
+  reglages.setFamiliarEnabled(gardien, false)
+  joueur.tell(Text.translatable('argo.msg.sauvetage.gardien', argoSVMotif(joueur)).red())
+  serveur.scheduleInTicks(1, () => {
+    try {
+      let present = false
+      serveur.players.forEach(x => { if (String(x.uuid) === cle) present = true })
+      if (!present) return   // déconnecté : rendu à sa reconnexion
+      reglages.setFamiliarEnabled(gardien, true)
+      serveur.persistentData.remove(ARGO_SV_GARDIEN + cle)
+    } catch (err) {
+      console.error('sauvetages (gardien rendu) : ' + err)
+    }
+  })
+}
+
+const argoSVGardienRendre = joueur => {
+  let cle = ARGO_SV_GARDIEN + String(joueur.uuid)
+  if (!ArgoSVOccDonnees || !joueur.server.persistentData.getBoolean(cle)) return
+  joueur.getData(ArgoSVOccDonnees.FAMILIAR_SETTINGS.get()).setFamiliarEnabled(ArgoSVOccEntites.GUARDIAN_FAMILIAR.get(), true)
+  joueur.server.persistentData.remove(cle)
+}
 
 // Collection de morts de Mahou Tsukai : usages mis à zéro le temps du coup mortel (rendus par argoSVDefaire)
 const argoSVMahouSuspendre = joueur => {
@@ -442,8 +485,8 @@ const argoSVMahouSuspendre = joueur => {
   l.mahou = (l.mahou || 0) + usages
   argoSVLeviers[cle] = l
   argoSVPrevoirDefaire(joueur)
-  joueur.tell(Text.red((argoSVEnCombat(joueur) && !(argoSVReste(joueur) > 0) ? 'Face à un boss'
-    : argoSVMotif(joueur)) + ' : la collection de morts reste sans effet.'))
+  joueur.tell(Text.translatable('argo.msg.sauvetage.collection', argoSVEnCombat(joueur) && !(argoSVReste(joueur) > 0)
+    ? Text.translatable('argo.msg.sauvetage.face_boss') : argoSVMotif(joueur)).red())
 }
 
 // Issue d'un coup mortel survécu : sauvetage noté, ou fuite écrite au journal s'il devait être refusé
@@ -482,7 +525,7 @@ NativeEvents.onEvent(ArgoSVPriorite.HIGHEST, ArgoSVMort, event => {
         console.error('sauvetages (levier ' + nom + ') : ' + err)
       }
     }
-    levier('objets de sauvetage', () => argoSVMettreDeCote(j, ARGO_SV_DE_COTE_MORT) > 0)
+    levier('objets', () => argoSVMettreDeCote(j, ARGO_SV_DE_COTE_MORT) > 0)
     levier('Undying', () => {
       if (!argoSVArsBasculer(j, false)) return false
       argoSVLevier(j, 'ars')
@@ -515,8 +558,10 @@ NativeEvents.onEvent(ArgoSVPriorite.HIGHEST, ArgoSVMort, event => {
       return true
     })
     if (quoi.length > 0) {
-      j.tell(Text.red(argoSVMotif(j) + ' : ' + quoi.join(', ') + ' sans effet.'
-        + (quoi.indexOf('Soulstone') >= 0 ? ' Une Soulstone revenue éteinte (tombe) se rallume d\'un clic droit.' : '')))
+      let leviers = Text.of('')
+      quoi.forEach((q, i) => leviers.append((i ? ', ' : '')).append(q === 'objets' ? Text.translatable('argo.msg.sauvetage.levier_objets') : Text.of(q)))
+      j.tell(Text.translatable(quoi.indexOf('Soulstone') >= 0 ? 'argo.msg.sauvetage.leviers_soulstone' : 'argo.msg.sauvetage.leviers',
+        argoSVMotif(j), leviers).red())
       argoSVPrevoirDefaire(j)
     }
   } catch (err) {
@@ -555,7 +600,7 @@ const argoSVSurveillerVide = joueur => {
     if (!c) c = argoSVChute[cle] = { y: y, mis: false }
     if (!c.mis && argoSVRefuse(joueur) && argoSVMettreDeCote(joueur, ARGO_SV_VIDE) > 0) {
       c.mis = true
-      joueur.tell(Text.red(argoSVMotif(joueur) + ' : charme du vide sans effet.'))
+      joueur.tell(Text.translatable('argo.msg.sauvetage.charme_vide', argoSVMotif(joueur)).red())
     }
     c.y = y
     return
@@ -598,7 +643,7 @@ ServerEvents.tick(event => {
       if (argoSVCombat[cle] && !argoSVEnCombat(p)) delete argoSVCombat[cle]
       if (argoSVReste(p) <= 0) return
       argoSVAppliquerRecharges(p)
-      if (argoSVDissiper(p)) p.setStatusMessage(Text.gold(argoSVMotif(p) + ' : la collection de morts se dissipe.'))
+      if (argoSVDissiper(p)) p.setStatusMessage(Text.translatable('argo.msg.sauvetage.collection_dissipee', argoSVMotif(p)).gold())
     })
   } catch (err) {
     console.error('sauvetages (tick) : ' + err)
@@ -609,6 +654,7 @@ ServerEvents.tick(event => {
 PlayerEvents.loggedIn(event => {
   try {
     if (argoSVCaches[String(event.player.uuid)]) argoSVDefaire(event.player, true)
+    argoSVGardienRendre(event.player)
   } catch (err) {
     console.error('sauvetages (reconnexion) : ' + err)
   }

@@ -268,7 +268,7 @@
 		{
 			dependencies: ["79D8B7D1D2BABAFC"]
 			icon: {
-				id: "minecolonies:blockhuttownhall"
+				id: "minecolonies:supplychestdeployer"
 			}
 			id: "394DC8F0E594A2D3"
 			rewards: [
@@ -372,7 +372,7 @@
 		{
 			dependencies: ["24DBDF5602B0BA67"]
 			icon: {
-				id: "minecolonies:blockhutbuilder"
+				id: "minecolonies:build_goggles"
 			}
 			id: "1894BE1345EF1E19"
 			rewards: [
@@ -571,7 +571,7 @@
 		{
 			dependencies: ["4D1D2EE1F1789D25"]
 			icon: {
-				id: "minecolonies:blockhutcitizen"
+				id: "minecraft:white_bed"
 			}
 			id: "7BCB19912AA23823"
 			rewards: [
@@ -1176,7 +1176,7 @@
 		{
 			dependencies: ["06EAC16F9E8C6034"]
 			icon: {
-				id: "minecolonies:blockhutmysticalsite"
+				id: "minecraft:spyglass"
 			}
 			id: "750295B04CB1B195"
 			optional: true
@@ -1385,7 +1385,7 @@
 		{
 			dependencies: ["68597A05BD54B52A"]
 			icon: {
-				id: "minecolonies:chiefsword"
+				id: "minecolonies:scepterguard"
 			}
 			id: "57023FD8EC35EC21"
 			optional: true

@@ -1,0 +1,665 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "arsenal"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "spartan_weaponry_unofficial:iron_halberd"
+	}
+	id: "02F44573AFCB1797"
+	images: [
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 5.25d
+			id: "7531A90A54A84515"
+			image: "argo:textures/quetes/cadre_124x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 2.675d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "1C31605AC5F53122"
+			image: "argo:textures/quetes/bandeau_124x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "3A3E472F300D99C4"
+			image: "argo:textures/quetes/cadre_84x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.125d
+			x: 10.99671052631579d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "3B50FAAF027A87CB"
+			image: "argo:textures/quetes/bandeau_84x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.125d
+			x: 10.99671052631579d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "37EBA6E7767DA19D"
+			image: "argo:textures/quetes/cadre_84x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 6.125d
+			x: 10.99671052631579d
+			y: 6.2749999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "25FDAC703A07AB96"
+			image: "argo:textures/quetes/bandeau_84x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 6.125d
+			x: 10.99671052631579d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 2.3333333333333335d
+			id: "0A87B5B5E702C565"
+			image: "argo:textures/quetes/cadre_124x32.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 6.8999999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "641ADD658849ACE4"
+			image: "argo:textures/quetes/bandeau_124x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 5.725d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 2.3333333333333335d
+			id: "6074CA842ECCE41F"
+			image: "argo:textures/quetes/cadre_124x32.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 9.875d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "7239156E1995F9C3"
+			image: "argo:textures/quetes/bandeau_124x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 9.041666666666668d
+			x: 3.828125d
+			y: 8.7d
+		}
+	]
+	order_index: 32
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "spartan_weaponry_unofficial:handle"
+			}
+			id: "56FF3369C6F4209B"
+			rewards: [
+				{
+					id: "07BC6B9CA04CCAC5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3357C493AD64D29E"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:handle"
+					}
+					type: "item"
+				}
+				{
+					id: "4FCC041B0672BB8D"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:pole"
+					}
+					type: "item"
+				}
+			]
+			x: 3.078124999999999d
+			y: 2.6750000000000003d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			icon: {
+				id: "spartan_weaponry_unofficial:iron_katana"
+			}
+			id: "3C184B7595CBA26A"
+			rewards: [
+				{
+					id: "56F9AA2C128BF6F2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "519CF161B238C114"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_dagger"
+					}
+					type: "item"
+				}
+				{
+					id: "0AE409BFA9F122E0"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_longsword"
+					}
+					type: "item"
+				}
+				{
+					id: "5A33E38F4E30D6AB"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_katana"
+					}
+					type: "item"
+				}
+			]
+			x: 4.578124999999999d
+			y: 1.4250000000000003d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			icon: {
+				id: "spartan_weaponry_unofficial:iron_pike"
+			}
+			id: "12A3DDA66CF52DBC"
+			rewards: [
+				{
+					id: "70F1C5E60D86B43C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "00CB7D65A92F8C7E"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_spear"
+					}
+					type: "item"
+				}
+				{
+					id: "34FF6E3A4EBA302F"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_halberd"
+					}
+					type: "item"
+				}
+				{
+					id: "779B9A824F087EDB"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_pike"
+					}
+					type: "item"
+				}
+			]
+			x: 4.578124999999999d
+			y: 2.6750000000000003d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			icon: {
+				id: "spartan_weaponry_unofficial:iron_battle_hammer"
+			}
+			id: "635B93A248F4CA18"
+			rewards: [
+				{
+					id: "5B2DF98ACD76DD8B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "4E9360385F3553B6"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_battle_hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "10352460F4363F7E"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_warhammer"
+					}
+					type: "item"
+				}
+				{
+					id: "72DDDFC10D32A888"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:iron_battleaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 4.578124999999999d
+			y: 3.9250000000000003d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartan_weaponry_unofficial:boomerang_iron"
+			}
+			id: "2C93043E9CDAE49C"
+			rewards: [
+				{
+					id: "324F346072208877"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "49345627F77255A2"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:throwing_knife_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "35582FDE7B992986"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:tomahawk_iron"
+					}
+					type: "item"
+				}
+				{
+					id: "1196CF1E447B49C0"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:boomerang_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 10.24671052631579d
+			y: 1.4249999999999998d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartan_weaponry_unofficial:longbow_iron_strengthened"
+			}
+			id: "08370D2886833A26"
+			rewards: [
+				{
+					id: "6EC250AFB664CF54"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "775774384FB95654"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:longbow_iron_strengthened"
+					}
+					type: "item"
+				}
+				{
+					id: "19BBB327B345D0FC"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:small_arrow_quiver"
+					}
+					type: "item"
+				}
+			]
+			x: 10.24671052631579d
+			y: 2.675d
+		}
+		{
+			dependencies: ["08370D2886833A26"]
+			icon: {
+				id: "spartan_weaponry_unofficial:heavy_crossbow_iron_strengthened"
+			}
+			id: "70283E2AF397C586"
+			rewards: [
+				{
+					id: "31F5444F47F17D50"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "03E72DBFA65E8999"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:heavy_crossbow_iron_strengthened"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3FAC94DB918BDA8F"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:bolt"
+					}
+					type: "item"
+				}
+			]
+			x: 11.74671052631579d
+			y: 2.05d
+		}
+		{
+			dependencies: ["3C184B7595CBA26A"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartan_weaponry_unofficial:weapon_oil"
+			}
+			id: "68575BAF7CCBB630"
+			optional: true
+			rewards: [
+				{
+					id: "72A9B7CD2080DEF3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "713A3902C7C6D2EE"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:weapon_oil"
+					}
+					type: "item"
+				}
+			]
+			x: 10.24671052631579d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["3C184B7595CBA26A", "635B93A248F4CA18"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartan_weaponry_unofficial:diamond_greatsword"
+			}
+			id: "42FAAE60BCD85327"
+			rewards: [
+				{
+					id: "47D4B4A813C86EA6"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "22FE1DC9D46BA486"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "1FB516F75B3A5C9F"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:diamond_greatsword"
+					}
+					type: "item"
+				}
+			]
+			x: 10.24671052631579d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["42FAAE60BCD85327", "59B31C2D59053182"]
+			icon: {
+				id: "spartan_weaponry_unofficial:netherite_halberd"
+			}
+			id: "5C6067315033B963"
+			rewards: [
+				{
+					id: "4960BFCE959066F2"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "7A6EE83B160C118D"
+					item: {
+						count: 1
+						id: "spartan_weaponry_unofficial:netherite_halberd"
+					}
+					type: "item"
+				}
+			]
+			x: 11.74671052631579d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["56FF3369C6F4209B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartanshieldsunofficial:wooden_tower_shield"
+			}
+			id: "32A80F522DE21FFF"
+			rewards: [
+				{
+					id: "083C999329625BFA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "3504B6A9D74D372D"
+					item: {
+						count: 1
+						id: "spartanshieldsunofficial:wooden_basic_shield"
+					}
+					type: "item"
+				}
+				{
+					id: "3D4F839A0DD82072"
+					item: {
+						count: 1
+						id: "spartanshieldsunofficial:wooden_tower_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 3.078124999999999d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["32A80F522DE21FFF"]
+			icon: {
+				id: "spartanshieldsunofficial:steel_tower_shield"
+			}
+			id: "03A36E5A6FF8DDEA"
+			rewards: [
+				{
+					id: "71D7362F6DB96077"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "4AC8DB4F56253C51"
+					item: {
+						count: 1
+						id: "spartanshieldsunofficial:steel_tower_shield"
+					}
+					type: "item"
+				}
+			]
+			x: 4.578124999999999d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["42FAAE60BCD85327", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "spartanfire:dragon_bone_greatsword"
+			}
+			id: "6CCFDBC56423780B"
+			rewards: [
+				{
+					id: "366E7EE4F217CC57"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [
+				{
+					id: "6D505204E39DD01A"
+					item: {
+						count: 1
+						id: "spartanfire:dragon_bone_greatsword"
+					}
+					type: "item"
+				}
+			]
+			x: 3.078124999999999d
+			y: 9.875d
+		}
+		{
+			dependencies: ["6CCFDBC56423780B"]
+			icon: {
+				id: "spartanfire:fire_dragonsteel_halberd"
+			}
+			id: "6D8E8683E915424A"
+			rewards: [
+				{
+					id: "264CAF346CF614CE"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "2AADDDEEA3DD4319"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "58BA437BF4EFD50F"
+					item: {
+						count: 1
+						id: "spartanfire:fire_dragonsteel_halberd"
+					}
+					type: "item"
+				}
+			]
+			x: 4.578124999999999d
+			y: 9.875d
+		}
+	]
+}

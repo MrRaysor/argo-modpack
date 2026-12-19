@@ -16,6 +16,7 @@ const ARGO_PJ_RESERVE = 1.5
 let argoPJSoldes = {}
 let argoPJNombre = 0
 let argoPJBrides = {}
+let argoPJCourant = null   // réserve du coup jugé en dernier (filets_l2dt.js)
 
 const argoPJHorloge = niveau => {
   try {
@@ -42,6 +43,7 @@ const argoPJPermis = (joueur, cible, montant, facteur) => {
     f.solde = Math.min(capacite, f.solde + debit * (t - f.t) / 20)
     f.t = t
   }
+  argoPJCourant = f
   let permis = Math.max(0, Math.min(montant, f.solde))
   // Réserve entamée seulement par la part qui porte (coups_invulnerabilite.js, 2026-12-12) ; sans ce script, tout de suite
   if (typeof argoIVAttendre === 'function') argoIVAttendre(cible, permis, part => { f.solde -= part })
@@ -115,7 +117,16 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
     } else if (argoPJBroyeuse(auteur) && !(typeof argoEstBoss === 'function' && argoEstBoss(cible))) {
       return
     }
-    let permis = argoPJPermis(auteur, cible, montant, facteur)
+    // Multiplicateurs de L2DamageTracker encore à venir (filets_l2dt.js, 2026-12-19) : le filet juge le coup qu'ils feront, jamais
+    // moins que le coup d'ici (une réduction à venir ne donne pas de marge)
+    let apres = typeof argoFLFacteur === 'function' ? Math.max(1, argoFLFacteur(event.getContainer(), 'offenseModifiers')) : 1
+    let permis = argoPJPermis(auteur, cible, montant * apres, facteur) / apres
+    if (typeof argoFLBorner === 'function') {
+      let passe = Math.min(montant, permis) * apres
+      let f = argoPJCourant
+      argoFLBorner(event.getContainer(), passe)
+      argoFLNoter(event, passe, f.solde - passe, part => { f.solde -= part })
+    }
     if (permis >= montant) return
     event.setAmount(permis)
     // Compté seulement si le coup porte (un coup bloqué par l'invulnérabilité n'a rien perdu au filet)

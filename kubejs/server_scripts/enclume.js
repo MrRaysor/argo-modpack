@@ -94,9 +94,9 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.AnvilUpdateEve
     event.setCanceled(true)
     // `level` est une propriété KubeJS sur les entités, pas une méthode (docs/pieges/outils.md)
     if (joueur && !joueur.level.isClientSide()) {
-      joueur.displayClientMessage(ArgoEnclumeTexte.literal("L'enclume ne monte pas cet enchantement au-delà du niveau "
-        + refus[2] + ' à cet acte' + (refus[3] ? ' (niveau ' + refus[1] + ' : acte ' + refus[3] + ').'
-        : ' (la table elle-même ne va pas plus haut).')), true)
+      joueur.displayClientMessage(refus[3]
+        ? Text.translatable('argo.msg.enclume.acte', String(refus[2]), String(refus[1]), String(refus[3]))
+        : Text.translatable('argo.msg.enclume.table', String(refus[2])), true)
     }
   } catch (err) {
     if (!argoEnclumeErreur) {

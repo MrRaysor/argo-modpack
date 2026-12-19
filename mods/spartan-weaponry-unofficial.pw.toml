@@ -1,0 +1,13 @@
+name = "Spartan Weaponry Unofficial"
+filename = "spartan_weaponry_unofficial-1.2.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "15d546bd8446306d89c45a7e25a8cf88a12aeac9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9914000
+project-id = 1450963

@@ -4,17 +4,33 @@ const ARGO_ARMES_DIFFICULTE = {
   'divinerpg:dual_claw': [6.12, -2.3],  // acte 1, facile : 12.2 -> 12.1 par seconde
   'divinerpg:terran_maul': [8.31, -2.7],  // acte 1, facile : 12.2 -> 12.1 par seconde
   'divinerpg:corrupted_axe': [10.09, -2.9],  // acte 1, facile : 12.4 -> 12.2 par seconde
+  'spartan_weaponry_unofficial:platinum_halberd': [9.17, -2.8],  // acte 1, facile : 12.3 -> 12.2 par seconde
+  'spartan_weaponry_unofficial:platinum_flanged_mace': [7.13, -2.8],  // acte 1, facile : 12.4 -> 12.2 par seconde
+  'spartan_weaponry_unofficial:steel_dagger': [3.92, -1.5],  // acte 1, facile : 12.5 -> 12.3 par seconde
+  'spartan_weaponry_unofficial:silver_dagger': [2.94, -1.5],  // acte 1, facile : 12.5 -> 12.3 par seconde
+  'spartan_weaponry_unofficial:diamond_longsword': [7.79, -2.6],  // acte 1, facile : 12.6 -> 12.3 par seconde
+  'spartan_weaponry_unofficial:diamond_katana': [3.92, -2.0],  // acte 1, facile : 12.5 -> 12.3 par seconde
   'divinerpg:aquatic_trident': [6.75, -2.4],  // acte 1, facile : 12.8 -> 12.4 par seconde
   'divinerpg:jungle_rapier': [6.75, -2.4],  // acte 1, facile : 12.8 -> 12.4 par seconde
   'ars_nouveau:enchanters_sword': [6.75, -2.4],  // acte 1, facile : 12.8 -> 12.4 par seconde
   'mysticalagriculture:inferium_sword': [6.75, -2.4],  // acte 1, facile : 12.8 -> 12.4 par seconde
   'mysticalagriculture:prudentium_axe': [11.5, -3.0],  // acte 1, facile : 13.0 -> 12.5 par seconde
+  'spartan_weaponry_unofficial:platinum_greatsword': [7.93, -2.6],  // acte 1, facile : 12.9 -> 12.5 par seconde
+  'spartan_weaponry_unofficial:boomerang_steel': [5.25, -2.0],  // acte 1, facile : 13.0 -> 12.5 par seconde
   'mysticalagriculture:prudentium_scythe': [9.5, -2.8],  // acte 1, facile : 13.2 -> 12.6 par seconde
+  'spartan_weaponry_unofficial:platinum_katana': [4.04, -2.0],  // acte 1, facile : 13.1 -> 12.6 par seconde
   'cataclysm:ancient_spear': [8.07, -2.6],  // acte 1, facile : 13.3 -> 12.7 par seconde
+  'spartan_weaponry_unofficial:silver_katana': [3.06, -2.0],  // acte 1, facile : 13.3 -> 12.7 par seconde
   'divinerpg:aquaton': [7.0, -2.4],  // acte 1, facile : 13.6 -> 12.8 par seconde
   'divinerpg:poison_saber': [7.0, -2.4],  // acte 1, facile : 13.6 -> 12.8 par seconde
+  'spartan_weaponry_unofficial:platinum_longsword': [8.14, -2.6],  // acte 1, facile : 13.6 -> 12.8 par seconde
+  'spartan_weaponry_unofficial:diamond_dagger': [4.16, -1.5],  // acte 1, facile : 13.8 -> 12.9 par seconde
+  'spartan_weaponry_unofficial:boomerang_silver': [4.16, -2.0],  // acte 1, facile : 13.8 -> 12.9 par seconde
+  'spartan_weaponry_unofficial:boomerang_diamond': [5.5, -2.0],  // acte 1, facile : 14.0 -> 13.0 par seconde
   'divinerpg:aquatic_maul': [9.31, -2.7],  // acte 1, facile : 14.6 -> 13.4 par seconde
   'divinerpg:death_bringer': [7.44, -2.4],  // acte 1, facile : 14.9 -> 13.5 par seconde
+  'spartan_weaponry_unofficial:platinum_dagger': [4.44, -1.5],  // acte 1, facile : 15.0 -> 13.6 par seconde
+  'spartan_weaponry_unofficial:boomerang_platinum': [5.8, -2.0],  // acte 1, facile : 15.0 -> 13.6 par seconde
   'block_factorys_bosses:pirate_saber': [7.81, -2.4],  // acte 1, facile : 16.0 -> 14.1 par seconde
   'divinerpg:corrupted_maul': [9.85, -2.7],  // acte 1, facile : 16.0 -> 14.1 par seconde
   'mysticalagriculture:prudentium_sword': [7.81, -2.4],  // acte 1, facile : 16.0 -> 14.1 par seconde
@@ -31,6 +47,7 @@ const ARGO_ARMES_DIFFICULTE = {
   'golemdungeons:flame_sword': [9.95, 0.0],  // acte 2, facile : 22.0 -> 21.9 par seconde
   'divinerpg:molten_sword': [13.69, -2.4],  // acte 2, facile : 25.1 -> 23.5 par seconde
   'divinerpg:inferno_sword': [13.69, -2.4],  // acte 2, facile : 25.0 -> 23.5 par seconde
+  'occultism:iesnium_butcher_knife': [11.75, -1.8],  // acte 2, facile : 28.7 -> 25.5 par seconde
   'divinerpg:soulfire_sword': [15.12, -2.4],  // acte 2, difficile : 14.4 -> 25.8 par seconde
   'legendary_monsters:wand_of_clouds': [18.85, -2.7],  // acte 2, difficile : 14.3 -> 25.8 par seconde
   'legendary_monsters:axe_of_lightning': [20.67, -2.8],  // acte 2, difficile : 15.6 -> 26.0 par seconde
@@ -49,10 +66,76 @@ const ARGO_ARMES_DIFFICULTE = {
   'divinerpg:blue_divine_sword': [17.12, -2.4],  // acte 2, tres_difficile : 24.0 -> 29.0 par seconde
   'divinerpg:gray_divine_sword': [17.12, -2.4],  // acte 2, tres_difficile : 24.0 -> 29.0 par seconde
   'mysticalagriculture:imperium_sword': [13.81, -2.4],  // acte 3, facile : 27.2 -> 23.7 par seconde
+  'spartanfire:dragon_bone_rapier': [8.64, -1.6],  // acte 3, facile : 10.0 -> 24.1 par seconde
+  'spartanfire:dragon_bone_lance': [18.28, -3.0],  // acte 3, facile : 10.0 -> 24.1 par seconde
+  'spartanfire:dragon_bone_glaive': [23.1, -3.0],  // acte 3, facile : 10.0 -> 24.1 par seconde
+  'spartanfire:dragon_bone_battle_hammer': [29.62, -3.2],  // acte 3, facile : 10.4 -> 24.5 par seconde
+  'spartanfire:dragon_bone_spear': [16.5, -2.6],  // acte 3, facile : 10.5 -> 24.5 par seconde
+  'spartanfire:dragon_bone_saber': [11.5, -2.4],  // acte 3, facile : 11.0 -> 25.0 par seconde
+  'spartanfire:dragon_bone_warhammer': [21.73, -2.9],  // acte 3, facile : 11.0 -> 25.0 par seconde
+  'spartanfire:dragon_bone_pike': [16.93, -2.6],  // acte 3, facile : 11.2 -> 25.1 par seconde
+  'spartanfire:dragon_bone_scythe': [19.08, -3.0],  // acte 3, facile : 11.2 -> 25.1 par seconde
+  'spartanfire:flamed_dragon_bone_spear': [17.14, -2.6],  // acte 3, facile : 11.5 -> 25.4 par seconde
+  'spartanfire:iced_dragon_bone_spear': [17.14, -2.6],  // acte 3, facile : 11.5 -> 25.4 par seconde
+  'spartanfire:lightning_dragon_bone_spear': [17.14, -2.6],  // acte 3, facile : 11.5 -> 25.4 par seconde
+  'spartanfire:flamed_dragon_bone_rapier': [9.28, -1.6],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:flamed_dragon_bone_lance': [19.56, -3.0],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:iced_dragon_bone_rapier': [9.28, -1.6],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:iced_dragon_bone_lance': [19.56, -3.0],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:lightning_dragon_bone_rapier': [9.28, -1.6],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:lightning_dragon_bone_lance': [19.56, -3.0],  // acte 3, facile : 11.9 -> 25.7 par seconde
+  'spartanfire:dragon_bone_battleaxe': [24.8, -3.0],  // acte 3, facile : 12.0 -> 25.8 par seconde
+  'spartanfire:flamed_dragon_bone_glaive': [25.0, -3.0],  // acte 3, facile : 12.2 -> 26.0 par seconde
+  'spartanfire:iced_dragon_bone_glaive': [25.0, -3.0],  // acte 3, facile : 12.2 -> 26.0 par seconde
+  'spartanfire:lightning_dragon_bone_glaive': [25.0, -3.0],  // acte 3, facile : 12.2 -> 26.0 par seconde
+  'spartanfire:flamed_dragon_bone_saber': [12.1, -2.4],  // acte 3, facile : 12.5 -> 26.2 par seconde
+  'spartanfire:iced_dragon_bone_saber': [12.1, -2.4],  // acte 3, facile : 12.5 -> 26.2 par seconde
+  'spartanfire:lightning_dragon_bone_saber': [12.1, -2.4],  // acte 3, facile : 12.5 -> 26.2 par seconde
+  'spartanfire:dragon_bone_quarterstaff': [17.79, -2.6],  // acte 3, facile : 12.6 -> 26.3 par seconde
+  'spartanfire:flamed_dragon_bone_battle_hammer': [32.12, -3.2],  // acte 3, facile : 12.8 -> 26.5 par seconde
+  'spartanfire:iced_dragon_bone_battle_hammer': [32.12, -3.2],  // acte 3, facile : 12.8 -> 26.5 par seconde
+  'spartanfire:lightning_dragon_bone_battle_hammer': [32.12, -3.2],  // acte 3, facile : 12.8 -> 26.5 par seconde
+  'spartanfire:dragon_bone_parrying_dagger': [12.35, -1.5],  // acte 3, facile : 13.0 -> 26.7 par seconde
+  'spartanfire:flamed_dragon_bone_scythe': [20.36, -3.0],  // acte 3, facile : 13.1 -> 26.7 par seconde
+  'spartanfire:iced_dragon_bone_scythe': [20.36, -3.0],  // acte 3, facile : 13.1 -> 26.7 par seconde
+  'spartanfire:lightning_dragon_bone_scythe': [20.36, -3.0],  // acte 3, facile : 13.1 -> 26.7 par seconde
+  'spartanfire:dragon_bone_halberd': [21.33, -2.8],  // acte 3, facile : 13.2 -> 26.8 par seconde
+  'spartanfire:flamed_dragon_bone_pike': [18.21, -2.6],  // acte 3, facile : 13.3 -> 26.9 par seconde
+  'spartanfire:iced_dragon_bone_pike': [18.21, -2.6],  // acte 3, facile : 13.3 -> 26.9 par seconde
+  'spartanfire:lightning_dragon_bone_pike': [18.21, -2.6],  // acte 3, facile : 13.3 -> 26.9 par seconde
+  'spartanfire:dragon_bone_flanged_mace': [17.07, -2.8],  // acte 3, facile : 13.5 -> 27.1 par seconde
+  'spartanfire:flamed_dragon_bone_warhammer': [23.64, -2.9],  // acte 3, facile : 13.5 -> 27.1 par seconde
+  'spartanfire:iced_dragon_bone_warhammer': [23.64, -2.9],  // acte 3, facile : 13.5 -> 27.1 par seconde
+  'spartanfire:lightning_dragon_bone_warhammer': [23.64, -2.9],  // acte 3, facile : 13.5 -> 27.1 par seconde
+  'spartanfire:dragon_bone_katana': [9.92, -2.0],  // acte 3, facile : 13.8 -> 27.3 par seconde
+  'spartanfire:dragon_bone_greatsword': [18.64, -2.6],  // acte 3, facile : 14.0 -> 27.5 par seconde
   'divinerpg:livicia_sword': [16.44, -2.4],  // acte 3, facile : 28.0 -> 27.9 par seconde
+  'spartanfire:dragon_bone_longsword': [18.93, -2.6],  // acte 3, facile : 14.7 -> 27.9 par seconde
+  'spartanfire:flamed_dragon_bone_battleaxe': [27.1, -3.0],  // acte 3, facile : 15.0 -> 28.1 par seconde
+  'spartanfire:iced_dragon_bone_battleaxe': [27.1, -3.0],  // acte 3, facile : 15.0 -> 28.1 par seconde
+  'spartanfire:lightning_dragon_bone_battleaxe': [27.1, -3.0],  // acte 3, facile : 15.0 -> 28.1 par seconde
+  'spartanfire:flamed_dragon_bone_katana': [10.32, -2.0],  // acte 3, facile : 15.6 -> 28.3 par seconde
+  'spartanfire:iced_dragon_bone_katana': [10.32, -2.0],  // acte 3, facile : 15.6 -> 28.3 par seconde
+  'spartanfire:lightning_dragon_bone_katana': [10.32, -2.0],  // acte 3, facile : 15.6 -> 28.3 par seconde
+  'spartanfire:flamed_dragon_bone_quarterstaff': [19.29, -2.6],  // acte 3, facile : 15.7 -> 28.4 par seconde
+  'spartanfire:iced_dragon_bone_quarterstaff': [19.29, -2.6],  // acte 3, facile : 15.7 -> 28.4 par seconde
+  'spartanfire:lightning_dragon_bone_quarterstaff': [19.29, -2.6],  // acte 3, facile : 15.7 -> 28.4 par seconde
+  'spartanfire:flamed_dragon_bone_parrying_dagger': [13.25, -1.5],  // acte 3, facile : 16.0 -> 28.5 par seconde
+  'spartanfire:flamed_dragon_bone_halberd': [22.75, -2.8],  // acte 3, facile : 15.9 -> 28.5 par seconde
+  'spartanfire:iced_dragon_bone_parrying_dagger': [13.25, -1.5],  // acte 3, facile : 16.0 -> 28.5 par seconde
+  'spartanfire:iced_dragon_bone_halberd': [22.75, -2.8],  // acte 3, facile : 15.9 -> 28.5 par seconde
+  'spartanfire:lightning_dragon_bone_parrying_dagger': [13.25, -1.5],  // acte 3, facile : 16.0 -> 28.5 par seconde
+  'spartanfire:lightning_dragon_bone_halberd': [22.75, -2.8],  // acte 3, facile : 15.9 -> 28.5 par seconde
+  'spartanfire:dragon_bone_dagger': [10.44, -1.5],  // acte 3, facile : 16.2 -> 28.6 par seconde
   'iceandfire:dread_sword': [16.94, -2.4],  // acte 3, facile : 29.6 -> 28.7 par seconde
   'divinerpg:bowhead_anchor': [27.9, -3.0],  // acte 3, facile : 30.0 -> 28.9 par seconde
   'iceandfire:dragonbone_axe': [27.9, -3.0],  // acte 3, facile : 30.0 -> 28.9 par seconde
+  'spartanfire:flamed_dragon_bone_flanged_mace': [18.27, -2.8],  // acte 3, facile : 16.9 -> 28.9 par seconde
+  'spartanfire:iced_dragon_bone_flanged_mace': [18.27, -2.8],  // acte 3, facile : 16.9 -> 28.9 par seconde
+  'spartanfire:lightning_dragon_bone_flanged_mace': [18.27, -2.8],  // acte 3, facile : 16.9 -> 28.9 par seconde
+  'spartanfire:flamed_dragon_bone_greatsword': [19.71, -2.6],  // acte 3, facile : 17.1 -> 29.0 par seconde
+  'spartanfire:iced_dragon_bone_greatsword': [19.71, -2.6],  // acte 3, facile : 17.1 -> 29.0 par seconde
+  'spartanfire:lightning_dragon_bone_greatsword': [19.71, -2.6],  // acte 3, facile : 17.1 -> 29.0 par seconde
   'divinerpg:sabear_sabre': [16.12, -2.3],  // acte 3, facile : 30.3 -> 29.1 par seconde
   'divinerpg:liopleurodon_anchor': [28.1, -3.0],  // acte 3, facile : 30.2 -> 29.1 par seconde
   'divinerpg:frost_sword': [17.25, -2.4],  // acte 3, facile : 30.4 -> 29.2 par seconde
@@ -61,6 +144,9 @@ const ARGO_ARMES_DIFFICULTE = {
   'divinerpg:eden_blade': [17.25, -2.4],  // acte 3, facile : 30.4 -> 29.2 par seconde
   'divinerpg:frostking_sword': [17.31, -2.4],  // acte 3, facile : 30.7 -> 29.3 par seconde
   'iceandfire:dragonbone_sword': [17.31, -2.4],  // acte 3, facile : 30.6 -> 29.3 par seconde
+  'spartanfire:flamed_dragon_bone_longsword': [19.93, -2.6],  // acte 3, facile : 17.8 -> 29.3 par seconde
+  'spartanfire:iced_dragon_bone_longsword': [19.93, -2.6],  // acte 3, facile : 17.8 -> 29.3 par seconde
+  'spartanfire:lightning_dragon_bone_longsword': [19.93, -2.6],  // acte 3, facile : 17.8 -> 29.3 par seconde
   'iceandfire:tide_trident': [25.73, -2.9],  // acte 3, facile : 30.9 -> 29.4 par seconde
   'divinerpg:aquatooth_sword': [17.5, -2.4],  // acte 3, facile : 31.2 -> 29.6 par seconde
   'divinerpg:aquatooth_maul': [21.77, -2.7],  // acte 3, facile : 31.3 -> 29.6 par seconde
@@ -73,13 +159,82 @@ const ARGO_ARMES_DIFFICULTE = {
   'mekanismtools:refined_obsidian_sword': [17.75, -2.4],  // acte 3, facile : 32.0 -> 30.0 par seconde
   'divinerpg:shadow_saber': [15.78, -2.2],  // acte 3, facile : 32.4 -> 30.2 par seconde
   'divinerpg:glacial_blade': [16.82, -2.3],  // acte 3, facile : 32.6 -> 30.3 par seconde
+  'spartanfire:flamed_dragon_bone_dagger': [11.12, -1.5],  // acte 3, facile : 20.0 -> 30.3 par seconde
+  'spartanfire:iced_dragon_bone_dagger': [11.12, -1.5],  // acte 3, facile : 20.0 -> 30.3 par seconde
+  'spartanfire:lightning_dragon_bone_dagger': [11.12, -1.5],  // acte 3, facile : 20.0 -> 30.3 par seconde
   'divinerpg:wildwood_blade': [19.38, -2.4],  // acte 3, facile : 36.8 -> 32.6 par seconde
   'iceandfire:dragonsteel_fire_axe': [31.9, -3.0],  // acte 3, difficile : 25.0 -> 32.9 par seconde
   'iceandfire:dragonsteel_ice_axe': [31.9, -3.0],  // acte 3, difficile : 25.0 -> 32.9 par seconde
   'iceandfire:dragonsteel_lightning_axe': [31.9, -3.0],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:fire_dragonsteel_spear': [22.5, -2.6],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:fire_dragonsteel_javelin': [26.42, -2.8],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:ice_dragonsteel_spear': [22.5, -2.6],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:ice_dragonsteel_javelin': [26.42, -2.8],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:lightning_dragonsteel_spear': [22.5, -2.6],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:lightning_dragonsteel_javelin': [26.42, -2.8],  // acte 3, difficile : 25.0 -> 32.9 par seconde
+  'spartanfire:fire_dragonsteel_saber': [15.55, -2.4],  // acte 3, difficile : 26.0 -> 33.1 par seconde
+  'spartanfire:ice_dragonsteel_saber': [15.55, -2.4],  // acte 3, difficile : 26.0 -> 33.1 par seconde
+  'spartanfire:lightning_dragonsteel_saber': [15.55, -2.4],  // acte 3, difficile : 26.0 -> 33.1 par seconde
+  'spartanfire:fire_dragonsteel_tomahawk': [36.11, -3.1],  // acte 3, difficile : 27.4 -> 33.4 par seconde
+  'spartanfire:ice_dragonsteel_tomahawk': [36.11, -3.1],  // acte 3, difficile : 27.4 -> 33.4 par seconde
+  'spartanfire:lightning_dragonsteel_tomahawk': [36.11, -3.1],  // acte 3, difficile : 27.4 -> 33.4 par seconde
+  'spartanfire:fire_dragonsteel_rapier': [12.44, -1.6],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:fire_dragonsteel_lance': [25.88, -3.0],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:ice_dragonsteel_rapier': [12.44, -1.6],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:ice_dragonsteel_lance': [25.88, -3.0],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:lightning_dragonsteel_rapier': [12.44, -1.6],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:lightning_dragonsteel_lance': [25.88, -3.0],  // acte 3, difficile : 28.8 -> 33.6 par seconde
+  'spartanfire:fire_dragonsteel_scythe': [26.12, -3.0],  // acte 3, difficile : 30.0 -> 33.9 par seconde
+  'spartanfire:ice_dragonsteel_scythe': [26.12, -3.0],  // acte 3, difficile : 30.0 -> 33.9 par seconde
+  'spartanfire:lightning_dragonsteel_scythe': [26.12, -3.0],  // acte 3, difficile : 30.0 -> 33.9 par seconde
+  'spartanfire:fire_dragonsteel_katana': [12.72, -2.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:fire_dragonsteel_pike': [23.5, -2.6],  // acte 3, difficile : 32.2 -> 34.3 par seconde
+  'spartanfire:fire_dragonsteel_glaive': [33.3, -3.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:ice_dragonsteel_katana': [12.72, -2.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:ice_dragonsteel_pike': [23.5, -2.6],  // acte 3, difficile : 32.2 -> 34.3 par seconde
+  'spartanfire:ice_dragonsteel_glaive': [33.3, -3.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:lightning_dragonsteel_katana': [12.72, -2.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:lightning_dragonsteel_pike': [23.5, -2.6],  // acte 3, difficile : 32.2 -> 34.3 par seconde
+  'spartanfire:lightning_dragonsteel_glaive': [33.3, -3.0],  // acte 3, difficile : 32.5 -> 34.3 par seconde
+  'spartanfire:fire_dragonsteel_battle_hammer': [42.38, -3.2],  // acte 3, difficile : 34.4 -> 34.7 par seconde
+  'spartanfire:ice_dragonsteel_battle_hammer': [42.38, -3.2],  // acte 3, difficile : 34.4 -> 34.7 par seconde
+  'spartanfire:lightning_dragonsteel_battle_hammer': [42.38, -3.2],  // acte 3, difficile : 34.4 -> 34.7 par seconde
+  'spartanfire:fire_dragonsteel_warhammer': [30.82, -2.9],  // acte 3, difficile : 35.8 -> 35.0 par seconde
+  'spartanfire:ice_dragonsteel_warhammer': [30.82, -2.9],  // acte 3, difficile : 35.8 -> 35.0 par seconde
+  'spartanfire:lightning_dragonsteel_warhammer': [30.82, -2.9],  // acte 3, difficile : 35.8 -> 35.0 par seconde
   'iceandfire:dragonsteel_fire_sword': [20.94, -2.4],  // acte 3, difficile : 36.8 -> 35.1 par seconde
   'iceandfire:dragonsteel_ice_sword': [20.94, -2.4],  // acte 3, difficile : 36.8 -> 35.1 par seconde
   'iceandfire:dragonsteel_lightning_sword': [20.94, -2.4],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_dagger': [13.04, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_parrying_dagger': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_longsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_greatsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_halberd': [28.25, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_throwing_knife': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_boomerang': [16.55, -2.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_battleaxe': [34.1, -3.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_flanged_mace': [22.4, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:fire_dragonsteel_quarterstaff': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_dagger': [13.04, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_parrying_dagger': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_longsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_greatsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_halberd': [28.25, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_throwing_knife': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_boomerang': [16.55, -2.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_battleaxe': [34.1, -3.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_flanged_mace': [22.4, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:ice_dragonsteel_quarterstaff': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_dagger': [13.04, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_parrying_dagger': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_longsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_greatsword': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_halberd': [28.25, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_throwing_knife': [16.55, -1.5],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_boomerang': [16.55, -2.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_battleaxe': [34.1, -3.0],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_flanged_mace': [22.4, -2.8],  // acte 3, difficile : 36.8 -> 35.1 par seconde
+  'spartanfire:lightning_dragonsteel_quarterstaff': [24.07, -2.6],  // acte 3, difficile : 36.8 -> 35.1 par seconde
   'divinerpg:icicle_dagger': [17.15, -2.0],  // acte 3, tres_difficile : 36.8 -> 36.3 par seconde
   'mysticalagriculture:supremium_sword': [18.0, -2.4],  // acte 4, facile : 30.4 -> 30.4 par seconde
   'eternal_starlight:starfire_sword': [26.5, -2.4],  // acte 4, facile : 44.0 -> 44.0 par seconde

@@ -13,11 +13,25 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:enderman",
-     "count": 3
+     "count": 4
     }
    ],
    "max_wave_time": 1400,
    "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.108
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.022
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -27,7 +41,7 @@
     {
      "type": "gateways:entity_loot",
      "entity": "minecraft:enderman",
-     "rolls": 3
+     "rolls": 4
     }
    ]
   },
@@ -46,6 +60,20 @@
    ],
    "max_wave_time": 1800,
    "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.221
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.044
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -69,11 +97,25 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:enderman",
-     "count": 5
+     "count": 6
     }
    ],
    "max_wave_time": 2200,
    "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.161
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.032
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -83,7 +125,7 @@
     {
      "type": "gateways:entity_loot",
      "entity": "minecraft:enderman",
-     "rolls": 5
+     "rolls": 6
     }
    ]
   },
@@ -102,6 +144,20 @@
    ],
    "max_wave_time": 2600,
    "setup_time": 160,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.235
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.047
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -130,7 +186,7 @@
   {
    "type": "gateways:entity_loot",
    "entity": "minecraft:enderman",
-   "rolls": 20
+   "rolls": 22
   }
  ],
  "failures": [

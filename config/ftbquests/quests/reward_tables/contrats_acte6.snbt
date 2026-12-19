@@ -1,0 +1,33 @@
+{
+	id: "601ADE3BC48D4D5F"
+	loot_size: 1
+	rewards: [
+		{
+			id: "7D762F595C5029D6"
+			item: {
+				count: 4
+				id: "ad_astra:calorite_ingot"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "0587D2D1461B3BC1"
+			item: {
+				count: 6
+				id: "ad_astra:ostrum_ingot"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "58FD5ECD049361C2"
+			item: {
+				count: 48
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

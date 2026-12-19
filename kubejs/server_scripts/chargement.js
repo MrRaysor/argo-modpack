@@ -39,7 +39,7 @@ const argoChSuivre = (cle, t) => {
     p.geste = true
     p.fin = Math.min(p.fin, t + ARGO_CH_REPIT)
   } else if (t % 40 === 0) {
-    j.setStatusMessage(Text.gray('Protégé jusqu\'à ton premier geste'))
+    j.setStatusMessage(Text.translatable('argo.msg.protege_connexion').gray())
   }
 }
 

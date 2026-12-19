@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.hoglin",
+    "color": "#D9826A"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:hoglin"
+  },
+  "display": {
+    "scale": 0.3
+  },
+  "colors": {
+    "base": "#2E1410",
+    "accent": "#D9826A"
+  }
+}

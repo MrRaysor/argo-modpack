@@ -111,7 +111,7 @@ ServerEvents.tick(event => {
         if (!s) continue
         h.setStackInSlot(i, Item.of('minecraft:air'))
         if (!j.getInventory().add(s)) j.drop(s, false)
-        j.setStatusMessage(Text.gold('Un accessoire de L2Hostility est scellé jusqu\'à son acte.'))
+        j.setStatusMessage(Text.translatable('argo.msg.accessoire_scelle').gold())
       }
     })
   } catch (err) {

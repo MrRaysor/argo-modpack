@@ -81,7 +81,7 @@
 		{
 			dependencies: ["683AB5580C9D8D21"]
 			icon: {
-				id: "lootr:trophy"
+				id: "trofers:large_pillar"
 			}
 			id: "35F32F8029E0D84D"
 			rewards: [
@@ -131,7 +131,7 @@
 		{
 			dependencies: ["31C05849ECF480AA"]
 			icon: {
-				id: "minecraft:spyglass"
+				id: "fieldguide:page"
 			}
 			id: "0F31364CA5DA1D28"
 			rewards: [
@@ -384,7 +384,7 @@
 		{
 			dependencies: ["7C2991468D40901E"]
 			icon: {
-				id: "minecraft:spyglass"
+				id: "minecraft:writable_book"
 			}
 			id: "2449F02A797F7448"
 			rewards: [
@@ -508,7 +508,7 @@
 		{
 			dependencies: ["4B5D9742C9421210"]
 			icon: {
-				id: "mutantmonsters:hulk_hammer"
+				id: "mutantmonsters:mutant_zombie_spawn_egg"
 			}
 			id: "5BB61D49605050EF"
 			rewards: [
@@ -655,6 +655,7 @@
 		}
 		{
 			dependencies: ["5BB61D49605050EF", "533BD9CA39E058DE", "361CB131238ADEC1", "5A8C6B876121067F"]
+			hide_dependency_lines: true
 			icon: {
 				id: "trofers:medium_pillar"
 			}

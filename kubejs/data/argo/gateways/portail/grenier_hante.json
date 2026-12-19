@@ -74,7 +74,7 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:zombie",
-     "count": 3
+     "count": 4
     }
    ],
    "max_wave_time": 2200,
@@ -127,7 +127,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 3.297
+       "value": 6.044
       },
       {
        "type": "gateways:attribute",
@@ -154,7 +154,7 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:zombie",
-     "count": 1
+     "count": 2
     }
    ],
    "max_wave_time": 2500,

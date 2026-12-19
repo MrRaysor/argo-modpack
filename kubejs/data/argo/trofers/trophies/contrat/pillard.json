@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.pillard",
+    "color": "#9AA3A8"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:pillager"
+  },
+  "display": {
+    "scale": 0.35
+  },
+  "colors": {
+    "base": "#2A2A2A",
+    "accent": "#9AA3A8"
+  }
+}

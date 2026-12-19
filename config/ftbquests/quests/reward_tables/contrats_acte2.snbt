@@ -1,0 +1,66 @@
+{
+	id: "4018554964BEA2E8"
+	loot_size: 1
+	rewards: [
+		{
+			id: "6D22DD21D041CDF7"
+			item: {
+				count: 4
+				id: "minecraft:blaze_rod"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "1FAF23DB5F72B8E7"
+			item: {
+				count: 8
+				id: "minecraft:gold_ingot"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "07EEEF58980A5677"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "6D85F7CF6D3CAE08"
+			item: {
+				count: 12
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "2FB0EE189459D216"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/blaze"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "11BEFA99E81C03C0"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/hoglin"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

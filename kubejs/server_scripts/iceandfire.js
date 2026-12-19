@@ -61,7 +61,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityM
     if (!argoIafVole(monture)) return
     if (!joueur.stages.has('argo_acte3')) {
       event.setCanceled(true)
-      joueur.setStatusMessage(Text.gold("Les montures volantes se monteront avec la clé de l'acte II."))
+      joueur.setStatusMessage(Text.translatable('argo.msg.montures_volantes').gold())
       return
     }
     if (ARGO_IAF_DRAGONS.indexOf(type) >= 0 && monture.isOwnedBy(joueur) && monture.getDragonStage() >= 4) {

@@ -23,20 +23,6 @@
    ],
    "max_wave_time": 1400,
    "setup_time": 100,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.407
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.081
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -75,20 +61,6 @@
    ],
    "max_wave_time": 1800,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.551
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.11
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -127,20 +99,6 @@
    ],
    "max_wave_time": 2200,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.474
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.095
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -179,20 +137,6 @@
    ],
    "max_wave_time": 2600,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.568
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.114
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",

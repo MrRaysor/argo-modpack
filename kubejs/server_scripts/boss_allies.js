@@ -1,7 +1,7 @@
 // Golems, compagnons et attaques à distance contre les boss (demande de l'hôte du 2026-12-08, après la Netherite
 // Monstrosity : des golems qui encaissent tout et frappent fort, des joueurs à distance sans risque ;
 // docs/etudes/equilibrage.md). Contre tout boss (argoEstBoss : #c:bosses et gardiens des planètes, facultatifs compris),
-// sauf les boss spéciaux bien plus puissants (Warden, dragons d'Ice and Fire : ARGO_BA_SPECIAUX) :
+// sauf les boss spéciaux bien plus puissants (Warden, dragons d'Ice and Fire : ARGO_BA_SPECIAUX ; tour 97 de l'hôte) :
 //   - dégâts des golems et des compagnons (golems de tous les mods, toute créature à maître, colons, servantes) : -85 % ;
 //   - attaques d'un joueur à plus de 6 blocs de la boîte du boss au moment du coup, projectile ou non : -80 %.
 // Réduction appliquée avant les plafonds (priorité HIGH ; plafond_joueurs.js et golems_plafond.js agissent à LOWEST).
@@ -11,10 +11,17 @@
 // Death Beam de Modular Golems (rayon du Harbinger) touche à chaque tick et ignore l'armure ; les flèches de Maledictus
 // (maledictio_sagitta) passent l'invulnérabilité de coup et la réserve de dégâts de Cataclysm. -85 % par coup ne retenait rien :
 // copie du monde de l'hôte, ses deux golems (attaque 77) retiraient 2,2 PV/s à Ignis, quand le meilleur joueur en retire 3,4
-// (873 en 256 s, borné par la réserve de Cataclysm). Désormais, la vie qu'un même golem ou compagnon retire à un boss en une
-// seconde ne dépasse pas 15 % de ce que retire le meilleur joueur : vie max du boss x 0,15 / 256 (règle des 256 s ; Ignis
+// (873 en 256 s, borné par la réserve de Cataclysm). Désormais, la vie que les golems et compagnons retirent ensemble à un boss en
+// une seconde ne dépasse pas 15 % de ce que retire le meilleur joueur : vie max du boss x 0,15 / 256 (règle des 256 s ; Ignis
 // 0,5 PV/s), mesurée après armure (LivingDamageEvent.Pre), quels que soient la cadence, l'armure ignorée ou le mod.
 // Essai : scripts/essais_banc/zz_essai_golems_boss.js.
+// Boss spéciaux (décision de l'hôte du 2026-12-18 : « Oui, tu peux les limiter ») : la réserve vaut aussi contre le Warden et les
+// dragons sauvages d'Ice and Fire (sans maître), les -85 % par coup restant hors d'eux (tour 97). Au banc, copie du monde de l'hôte :
+// avant, le Warden de niveau 50 tombait en 51 s et un dragon de feu sauvage renforcé en ~70 s sous ses golems de Sculk ; après, ses
+// deux meilleurs golems retirent 0,45 PV/s chacun au Warden (réserve 1,03), 0,15 au dragon (0,93), coups entiers (pas de -85 %).
+// Dragons apprivoisés : hors de la règle (ni cible ni dégâts entre eux et les alliés, dragons_allies.js). Essai : zz_essai_golems_sculk.js.
+// Réserve commune à tous les alliés (2026-12-18, choix de l'agent) : comptée par allié, elle laissait les 24 golems de Sculk de l'hôte
+// retirer ensemble 1,5 PV/s au Warden (22 % du meilleur joueur, 6,8) et, en théorie, 24 fois la réserve. Une seule réserve par boss.
 // Dragon de l'End (2026-12-09, « sauf Warden et dragons » de l'hôte) : boss volant, qu'on ne touche à moins de 6 blocs que
 // posé sur le portail ; le reste du combat se mène à l'arc, comme le veut le jeu (cristaux à abattre, corps qui ne prend
 // qu'un quart des coups). Hors de la règle de distance ; golems et compagnons gardent la leur.
@@ -23,11 +30,19 @@ const ARGO_BA_ALLIES = 0.15
 const ARGO_BA_DISTANCE = 0.20
 const ARGO_BA_PORTEE = 6
 const ARGO_BA_SPECIAUX = /^(minecraft:warden|iceandfire:(fire|ice|lightning)_dragon)$/
-const ARGO_BA_MODS = /^(modulargolems|golemoverhaul|minecolonies|touhou_little_maid):/
+// Boss spécial sauvage : Warden, ou dragon d'Ice and Fire sans maître
+const argoBASpecialSauvage = e => {
+  if (!e || e.isPlayer() || !ARGO_BA_SPECIAUX.test(String(e.type))) return false
+  try { if (e.getOwnerUUID && e.getOwnerUUID()) return false } catch (err) { /* sans maître */ }
+  return true
+}
+// Rejetons de Shub-Niggurath (familier d'Occultism, chantier F) : créatures sans maître (PathfinderMob) qui attaquent et
+// explosent pour le maître du familier : comptés comme compagnons
+const ARGO_BA_MODS = /^(modulargolems|golemoverhaul|minecolonies|touhou_little_maid):|^occultism:shub_niggurath_spawn$/
 const ArgoBAGolem = Java.loadClass('net.minecraft.world.entity.animal.AbstractGolem')
 const ARGO_BA_FENETRE = 20   // ticks de la réserve des alliés
 const ARGO_BA_DUREE = 256    // secondes pour tuer un boss seul au mieux équipé (docs/etudes/equilibrage.md, « Boss »)
-let argoBAReserves = {}      // allié|boss -> { t, somme }
+let argoBAReserves = {}      // boss -> { t, somme }, commune à tous les alliés
 let argoBANombre = 0
 const ArgoBAPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 
@@ -99,13 +114,13 @@ const argoBARendre = (boss, source, retire) => {
   r.champ.writeField(boss, 'damageBucket', r.flottant.valueOf(Math.max(0, avant - retire)), true)
 }
 
-// Vie qu'un golem ou compagnon peut encore retirer à ce boss dans sa fenêtre d'une seconde (null : pas un allié)
+// Vie que les golems et compagnons peuvent encore retirer ensemble à ce boss dans sa fenêtre d'une seconde (null : pas un allié)
 const argoBAReserveAllie = (boss, source, perte) => {
   let auteur = argoBossAuteur(source)
   if (!auteur || auteur.isPlayer() || !argoBAEstAllie(auteur)) return null
   let reserve = ARGO_BA_ALLIES * Number(boss.getMaxHealth()) / ARGO_BA_DUREE
   let t = Number(boss.level.getLevelData().getGameTime())
-  let cle = String(auteur.uuid) + '|' + String(boss.uuid)
+  let cle = String(boss.uuid)
   let f = argoBAReserves[cle]
   if (!f || t - f.t >= ARGO_BA_FENETRE || t < f.t) {
     if (!f) argoBANombre++
@@ -140,18 +155,27 @@ NativeEvents.onEvent(ArgoBAPriorite.HIGH,
   }
 })
 
-// Réserve des alliés sur la vie retirée (après armure et invulnérabilité de coup) ; la part retirée est rendue à la réserve de
-// Cataclysm (approchée : elle compte avant armure)
-NativeEvents.onEvent(ArgoBAPriorite.LOW,
+// Réserve des alliés sur la vie retirée (après armure et invulnérabilité de coup), boss spéciaux sauvages compris ; la part retirée
+// est rendue à la réserve de Cataclysm (approchée : elle compte avant armure)
+// Priorité LOWEST depuis le 2026-12-19 (LOW avant) : un mod qui écoute à LOWEST doublait l'onde sonique d'une faux de sculk après la
+// réserve (Ignis : 1,023 au lieu de 0,5115 par coup, 0,56 PV/s au lieu de 0,51) ; à priorité égale, les scripts passent après les mods
+NativeEvents.onEvent(ArgoBAPriorite.LOWEST,
   Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDamageEvent$Pre'), event => {
   try {
     let boss = event.getEntity()
     let perte = Number(event.getNewDamage())
-    if (!(perte > 0) || boss.isPlayer() || typeof argoEstBoss !== 'function' || !argoEstBoss(boss)) return
-    if (ARGO_BA_SPECIAUX.test(String(boss.type))) return
+    if (!(perte > 0) || boss.isPlayer()) return
+    // Boss ordinaires et, depuis le 2026-12-18, boss spéciaux sauvages ; dragons apprivoisés exclus
+    if (ARGO_BA_SPECIAUX.test(String(boss.type))) {
+      if (!argoBASpecialSauvage(boss)) return
+    } else if (typeof argoEstBoss !== 'function' || !argoEstBoss(boss)) return
     let source = event.getContainer().getSource()
-    let permis = argoBAReserveAllie(boss, source, perte)
-    if (permis === null || permis >= perte) return
+    // Multiplicateurs de L2DamageTracker encore à venir (filets_l2dt.js, 2026-12-19)
+    let apres = typeof argoFLFacteur === 'function' ? Math.max(1, argoFLFacteur(event.getContainer(), 'defenseModifiers')) : 1
+    let permis = argoBAReserveAllie(boss, source, perte * apres)
+    if (permis === null) return
+    permis /= apres
+    if (permis >= perte) return
     event.setNewDamage(permis)
     argoBARendre(boss, source, perte - permis)
   } catch (err) {

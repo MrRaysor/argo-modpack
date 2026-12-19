@@ -293,8 +293,8 @@ const argoCompRattrapage = (serveur, joueur) => {
   })
   joueur.persistentData.put('argo_ingenierie', vus)
   argoCompAjouter(serveur, joueur, 'ingenierie', xp)
-  joueur.tell(Text.gold('Compétences : poser des machines (ingénierie), fouiller des coffres et remplir le Guide de terrain '
-    + '(exploration) donnent maintenant de l\'expérience. Ce que vous aviez déjà fait est compté.'))
+  // Rien à rattraper (joueur neuf, notamment) : pas de message
+  if (xp > 0) joueur.tell(Text.translatable('argo.msg.competences.rattrapage').gold())
   console.info('compétences : ingénierie de ' + joueur.username + ', rattrapage de ' + xp)
 }
 
@@ -367,15 +367,24 @@ const argoCompOublier = (serveur, joueur) => {
   argoCompPaliers(serveur, joueur)
   console.info('compétences : arbres de ' + joueur.username + ' remis à zéro (parchemin d\'oubli)')
 }
+const argoCompNouveau = joueur => {
+  try {
+    return Number(argoCompStat(joueur, ArgoCompStats.CUSTOM.get(ArgoCompStats.PLAY_TIME))) === 0
+  } catch (err) {
+    console.error('compétences (joueur neuf) : ' + err)
+    return false
+  }
+}
 // Refonte des arbres (2026-12-02) : une fois par joueur, à sa connexion, arbres remis à zéro et points rendus
 // (recomptés sur la nouvelle courbe) ; message pour qu'il sache pourquoi
 PlayerEvents.loggedIn(event => {
   let joueur = event.player
   if (joueur.persistentData.getBoolean('argo_competences_v2')) return
   joueur.persistentData.putBoolean('argo_competences_v2', true)
+  // Joueur neuf (aucune seconde de jeu) : ses arbres sont déjà neufs, rien à refaire ni à annoncer (qualité, 2026-12-16)
+  if (argoCompNouveau(joueur)) return
   argoCompOublier(event.server, joueur)
-  joueur.tell(Text.gold('Les arbres de compétences ont été refaits : plus grands, plus chers, avec des choix. '
-    + 'Vos compétences sont remises à zéro et vos points vous sont rendus, recomptés.'))
+  joueur.tell(Text.translatable('argo.msg.competences.refaits').gold())
 })
 // Deux secondes après la connexion, l'arbre du joueur est chargé
 PlayerEvents.loggedIn(event => {
@@ -393,7 +402,7 @@ ItemEvents.rightClicked('argo:parchemin_oubli', event => {
   if (!argoCompJoueurValide(event.player)) return
   argoCompOublier(event.server, event.player)
   event.item.shrink(1)
-  event.player.setStatusMessage(Text.gold('Compétences oubliées : vos points vous sont rendus.'))
+  event.player.setStatusMessage(Text.translatable('argo.msg.competences.oubliees').gold())
 })
 
 // --- Capacités données par étiquette (récompense « etiquette » de competences/arbres.json) ---
@@ -466,7 +475,9 @@ BlockEvents.broken(event => {
   if (argoCompA(joueur, 'argo_semeur')) {
     let graine = bloc.getCloneItemStack(niveau, pos, etat)
     event.server.scheduleInTicks(1, () => {
-      if (!niveau.getBlockState(pos).isAir()) return
+      // Joueur parti dans le tick : serveur vide, la tâche part à la reconnexion suivante (mondes suspendus, The Hordes) sur son
+      // ancien inventaire, qui n'est plus le sien : graine replantée sans être prise (chantier D, 2026-12-18)
+      if (joueur.isRemoved() || !niveau.getBlockState(pos).isAir()) return
       let fente = joueur.inventory.findSlotMatchingItem(graine)
       if (fente < 0) return
       joueur.inventory.removeItem(fente, 1)
@@ -639,7 +650,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     e.setHealth(Math.max(1, e.getMaxHealth() / 4))
     e.persistentData.putLong('argo_fidele', maintenant)
     e.potionEffects.add('minecraft:regeneration', 100, 1)
-    maitre.setStatusMessage(Text.gold('Votre compagnon tient bon !'))
+    maitre.setStatusMessage(Text.translatable('argo.msg.competences.fidele').gold())
   } catch (err) {
     console.error('compétences (fidèle) : ' + err)
   }
@@ -657,7 +668,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     j.persistentData.putLong('argo_rempart', maintenant)
     j.potionEffects.add('minecraft:resistance', 120, 1)
     j.potionEffects.add('minecraft:absorption', 120, 1)
-    j.setStatusMessage(Text.gold('Dernier rempart !'))
+    j.setStatusMessage(Text.translatable('argo.msg.competences.rempart').gold())
   } catch (err) {
     console.error('compétences (dernier rempart) : ' + err)
   }

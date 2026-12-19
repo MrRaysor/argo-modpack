@@ -25,9 +25,7 @@ BlockEvents.placed(event => {
     let huttes = []
     colonie.getServerBuildingManager().getBuildings().values().forEach(b => { if (b.isInBuilding(pos)) huttes.push(b) })
     if (huttes.length === 0) return
-    joueur.tell(Text.gold('Attention : ce bloc est dans le volume de la hutte ').append(argoCSNom(huttes[0]))
-      .append(Text.gold(' ; son bâtisseur le retirera à la prochaine construction ou amélioration (contenu jeté au '
-        + 'sol). Mieux vaut le poser hors des huttes.')))
+    joueur.tell(Text.translatable('argo.msg.colonie.bloc_dans_hutte', argoCSNom(huttes[0])).gold())
     console.info('colonie : ' + id + ' posé par ' + joueur.username + ' dans la hutte ' + huttes[0].getBuildingDisplayName()
       + ' en ' + pos.getX() + ' ' + pos.getY() + ' ' + pos.getZ())
   } catch (err) {
@@ -89,11 +87,10 @@ ServerEvents.tick(event => {
         if (blocs.length === 0) return
         let noms = []
         blocs.forEach(b => { if (noms.indexOf(b) < 0) noms.push(b) })
-        let message = Text.red('Chantier « ').append(Text.yellow(ordre.getDisplayName())).append(Text.red(' »'))
-          .append(Text.red(' : le bâtisseur va retirer ' + blocs.length + ' de vos blocs posés dedans ('))
-        noms.slice(0, 4).forEach((b, i) => message.append(Text.yellow((i ? ', ' : '')).append(Text.translate(b.getDescriptionId()))))
-        message.append(Text.red((noms.length > 4 ? '...' : '') + ') et jeter leur contenu au sol. Annulez le chantier à la '
-          + 'mairie, ou déplacez-les avant.'))
+        let liste = Text.yellow('')
+        noms.slice(0, 4).forEach((b, i) => liste.append(Text.yellow((i ? ', ' : '')).append(Text.translate(b.getDescriptionId()))))
+        if (noms.length > 4) liste.append(Text.yellow('...'))
+        let message = Text.translatable('argo.msg.colonie.chantier', Text.yellow(ordre.getDisplayName()), String(blocs.length), liste).red()
         joueurs.forEach(j => j.tell(message))
         console.info('colonie : chantier ' + cle + ' (' + ordre.getTranslationKey() + '), ' + blocs.length
           + ' blocs de joueurs dans le volume, annoncé à ' + joueurs.size() + ' joueur(s)')

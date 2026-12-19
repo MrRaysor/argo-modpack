@@ -1,0 +1,57 @@
+{
+	id: "3FB6F04DECEB1791"
+	loot_size: 1
+	rewards: [
+		{
+			id: "0FBEF848459390A1"
+			item: {
+				count: 2
+				id: "minecraft:diamond"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "2503E503DBAF86D7"
+			item: {
+				count: 8
+				id: "minecraft:emerald"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "693D3B82013692CC"
+			item: {
+				count: 8
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "37641CFA30DB86BD"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/sorciere"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "2C59A65ACA8C6D6A"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/pillard"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

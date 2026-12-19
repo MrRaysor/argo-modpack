@@ -300,7 +300,7 @@ ServerEvents.tick(event => {
   try {
     event.server.players.forEach(p => {
       if (!argoSCEnCombat(p) && !argoSCEnCombatSpecial(p)) return
-      if (argoSCBornerResistance(p)) p.setStatusMessage(Text.gold('Face à un boss, Resistance ne dépasse pas le niveau II.'))
+      if (argoSCBornerResistance(p)) p.setStatusMessage(Text.translatable('argo.msg.boss.resistance').gold())
     })
   } catch (err) {
     console.error('soins_combat (résistance) : ' + err)

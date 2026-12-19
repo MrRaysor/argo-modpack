@@ -127,7 +127,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 1.273
+       "value": 1.612
       },
       {
        "type": "gateways:attribute",

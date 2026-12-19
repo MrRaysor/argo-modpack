@@ -363,6 +363,17 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
     if (auteur) argoBCPlancherApres(event, joueur, auteur)
     let montant = event.getNewDamage()
     if (!(montant > 0)) return
+    // Protections de L2 Artifacts appliquées après ce filet par L2DamageTracker (filets_l2dt.js, 2026-12-19 : couronne Never Falling,
+    // Perfection, Saint, Ancient, Slimy... ; jusqu'à sept coups encaissés au banc) : sans effet contre un boss, une élite ou un boss
+    // spécial, comme la vie en plus (argoBCRapport) ; l'armure et la robustesse des artefacts comptent, elles, dans le calcul
+    let apres = 1
+    if (auteur && typeof argoFLFacteur === 'function') apres = argoFLFacteur(event.getContainer(), 'defenseModifiers')
+    let retenu = auteur && typeof argoFLRetenu === 'function' ? argoFLRetenu(joueur) : 0
+    // Une réduction est annulée ; une hausse (malus d'une panoplie) compte, sous le plafond
+    if (apres !== 1 || retenu > 0) {
+      montant = (Number(montant) + retenu) * Math.max(1, apres) / apres
+      event.setNewDamage(montant)
+    }
     let boss = argoBCBoss(joueur, source)
     let part = 1
     if (!boss) {
@@ -396,7 +407,8 @@ NativeEvents.onEvent(ArgoBCPriorite.LOWEST,
       } catch (err) { /* sans effet lisible : plafond sans potion */ }
     }
     let cle = String(boss.uuid) + '|' + String(joueur.uuid)
-    let permis = argoBCPrendre(argoBCSoldes2, cle, argoBCHorloge(joueur.level), plein, montant * r)
+    // Réserve et plafond jugés sur la vie vraiment retirée (montant x apres), le coup d'ici en est l'image avant les multiplicateurs
+    let permis = argoBCPrendre(argoBCSoldes2, cle, argoBCHorloge(joueur.level), plein, montant * apres * r) / apres
     if (permis !== montant) event.setNewDamage(permis)
   } catch (err) {
     console.error('boss_coups (après armure) : ' + err)

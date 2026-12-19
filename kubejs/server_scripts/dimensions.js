@@ -5,31 +5,31 @@
 // commande) vers une dimension d'un acte qu'il n'a pas ouvert est refusé, avec un message. Éprouvé au banc le
 // 2026-11-27 : refus sans l'étape, passage avec l'étape (journal des décisions) ; le voyage lui-même se juge en jeu.
 const ARGO_DIMENSIONS = {
-  'minecraft:the_nether': ['argo_acte2', "Le Nether s'ouvrira avec la clé de l'acte I."],
-  'divinerpg:iceika': ['argo_acte3', "Iceika s'ouvrira avec la clé de l'acte II."],
-  'divinerpg:eden': ['argo_acte3', "Eden s'ouvrira avec la clé de l'acte II."],
-  'divinerpg:wildwood': ['argo_acte3', "Wildwood s'ouvrira avec la clé de l'acte II."],
-  'divinerpg:apalachia': ['argo_acte4', "Apalachia s'ouvrira avec la clé de l'acte III."],
-  'divinerpg:skythern': ['argo_acte4', "Skythern s'ouvrira avec la clé de l'acte III."],
-  'divinerpg:mortum': ['argo_acte4', "Mortum s'ouvrira avec la clé de l'acte III."],
-  'divinerpg:arcana': ['argo_acte4', "Arcana s'ouvrira avec la clé de l'acte III."],
+  'minecraft:the_nether': ['argo_acte2', 'argo.msg.dimension.the_nether'],
+  'divinerpg:iceika': ['argo_acte3', 'argo.msg.dimension.iceika'],
+  'divinerpg:eden': ['argo_acte3', 'argo.msg.dimension.eden'],
+  'divinerpg:wildwood': ['argo_acte3', 'argo.msg.dimension.wildwood'],
+  'divinerpg:apalachia': ['argo_acte4', 'argo.msg.dimension.apalachia'],
+  'divinerpg:skythern': ['argo_acte4', 'argo.msg.dimension.skythern'],
+  'divinerpg:mortum': ['argo_acte4', 'argo.msg.dimension.mortum'],
+  'divinerpg:arcana': ['argo_acte4', 'argo.msg.dimension.arcana'],
   // Eternal Starlight (acte IV refait, tour 85) : portail réparé à l'Orb of Prophecy, n'importe où
-  'eternal_starlight:starlight': ['argo_acte4', "La dimension de Starlight s'ouvrira avec la clé de l'acte III."],
-  'minecraft:the_end': ['argo_acte5', "L'End s'ouvrira avec la clé de l'acte IV."],
-  'the_sift:the_sift': ['argo_acte5', "Le Sift s'ouvrira avec la clé de l'acte IV."],
-  'divinerpg:vethea': ['argo_acte6', "Vethea s'ouvrira avec la clé de l'acte V."],
+  'eternal_starlight:starlight': ['argo_acte4', 'argo.msg.dimension.starlight'],
+  'minecraft:the_end': ['argo_acte5', 'argo.msg.dimension.the_end'],
+  'the_sift:the_sift': ['argo_acte5', 'argo.msg.dimension.the_sift'],
+  'divinerpg:vethea': ['argo_acte6', 'argo.msg.dimension.vethea'],
   // Ad Astra (acte VI) : planètes et orbites, station de l'orbite terrestre comprise
-  'ad_astra:earth_orbit': ['argo_acte6', "L'orbite de la Terre s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:moon': ['argo_acte6', "La Lune s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:moon_orbit': ['argo_acte6', "L'orbite de la Lune s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:mars': ['argo_acte6', "Mars s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:mars_orbit': ['argo_acte6', "L'orbite de Mars s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:venus': ['argo_acte6', "Vénus s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:venus_orbit': ['argo_acte6', "L'orbite de Vénus s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:mercury': ['argo_acte6', "Mercure s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:mercury_orbit': ['argo_acte6', "L'orbite de Mercure s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:glacio': ['argo_acte6', "Glacio s'ouvrira avec la clé de l'acte V."],
-  'ad_astra:glacio_orbit': ['argo_acte6', "L'orbite de Glacio s'ouvrira avec la clé de l'acte V."]
+  'ad_astra:earth_orbit': ['argo_acte6', 'argo.msg.dimension.earth_orbit'],
+  'ad_astra:moon': ['argo_acte6', 'argo.msg.dimension.moon'],
+  'ad_astra:moon_orbit': ['argo_acte6', 'argo.msg.dimension.moon_orbit'],
+  'ad_astra:mars': ['argo_acte6', 'argo.msg.dimension.mars'],
+  'ad_astra:mars_orbit': ['argo_acte6', 'argo.msg.dimension.mars_orbit'],
+  'ad_astra:venus': ['argo_acte6', 'argo.msg.dimension.venus'],
+  'ad_astra:venus_orbit': ['argo_acte6', 'argo.msg.dimension.venus_orbit'],
+  'ad_astra:mercury': ['argo_acte6', 'argo.msg.dimension.mercury'],
+  'ad_astra:mercury_orbit': ['argo_acte6', 'argo.msg.dimension.mercury_orbit'],
+  'ad_astra:glacio': ['argo_acte6', 'argo.msg.dimension.glacio'],
+  'ad_astra:glacio_orbit': ['argo_acte6', 'argo.msg.dimension.glacio_orbit']
 }
 
 // Le voyageur ou les joueurs qu'il porte (fusée d'Ad Astra, monture, wagonnet...) : un seul joueur sans l'étape suffit
@@ -49,7 +49,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityT
   console.info('dimensions : voyage de ' + refuses.map(j => j.username).join(', ') + (entite.isPlayer() ? '' : ' (portés par '
     + entite.type + ')') + ' vers ' + cible + ' refusé (étape ' + regle[0] + ' absente)')
   event.setCanceled(true)
-  refuses.forEach(j => j.setStatusMessage(Text.gold(regle[1])))
+  refuses.forEach(j => j.setStatusMessage(Text.translatable(regle[1]).gold()))
 })
 
 // Portail du Nether éteint tant que personne n'a ouvert l'acte II (journal du serveur de l'hôte, 2026-12-02 : gel de
@@ -71,7 +71,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.level.BlockEve
       let dx = Number(p.getX()) - pos.getX() - 0.5
       let dy = Number(p.getY()) - pos.getY() - 0.5
       let dz = Number(p.getZ()) - pos.getZ() - 0.5
-      if (dx * dx + dy * dy + dz * dz <= 256) p.setStatusMessage(Text.gold(ARGO_DIMENSIONS['minecraft:the_nether'][1]))
+      if (dx * dx + dy * dy + dz * dz <= 256) p.setStatusMessage(Text.translatable(ARGO_DIMENSIONS['minecraft:the_nether'][1]).gold())
     })
   } catch (err) {
     console.error('dimensions (portail) : ' + err)
@@ -97,7 +97,7 @@ PlayerEvents.tick(event => {
     if (!regle || joueur.stages.has(regle[0])) return
     joueur.setPortalCooldown()
     joueur.portalProcess = null
-    joueur.setStatusMessage(Text.gold(regle[1]))
+    joueur.setStatusMessage(Text.translatable(regle[1]).gold())
   } catch (err) {
     console.error('dimensions (portail) : ' + err)
   }

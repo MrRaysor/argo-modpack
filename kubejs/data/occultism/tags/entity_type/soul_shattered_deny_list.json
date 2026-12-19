@@ -1,0 +1,306 @@
+{
+  "replace": false,
+  "values": [
+    "#c:bosses",
+    {
+      "id": "ars_nouveau:wilden_boss",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:infernal_dragon",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:kraken",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:sandworm",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:underworld_knight",
+      "required": false
+    },
+    {
+      "id": "block_factorys_bosses:yeti",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:gauntlet",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:lich",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:obsidilith",
+      "required": false
+    },
+    {
+      "id": "bosses_of_mass_destruction:void_blossom",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ancient_remnant",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ender_guardian",
+      "required": false
+    },
+    {
+      "id": "cataclysm:ignis",
+      "required": false
+    },
+    {
+      "id": "cataclysm:maledictus",
+      "required": false
+    },
+    {
+      "id": "cataclysm:netherite_monstrosity",
+      "required": false
+    },
+    {
+      "id": "cataclysm:scylla",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_harbinger",
+      "required": false
+    },
+    {
+      "id": "cataclysm:the_leviathan",
+      "required": false
+    },
+    {
+      "id": "divinerpg:ancient_entity",
+      "required": false
+    },
+    {
+      "id": "divinerpg:ayeraco",
+      "required": false
+    },
+    {
+      "id": "divinerpg:densos",
+      "required": false
+    },
+    {
+      "id": "divinerpg:dramix",
+      "required": false
+    },
+    {
+      "id": "divinerpg:eternal_archer",
+      "required": false
+    },
+    {
+      "id": "divinerpg:experienced_cori",
+      "required": false
+    },
+    {
+      "id": "divinerpg:hive_queen",
+      "required": false
+    },
+    {
+      "id": "divinerpg:karos",
+      "required": false
+    },
+    {
+      "id": "divinerpg:karot",
+      "required": false
+    },
+    {
+      "id": "divinerpg:king_of_scorchers",
+      "required": false
+    },
+    {
+      "id": "divinerpg:kitra",
+      "required": false
+    },
+    {
+      "id": "divinerpg:lady_luna",
+      "required": false
+    },
+    {
+      "id": "divinerpg:parasecta",
+      "required": false
+    },
+    {
+      "id": "divinerpg:quadro",
+      "required": false
+    },
+    {
+      "id": "divinerpg:raglok",
+      "required": false
+    },
+    {
+      "id": "divinerpg:reyvor",
+      "required": false
+    },
+    {
+      "id": "divinerpg:soul_fiend",
+      "required": false
+    },
+    {
+      "id": "divinerpg:sunstorm",
+      "required": false
+    },
+    {
+      "id": "divinerpg:termasect",
+      "required": false
+    },
+    {
+      "id": "divinerpg:the_watcher",
+      "required": false
+    },
+    {
+      "id": "divinerpg:twilight_demon",
+      "required": false
+    },
+    {
+      "id": "divinerpg:vamacheron",
+      "required": false
+    },
+    {
+      "id": "divinerpg:wreck",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:lunar_monstrosity",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:permafrost",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:solar_creeper",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:starlight_golem",
+      "required": false
+    },
+    {
+      "id": "eternal_starlight:the_gatekeeper",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:karkinos",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:shell_beast",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:ancient_guardian",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:annihilation_pursuer",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:beheaded_knight",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:cloud_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:dune_sentinel",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:endersent",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:frostbitten_golem",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:lava_eater",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:overgrown_colossus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:posessed_paladin",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:resurrected_knight",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:shulker_mimic",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:skeletosaurus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:the_obliterator",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:warped_fungussus",
+      "required": false
+    },
+    {
+      "id": "legendary_monsters:withered_abomination",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_dragon",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_creeper",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_enderman",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_skeleton",
+      "required": false
+    },
+    {
+      "id": "mutantmonsters:mutant_zombie",
+      "required": false
+    },
+    {
+      "id": "the_bumblezone:cosmic_crystal_entity",
+      "required": false
+    },
+    {
+      "id": "the_sift:monarch",
+      "required": false
+    },
+    {
+      "id": "iceandfire:fire_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:ice_dragon",
+      "required": false
+    },
+    {
+      "id": "iceandfire:lightning_dragon",
+      "required": false
+    }
+  ]
+}

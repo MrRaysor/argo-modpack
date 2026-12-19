@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.sorciere",
+    "color": "#7FBF4D"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "minecraft:witch"
+  },
+  "display": {
+    "scale": 0.35
+  },
+  "colors": {
+    "base": "#1E2A14",
+    "accent": "#7FBF4D"
+  }
+}

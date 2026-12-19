@@ -144,12 +144,40 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:cave_crawler",
-     "count": 2
+     "count": 2,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.132
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.026
+      }
+     ]
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:rotatick",
-     "count": 1
+     "count": 1,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.132
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.026
+      }
+     ]
     }
    ],
    "max_wave_time": 2500,

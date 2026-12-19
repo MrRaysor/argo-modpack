@@ -23,13 +23,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.688
+     "value": 0.597
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.138
+     "value": 0.119
     }
    ],
    "rewards": [
@@ -60,13 +60,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.86
+     "value": 0.76
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.172
+     "value": 0.152
     }
    ],
    "rewards": [
@@ -97,13 +97,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.768
+     "value": 0.673
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.154
+     "value": 0.135
     }
    ],
    "rewards": [
@@ -134,13 +134,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.881
+     "value": 0.779
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.176
+     "value": 0.156
     }
    ],
    "rewards": [
@@ -163,7 +163,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 1.19
+       "value": 0.48
       },
       {
        "type": "gateways:attribute",
@@ -180,12 +180,40 @@
     {
      "type": "gateways:standard",
      "entity": "cataclysm:koboleton",
-     "count": 2
+     "count": 2,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.711
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.142
+      }
+     ]
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:husk",
-     "count": 2
+     "count": 2,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.711
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.142
+      }
+     ]
     }
    ],
    "max_wave_time": 2500,

@@ -1,11 +1,11 @@
 # Don't change this! Version used to track needed updates.
 version = 0
 # Hand-delivers the sacred texts on first login.
-enableAutoGuidebookDelivery = true
+enableAutoGuidebookDelivery = false
 # If Auto Delivery is disabled (like in most modpacks), give the guidebook the first time the player actually spots a wild hamster from 10 blocks away. This will only trigger once, and only if the player has never received the guidebook before.
-enableAutoGuidebookDeliveryFallback = true
+enableAutoGuidebookDeliveryFallback = false
 # A list of players who have already seen the missing guidebook warning. This helps ensure that each player sees the warning only once. It was broken for a while, but it is fixed as of v3.7.0.
-playersWhoHaveSeenGuidebookWarning = [  ]
+playersWhoHaveSeenGuidebookWarning = ["john_wayne"]
 # How long (in ticks) I wait before realizing you're book-less and panicking. 3600 = 3 minutes.
 guidebookWarningTimer = 3600
 # If true, you must hold sneak to expose their genetic secrets. If false, their DNA is proudly broadcasted to you at all times. Set to False by default so I don't get spammed on Discord.

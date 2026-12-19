@@ -31,8 +31,7 @@ const ARGO_MUT_VAGUES = [13800, 16800]  // heure du jour de chaque vague (nuit d
 const ARGO_MUT_FIN = 21500              // plus d'arrivée ensuite : l'aube est proche
 const ARGO_MUT_PREMIERE = 5             // pas de mutant avant cette nuit (monde neuf : outils de pierre)
 const ARGO_MUT_GROUPE = 100             // blocs : joueurs d'un même groupe (même portée que boss_joueurs.js)
-const ARGO_MUT_DIRECTIONS = ['à l\'est', 'au sud-est', 'au sud', 'au sud-ouest', 'à l\'ouest', 'au nord-ouest',
-  'au nord', 'au nord-est']
+const ARGO_MUT_DIRECTIONS = ['est', 'sud_est', 'sud', 'sud_ouest', 'ouest', 'nord_ouest', 'nord', 'nord_est']
 let argoMutServis = {}    // uuid du joueur : [nuit, vagues déjà servies]
 let argoMutVivants = []   // mutants de la nuit, gardés tant qu'elle dure
 let argoMutDernier = ''
@@ -83,7 +82,7 @@ const argoMutArrivee = (monde, joueur, groupe) => {
   argoMutVivants.push(mutant)
   groupe.forEach(j => {
     let secteur = Math.round(Math.atan2(mutant.z - j.z, mutant.x - j.x) / (Math.PI / 4))
-    j.tell(Text.darkRed('Un mutant rôde sous la lune de sang, ' + ARGO_MUT_DIRECTIONS[(secteur + 8) % 8] + '.'))
+    j.tell(Text.translatable('argo.msg.mutant.rode', Text.translatable('argo.msg.direction.' + ARGO_MUT_DIRECTIONS[(secteur + 8) % 8])).darkRed())
     monde.server.runCommandSilent('playsound mutantmonsters:' + ARGO_MUTANTS[nom] + ' hostile ' + j.username + ' '
       + mutant.x + ' ' + mutant.y + ' ' + mutant.z + ' 6 0.8')
   })
@@ -214,7 +213,7 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').LOWES
 // --- Main de l'Ender (saut à vue de 256 blocs) : acte III, comme le vol
 const argoMutMainFermee = joueur => {
   if (!joueur || joueur.isCreative() || joueur.stages.has('argo_acte3')) return false
-  joueur.setStatusMessage(Text.gold('La main de l\'Ender ne répondra qu\'à l\'acte III.'))
+  joueur.setStatusMessage(Text.translatable('argo.msg.mutant.main_ender').gold())
   return true
 }
 ItemEvents.rightClicked('mutantmonsters:endersoul_hand', event => {

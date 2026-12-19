@@ -116,8 +116,7 @@ function argoPbRefuserCasse(event) {
   if (!joueur || joueur.isCreative()) return false
   let acte = argoPbActeRayon(event.block.entity)
   if (acte <= 1 || joueur.stages.has('argo_acte' + acte)) return false
-  joueur.setStatusMessage(Text.gold('Ce rayon vient de plus loin : il se récoltera une fois l\'acte '
-    + ARGO_PB_ACTES_ROMAINS[acte] + ' ouvert.'))
+  joueur.setStatusMessage(Text.translatable('argo.msg.rayon_scelle', String(ARGO_PB_ACTES_ROMAINS[acte])).gold())
   return true
 }
 

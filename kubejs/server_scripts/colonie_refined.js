@@ -264,8 +264,7 @@ ServerEvents.tick(event => {
       let cle = 'argo_batisseur_servi_' + colonie.getID()
       if (donnees.getBoolean(cle)) return
       donnees.putBoolean(cle, true)
-      colonie.getImportantMessageEntityPlayers().forEach(j => j.tell(Text.gold('Votre bâtisseur se sert maintenant tout seul '
-        + 'dans votre Refined Storage : gardez-y les blocs qu\'il demande.')))
+      colonie.getImportantMessageEntityPlayers().forEach(j => j.tell(Text.translatable('argo.msg.colonie.batisseur_refined').gold()))
     })
   } catch (err) {
     console.error('colonie (bâtisseur et Refined Storage) : ' + err)

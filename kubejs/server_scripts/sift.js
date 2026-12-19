@@ -24,7 +24,7 @@ PlayerEvents.tick(event => {
         if (String(j.level.getBlock(x + dx, y + 1, z + dz).id) !== 'the_sift:sift_portal') continue
         ArgoSiftPassage.suppressUntilExit(j)
         argoSiftProches[cle] = t + 12
-        j.setStatusMessage(Text.gold(regle[1]))
+        j.setStatusMessage(Text.translatable(regle[1]).gold())
         return
       }
     }

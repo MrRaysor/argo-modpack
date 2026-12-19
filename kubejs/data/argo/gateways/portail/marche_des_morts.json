@@ -13,7 +13,7 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:husk",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -23,20 +23,44 @@
    ],
    "max_wave_time": 1400,
    "setup_time": 100,
-   "modifiers": [
+   "rewards": [
     {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.215
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:zombie",
+     "rolls": 3
     },
     {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.043
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:husk",
+     "rolls": 1
+    },
+    {
+     "type": "gateways:entity_loot",
+     "entity": "minecraft:drowned",
+     "rolls": 1
+    }
+   ]
+  },
+  {
+   "entities": [
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:zombie",
+     "count": 3
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:husk",
+     "count": 2
+    },
+    {
+     "type": "gateways:standard",
+     "entity": "minecraft:drowned",
+     "count": 1
     }
    ],
+   "max_wave_time": 1800,
+   "setup_time": 160,
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -73,22 +97,8 @@
      "count": 2
     }
    ],
-   "max_wave_time": 1800,
+   "max_wave_time": 2200,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.339
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.068
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -118,58 +128,6 @@
      "type": "gateways:standard",
      "entity": "minecraft:husk",
      "count": 2
-    },
-    {
-     "type": "gateways:standard",
-     "entity": "minecraft:drowned",
-     "count": 2
-    }
-   ],
-   "max_wave_time": 2200,
-   "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.273
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.055
-    }
-   ],
-   "rewards": [
-    {
-     "type": "gateways:entity_loot",
-     "entity": "minecraft:zombie",
-     "rolls": 5
-    },
-    {
-     "type": "gateways:entity_loot",
-     "entity": "minecraft:husk",
-     "rolls": 2
-    },
-    {
-     "type": "gateways:entity_loot",
-     "entity": "minecraft:drowned",
-     "rolls": 2
-    }
-   ]
-  },
-  {
-   "entities": [
-    {
-     "type": "gateways:standard",
-     "entity": "minecraft:zombie",
-     "count": 5
-    },
-    {
-     "type": "gateways:standard",
-     "entity": "minecraft:husk",
-     "count": 3
     },
     {
      "type": "gateways:standard",
@@ -179,20 +137,6 @@
    ],
    "max_wave_time": 2600,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.354
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.071
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:entity_loot",
@@ -202,7 +146,7 @@
     {
      "type": "gateways:entity_loot",
      "entity": "minecraft:husk",
-     "rolls": 3
+     "rolls": 2
     },
     {
      "type": "gateways:entity_loot",
@@ -221,17 +165,17 @@
   {
    "type": "gateways:entity_loot",
    "entity": "minecraft:zombie",
-   "rolls": 16
+   "rolls": 14
   },
   {
    "type": "gateways:entity_loot",
    "entity": "minecraft:husk",
-   "rolls": 9
+   "rolls": 7
   },
   {
    "type": "gateways:entity_loot",
    "entity": "minecraft:drowned",
-   "rolls": 7
+   "rolls": 6
   }
  ],
  "failures": [

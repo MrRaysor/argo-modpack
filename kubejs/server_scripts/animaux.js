@@ -153,7 +153,7 @@ const argoIPNuitRefusee = j => {
       if (String(p.uuid) !== String(j.uuid) && p.isSleeping()) couches++
     })
     if (couches * 2 >= presents) return false
-    j.setStatusMessage(Text.red('Il faut que la moitié des joueurs dorme.'))
+    j.setStatusMessage(Text.translatable('argo.msg.sommeil_moitie').red())
     return true
   } catch (err) {
     console.error('animaux (lit) : ' + err)

@@ -8,14 +8,18 @@
 // un soin de Life Leech n'est gardé que sur une attaque chargée (au moins 90 %) ou sur la mort de la cible, et au plus un
 // toutes les 10 secondes par joueur, attaque et mort confondues. Un soin refusé est repris aussitôt (vie d'avant).
 // Seuls les porteurs de Life Leech (arme en main) sont concernés.
+// Événement annulé après le soin (2026-12-17 : fausse mort d'une créature Undying de L2Hostility, un cinquième de sa vie à chaque coup fatal) :
+// il n'arrive pas en LOWEST ; le soin est jugé avant le relevé suivant du joueur, au plus tard à la fin du tick.
 const ArgoLLPriorite = Java.loadClass('net.neoforged.bus.api.EventPriority')
 const ArgoLLAttaque = Java.loadClass('net.neoforged.neoforge.event.entity.player.AttackEntityEvent')
 const ArgoLLMort = Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingDeathEvent')
 const ArgoLLAide = Java.loadClass('net.minecraft.world.item.enchantment.EnchantmentHelper')
 const ARGO_LL_FORCE = 0.9
 const ARGO_LL_ECART = 200   // ticks entre deux soins (10 s)
+let argoLLActif = true    // coupé par l'essai de banc le temps d'une mesure témoin
 let argoLLAvant = {}
 let argoLLDernier = {}
+let argoLLReste = false   // un relevé attend peut-être la fin du tick
 
 // Niveau de Life Leech de l'arme en main
 const argoLLNiveau = j => {
@@ -31,8 +35,10 @@ const argoLLNiveau = j => {
 
 // Avant le soin de Cyclic : vie du joueur et droit au soin
 const argoLLNoter = (j, charge) => {
-  if (argoLLNiveau(j) <= 0) return
-  argoLLAvant[String(j.uuid)] = { vie: Number(j.getHealth()), charge: charge }
+  if (!argoLLActif || argoLLNiveau(j) <= 0) return
+  argoLLJuger(j)
+  argoLLAvant[String(j.uuid)] = { vie: Number(j.getHealth()), charge: charge, joueur: j }
+  argoLLReste = true
 }
 
 // Après le soin de Cyclic : gardé s'il y a droit et que 10 s sont passées, sinon repris
@@ -81,5 +87,16 @@ NativeEvents.onEvent(ArgoLLPriorite.LOWEST, ArgoLLMort, event => {
     if (j && j.isPlayer()) argoLLJuger(j)
   } catch (err) {
     console.error('life_leech : ' + err)
+  }
+})
+
+ServerEvents.tick(event => {
+  if (!argoLLReste) return
+  argoLLReste = false
+  try {
+    Object.keys(argoLLAvant).forEach(k => argoLLJuger(argoLLAvant[k].joueur))
+  } catch (err) {
+    argoLLAvant = {}
+    console.error('life_leech (fin du tick) : ' + err)
   }
 })

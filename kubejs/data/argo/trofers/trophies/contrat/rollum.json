@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.rollum",
+    "color": "#A6E1FA"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:rollum"
+  },
+  "display": {
+    "scale": 0.35
+  },
+  "colors": {
+    "base": "#14283A",
+    "accent": "#A6E1FA"
+  }
+}

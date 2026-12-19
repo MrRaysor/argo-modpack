@@ -10,13 +10,13 @@ const ArgoColId = Java.loadClass('net.minecraft.resources.ResourceLocation')
 const ArgoColRegistres = Java.loadClass('net.minecraft.core.registries.Registries')
 const ArgoColInteraction = Java.loadClass('net.minecraft.world.InteractionResult')
 const ARGO_COL_STRUCTURES = [
-  ['cataclysm:burning_arena', 4, 'La Burning Arena'],
-  ['cataclysm:soul_black_smith', 4, 'La Soul Black Smith'],
-  ['cataclysm:ancient_factory', 4, "L'Ancient Factory"],
-  ['cataclysm:sunken_city', 4, 'La Sunken City'],
-  ['cataclysm:cursed_pyramid', 4, 'La Cursed Pyramid'],
-  ['cataclysm:frosted_prison', 4, 'La Frosted Prison'],
-  ['cataclysm:acropolis', 4, "L'Acropolis"]
+  ['cataclysm:burning_arena', 4, 'argo.msg.colosse.burning_arena'],
+  ['cataclysm:soul_black_smith', 4, 'argo.msg.colosse.soul_black_smith'],
+  ['cataclysm:ancient_factory', 4, 'argo.msg.colosse.ancient_factory'],
+  ['cataclysm:sunken_city', 4, 'argo.msg.colosse.sunken_city'],
+  ['cataclysm:cursed_pyramid', 4, 'argo.msg.colosse.cursed_pyramid'],
+  ['cataclysm:frosted_prison', 4, 'argo.msg.colosse.frosted_prison'],
+  ['cataclysm:acropolis', 4, 'argo.msg.colosse.acropolis']
 ].map(s => [ArgoColId.parse(s[0]), s[1], s[2]])
 let argoColObjets = null   // structures du registre, résolues au premier contrôle (null si absente)
 const ARGO_COL_BOSS = { 'cataclysm:ender_guardian': 5 }   // les autres boss de Cataclysm : acte IV
@@ -67,7 +67,7 @@ const argoColRamener = (p, s, t) => {
   p.resetFallDistance()
   if (t - (argoColPrevenu[cle] || -1e9) >= 200) {
     argoColPrevenu[cle] = t
-    p.tell(Text.gold(s[2] + " est scellée jusqu'à l'acte " + ARGO_COL_ROMAINS[s[1]] + '.'))
+    p.tell(Text.translatable(s[2], ARGO_COL_ROMAINS[s[1]]).gold())
   }
 }
 
@@ -103,7 +103,7 @@ const argoColGardien = event => {
     let cle = String(p.uuid)
     if (t - (argoColPrevenu[cle] || -1e9) >= 100) {
       argoColPrevenu[cle] = t
-      p.tell(Text.gold("The Gatekeeper ne relèvera votre défi qu'à l'acte IV."))
+      p.tell(Text.translatable('argo.msg.colosse.gatekeeper').gold())
     }
   } catch (err) {
     argoColErreurUne('gatekeeper', err)

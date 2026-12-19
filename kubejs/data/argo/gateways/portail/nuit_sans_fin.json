@@ -22,20 +22,6 @@
   ],
   "max_wave_time": 1200,
   "setup_time": 100,
-  "modifiers": [
-   {
-    "type": "gateways:attribute",
-    "attribute": "minecraft:generic.max_health",
-    "operation": "add_multiplied_total",
-    "value": 0.215
-   },
-   {
-    "type": "gateways:attribute",
-    "attribute": "minecraft:generic.attack_damage",
-    "operation": "add_multiplied_total",
-    "value": 0.043
-   }
-  ],
   "rewards": [
    {
     "type": "gateways:experience",

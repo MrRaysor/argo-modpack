@@ -28,7 +28,7 @@ const argoSOPasser = joueur => {
     inv.setItem(i, s)
     fait = true
   }
-  if (fait) joueur.setStatusMessage(Text.gold('Objet scellé jusqu\'à son acte.'))
+  if (fait) joueur.setStatusMessage(Text.translatable('argo.msg.objet_scelle').gold())
   return fait
 }
 

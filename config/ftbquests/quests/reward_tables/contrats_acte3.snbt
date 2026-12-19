@@ -1,0 +1,66 @@
+{
+	id: "2F08C00781DF8FC8"
+	loot_size: 1
+	rewards: [
+		{
+			id: "41CBC0DC4AE2ADFC"
+			item: {
+				count: 4
+				id: "divinerpg:eden_fragments"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "77C0D470FCE079ED"
+			item: {
+				count: 2
+				id: "iceandfire:dragonbone"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "42988A9B3837E7FB"
+			item: {
+				count: 4
+				id: "divinerpg:ice_shards"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "61D157EFBF6402E8"
+			item: {
+				count: 16
+				id: "minecraft:experience_bottle"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "00F2753047FD44BA"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/rollum"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+		{
+			id: "6C57ACAF5EAA2E22"
+			item: {
+				components: {
+					"trofers:trophy": "argo:contrat/loup_lunaire"
+				}
+				count: 1
+				id: "trofers:small_plate"
+			}
+			type: "item"
+			weight: 1.0f
+		}
+	]
+}

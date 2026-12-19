@@ -1,0 +1,13 @@
+name = "Spartan Weaponry: Ice and Fire Unofficial"
+filename = "spartanfire-1.21.1-2.1.0-port.1 (1).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9329276f916d2b0cc5860869628a810ddbbdcc0a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8430544
+project-id = 1610003

@@ -222,8 +222,8 @@ BlockEvents.rightClicked('mahoutsukai:mahoujin', event => {
     argoMahouAppliquer(false)
     if (!sort || sort[1] <= argoMahouActe()) return
     refus = sort
-    event.player.setStatusMessage(Text.gold("Ce sort s'ouvrira à l'acte " + ARGO_MAHOU_ROMAINS[sort[1]] + ' : ')
-      .append(Text.yellow(Text.translate('block.' + sort[0].replace(':', '.')))))
+    event.player.setStatusMessage(Text.translatable('argo.msg.mahou.sort_ferme', ARGO_MAHOU_ROMAINS[sort[1]],
+      Text.yellow(Text.translate('block.' + sort[0].replace(':', '.')))).gold())
   } catch (err) {
     console.error('mahou : cercle : ' + err)
   }
@@ -265,7 +265,7 @@ const argoMahouReplica = j => {
   let inv = j.getInventory()
   for (let i = 0; i < inv.getContainerSize(); i++) {
     if (String(inv.getItem(i).id) !== 'mahoutsukai:replica') continue
-    j.setStatusMessage(Text.gold('Face à un boss, la Replica reste en recharge jusqu\'à la fin du combat.'))
+    j.setStatusMessage(Text.translatable('argo.msg.mahou.replica').gold())
     break
   }
 }
@@ -284,7 +284,7 @@ const argoMahouDefenses = (serveur, j) => {
     })
     argoMahouReplica(j)
     serveur.runCommandSilent('execute at ' + j.username + ' run kill @e[type=mahoutsukai:rho_aias_entity,distance=..' + ARGO_MAHOU_PORTEE_BOSS + ']')
-    if (retire) j.setStatusMessage(Text.gold('Face à un boss, cette protection se dissipe.'))
+    if (retire) j.setStatusMessage(Text.translatable('argo.msg.boss.protection_dissipee').gold())
   } catch (err) {
     console.error('mahou : défenses : ' + err)
   }
@@ -296,7 +296,7 @@ ItemEvents.rightClicked(event => {
     if (ARGO_MAHOU_ANTI_BOSS.indexOf(String(event.item.id)) < 0) return
     if (!argoMahouBossProche(event.player)) return
     refus = true
-    event.player.setStatusMessage(Text.gold('Un boss est trop proche : ce sort refuse de le toucher.'))
+    event.player.setStatusMessage(Text.translatable('argo.msg.mahou.anti_boss').gold())
   } catch (err) {
     console.error('mahou : boss : ' + err)
   }
@@ -443,7 +443,7 @@ const argoMahouProjections = serveur => {
         dissipee = true
       }
     }
-    if (dissipee) j.setStatusMessage(Text.gold('Une projection se dissipe.'))
+    if (dissipee) j.setStatusMessage(Text.translatable('argo.msg.mahou.projection').gold())
   })
 }
 
@@ -465,7 +465,7 @@ ItemEvents.crafted(event => {
     if (!trouvee) return
     ArgoMahouProjection.setProjected(resultat)
     argoMahouDater(resultat, plusAncienne === null ? argoMahouHorloge(event.server.overworld()) : plusAncienne)
-    event.player.setStatusMessage(Text.gold('Une projection ne se répare pas : le résultat se dissipera avec elle.'))
+    event.player.setStatusMessage(Text.translatable('argo.msg.mahou.projection_reparee').gold())
   } catch (err) {
     console.error('mahou : établi : ' + err)
   }
@@ -481,7 +481,7 @@ ServerEvents.tick(event => {
       event.server.players.forEach(j => {
         if (j.potionEffects.isActive('mahoutsukai:selective_displacement') && argoMahouBossProche(j)) {
           j.removeEffect('mahoutsukai:selective_displacement')
-          j.setStatusMessage(Text.gold("Un boss est trop proche : l'échange de place se dissipe."))
+          j.setStatusMessage(Text.translatable('argo.msg.mahou.echange_place').gold())
         }
       })
     }

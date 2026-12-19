@@ -1,0 +1,14 @@
+{
+  "type": "occultism:miner",
+  "ingredient": {
+    "tag": "occultism:miners/eldritch"
+  },
+  "result": {
+    "type": "occultism:weighted_item",
+    "stack": {
+      "count": 9,
+      "id": "minecraft:glowstone_dust"
+    },
+    "weight": 90
+  }
+}

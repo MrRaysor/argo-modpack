@@ -781,6 +781,9 @@
 		}
 		{
 			dependencies: ["7E857CCD9AF063AD", "5158025F74D339FE"]
+			icon: {
+				id: "powah:energy_cell_nitro"
+			}
 			id: "5B583AEA6B8425D5"
 			rewards: [
 				{

@@ -1867,7 +1867,7 @@
 		}
 		{
 			icon: {
-				id: "ars_nouveau:wilden_tribute"
+				id: "minecraft:mossy_cobblestone"
 			}
 			id: "3896FF01F1B1A1FF"
 			optional: true

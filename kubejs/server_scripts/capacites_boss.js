@@ -36,7 +36,10 @@ const ARGO_CAP_ANTISOINS = ['l2complements:curse', 'apothic_attributes:grievous'
   'tombstone:incurable']
 // Effets neutres ou bénéfiques refusés à un boss (figent, pacifient, alourdissent, ou accélèrent ses effets : Tempus)
 const ARGO_CAP_REFUS = ['iceandfire:frozen', 'l2hostility:gravity', 'reliquary:pacification', 'runiclib:tempus', 'mahoutsukai:bound',
-  'mahoutsukai:fear', 'mahoutsukai:confusion']
+  'mahoutsukai:fear', 'mahoutsukai:confusion',
+  // Flesh Overgrowth de L2 Artifacts (2026-12-18, chantier E) : effet NEUTRAL posé à chaque coup par la panoplie, « vie max et dégâts
+  // subis augmentés » : un amplificateur de dégâts contre un boss
+  'l2artifacts:flesh_overgrowth']
 // Effets de défense d'un joueur dissipés en combat de boss
 const ARGO_CAP_DEFENSES = ['legendary_monsters:unbreakable', 'l2complements:cleanse']
 const ARGO_CAP_ATTRACTEURS = ['legendary_monsters:entity_warper', 'legendary_monsters:void_entity_warper']
@@ -172,7 +175,7 @@ ServerEvents.tick(event => {
           argoCapCompter(id + ' (joueur)')
           retire = true
         })
-        if (retire) j.setStatusMessage(Text.gold('Face à un boss, cette protection se dissipe.'))
+        if (retire) j.setStatusMessage(Text.translatable('argo.msg.boss.protection_dissipee').gold())
       })
     }
     Object.keys(argoCapBoss).forEach(u => {
@@ -217,7 +220,7 @@ ItemEvents.rightClicked(event => {
   try {
     if (ARGO_CAP_ATTRACTEURS.indexOf(String(event.item.id)) < 0) return
     if (!argoCapBossProche(event.player)) return
-    event.player.tell(Text.of('Un boss est trop proche : il résiste à l\'attraction.').gray())
+    event.player.tell(Text.translatable('argo.msg.boss.attraction').gray())
     argoCapCompter('attracteur')
     refus = true
   } catch (err) {

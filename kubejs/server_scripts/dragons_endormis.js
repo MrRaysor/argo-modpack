@@ -37,7 +37,7 @@ const argoDEPrevenir = joueur => {
   let t = joueur.server.tickCount
   if (t - (argoDEPrevenus[cle] || -1e9) < 100) return
   argoDEPrevenus[cle] = t
-  joueur.tell(Text.gold("Ce dragon dort d'un sommeil que rien ne trouble avant l'acte III."))
+  joueur.tell(Text.translatable('argo.msg.dragon.endormi').gold())
 }
 
 NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.EntityJoinLevelEvent'), event => {

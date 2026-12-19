@@ -1,0 +1,22 @@
+{
+  "name": {
+    "translate": "trophy.argo.contrat.loup_lunaire",
+    "color": "#9FB4F2"
+  },
+  "tooltip": [
+    {
+      "translate": "trophy.argo.contrat",
+      "color": "gray"
+    }
+  ],
+  "entity": {
+    "id": "divinerpg:moon_wolf"
+  },
+  "display": {
+    "scale": 0.35
+  },
+  "colors": {
+    "base": "#141A3A",
+    "accent": "#9FB4F2"
+  }
+}

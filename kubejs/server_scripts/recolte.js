@@ -55,8 +55,8 @@ function argoSceller(pile, etape, serveur) {
   let sceau = Item.of('argo:objet_scelle')
   sceau.set(ARGO_COMPOSANTS.CUSTOM_DATA, ARGO_DONNEES_OBJET.of(nbt))
   // Nom de l'objet en composant (traduit chez chaque joueur), pas en texte du serveur
-  sceau.set(ARGO_COMPOSANTS.CUSTOM_NAME, ARGO_TEXTE.literal('Scellé jusqu\'à l\'acte ' + (ARGO_ACTES_ROMAINS[etape] || etape)
-    + ' : ').append(pile.getHoverName()).append(ARGO_TEXTE.literal(pile.getCount() > 1 ? ' ×' + pile.getCount() : '')))
+  sceau.set(ARGO_COMPOSANTS.CUSTOM_NAME, Text.translatable('argo.msg.objet_scelle.nom', String(ARGO_ACTES_ROMAINS[etape] || etape),
+    pile.getHoverName(), pile.getCount() > 1 ? ' ×' + pile.getCount() : ''))
   return sceau
 }
 
@@ -95,7 +95,7 @@ function argoDesceller(serveur) {
       if (!rendu.isPresent()) continue
       inv.setItem(i, rendu.get())
       console.info('récolte : objet scellé rendu à ' + j.username + ' (' + etape + ')')
-      j.setStatusMessage(Text.gold('Un objet scellé se libère : son acte est ouvert.'))
+      j.setStatusMessage(Text.translatable('argo.msg.objet_scelle.libere').gold())
     }
   })
 }
@@ -107,7 +107,7 @@ function argoRefuserCasse(event) {
   if (!etape) return false
   let joueur = event.player
   if (!joueur || joueur.isCreative() || joueur.stages.has(etape)) return false
-  joueur.setStatusMessage(Text.gold("Ce bloc vient d'un autre monde : il se récoltera une fois son acte ouvert."))
+  joueur.setStatusMessage(Text.translatable('argo.msg.bloc_scelle').gold())
   return true
 }
 

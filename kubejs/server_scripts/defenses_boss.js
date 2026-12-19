@@ -45,7 +45,7 @@ const argoDBDire = (joueur, texte) => {
   let t = Number(joueur.level.getLevelData().getGameTime())
   if (argoDBAvertis[cle] !== undefined && t - argoDBAvertis[cle] < 600) return
   argoDBAvertis[cle] = t
-  joueur.setStatusMessage(Text.gold(texte))
+  joueur.setStatusMessage(Text.translatable(texte).gold())
 }
 
 // Rend ce qui a été mis de côté (familiers à leur case, sinon ailleurs, sinon aux pieds ; usages de Mahou)
@@ -113,8 +113,7 @@ NativeEvents.onEvent(ArgoDBPriorite.HIGHEST, ArgoDBEntrant, event => {
           console.error('défenses de boss (filet) : ' + err)
         }
       })
-      argoDBDire(j, mis.length > 0 ? 'Face à un boss, le Juggernaut et le Creeper de poche restent sans effet.'
-        : 'Face à un boss, l\'échange de dégâts de Mahou Tsukai reste sans effet.')
+      argoDBDire(j, mis.length > 0 ? 'argo.msg.boss.juggernaut' : 'argo.msg.boss.echange_degats')
     }
   } catch (err) {
     console.error('défenses de boss : ' + err)
@@ -136,7 +135,7 @@ NativeEvents.onEvent(ArgoDBPriorite.LOWEST, ArgoDBEntrant, event => {
 const argoDBPlafonner = joueur => {
   if (!(Number(joueur.getAbsorptionAmount()) > ARGO_DB_ABSORPTION) || !argoDBEnCombat(joueur)) return
   joueur.setAbsorptionAmount(ARGO_DB_ABSORPTION)
-  argoDBDire(joueur, 'Face à un boss, l\'absorption ne dépasse pas quatre cœurs.')
+  argoDBDire(joueur, 'argo.msg.boss.absorption')
 }
 
 // Lune, Soleil et Dubstep de poche (Inventory Pets, acte III) : depuis la barre, ils soulèvent, mettent en orbite ou
@@ -189,7 +188,7 @@ const argoDBRanger = joueur => {
   }
   if (ranges > 0) {
     argoDBRanges[cle] = faits
-    argoDBDire(joueur, 'Face à un boss, la Lune, le Soleil et le Dubstep de poche se rangent dans le sac.')
+    argoDBDire(joueur, 'argo.msg.boss.animaux_poche')
   }
 }
 
@@ -473,8 +472,7 @@ ServerEvents.tick(event => {
         let compagnons = 0
         Object.keys(argoDBSuivis).forEach(k => { if (argoDBSuivis[k].maitre === cle) compagnons++ })
         if (part < 1 && compagnons > 0 && argoDBBossVivant(p)) {
-          p.setStatusMessage(Text.gold('Combat de boss de plus de 5 minutes : les compagnons ne gardent que '
-            + Math.round(part * 100) + ' % de leurs soins.'))
+          p.setStatusMessage(Text.translatable('argo.msg.boss.compagnons_soins', String(Math.round(part * 100))).gold())
         }
       }
     })

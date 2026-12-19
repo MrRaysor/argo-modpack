@@ -115,8 +115,8 @@ const argoGSRanger = (g, p, raison, cle, t) => {
     argoGSAttente[cle] = t + 200
     if (!argoGSPrevenus[cle]) {
       argoGSPrevenus[cle] = true
-      p.tell(Text.gold('Ton golem n\'a pas pu te suivre et ton inventaire est plein : il est resté en ' + Math.floor(g.getX()) + ' '
-        + Math.floor(g.getY()) + ' ' + Math.floor(g.getZ()) + ' (' + g.level.dimension + ').'))
+      p.tell(Text.translatable('argo.msg.golem.reste', Math.floor(g.getX()) + ' ' + Math.floor(g.getY()) + ' ' + Math.floor(g.getZ()),
+        String(g.level.dimension)).gold())
       console.info('suivi des golems : ' + g.type + ' de ' + p.username + ' laissé sur place, inventaire plein (' + raison + ')')
     }
     return
@@ -128,7 +128,7 @@ const argoGSRanger = (g, p, raison, cle, t) => {
     if (objet) objet.setUnlimitedLifetime()
   }
   delete argoGSPrevenus[cle]
-  p.tell(Text.gold('Ton golem n\'a pas pu te suivre : il est rangé dans ton inventaire.'))
+  p.tell(Text.translatable('argo.msg.golem.range').gold())
   console.info('suivi des golems : ' + g.type + ' de ' + p.username + ' rangé (' + raison + ')')
 }
 

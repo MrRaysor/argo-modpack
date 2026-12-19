@@ -104,8 +104,20 @@ PlayerEvents.inventoryChanged(event => {
   const joueur = event.player
   event.server.scheduleInTicks(1, () => {
     event.server.runCommandSilent('clear ' + joueur.username + ' ' + id)
-    joueur.setStatusMessage(Text.gray("Cet objet de Tombstone n'existe pas dans ce pack."))
+    joueur.setStatusMessage(Text.translatable('argo.msg.tombstone.absent').gray())
   })
+})
+
+// Retrait à la connexion aussi (chantier D, 2026-12-18) : serveur vide, les mondes sont suspendus (The Hordes, pauseEventServer) et
+// avec eux les tâches de KubeJS. Un objet ramassé dans le tick où son porteur part restait dans son inventaire si un autre joueur se
+// reconnectait d'abord (la tâche ci-dessus vise un joueur absent).
+PlayerEvents.loggedIn(event => {
+  let vus = {}
+  event.player.inventory.items.forEach(pile => {
+    let id = String(pile.id)
+    if (!pile.isEmpty() && tombstoneCoupe(id)) vus[id] = true
+  })
+  Object.keys(vus).forEach(id => event.server.runCommandSilent('clear ' + event.player.username + ' ' + id))
 })
 
 // Priorité la plus basse : passe après Tombstone, qui ajoute ses objets au butin des créatures (joueurs exclus : leur
@@ -150,6 +162,6 @@ BlockEvents.rightClicked(event => {
     console.error('tombstone_allege : réceptacle : ' + err)
   }
   if (acte <= ARGO_ACTE_OUVERT) return
-  event.player.setStatusMessage(Text.gold("Cette créature se ranimera avec la clé de l'acte " + TOMBSTONE_CLES[acte] + ' : garde son réceptacle.'))
+  event.player.setStatusMessage(Text.translatable('argo.msg.tombstone.receptacle', TOMBSTONE_CLES[acte]).gold())
   event.cancel()
 })

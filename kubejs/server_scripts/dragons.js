@@ -23,7 +23,7 @@ if (Platform.isLoaded('dragoncare')) {
 ItemEvents.entityInteracted('dragoncare:exceptional_dragon_meal', event => {
   let dragon = event.target
   if (ARGO_IAF_DRAGONS.indexOf(String(dragon.type)) < 0 || dragon.isTame() || dragon.getDragonStage() < 4) return
-  event.player.setStatusMessage(Text.gold('Trop vieux pour changer de maître. Cherchez un dragon plus jeune.'))
+  event.player.setStatusMessage(Text.translatable('argo.msg.dragon.trop_vieux').gold())
   event.cancel()
 })
 

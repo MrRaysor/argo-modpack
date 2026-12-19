@@ -369,7 +369,7 @@
 		{
 			dependencies: ["1EF7C5C0CCCEA405"]
 			icon: {
-				id: "eternal_starlight:seeking_eye"
+				id: "eternal_starlight:starlight_torchflower"
 			}
 			id: "7FF7801C6C618CC9"
 			rewards: [
@@ -536,7 +536,7 @@
 			dependencies: ["7FF7801C6C618CC9"]
 			hide_dependency_lines: true
 			icon: {
-				id: "eternal_starlight:golem_steel_ingot"
+				id: "eternal_starlight:golem_steel_tiles"
 			}
 			id: "58622E383409A0A2"
 			rewards: [
@@ -1843,7 +1843,7 @@
 		{
 			dependencies: ["2F4971068BCFCBB2", "65D550717D7877F1", "0917E18CBD49A57C", "2C2F7E649C3C9AA3", "2E06B8977184CCA0"]
 			icon: {
-				id: "argo:sceau_acte4_recolte"
+				id: "minecraft:vault"
 			}
 			id: "265F87E16F51906A"
 			min_required_dependencies: 3

@@ -90,17 +90,15 @@ const argoBrider = (pile, acte) => {
 
 // « Bridé jusqu'à son acte : Pioche en or (Fortune V → Fortune IV) » ; « Rendu avec l'acte : ... »
 const argoBrideMessage = (pile, changes) => {
-  let texte = ArgoBrideTexte.literal(changes[0][2] < changes[0][1] ? "Bridé jusqu'à son acte : " : "Rendu avec l'acte : ")
-  texte.append(pile.getHoverName())
-  texte.append(ArgoBrideTexte.literal(' ('))
+  let liste = ArgoBrideTexte.literal('')
   changes.forEach((c, i) => {
-    if (i > 0) texte.append(ArgoBrideTexte.literal(', '))
-    texte.append(ArgoBrideEnchantement.getFullname(c[0], c[1]))
-    texte.append(ArgoBrideTexte.literal(' → '))
-    texte.append(ArgoBrideEnchantement.getFullname(c[0], c[2]))
+    if (i > 0) liste.append(ArgoBrideTexte.literal(', '))
+    liste.append(ArgoBrideEnchantement.getFullname(c[0], c[1]))
+    liste.append(ArgoBrideTexte.literal(' → '))
+    liste.append(ArgoBrideEnchantement.getFullname(c[0], c[2]))
   })
-  texte.append(ArgoBrideTexte.literal(')'))
-  return texte
+  return Text.translatable(changes[0][2] < changes[0][1] ? 'argo.msg.enchantement.bride' : 'argo.msg.enchantement.rendu',
+    pile.getHoverName(), liste)
 }
 
 ServerEvents.tick(event => {

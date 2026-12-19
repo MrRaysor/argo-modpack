@@ -693,6 +693,9 @@
 		{
 			dependencies: ["03B0BCAE13B5E68F"]
 			hide_dependency_lines: true
+			icon: {
+				id: "productivebees:treat_on_a_stick"
+			}
 			id: "509F4CF56D165812"
 			rewards: [
 				{
@@ -1369,7 +1372,7 @@
 		{
 			dependencies: ["7DC7C19BE11BC9BC"]
 			icon: {
-				id: "the_bumblezone:honey_compass"
+				id: "the_bumblezone:pile_of_pollen"
 			}
 			id: "7976B0C0AA811A16"
 			optional: true

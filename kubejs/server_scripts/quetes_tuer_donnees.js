@@ -119,6 +119,8 @@ const ARGO_QUETES_TUER = {
   'mutantmonsters:mutant_enderman': ['18C8AB7B17912D7C'],
   'mutantmonsters:mutant_skeleton': ['04710BC99E43CC2C'],
   'mutantmonsters:mutant_zombie': ['49479EACD363C522'],
+  'occultism:afrit_wild': ['06DCBD7F7FC1A76B'],
+  'occultism:marid_unbound': ['238F74F04E44DCBF'],
   'quark:wraith': ['2EDE8922F010D1FB'],
   'the_bumblezone:cosmic_crystal_entity': ['3979C9567F9A9E62'],
   'the_sift:monarch': ['72079BA0D76B2D11'],

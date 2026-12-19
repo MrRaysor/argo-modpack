@@ -31,19 +31,19 @@ ServerEvents.loaded(event => {
 // Effets ouverts par acte (2026-11-30) : potions de vol (vol libre : acte V) et de passe-muraille (acte VI) de Cyclic,
 // coupées le 2026-11-27 puis rendues ; avant l'acte du joueur, l'effet s'efface (vérifié toutes les deux secondes).
 const ARGO_EFFETS_ACTE = {
-  'cyclic:flight': [5, "Le vol libre s'ouvrira à l'acte V."],
+  'cyclic:flight': [5, 'argo.msg.effet.vol_libre'],
   // Revue du vol (2026-12-11, scripts/vol.py) : tout effet de vol créatif ou plané est tenu par ce filet, quelle que
   // soit sa source. La potion de vol de Reliquary se préparait dès l'acte I (plume et aile de chauve-souris, mortier
   // et chaudron d'apothicaire) ; celle d'Apothic Attributes attend le chorus éclaté, le vol angélique de DivineRPG
   // son plastron (acte V), le vol plané d'Ars Nouveau son glyphe (acte V) ; l'effet du rituel de vol d'Ars Nouveau
   // s'ouvre avec lui, à l'acte III.
-  'reliquary:flight': [5, "Le vol libre s'ouvrira à l'acte V."],
-  'apothic_attributes:flying': [5, "Le vol libre s'ouvrira à l'acte V."],
-  'divinerpg:angelic_flight': [5, "Le vol libre s'ouvrira à l'acte V."],
-  'ars_nouveau:glide': [5, "Le vol plané s'ouvrira à l'acte V."],
-  'ars_nouveau:flight': [3, "Le vol s'ouvrira à l'acte III."],
-  'cyclic:noclip': [6, "Traverser les murs s'ouvrira à l'acte VI."],
-  'legendary_monsters:unbreakable': [6, "L'invulnérabilité s'ouvrira à l'acte VI."]
+  'reliquary:flight': [5, 'argo.msg.effet.vol_libre'],
+  'apothic_attributes:flying': [5, 'argo.msg.effet.vol_libre'],
+  'divinerpg:angelic_flight': [5, 'argo.msg.effet.vol_libre'],
+  'ars_nouveau:glide': [5, 'argo.msg.effet.vol_plane'],
+  'ars_nouveau:flight': [3, 'argo.msg.effet.vol_acte3'],
+  'cyclic:noclip': [6, 'argo.msg.effet.passe_muraille'],
+  'legendary_monsters:unbreakable': [6, 'argo.msg.effet.invulnerabilite']
 }
 
 const argoActesEffets = serveur => {
@@ -52,7 +52,7 @@ const argoActesEffets = serveur => {
       let regle = ARGO_EFFETS_ACTE[effet]
       if (j.stages.has('argo_acte' + regle[0]) || !j.potionEffects.isActive(effet)) return
       j.removeEffect(effet)
-      j.setStatusMessage(Text.gold(regle[1]))
+      j.setStatusMessage(Text.translatable(regle[1]).gold())
     })
   })
 }

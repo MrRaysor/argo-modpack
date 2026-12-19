@@ -8,7 +8,7 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:bohemite",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -36,12 +36,12 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:bohemite",
-     "count": 3
+     "count": 2
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:galroid",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -64,17 +64,17 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:bohemite",
-     "count": 3
+     "count": 2
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:galroid",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:vermenous",
-     "count": 2
+     "count": 1
     }
    ],
    "max_wave_time": 2200,
@@ -92,17 +92,17 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:bohemite",
-     "count": 4
+     "count": 3
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:galroid",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
      "entity": "divinerpg:vermenous",
-     "count": 2
+     "count": 1
     }
    ],
    "max_wave_time": 2600,
@@ -127,7 +127,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 3.338
+       "value": 1.042
       },
       {
        "type": "gateways:attribute",
@@ -149,11 +149,6 @@
     {
      "type": "gateways:standard",
      "entity": "divinerpg:galroid",
-     "count": 1
-    },
-    {
-     "type": "gateways:standard",
-     "entity": "divinerpg:vermenous",
      "count": 1
     }
    ],

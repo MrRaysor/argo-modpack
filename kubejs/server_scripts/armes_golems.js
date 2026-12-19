@@ -10,5 +10,5 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.player.
   let id = String(joueur.mainHandItem.id)
   if (!ARGO_ARMES_GOLEM.test(id)) return
   event.setCanceled(true)
-  joueur.setStatusMessage(Text.gold('Arme de golem : seuls les golems savent la manier.'))
+  joueur.setStatusMessage(Text.translatable('argo.msg.arme_golem').gold())
 })

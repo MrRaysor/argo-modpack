@@ -1,0 +1,13 @@
+name = "L2 Artifacts"
+filename = "l2artifacts-3.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4ab009a09b902add2dba9a1497a1bbb51f4b037f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7473148
+project-id = 659547

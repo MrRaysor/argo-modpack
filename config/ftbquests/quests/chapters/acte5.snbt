@@ -506,7 +506,7 @@
 		{
 			dependencies: ["01E6113B4DE380C9"]
 			icon: {
-				id: "minecraft:dragon_head"
+				id: "trofers:small_pillar"
 			}
 			id: "24E0D255EA5F2C51"
 			optional: true
@@ -534,7 +534,7 @@
 		{
 			dependencies: ["01E6113B4DE380C9"]
 			icon: {
-				id: "minecraft:end_crystal"
+				id: "minecraft:respawn_anchor"
 			}
 			id: "2582927A68B50EB6"
 			optional: true
@@ -767,7 +767,7 @@
 		{
 			dependencies: ["717FF8BE7C4F792C"]
 			icon: {
-				id: "minecraft:shulker_shell"
+				id: "minecraft:shulker_box"
 			}
 			id: "162F3A5F3C302183"
 			optional: true
@@ -881,7 +881,7 @@
 			dependencies: ["19880487DB83AA85"]
 			hide_dependency_lines: true
 			icon: {
-				id: "minecraft:fishing_rod"
+				id: "minecraft:spruce_trapdoor"
 			}
 			id: "0C684D8F444B3E8E"
 			rewards: [
@@ -1783,7 +1783,7 @@
 		{
 			dependencies: ["461D255219C8D866", "2C6F8ADBBF3B357D", "7D143BC709E071D9", "293A120B4A3315E9", "0ADE42DF53D4EBC5"]
 			icon: {
-				id: "argo:sceau_acte5_recolte"
+				id: "minecraft:vault"
 			}
 			id: "161F359BCEB63E34"
 			min_required_dependencies: 3

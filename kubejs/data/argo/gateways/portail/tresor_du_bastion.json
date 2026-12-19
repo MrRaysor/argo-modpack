@@ -16,7 +16,10 @@
     {
      "type": "gateways:standard",
      "entity": "eternalnether:piglin_hunter",
-     "count": 2
+     "count": 2,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
     },
     {
      "type": "gateways:standard",
@@ -34,13 +37,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.768
+     "value": 0.272
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.154
+     "value": 0.054
     }
    ],
    "rewards": [
@@ -64,7 +67,10 @@
     {
      "type": "gateways:standard",
      "entity": "eternalnether:piglin_hunter",
-     "count": 2
+     "count": 2,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
     },
     {
      "type": "gateways:standard",
@@ -82,13 +88,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.948
+     "value": 0.401
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.19
+     "value": 0.08
     }
    ],
    "rewards": [
@@ -112,7 +118,10 @@
     {
      "type": "gateways:standard",
      "entity": "eternalnether:piglin_hunter",
-     "count": 3
+     "count": 3,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
     },
     {
      "type": "gateways:standard",
@@ -130,13 +139,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.852
+     "value": 0.332
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.17
+     "value": 0.066
     }
    ],
    "rewards": [
@@ -160,7 +169,10 @@
     {
      "type": "gateways:standard",
      "entity": "eternalnether:piglin_hunter",
-     "count": 3
+     "count": 3,
+     "nbt": {
+      "IsImmuneToZombification": true
+     }
     },
     {
      "type": "gateways:standard",
@@ -178,13 +190,13 @@
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.max_health",
      "operation": "add_multiplied_total",
-     "value": 0.97
+     "value": 0.417
     },
     {
      "type": "gateways:attribute",
      "attribute": "minecraft:generic.attack_damage",
      "operation": "add_multiplied_total",
-     "value": 0.194
+     "value": 0.083
     }
    ],
    "rewards": [
@@ -207,7 +219,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 4.263
+       "value": 2.556
       },
       {
        "type": "gateways:attribute",
@@ -228,12 +240,43 @@
      "count": 2,
      "nbt": {
       "IsImmuneToZombification": true
-     }
+     },
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.363
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.073
+      }
+     ]
     },
     {
      "type": "gateways:standard",
      "entity": "eternalnether:piglin_hunter",
-     "count": 1
+     "count": 1,
+     "nbt": {
+      "IsImmuneToZombification": true
+     },
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.363
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.073
+      }
+     ]
     },
     {
      "type": "gateways:standard",
@@ -241,7 +284,21 @@
      "count": 1,
      "nbt": {
       "IsImmuneToZombification": true
-     }
+     },
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.363
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.073
+      }
+     ]
     }
    ],
    "max_wave_time": 2500,

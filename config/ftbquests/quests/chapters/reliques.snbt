@@ -1,0 +1,398 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "reliques"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "l2artifacts:random_1"
+	}
+	id: "4703DE3775373458"
+	images: [
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "4F7019D7DFACF8CC"
+			image: "argo:textures/quetes/cadre_104x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "36D0DE6FFFDFA337"
+			image: "argo:textures/quetes/bandeau_104x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "4D8865A65D4800CD"
+			image: "argo:textures/quetes/cadre_104x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 6.2749999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "69C4E756A88D1A31"
+			image: "argo:textures/quetes/bandeau_104x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 2.3333333333333335d
+			id: "66D87771FD2D0D58"
+			image: "argo:textures/quetes/cadre_104x32.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 9.875d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "64E71845E7CA107F"
+			image: "argo:textures/quetes/bandeau_104x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 7.583333333333334d
+			x: 3.2d
+			y: 8.7d
+		}
+	]
+	order_index: 33
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["59B31C2D59053182"]
+			icon: {
+				id: "l2artifacts:random_1"
+			}
+			id: "518D2932CB4E51A0"
+			rewards: [
+				{
+					id: "675DC3A8A670975C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "734043AF4E031270"
+					item: {
+						count: 1
+						id: "l2artifacts:random_1"
+					}
+					type: "item"
+				}
+			]
+			x: 2.45d
+			y: 2.05d
+		}
+		{
+			dependencies: ["518D2932CB4E51A0"]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "6E38617FB0E7CC85"
+			optional: true
+			rewards: [
+				{
+					id: "0783F058DF32A0F4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "70687A4E96BC50BC"
+					item: {
+						count: 1
+						id: "l2artifacts:artifact_experience_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.95d
+			y: 1.4249999999999998d
+		}
+		{
+			dependencies: ["518D2932CB4E51A0"]
+			icon: {
+				id: "l2artifacts:filter"
+			}
+			id: "36B8B49EFBFCB643"
+			rewards: [
+				{
+					id: "59EC02E0059174EB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "0022A07A589A1E64"
+					item: {
+						count: 1
+						id: "l2artifacts:filter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.95d
+			y: 2.675d
+		}
+		{
+			dependencies: ["36B8B49EFBFCB643"]
+			hide_dependency_lines: true
+			icon: {
+				id: "l2artifacts:artifact_experience_1"
+			}
+			id: "5BE2062B426739AD"
+			rewards: [
+				{
+					id: "3CFFB42A5AA5CBE9"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					count: 4
+					id: "32426F4BBE973700"
+					item: {
+						count: 1
+						id: "l2artifacts:artifact_experience_1"
+					}
+					type: "item"
+				}
+			]
+			x: 2.45d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["5BE2062B426739AD"]
+			icon: {
+				id: "l2artifacts:boost_main_1"
+			}
+			id: "5A8EBE648F75A553"
+			optional: true
+			rewards: [
+				{
+					id: "7D2D326E7A1C0AA0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6D915DA11189F6BA"
+					item: {
+						count: 1
+						id: "l2artifacts:boost_main_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.95d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["5BE2062B426739AD"]
+			icon: {
+				id: "l2artifacts:random_set_1"
+			}
+			id: "510F219FD68014A9"
+			rewards: [
+				{
+					id: "6A51574ED61A5D88"
+					type: "xp"
+					xp: 500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "1CDFC0B8CEF61292"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0F2827F2821C03CA"
+					item: {
+						count: 1
+						id: "l2artifacts:random_set_1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.95d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["510F219FD68014A9", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "l2artifacts:random_2"
+			}
+			id: "1AA577146A2814CC"
+			rewards: [
+				{
+					id: "207F6E9592B06340"
+					type: "xp"
+					xp: 700
+				}
+			]
+			tasks: [
+				{
+					id: "015E12BFE7CB63E6"
+					item: {
+						count: 1
+						id: "l2artifacts:random_2"
+					}
+					type: "item"
+				}
+			]
+			x: 0.95d
+			y: 9.875d
+		}
+		{
+			dependencies: ["1AA577146A2814CC", "45F9B0BAD723D76E"]
+			icon: {
+				id: "l2artifacts:random_3"
+			}
+			id: "22A9CECEAFE89A64"
+			rewards: [
+				{
+					id: "4BD081919E53867F"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "3FFC4B92B7297B57"
+					item: {
+						count: 1
+						id: "l2artifacts:random_3"
+					}
+					type: "item"
+				}
+			]
+			x: 2.45d
+			y: 9.875d
+		}
+		{
+			dependencies: ["22A9CECEAFE89A64", "1565F70CAAE19607"]
+			icon: {
+				id: "l2artifacts:random_4"
+			}
+			id: "4488A80D31D61EF7"
+			rewards: [
+				{
+					id: "42C89157FC6607B4"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			tasks: [
+				{
+					id: "786A902C9132C189"
+					item: {
+						count: 1
+						id: "l2artifacts:random_4"
+					}
+					type: "item"
+				}
+			]
+			x: 3.95d
+			y: 9.875d
+		}
+		{
+			dependencies: ["4488A80D31D61EF7", "1387325A67479842"]
+			icon: {
+				id: "l2artifacts:random_5"
+			}
+			id: "7652D6C9D006C672"
+			rewards: [
+				{
+					id: "6439B7B919194981"
+					type: "xp"
+					xp: 2500
+				}
+				{
+					command: "/puffish_skills points add {p} argo:combat 1"
+					id: "3BC27AD22D2D6208"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "0847AC325B0F9615"
+					item: {
+						count: 1
+						id: "l2artifacts:random_5"
+					}
+					type: "item"
+				}
+			]
+			x: 5.45d
+			y: 9.875d
+		}
+	]
+}

@@ -55,16 +55,16 @@ const argoTablePlafonner = (pile, acte) => {
 // « La table ne dépasse pas les niveaux de l'acte : Tranchant VIII → Tranchant VI, Life Mending I retiré » (noms
 // traduits chez le joueur)
 const argoTableMessage = ramenes => {
-  let texte = ArgoTableTexte.literal("La table ne dépasse pas les niveaux de l'acte : ")
+  let texte = ArgoTableTexte.literal('')
   ramenes.forEach((r, i) => {
     if (i > 0) texte.append(ArgoTableTexte.literal(', '))
     texte.append(ArgoTableEnchantement.getFullname(r[0], r[1]))
     if (r[2] > 0) {
       texte.append(ArgoTableTexte.literal(' → '))
       texte.append(ArgoTableEnchantement.getFullname(r[0], r[2]))
-    } else texte.append(ArgoTableTexte.literal(' retiré'))
+    } else texte.append(Text.translatable('argo.msg.enchantement.retire'))
   })
-  return texte
+  return Text.translatable('argo.msg.enchantement.table', texte)
 }
 
 // Plafonne la case de la table ouverte par ce joueur, puis retire le succès pour qu'il serve encore

@@ -272,6 +272,39 @@
 			x: 25.64884868421052d
 			y: 12.45d
 		}
+		{
+			alpha: 255
+			color: 6200389
+			corner: false
+			dev: false
+			height: 8.166666666666668d
+			id: "58B269D7174FCB17"
+			image: "argo:textures/quetes/cadre_168x112.png"
+			order: -2
+			rotation: 0.0d
+			width: 12.25d
+			x: 16.523026315789473d
+			y: 16.599999999999998d
+		}
+		{
+			alpha: 255
+			color: 6200389
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "579A0CF8A6464BEA"
+			image: "argo:textures/quetes/bandeau_168x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 12.25d
+			x: 16.523026315789473d
+			y: 12.924999999999997d
+		}
 	]
 	order_index: 1
 	quest_links: [ ]
@@ -1153,7 +1186,7 @@
 			dependencies: ["683AB5580C9D8D21"]
 			hide_dependency_lines: true
 			icon: {
-				id: "the_bumblezone:honey_crystal"
+				id: "minecraft:bee_nest"
 			}
 			id: "7DC7C19BE11BC9BC"
 			rewards: [
@@ -2110,6 +2143,7 @@
 		{
 			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF"]
 			dependency_requirement: "one_completed"
+			hide_dependency_lines: true
 			icon: {
 				id: "explorerscompass:explorerscompass"
 			}
@@ -2139,7 +2173,7 @@
 			y: 14.875d
 		}
 		{
-			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF"]
+			dependencies: ["300309535187874A", "712AD02C1EF352D0", "46FEA843062938CF", "6D83461F5EB90A08"]
 			icon: {
 				id: "argo:cle_acte1"
 			}
@@ -2253,6 +2287,203 @@
 			]
 			x: 27.39884868421052d
 			y: 16.375d
+		}
+		{
+			dependencies: ["51F1EB02EA700303"]
+			hide_dependency_lines: true
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "40A717B15964B6A6"
+			rewards: [
+				{
+					id: "2AE8B5F1A992DC7E"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_recolte"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 30000
+					id: "43E44B088508CCDB"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 15.02302631578947d
+			y: 14.099999999999998d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:pumpkin"
+			}
+			id: "4436125BFFC86E2A"
+			rewards: [
+				{
+					id: "331BD8394B7DFA12"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_recolte"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 64000
+					id: "4A0F7663A6C66A2F"
+					item: {
+						count: 1
+						id: "minecraft:pumpkin"
+					}
+					type: "item"
+				}
+			]
+			x: 15.02302631578947d
+			y: 15.349999999999998d
+		}
+		{
+			dependencies: ["40A717B15964B6A6", "4436125BFFC86E2A"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "argo:sceau_acte1_recolte"
+			}
+			id: "117C4611CEB79929"
+			rewards: [
+				{
+					id: "7B3636919242E389"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "7709A3C2FD6F38B1"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_recolte"
+					}
+					type: "item"
+				}
+			]
+			x: 16.523026315789473d
+			y: 14.724999999999998d
+		}
+		{
+			dependencies: ["1842B4D5424D600A"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte1_energie"
+			}
+			id: "75A8EF3835B3E132"
+			rewards: [
+				{
+					id: "7C1FEF570A522CAE"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "151756254080A0BD"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_energie"
+					}
+					type: "item"
+				}
+			]
+			x: 15.02302631578947d
+			y: 16.599999999999998d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte1_exploration"
+			}
+			id: "095AA281A022E201"
+			rewards: [
+				{
+					id: "34855991F3329D6B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "080ECE13928C5F80"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_exploration"
+					}
+					type: "item"
+				}
+			]
+			x: 15.02302631578947d
+			y: 17.849999999999998d
+		}
+		{
+			dependencies: ["683AB5580C9D8D21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:sceau_acte1_contrats"
+			}
+			id: "55F18553D3C0E0B2"
+			rewards: [
+				{
+					id: "7B6DCFCF497A0A98"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "5E56D09BA0058ABF"
+					item: {
+						count: 1
+						id: "argo:sceau_acte1_contrats"
+					}
+					type: "item"
+				}
+			]
+			x: 15.02302631578947d
+			y: 19.099999999999998d
+		}
+		{
+			dependencies: ["117C4611CEB79929", "75A8EF3835B3E132", "095AA281A022E201", "55F18553D3C0E0B2"]
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:vault"
+			}
+			id: "6D83461F5EB90A08"
+			min_required_dependencies: 2
+			rewards: [
+				{
+					id: "3A6F15E68DBD6CC3"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "0E074D1E4C8B7C2E"
+					type: "checkmark"
+				}
+			]
+			x: 18.023026315789473d
+			y: 16.599999999999998d
 		}
 	]
 }

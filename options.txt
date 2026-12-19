@@ -1,0 +1,6 @@
+version:3955
+onboardAccessibility:false
+tutorialStep:none
+joinedFirstServer:true
+skipMultiplayerWarning:true
+realmsNotifications:false

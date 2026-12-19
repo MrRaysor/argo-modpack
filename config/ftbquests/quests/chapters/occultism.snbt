@@ -1,0 +1,1043 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "occultism"
+	group: "431F0B1C684723FC"
+	icon: {
+		id: "occultism:spirit_attuned_gem"
+	}
+	id: "50F377C4C7855C3A"
+	images: [
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "6E75E51835C9C27D"
+			image: "argo:textures/quetes/cadre_112x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "53F93F2A2D99103B"
+			image: "argo:textures/quetes/bandeau_112x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "1FC3C94208F47C77"
+			image: "argo:textures/quetes/cadre_124x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.041666666666668d
+			x: 11.399671052631579d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "68ADF95A0046CD08"
+			image: "argo:textures/quetes/bandeau_124x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 9.041666666666668d
+			x: 11.399671052631579d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "2681952F1D466435"
+			image: "argo:textures/quetes/cadre_140x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 10.208333333333334d
+			x: 20.266447368421055d
+			y: 2.05d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "73BE8447CFD557B9"
+			image: "argo:textures/quetes/bandeau_140x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 10.208333333333334d
+			x: 20.266447368421055d
+			y: 0.24999999999999983d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 2.3333333333333335d
+			id: "02ED6F1A6D6E09B9"
+			image: "argo:textures/quetes/cadre_112x32.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 5.6499999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "2BBE255B5881AF30"
+			image: "argo:textures/quetes/bandeau_112x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "790714B47A93C0BF"
+			image: "argo:textures/quetes/cadre_124x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 9.041666666666668d
+			x: 11.399671052631579d
+			y: 6.2749999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "513F18C19DEFF51F"
+			image: "argo:textures/quetes/bandeau_124x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 9.041666666666668d
+			x: 11.399671052631579d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 3.791666666666667d
+			id: "589DF62AA4B43CF8"
+			image: "argo:textures/quetes/cadre_140x52.png"
+			order: -2
+			rotation: 0.0d
+			width: 10.208333333333334d
+			x: 20.266447368421055d
+			y: 6.2749999999999995d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "68081BCED3FE739A"
+			image: "argo:textures/quetes/bandeau_140x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 10.208333333333334d
+			x: 20.266447368421055d
+			y: 4.475d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 5.25d
+			id: "12FFB5B93B2A45E4"
+			image: "argo:textures/quetes/cadre_112x72.png"
+			order: -2
+			rotation: 0.0d
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 9.875d
+		}
+		{
+			alpha: 255
+			color: 7045007
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "6970CE54161B7308"
+			image: "argo:textures/quetes/bandeau_112x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 8.166666666666668d
+			x: 3.4251644736842106d
+			y: 7.45d
+		}
+	]
+	order_index: 34
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "occultism:datura"
+			}
+			id: "40F0218E19403B7C"
+			rewards: [
+				{
+					id: "543A1FA82E042BE3"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3C006566E7CC7041"
+					item: {
+						count: 1
+						id: "occultism:datura"
+					}
+					type: "item"
+				}
+			]
+			x: 1.92516447368421d
+			y: 2.05d
+		}
+		{
+			dependencies: ["40F0218E19403B7C"]
+			icon: {
+				id: "occultism:otherworld_log"
+			}
+			id: "45EB022992218972"
+			rewards: [
+				{
+					id: "6FD902BC80E4D3F9"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "3C8BD21A8E963147"
+					item: {
+						count: 1
+						id: "occultism:otherworld_log"
+					}
+					type: "item"
+				}
+			]
+			x: 3.4251644736842097d
+			y: 1.4249999999999998d
+		}
+		{
+			dependencies: ["40F0218E19403B7C"]
+			icon: {
+				id: "occultism:spirit_attuned_gem"
+			}
+			id: "399C74ECD838FAAC"
+			rewards: [
+				{
+					id: "0E53DF4D91AFA09D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "314C6957D5EF620E"
+					item: {
+						count: 1
+						id: "occultism:spirit_attuned_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 3.4251644736842097d
+			y: 2.675d
+		}
+		{
+			dependencies: ["45EB022992218972"]
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "436A4663C2C502BD"
+			rewards: [
+				{
+					id: "26D27A04C1237E86"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "275EF0737F90137D"
+					item: {
+						count: 1
+						id: "occultism:chalk_white"
+					}
+					type: "item"
+				}
+			]
+			x: 4.92516447368421d
+			y: 2.05d
+		}
+		{
+			dependencies: ["436A4663C2C502BD", "399C74ECD838FAAC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:book_of_binding_bound_foliot"
+			}
+			id: "1D4EF1C3A8A5E9A4"
+			rewards: [
+				{
+					id: "6EF485CDC4716CEE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					id: "4AFF8913E3AF76CC"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "7ACAABD3D3D1CC90"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_bound_foliot"
+					}
+					type: "item"
+				}
+				{
+					id: "5384F374B3C6858E"
+					observe_type: 4
+					timer: 0L
+					to_observe: "occultism:foliot"
+					type: "observation"
+				}
+			]
+			x: 9.149671052631577d
+			y: 2.05d
+		}
+		{
+			dependencies: ["1D4EF1C3A8A5E9A4"]
+			icon: {
+				id: "occultism:chalk_purple"
+			}
+			id: "12238DB53F055C8F"
+			rewards: [
+				{
+					id: "4E8778749BEE5DEA"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4526E73C13916773"
+					item: {
+						count: 1
+						id: "occultism:chalk_purple"
+					}
+					type: "item"
+				}
+			]
+			x: 10.649671052631577d
+			y: 2.05d
+		}
+		{
+			dependencies: ["12238DB53F055C8F"]
+			icon: {
+				id: "occultism:book_of_binding_bound_djinni"
+			}
+			id: "369EADDB82FDF283"
+			rewards: [
+				{
+					id: "58001794B3FF0983"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "10AB3E9D0A71CA51"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_bound_djinni"
+					}
+					type: "item"
+				}
+				{
+					id: "4133F06A09FC9287"
+					observe_type: 4
+					timer: 0L
+					to_observe: "occultism:djinni"
+					type: "observation"
+				}
+			]
+			x: 12.149671052631577d
+			y: 2.05d
+		}
+		{
+			dependencies: ["369EADDB82FDF283"]
+			icon: {
+				id: "occultism:soul_gem"
+			}
+			id: "051ED153881A26D1"
+			rewards: [
+				{
+					id: "183F44FD5C157A1F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "22F5E97E7622C391"
+					item: {
+						count: 1
+						id: "occultism:soul_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 13.649671052631577d
+			y: 1.4249999999999998d
+		}
+		{
+			dependencies: ["369EADDB82FDF283"]
+			icon: {
+				id: "occultism:familiar_ring"
+			}
+			id: "5048297ACCEA6EF9"
+			rewards: [
+				{
+					id: "193903CC0297DB77"
+					type: "xp"
+					xp: 200
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					id: "314775542076A77C"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					id: "641E15443005FD9E"
+					item: {
+						count: 1
+						id: "occultism:familiar_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 13.649671052631577d
+			y: 2.675d
+		}
+		{
+			dependencies: ["12238DB53F055C8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:storage_controller"
+			}
+			id: "348786647B62EA97"
+			rewards: [
+				{
+					id: "00E8F6584D9A1D8E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "0D388B49F637613B"
+					item: {
+						count: 1
+						id: "occultism:storage_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 19.51644736842105d
+			y: 2.05d
+		}
+		{
+			dependencies: ["348786647B62EA97"]
+			icon: {
+				id: "occultism:stable_wormhole"
+			}
+			id: "160CCB1738035A19"
+			rewards: [
+				{
+					id: "5808D6DC1827BEF8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "548CBCB9FF266A86"
+					item: {
+						count: 1
+						id: "occultism:stable_wormhole"
+					}
+					type: "item"
+				}
+			]
+			x: 21.01644736842105d
+			y: 1.4249999999999998d
+		}
+		{
+			dependencies: ["348786647B62EA97", "59B31C2D59053182"]
+			icon: {
+				id: "occultism:storage_stabilizer_tier1"
+			}
+			id: "623960E7D3906DF4"
+			rewards: [
+				{
+					id: "2CF2F7FE5CD98376"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "357AFC2965D0F34E"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier1"
+					}
+					type: "item"
+				}
+			]
+			x: 21.01644736842105d
+			y: 2.675d
+		}
+		{
+			dependencies: ["45EB022992218972", "59B31C2D59053182"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:iesnium_ingot"
+			}
+			id: "13E7BD635CC740FE"
+			rewards: [
+				{
+					id: "79C59663A24DC192"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "37AE94503EEE854C"
+					item: {
+						count: 1
+						id: "occultism:iesnium_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.9251644736842104d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["13E7BD635CC740FE", "369EADDB82FDF283"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:afrit_essence"
+			}
+			id: "3C4BFAB29003D35B"
+			rewards: [
+				{
+					id: "0C9EB11ADD9C5718"
+					type: "xp"
+					xp: 400
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					id: "2CA8B9A9469CC1EB"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "occultism:afrit_wild"
+					id: "06DCBD7F7FC1A76B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "400EC1D59771FB88"
+					item: {
+						count: 1
+						id: "occultism:afrit_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 3.4251644736842106d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["3C4BFAB29003D35B"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "0BD78C0417F1F6D3"
+			optional: true
+			rewards: [
+				{
+					id: "53AACA8F49CBF9FB"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4A2F9CEED93E4C5F"
+					observe_type: 4
+					timer: 0L
+					to_observe: "occultism:guardian_familiar"
+					type: "observation"
+				}
+			]
+			x: 4.925164473684211d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["13E7BD635CC740FE", "12238DB53F055C8F"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:dimensional_mineshaft"
+			}
+			id: "447D9F796555D266"
+			rewards: [
+				{
+					id: "60A5E62730B6DDB9"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "241B7FED004811FA"
+					item: {
+						count: 1
+						id: "occultism:dimensional_mineshaft"
+					}
+					type: "item"
+				}
+				{
+					id: "6E4AD965F60E5ABA"
+					item: {
+						count: 1
+						id: "occultism:miner_foliot_unspecialized"
+					}
+					type: "item"
+				}
+			]
+			x: 9.899671052631579d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["447D9F796555D266"]
+			icon: {
+				id: "occultism:miner_djinni_ores"
+			}
+			id: "3625A5D51BAA3DC6"
+			rewards: [
+				{
+					id: "3D4A78FA97884E87"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "3EAA9105B8928689"
+					item: {
+						count: 1
+						id: "occultism:miner_djinni_ores"
+					}
+					type: "item"
+				}
+			]
+			x: 11.399671052631579d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["3625A5D51BAA3DC6", "3C4BFAB29003D35B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:miner_afrit_deeps"
+			}
+			id: "4D371D713B2CB543"
+			rewards: [
+				{
+					id: "43EB87485744B557"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "79ABCE5AFBB5B93A"
+					item: {
+						count: 1
+						id: "occultism:miner_afrit_deeps"
+					}
+					type: "item"
+				}
+			]
+			x: 12.899671052631579d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["3C4BFAB29003D35B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:dimensional_battlefield"
+			}
+			id: "5783C2F47F1300CA"
+			optional: true
+			rewards: [
+				{
+					id: "3A721E328A9FC28A"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "729587C95EA84F02"
+					item: {
+						count: 1
+						id: "occultism:soul_shattered"
+					}
+					type: "item"
+				}
+				{
+					id: "5A11271969A981CF"
+					item: {
+						count: 1
+						id: "occultism:dimensional_battlefield"
+					}
+					type: "item"
+				}
+			]
+			x: 9.899671052631579d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["3C4BFAB29003D35B", "136523592C3D5EA6"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:marid_essence"
+			}
+			id: "64A20E8ABD16DB75"
+			rewards: [
+				{
+					id: "3CCE247D975B8AA6"
+					type: "xp"
+					xp: 600
+				}
+				{
+					command: "/puffish_skills points add {p} argo:magie 1"
+					id: "2BB8041A5725D2BF"
+					permission_level: 2
+					silent: true
+					team_reward: false
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					entity: "occultism:marid_unbound"
+					id: "238F74F04E44DCBF"
+					type: "kill"
+					value: 1L
+				}
+				{
+					id: "7EE6486C2E27FCDB"
+					item: {
+						count: 1
+						id: "occultism:marid_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 18.76644736842105d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["64A20E8ABD16DB75"]
+			icon: {
+				id: "occultism:chalk_blue"
+			}
+			id: "26EAB1E18163D39D"
+			rewards: [
+				{
+					id: "5867F92B05AE6D1E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					id: "50C104522754F0B6"
+					item: {
+						count: 1
+						id: "occultism:chalk_blue"
+					}
+					type: "item"
+				}
+			]
+			x: 20.26644736842105d
+			y: 6.2749999999999995d
+		}
+		{
+			dependencies: ["26EAB1E18163D39D"]
+			icon: {
+				id: "occultism:iesnium_anvil"
+			}
+			id: "1DFFBA08C53E267C"
+			optional: true
+			rewards: [
+				{
+					id: "7B3B46EEF81775D9"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "21933222C16C522F"
+					item: {
+						count: 1
+						id: "occultism:iesnium_anvil"
+					}
+					type: "item"
+				}
+			]
+			x: 21.76644736842105d
+			y: 5.6499999999999995d
+		}
+		{
+			dependencies: ["26EAB1E18163D39D", "623960E7D3906DF4"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:storage_stabilizer_tier4"
+			}
+			id: "4B86D29BD987EA25"
+			rewards: [
+				{
+					id: "10FAF1F63331E4E0"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					id: "4A4DA9B44DC72134"
+					item: {
+						count: 1
+						id: "occultism:storage_stabilizer_tier4"
+					}
+					type: "item"
+				}
+			]
+			x: 21.76644736842105d
+			y: 6.8999999999999995d
+		}
+		{
+			dependencies: ["4D371D713B2CB543", "26EAB1E18163D39D", "1565F70CAAE19607"]
+			hide_dependency_lines: true
+			icon: {
+				id: "occultism:miner_marid_master"
+			}
+			id: "0CE4CC9B59F267BC"
+			rewards: [
+				{
+					id: "105DDB5B04807252"
+					type: "xp"
+					xp: 1200
+				}
+			]
+			tasks: [
+				{
+					id: "2A6662C8B3DD5EB6"
+					item: {
+						count: 1
+						id: "occultism:miner_marid_master"
+					}
+					type: "item"
+				}
+			]
+			x: 2.6751644736842097d
+			y: 9.875d
+		}
+		{
+			dependencies: ["0CE4CC9B59F267BC"]
+			icon: {
+				id: "occultism:eldritch_chalice"
+			}
+			id: "0DFFA8849304154B"
+			optional: true
+			rewards: [
+				{
+					id: "430E4F188B1CB68B"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0AEB9CF7E8664950"
+					item: {
+						count: 1
+						id: "occultism:eldritch_chalice"
+					}
+					type: "item"
+				}
+			]
+			x: 4.17516447368421d
+			y: 8.625d
+		}
+		{
+			dependencies: ["0CE4CC9B59F267BC"]
+			icon: {
+				id: "occultism:trinity_gem"
+			}
+			id: "52101D1CFFEB1DEF"
+			optional: true
+			rewards: [
+				{
+					id: "2732E5F7A788A1C8"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "57F6522048A707D0"
+					item: {
+						count: 1
+						id: "occultism:trinity_gem"
+					}
+					type: "item"
+				}
+			]
+			x: 4.17516447368421d
+			y: 9.875d
+		}
+		{
+			dependencies: ["0CE4CC9B59F267BC"]
+			icon: {
+				id: "occultism:miner_ancient_eldritch"
+			}
+			id: "6842058962B13754"
+			optional: true
+			rewards: [
+				{
+					id: "71165E616EBA54D2"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "256AA0816702DD1E"
+					item: {
+						count: 1
+						id: "occultism:miner_ancient_eldritch"
+					}
+					type: "item"
+				}
+			]
+			x: 4.17516447368421d
+			y: 11.125d
+		}
+	]
+}

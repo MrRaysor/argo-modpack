@@ -23,20 +23,6 @@
    ],
    "max_wave_time": 1400,
    "setup_time": 100,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.598
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.12
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -70,20 +56,6 @@
    ],
    "max_wave_time": 1800,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.761
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.152
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -117,20 +89,6 @@
    ],
    "max_wave_time": 2200,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.674
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.135
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -164,20 +122,6 @@
    ],
    "max_wave_time": 2600,
    "setup_time": 160,
-   "modifiers": [
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.max_health",
-     "operation": "add_multiplied_total",
-     "value": 0.781
-    },
-    {
-     "type": "gateways:attribute",
-     "attribute": "minecraft:generic.attack_damage",
-     "operation": "add_multiplied_total",
-     "value": 0.156
-    }
-   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -198,7 +142,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 6.386
+       "value": 1.533
       },
       {
        "type": "gateways:attribute",

@@ -18,11 +18,25 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:skeleton",
-     "count": 3
+     "count": 1
     }
    ],
    "max_wave_time": 1400,
    "setup_time": 100,
+   "modifiers": [
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.max_health",
+     "operation": "add_multiplied_total",
+     "value": 0.132
+    },
+    {
+     "type": "gateways:attribute",
+     "attribute": "minecraft:generic.attack_damage",
+     "operation": "add_multiplied_total",
+     "value": 0.026
+    }
+   ],
    "rewards": [
     {
      "type": "gateways:experience",
@@ -36,7 +50,7 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:haunted_guard",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -46,7 +60,7 @@
     {
      "type": "gateways:standard",
      "entity": "minecraft:skeleton",
-     "count": 3
+     "count": 2
     }
    ],
    "max_wave_time": 1800,
@@ -64,12 +78,12 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:haunted_guard",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:haunted_knight",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
@@ -97,12 +111,12 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:haunted_knight",
-     "count": 2
+     "count": 1
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:skeleton",
-     "count": 5
+     "count": 3
     }
    ],
    "max_wave_time": 2600,
@@ -127,7 +141,7 @@
        "type": "gateways:attribute",
        "attribute": "minecraft:generic.max_health",
        "operation": "add_multiplied_total",
-       "value": 2.438
+       "value": 1.307
       },
       {
        "type": "gateways:attribute",
@@ -144,17 +158,40 @@
     {
      "type": "gateways:standard",
      "entity": "legendary_monsters:haunted_guard",
-     "count": 1
-    },
-    {
-     "type": "gateways:standard",
-     "entity": "legendary_monsters:haunted_knight",
-     "count": 1
+     "count": 1,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.213
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.043
+      }
+     ]
     },
     {
      "type": "gateways:standard",
      "entity": "minecraft:skeleton",
-     "count": 1
+     "count": 1,
+     "modifiers": [
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.max_health",
+       "operation": "add_multiplied_total",
+       "value": 0.213
+      },
+      {
+       "type": "gateways:attribute",
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "add_multiplied_total",
+       "value": 0.043
+      }
+     ]
     }
    ],
    "max_wave_time": 2500,

@@ -1228,7 +1228,7 @@
 		{
 			dependencies: ["16D7FEF3D07D1024"]
 			icon: {
-				id: "eternal_starlight:soul_dew"
+				id: "eternal_starlight:deepsilver_ingot"
 			}
 			id: "7C6E14F4A93B0978"
 			rewards: [
@@ -1471,7 +1471,7 @@
 		{
 			dependencies: ["1387325A67479842"]
 			icon: {
-				id: "ad_astra:calorite_ingot"
+				id: "ad_astra:venus_globe"
 			}
 			id: "07B55654C3EBE677"
 			rewards: [
@@ -1495,7 +1495,7 @@
 		{
 			dependencies: ["1387325A67479842"]
 			icon: {
-				id: "ad_astra:ostrum_ingot"
+				id: "divinerpg:dream_lamp"
 			}
 			id: "71EFDA50E9A87222"
 			rewards: [
@@ -1519,7 +1519,7 @@
 		{
 			dependencies: ["1387325A67479842"]
 			icon: {
-				id: "ad_astra:calorite_ingot"
+				id: "minecraft:nether_star"
 			}
 			id: "2EEDBB8B0BF20B51"
 			rewards: [
@@ -1544,7 +1544,7 @@
 		{
 			dependencies: ["2EEDBB8B0BF20B51"]
 			icon: {
-				id: "ad_astra:desh_ingot"
+				id: "minecraft:firework_star"
 			}
 			id: "75D2E16383CCF554"
 			rewards: [

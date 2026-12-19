@@ -19,7 +19,7 @@ ServerEvents.recipes(event => {
 BlockEvents.placed(ARGO_EF_BLOC, event => {
   if (argoEFOuvert()) return
   let joueur = event.player
-  if (joueur) joueur.tell(Text.red("L'Enchantment Factory ne s'ouvre qu'à l'acte VI."))
+  if (joueur) joueur.tell(Text.translatable('argo.msg.enchantment_factory').red())
   event.cancel()
 })
 
@@ -33,8 +33,7 @@ BlockEvents.rightClicked(ARGO_EF_BLOC, event => {
     console.error('enchantment_factory : ' + err)
   }
   if (event.player) {
-    event.player.tell(Text.red("L'Enchantment Factory ne s'ouvre qu'à l'acte VI"
-      + (fait ? ' : la machine est démontée, gardez-la pour plus tard.' : '.')))
+    event.player.tell(Text.translatable(fait ? 'argo.msg.enchantment_factory_demontee' : 'argo.msg.enchantment_factory').red())
   }
   event.cancel()
 })

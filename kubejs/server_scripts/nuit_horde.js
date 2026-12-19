@@ -7,7 +7,8 @@
 //   (entiers : aucune erreur d'arrondi), affiché arrondi à l'entier inférieur. Part de chaque participant, réduite pour
 //   qui arrive en cours de nuit. Compte sur une barre de boss.
 // - Victoire : aube, quota atteint, au moins un participant jamais mort : butin de la nuit (argo:nuit/acteN), expérience,
-//   marque du serveur argo_nuit_acteN, et aux actes IV et V le sceau argo:sceau_acteN_nuit (chantier A) à qui n'est jamais mort.
+//   marque du serveur argo_nuit_acteN, et aux actes II à VI le sceau argo:sceau_acteN_nuit (chantier A) à qui n'est jamais mort,
+//   tant que la clé de cet acte n'a pas été tournée (après, il ne sert plus).
 //   Défaite : tous les participants morts une fois (fin immédiate) ou quota manqué.
 //   On ne perd que le cor.
 // - L'heure appartient à la nuit : lits refusés, et toute autre avance ou arrêt du temps (rituel du lever du soleil d'Ars
@@ -274,14 +275,16 @@ const argoNuitFinir = (serveur, victoire, raison) => {
     + ' tuées, ' + morts + '/' + etat.participants.length + ' morts, ' + retirees + ' créatures retirées')
 }
 
-// du : acte de la nuit, plus 10 si le joueur n'y est jamais mort (sceau de l'acte, seulement aux actes de ARGO_NUIT_SCEAUX)
-const ARGO_NUIT_SCEAUX = [4, 5]
+// du : acte de la nuit, plus 10 si le joueur n'y est jamais mort (sceau de l'acte, seulement aux actes de ARGO_NUIT_SCEAUX,
+// lus par scripts/quetes.py : un acte sans horde n'a pas de sceau de la nuit ; acte I exclu, sans horde ; acte VI : sceau porté
+// à l'Œuvre, server_scripts/oeuvre.js, chantier C)
+const ARGO_NUIT_SCEAUX = [2, 3, 4, 5, 6]
 const argoNuitRecompenser = (joueur, du) => {
   let acte = du % 10
   joueur.giveExperiencePoints(ARGO_NUIT_ACTES[acte].xp)
   joueur.server.runCommandSilent('loot give ' + joueur.username + ' loot argo:nuit/acte' + acte)
   let sceau = ''
-  if (du > 10 && ARGO_NUIT_SCEAUX.indexOf(acte) >= 0) {
+  if (du > 10 && ARGO_NUIT_SCEAUX.indexOf(acte) >= 0 && ARGO_ACTE_OUVERT <= acte) {
     sceau = 'argo:sceau_acte' + acte + '_nuit'
     // Objet créé par un autre chantier : rien s'il n'existe pas encore
     if (ArgoNuitObjets.containsKey(ArgoNuitId.parse(sceau))) joueur.give(Item.of(sceau))

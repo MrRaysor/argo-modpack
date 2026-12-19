@@ -95,13 +95,12 @@ NativeEvents.onEvent(Java.loadClass('net.smileycorp.hordes.common.event.HordeEnd
     joueur.persistentData.putInt('argo_hordes_tues', 0)
     if (!regle) return
     if (tues < ARGO_HORDES_SEUIL) {
-      joueur.setStatusMessage(Text.gold('Horde repoussée, mais ' + tues + ' créatures tuées sur les '
-        + ARGO_HORDES_SEUIL + ' qui donnent la récompense.'))
+      joueur.setStatusMessage(Text.translatable('argo.msg.horde.repoussee_peu', String(tues), String(ARGO_HORDES_SEUIL)).gold())
       return
     }
     joueur.giveExperiencePoints(regle.xp)
     joueur.server.runCommandSilent('loot give ' + joueur.username + ' loot argo:hordes/acte' + acte)
-    joueur.setStatusMessage(Text.gold('Horde repoussée (' + tues + ' créatures tuées) : butin de l\'acte reçu.'))
+    joueur.setStatusMessage(Text.translatable('argo.msg.horde.repoussee', String(tues)).gold())
     console.info('hordes : ' + joueur.username + ', acte ' + acte + ', ' + tues + ' tuées, récompense donnée')
   } catch (err) {
     console.error('hordes (fin) : ' + err)

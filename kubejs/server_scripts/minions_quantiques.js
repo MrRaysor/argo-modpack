@@ -31,3 +31,28 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.
     }
   }
 })
+
+// Coups (2026-12-17, chantier D) : les gardes de MineColonies gardent leur cible dans leur propre IA (TargetAI.target, lu dans son
+// code) ; refuser leur setTarget ci-dessus ne les empêche pas de frapper. Un coup porté à un minion par une créature qui n'est pas un
+// monstre hostile (garde, golem, animal apprivoisé ; un joueur garde la main) est annulé, comme celui d'un minion à une créature
+// qui n'est pas un monstre hostile. argoQCMCoups à false : témoin de l'essai (zz_essai_golems_suivi2.js, « argotest_mcoups »).
+let argoQCMCoups = true
+NativeEvents.onEvent(Java.loadClass('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent'), event => {
+  if (!argoQCMCoups) return
+  let annuler = false
+  try {
+    let cible = event.getEntity()
+    let auteur = event.getSource().actual
+    if (!auteur || auteur === cible) return
+    let cibleMinion = ARGO_QCM_MINIONS[String(cible.type)] === true
+    let auteurMinion = ARGO_QCM_MINIONS[String(auteur.type)] === true
+    if (cibleMinion && !auteurMinion && !auteur.isPlayer() && !(auteur instanceof ArgoQCMEnnemi)) annuler = true
+    if (auteurMinion && !cibleMinion && !(cible instanceof ArgoQCMEnnemi)) annuler = true
+  } catch (err) {
+    if (!argoQCMErreur) {
+      argoQCMErreur = true
+      console.error('minions quantiques (coups) : ' + err)
+    }
+  }
+  if (annuler) event.setCanceled(true)
+})

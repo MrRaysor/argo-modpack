@@ -1,0 +1,19 @@
+{
+  "type": "occultism:miner",
+  "ingredient": {
+    "tag": null
+  },
+  "result": {
+    "type": "occultism:weighted_item",
+    "stack": {
+      "count": 1,
+      "id": "occultism:otherrock"
+    },
+    "weight": 200
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:false"
+    }
+  ]
+}

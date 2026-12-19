@@ -239,6 +239,39 @@
 			x: 3.943256578947368d
 			y: 13.7d
 		}
+		{
+			alpha: 255
+			color: 4154293
+			corner: false
+			dev: false
+			height: 8.166666666666668d
+			id: "52A430210FE46912"
+			image: "argo:textures/quetes/cadre_104x112.png"
+			order: -2
+			rotation: 0.0d
+			width: 7.583333333333334d
+			x: 17.62314733466468d
+			y: 19.875d
+		}
+		{
+			alpha: 255
+			color: 4154293
+			corner: false
+			dev: false
+			height: 0.7000000000000001d
+			id: "6554C1378852C31A"
+			image: "argo:textures/quetes/bandeau_104x10.png"
+			order: -1
+			rotation: 0.0d
+			text_h_align: "middle"
+			text_inset: 12
+			text_on_image: true
+			text_shadow: true
+			text_v_align: "middle"
+			width: 7.583333333333334d
+			x: 17.62314733466468d
+			y: 16.2d
+		}
 	]
 	order_index: 6
 	quest_links: [ ]
@@ -436,7 +469,7 @@
 			dependencies: ["5D768F3D7CD74F32", "05D83D5DA3958B1C", "7B609211A961D88E", "1FEA286FDB913377", "5C20255DC6B4523A"]
 			hide_dependency_lines: true
 			icon: {
-				id: "ad_astra:earth_globe"
+				id: "minecraft:nether_star"
 			}
 			id: "7BAC05BB581F3AAA"
 			rewards: [
@@ -549,7 +582,7 @@
 			dependencies: ["2EE32A59930A5E4E", "0A81BB8082144D57"]
 			hide_dependency_lines: true
 			icon: {
-				id: "ad_astra:moon_globe"
+				id: "ad_astra:moon_sand"
 			}
 			id: "388FAA704CB0FB44"
 			rewards: [
@@ -682,7 +715,7 @@
 		{
 			dependencies: ["2895191C4FE543BB"]
 			icon: {
-				id: "ad_astra:moon_stone_bricks"
+				id: "ad_astra:moon_cobblestone"
 			}
 			id: "537E3021860796B9"
 			optional: true
@@ -1086,7 +1119,7 @@
 		{
 			dependencies: ["5574D301E61E67A9"]
 			icon: {
-				id: "ad_astra:mars_pillar"
+				id: "ad_astra:mars_stone"
 			}
 			id: "12EB56BA7251BA36"
 			optional: true
@@ -1367,7 +1400,7 @@
 				}
 			]
 			x: 18.37314733466468d
-			y: 13.149999999999999d
+			y: 11.899999999999999d
 		}
 		{
 			dependencies: ["42B13702F1B53ACC", "56376F26A10B43D7"]
@@ -1421,7 +1454,7 @@
 				}
 			]
 			x: 18.37314733466468d
-			y: 11.899999999999999d
+			y: 13.149999999999999d
 		}
 		{
 			dependencies: ["26385C800511039D"]
@@ -1449,7 +1482,7 @@
 		{
 			dependencies: ["42A586F326634C18"]
 			icon: {
-				id: "ad_astra:mercury_stone_bricks"
+				id: "ad_astra:mercury_pillar"
 			}
 			id: "508F1534602C6E47"
 			optional: true
@@ -1901,7 +1934,7 @@
 			dependencies: ["750CC4576F76C9B0"]
 			hide_dependency_lines: true
 			icon: {
-				id: "divinerpg:karos_spawn_egg"
+				id: "divinerpg:karos_altar"
 			}
 			id: "4B62905D9C1FBF0D"
 			optional: true
@@ -2159,6 +2192,191 @@
 			]
 			x: 4.693256578947368d
 			y: 16.125d
+		}
+		{
+			dependencies: ["1387325A67479842"]
+			hide_dependency_lines: true
+			icon: {
+				id: "argo:etoile_argo"
+			}
+			id: "141847EF47D2FFFE"
+			rewards: [
+				{
+					id: "6E163397858C7E1C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "47211C2860F1B290"
+					type: "checkmark"
+				}
+			]
+			x: 16.12314733466468d
+			y: 19.875d
+		}
+		{
+			dependencies: ["141847EF47D2FFFE"]
+			icon: {
+				id: "mysticalagriculture:nitro_crystal_essence"
+			}
+			id: "38A580D07E4A2A3C"
+			rewards: [
+				{
+					id: "1B210FA1B89B0ADD"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_recolte"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 917504
+					id: "78978388087D0A86"
+					item: {
+						count: 1
+						id: "mysticalagriculture:nitro_crystal_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 17.62314733466468d
+			y: 18.625d
+		}
+		{
+			dependencies: ["38A580D07E4A2A3C"]
+			icon: {
+				id: "argo:sceau_acte6_recolte"
+			}
+			id: "7C2E1492E280AE84"
+			rewards: [
+				{
+					id: "58826EE2F3736613"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "34F24D86E50239DF"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_recolte"
+					}
+					type: "item"
+				}
+			]
+			x: 19.12314733466468d
+			y: 19.875d
+		}
+		{
+			dependencies: ["141847EF47D2FFFE"]
+			icon: {
+				id: "argo:sceau_acte6_energie"
+			}
+			id: "77C05A80E06975ED"
+			rewards: [
+				{
+					id: "3C61E78254F10B2C"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "39E94E6F621BF224"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_energie"
+					}
+					type: "item"
+				}
+			]
+			x: 17.62314733466468d
+			y: 17.375d
+		}
+		{
+			dependencies: ["141847EF47D2FFFE"]
+			icon: {
+				id: "argo:sceau_acte6_nuit"
+			}
+			id: "1A5160FCD429962B"
+			rewards: [
+				{
+					id: "4F6EDAC5FBBC7C74"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "3818D635BE05E352"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_nuit"
+					}
+					type: "item"
+				}
+			]
+			x: 17.62314733466468d
+			y: 19.875d
+		}
+		{
+			dependencies: ["141847EF47D2FFFE"]
+			icon: {
+				id: "argo:sceau_acte6_exploration"
+			}
+			id: "1BCA0C8153CBC97C"
+			rewards: [
+				{
+					id: "2A67F967EF395909"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "355004FA2757F919"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_exploration"
+					}
+					type: "item"
+				}
+			]
+			x: 17.62314733466468d
+			y: 21.125d
+		}
+		{
+			dependencies: ["141847EF47D2FFFE"]
+			icon: {
+				id: "argo:sceau_acte6_contrats"
+			}
+			id: "2DD3AB29795DE259"
+			rewards: [
+				{
+					id: "258D769458E4D43D"
+					type: "xp"
+					xp: 3500
+				}
+			]
+			tasks: [
+				{
+					id: "46058153AC0EDC00"
+					item: {
+						count: 1
+						id: "argo:sceau_acte6_contrats"
+					}
+					type: "item"
+				}
+			]
+			x: 17.62314733466468d
+			y: 22.375d
 		}
 	]
 }

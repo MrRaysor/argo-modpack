@@ -27,13 +27,13 @@
     "type": "gateways:attribute",
     "attribute": "minecraft:generic.max_health",
     "operation": "add_multiplied_total",
-    "value": 0.803
+    "value": 0.588
    },
    {
     "type": "gateways:attribute",
     "attribute": "minecraft:generic.attack_damage",
     "operation": "add_multiplied_total",
-    "value": 0.161
+    "value": 0.118
    }
   ],
   "rewards": [

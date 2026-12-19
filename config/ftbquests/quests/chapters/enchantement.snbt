@@ -673,7 +673,7 @@
 		{
 			dependencies: ["515D4F6236EC237E"]
 			icon: {
-				id: "apothic_enchanting:heart_seashelf"
+				id: "apothic_enchanting:music_disc_arcana"
 			}
 			id: "0A1CD59318E43868"
 			optional: true

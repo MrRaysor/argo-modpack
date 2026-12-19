@@ -7,7 +7,10 @@
 // par une nouvelle série entière ; le nombre de sceaux remis est gardé dans « argo_contrats_sceaux_acteN »).
 // Table quête -> contrat : contrats_donnees.js (écrit par scripts/quetes.py generer). Banc : zz_essai_contrats.js.
 // Serveur entier, pas par équipe FTB : les joueurs sont tous dans l'équipe « Argo » (equipe.js), comme la clé d'acte.
-const ARGO_CONTRATS_SERIE = { 4: 8, 5: 8 }
+// Série par acte (2026-12-16 : actes I à III, série réduite en proportion du jeu actif voulu, ~1 h, 2 h et 3 h ; huit
+// contrats chacun ; calcul : docs/serveur-eteint.md)
+// Acte VI (chantier C, 2026-12-16) : sceau porté à l'Œuvre (server_scripts/oeuvre.js), série de 8 comme aux actes IV et V
+const ARGO_CONTRATS_SERIE = { 1: 3, 2: 4, 3: 6, 4: 8, 5: 8, 6: 8 }
 
 const argoContratsLire = (serveur, acte) => {
   let texte = String(serveur.persistentData.getString('argo_contrats_acte' + acte))
