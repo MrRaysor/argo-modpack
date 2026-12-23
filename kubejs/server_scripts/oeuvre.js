@@ -2,13 +2,8 @@
 // trois blocs de haut libres), elle devient un socle grec de nuit et d'or portant cinq pièces animées (entités
 // d'affichage) : sphère armillaire dont les trois anneaux tournent chacun sur son axe, la nef Argo au centre, la
 // couronne des six éclats au-dessus du socle ; une inscription (qui, quand), de la lumière, des étincelles, un carillon.
-// Clic droit sur le socle : la fête de fin du voyage pour tout le serveur (une fois par minute). Cassée, elle rend
-// l'objet avec son inscription. Aucun pouvoir.
-// Constellations (chantier C de la finition, 2026-12-16 ; docs/etudes/oeuvre.md, « Constellations ») : un sceau de l'acte VI
-// (argo:sceau_acte6_<domaine>) porté à l'Œuvre posée (clic droit sur le socle, le sceau en main) est consommé et allume sa
-// constellation pour tout le serveur : panneau d'étoiles lumineux qui tourne autour de la sphère, sur toute Œuvre posée.
-// Les constellations allumées vivent dans les données du serveur (« argo_oeuvre_constellations », liste JSON), pas dans le
-// bloc : rien ne se perd si l'Œuvre est cassée, déplacée, ou au redémarrage ; un sceau déjà allumé est refusé (gardé).
+// Clic droit sur le socle : la fête de fin du voyage pour tout le serveur (une fois par minute) ; accroupi, rien. Cassée,
+// elle rend l'objet avec son inscription. Aucun pouvoir, et rien après elle (décision de l'hôte du 2026-12-22).
 const ArgoOeuvreAABB = Java.loadClass('net.minecraft.world.phys.AABB')
 const ArgoOeuvreParticules = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
 const ArgoOeuvreComposants = Java.loadClass('net.minecraft.core.component.DataComponents')
@@ -27,12 +22,9 @@ const ARGO_OEUVRE_PIECES = [
   ['nef', 4, 31, 0.72, 'y', -6],
   ['couronne', 5, 19, 0.85, 'y', 9]
 ]
-// Constellations : domaines dans l'ordre de leur custom_model_data (6 + rang ; startup_scripts/oeuvre.js), panneaux à un
-// bloc de l'axe (dans le modèle), au centre de la sphère, répartis à 72° et tournant lentement autour de y
-const ARGO_OEUVRE_CONSTELLATIONS = ['recolte', 'energie', 'nuit', 'exploration', 'contrats']
-// Sceaux de l'acte VI qui ont une source (copie de ARGO_SCEAUX_ACTE6, startup_scripts/oeuvre.js ; scripts/quetes.py verifier)
+// Sceaux de l'acte VI : chacun est rendu à sa quête (acte6/sceau_<domaine>), trois au choix ouvrent la quête de l'Œuvre
+// (acte6/trois_sceaux). Même liste que ARGO_SCEAUX_ACTE6 (startup_scripts/oeuvre.js) ; contrôle : scripts/quetes.py verifier
 const ARGO_OEUVRE_SCEAUX = ['energie', 'exploration', 'nuit', 'contrats', 'recolte']
-const ARGO_OEUVRE_CIEL = 'argo_oeuvre_constellations'
 const ARGO_OEUVRE_PAS = 40            // ticks entre deux mises à jour ; le client interpole entre elles
 const ARGO_OEUVRE_INSCRIPTION = 2.95  // hauteur de l'inscription au-dessus du pied du bloc, en blocs
 const argoOeuvreFetes = {}            // dernière fête par socle (heure du jeu)
@@ -53,23 +45,9 @@ const argoOeuvreQuat = (axe, degres) => {
   return [axe === 'x' ? s : 0.0, axe === 'y' ? s : 0.0, axe === 'z' ? s : 0.0, Math.cos(a)]
 }
 
-// Constellations allumées (domaines connus, sans doublon), lues dans les données du serveur
-const argoOeuvreAllumees = serveur => {
-  let liste = []
-  try { liste = JSON.parse(String(serveur.persistentData.getString(ARGO_OEUVRE_CIEL)) || '[]') } catch (err) { liste = [] }
-  if (!Array.isArray(liste)) return []
-  return ARGO_OEUVRE_CONSTELLATIONS.filter(d => liste.indexOf(d) >= 0)
-}
-
-// Pièces d'un socle : les cinq de l'Œuvre, puis une par constellation allumée ([..., déphasage en degrés])
-const argoOeuvrePieces = serveur => ARGO_OEUVRE_PIECES.concat(argoOeuvreAllumees(serveur).map(d => {
-  let rang = ARGO_OEUVRE_CONSTELLATIONS.indexOf(d)
-  return ['constellation_' + d, 6 + rang, 31, 1.0, 'y', 4, rang * 72]
-}))
-
 const argoOeuvreTransformation = (piece, secondes) => {
   let e = piece[3]
-  let angle = ((piece[5] * secondes + (piece[6] || 0)) % 360 + 360) % 360
+  let angle = ((piece[5] * secondes) % 360 + 360) % 360
   return { translation: [0.0, 0.0, 0.0], left_rotation: argoOeuvreQuat(piece[4], angle), scale: [e, e, e],
     right_rotation: [0.0, 0.0, 0.0, 1.0] }
 }
@@ -79,7 +57,7 @@ const argoOeuvrePoserPiece = (niveau, pos, piece, secondes) => {
   e.setPosition(pos.x + 0.5, pos.y + piece[2] / 16, pos.z + 0.5)
   e.mergeNbt({
     Tags: ['argo_oeuvre', 'argo_oeuvre_' + piece[0], piece[2] === 31 ? 'argo_oeuvre_sphere' : 'argo_oeuvre_bas',
-      argoOeuvreAncre(pos)].concat(piece[1] > 5 ? ['argo_oeuvre_constellation'] : []),
+      argoOeuvreAncre(pos)],
     item: { id: 'argo:oeuvre_piece', count: 1, components: { 'minecraft:custom_model_data': piece[1] } },
     item_display: 'none',
     transformation: argoOeuvreTransformation(piece, secondes),
@@ -107,9 +85,8 @@ const argoOeuvrePoserInscription = (niveau, pos, texte) => {
   e.spawn()
 }
 
-// Entités d'affichage d'un socle, par rôle ; doublons et constellations éteintes retirés
+// Entités d'affichage d'un socle, par rôle ; doublons retirés, comme les panneaux d'étoiles de la 0.4.0 (retirés le 2026-12-22)
 const argoOeuvreEntites = (niveau, pos) => {
-  let pieces = argoOeuvrePieces(niveau.server)
   let ancre = argoOeuvreAncre(pos)
   let boite = new ArgoOeuvreAABB(pos.x - 1, pos.y - 1, pos.z - 1, pos.x + 2, pos.y + 5, pos.z + 2)
   let par = {}
@@ -117,7 +94,7 @@ const argoOeuvreEntites = (niveau, pos) => {
     let tags = e.getTags()
     if (!tags.contains(ancre)) return
     let role = tags.contains('argo_oeuvre_inscription') ? 'inscription' : null
-    pieces.forEach(p => { if (tags.contains('argo_oeuvre_' + p[0])) role = p[0] })
+    ARGO_OEUVRE_PIECES.forEach(p => { if (tags.contains('argo_oeuvre_' + p[0])) role = p[0] })
     if (!role) {
       if (tags.contains('argo_oeuvre_constellation')) e.discard()
       return
@@ -133,7 +110,7 @@ const argoOeuvreEntretenir = (niveau, bloc, temps) => {
   let pos = bloc.pos
   let par = argoOeuvreEntites(niveau, pos)
   let cible = (temps + ARGO_OEUVRE_PAS) / 20
-  argoOeuvrePieces(niveau.server).forEach(p => {
+  ARGO_OEUVRE_PIECES.forEach(p => {
     let e = par[p[0]]
     if (!e) {
       argoOeuvrePoserPiece(niveau, pos, p, temps / 20)
@@ -268,8 +245,8 @@ BlockEvents.rightClicked(event => {
   let menu = null
   try { menu = clique.blockState.getMenuProvider(niveau, clique.pos) } catch (err) { menu = null }
   if (menu && !joueur.isShiftKeyDown()) return
-  event.cancel()
   argoOeuvreEriger(joueur, niveau, clique.offset(event.facing), pile)
+  event.cancel()  // en dernier : il sort du gestionnaire par une exception, rien ne s'exécute après lui
 })
 
 // Érige l'Œuvre en « cible » (LevelBlock) depuis la pile tenue ; vrai si elle est posée
@@ -306,47 +283,11 @@ ItemEvents.rightClicked('argo:oeuvre', event => {
   event.player.setStatusMessage(Text.translate('argo.msg.oeuvre.poser').gold())
 })
 
-// Allume la constellation d'un sceau de l'acte VI tenu en main ; vrai si elle s'allume (le sceau est alors consommé)
-const argoOeuvreAllumer = (joueur, niveau, pos, pile, domaine) => {
-  let serveur = niveau.server
-  let allumees = argoOeuvreAllumees(serveur)
-  let nom = Text.translate('argo.msg.oeuvre.ctl.' + domaine)
-  if (allumees.indexOf(domaine) >= 0) {
-    joueur.setStatusMessage(Text.translate('argo.msg.oeuvre.deja_allumee', nom).yellow())
-    return false
-  }
-  allumees.push(domaine)
-  serveur.persistentData.putString(ARGO_OEUVRE_CIEL, JSON.stringify(allumees))
-  if (!joueur.isCreative()) pile.shrink(1)
-  serveur.tell(Text.translate('argo.msg.oeuvre.constellation', String(joueur.username), nom,
-    String(allumees.length), String(ARGO_OEUVRE_CONSTELLATIONS.length)).gold())
-  if (allumees.length === 3) serveur.tell(Text.translate('argo.msg.oeuvre.ciel_pret').lightPurple())
-  serveur.runCommandSilent('execute in ' + niveau.dimension + ' positioned ' + (pos.x + 0.5) + ' ' + (pos.y + 2) + ' '
-    + (pos.z + 0.5) + ' run playsound minecraft:block.beacon.power_select block @a[distance=..32] ~ ~ ~ 1 1.2')
-  niveau.spawnParticles(ArgoOeuvreParticules.END_ROD, true, pos.x + 0.5, pos.y + 1.95, pos.z + 0.5, 0.7, 0.4, 0.7, 40,
-    0.02)
-  argoOeuvreEntretenir(niveau, niveau.getBlock(pos), argoOeuvreHorloge(niveau))
-  console.info('oeuvre : constellation ' + domaine + ' allumée par ' + joueur.username + ' (' + allumees.join(', ') + ')')
-  return true
-}
-
-// Clic droit sur le socle : un sceau de l'acte VI en main allume sa constellation ; sinon, la fête (une fois par minute)
+// Clic droit sur le socle, quoi qu'on ait en main : la fête (une fois par minute). Accroupi : rien, le clic reste au jeu
 BlockEvents.rightClicked('argo:oeuvre_trophee', event => {
-  if (String(event.hand) !== 'MAIN_HAND') return
-  event.cancel()
-  let joueur = event.player
-  let pile = joueur.mainHandItem
-  let m = String(pile.id).match(/^argo:sceau_acte6_([a-z]+)$/)
-  if (m && ARGO_OEUVRE_CONSTELLATIONS.indexOf(m[1]) >= 0) {
-    argoOeuvreAllumer(joueur, event.block.level, event.block.pos, pile, m[1])
-    return
-  }
-  // Accroupi, mains vides : l'épreuve des étoiles (oeuvre_epreuve.js)
-  if (joueur.isShiftKeyDown() && pile.isEmpty() && typeof argoEpOuvrir === 'function') {
-    argoEpOuvrir(joueur, event.block.level, event.block.pos)
-    return
-  }
-  argoOeuvreFete(event.block.level, event.block.pos, joueur)
+  if (String(event.hand) !== 'MAIN_HAND' || event.player.isShiftKeyDown()) return
+  argoOeuvreFete(event.block.level, event.block.pos, event.player)
+  event.cancel()  // en dernier, comme à la pose
 })
 
 // Cassée : les pièces s'en vont, l'objet revient avec son inscription (au tick suivant, si le bloc est bien parti :

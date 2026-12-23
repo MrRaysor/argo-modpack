@@ -81,11 +81,11 @@
 			dev: false
 			height: 6.708333333333334d
 			id: "14AE42CE829D77B5"
-			image: "argo:textures/quetes/cadre_104x92.png"
+			image: "argo:textures/quetes/cadre_124x92.png"
 			order: -2
 			rotation: 0.0d
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 3.3d
 		}
 		{
@@ -95,7 +95,7 @@
 			dev: false
 			height: 0.7000000000000001d
 			id: "5106DA9026644D77"
-			image: "argo:textures/quetes/bandeau_104x10.png"
+			image: "argo:textures/quetes/bandeau_124x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -103,8 +103,8 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 0.24999999999999983d
 		}
 		{
@@ -114,11 +114,11 @@
 			dev: false
 			height: 9.625d
 			id: "680DCE44F44ADA9B"
-			image: "argo:textures/quetes/cadre_104x132.png"
+			image: "argo:textures/quetes/cadre_124x132.png"
 			order: -2
 			rotation: 0.0d
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 11.274999999999999d
 		}
 		{
@@ -128,7 +128,7 @@
 			dev: false
 			height: 0.7000000000000001d
 			id: "50199EC5210E8471"
-			image: "argo:textures/quetes/bandeau_104x10.png"
+			image: "argo:textures/quetes/bandeau_124x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -136,8 +136,8 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 6.974999999999999d
 		}
 		{
@@ -245,12 +245,12 @@
 			corner: false
 			dev: false
 			height: 8.166666666666668d
-			id: "52A430210FE46912"
-			image: "argo:textures/quetes/cadre_104x112.png"
+			id: "14B28210B4555051"
+			image: "argo:textures/quetes/cadre_124x112.png"
 			order: -2
 			rotation: 0.0d
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 19.875d
 		}
 		{
@@ -259,8 +259,8 @@
 			corner: false
 			dev: false
 			height: 0.7000000000000001d
-			id: "6554C1378852C31A"
-			image: "argo:textures/quetes/bandeau_104x10.png"
+			id: "18B8F316A8C22A64"
+			image: "argo:textures/quetes/bandeau_124x10.png"
 			order: -1
 			rotation: 0.0d
 			text_h_align: "middle"
@@ -268,8 +268,8 @@
 			text_on_image: true
 			text_shadow: true
 			text_v_align: "middle"
-			width: 7.583333333333334d
-			x: 17.62314733466468d
+			width: 9.041666666666668d
+			x: 18.280055229401523d
 			y: 16.2d
 		}
 	]
@@ -961,7 +961,7 @@
 					type: "item"
 				}
 			]
-			x: 15.37314733466468d
+			x: 16.030055229401523d
 			y: 3.3000000000000003d
 		}
 		{
@@ -992,7 +992,7 @@
 					type: "dimension"
 				}
 			]
-			x: 16.87314733466468d
+			x: 17.530055229401523d
 			y: 3.3000000000000003d
 		}
 		{
@@ -1023,7 +1023,7 @@
 					type: "item"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 1.4250000000000003d
 		}
 		{
@@ -1046,7 +1046,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 2.6750000000000003d
 		}
 		{
@@ -1069,7 +1069,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 3.9250000000000003d
 		}
 		{
@@ -1113,7 +1113,7 @@
 					value: 1L
 				}
 			]
-			x: 19.87314733466468d
+			x: 20.530055229401523d
 			y: 3.9250000000000003d
 		}
 		{
@@ -1138,7 +1138,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 5.175000000000001d
 		}
 		{
@@ -1166,7 +1166,7 @@
 					type: "item"
 				}
 			]
-			x: 19.87314733466468d
+			x: 20.530055229401523d
 			y: 2.6750000000000003d
 		}
 		{
@@ -1190,7 +1190,7 @@
 					type: "item"
 				}
 			]
-			x: 15.37314733466468d
+			x: 16.030055229401523d
 			y: 10.649999999999999d
 		}
 		{
@@ -1222,7 +1222,7 @@
 					type: "item"
 				}
 			]
-			x: 15.37314733466468d
+			x: 16.030055229401523d
 			y: 11.899999999999999d
 		}
 		{
@@ -1253,7 +1253,7 @@
 					type: "dimension"
 				}
 			]
-			x: 16.87314733466468d
+			x: 17.530055229401523d
 			y: 10.649999999999999d
 		}
 		{
@@ -1284,7 +1284,7 @@
 					type: "item"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 8.149999999999999d
 		}
 		{
@@ -1307,7 +1307,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 9.399999999999999d
 		}
 		{
@@ -1330,7 +1330,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 10.649999999999999d
 		}
 		{
@@ -1374,7 +1374,7 @@
 					value: 2L
 				}
 			]
-			x: 19.87314733466468d
+			x: 20.530055229401523d
 			y: 10.024999999999999d
 		}
 		{
@@ -1399,7 +1399,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 11.899999999999999d
 		}
 		{
@@ -1430,7 +1430,7 @@
 					type: "dimension"
 				}
 			]
-			x: 16.87314733466468d
+			x: 17.530055229401523d
 			y: 11.899999999999999d
 		}
 		{
@@ -1453,7 +1453,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 13.149999999999999d
 		}
 		{
@@ -1476,7 +1476,7 @@
 					type: "structure"
 				}
 			]
-			x: 18.37314733466468d
+			x: 19.030055229401523d
 			y: 14.399999999999999d
 		}
 		{
@@ -1501,7 +1501,7 @@
 					type: "structure"
 				}
 			]
-			x: 19.87314733466468d
+			x: 20.530055229401523d
 			y: 12.524999999999999d
 		}
 		{
@@ -1545,7 +1545,7 @@
 					value: 1L
 				}
 			]
-			x: 19.87314733466468d
+			x: 20.530055229401523d
 			y: 11.274999999999999d
 		}
 		{
@@ -2197,12 +2197,12 @@
 			dependencies: ["1387325A67479842"]
 			hide_dependency_lines: true
 			icon: {
-				id: "argo:etoile_argo"
+				id: "minecraft:lodestone"
 			}
-			id: "141847EF47D2FFFE"
+			id: "1146CDF4923F7CED"
 			rewards: [
 				{
-					id: "6E163397858C7E1C"
+					id: "2A8BE12EF893AE5E"
 					type: "xp"
 					xp: 500
 				}
@@ -2210,15 +2210,15 @@
 			shape: "hexagon"
 			tasks: [
 				{
-					id: "47211C2860F1B290"
+					id: "049F3C56E354ACE4"
 					type: "checkmark"
 				}
 			]
-			x: 16.12314733466468d
+			x: 16.030055229401523d
 			y: 19.875d
 		}
 		{
-			dependencies: ["141847EF47D2FFFE"]
+			dependencies: ["1146CDF4923F7CED"]
 			icon: {
 				id: "mysticalagriculture:nitro_crystal_essence"
 			}
@@ -2245,8 +2245,8 @@
 					type: "item"
 				}
 			]
-			x: 17.62314733466468d
-			y: 18.625d
+			x: 17.530055229401523d
+			y: 17.375d
 		}
 		{
 			dependencies: ["38A580D07E4A2A3C"]
@@ -2263,6 +2263,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					id: "34F24D86E50239DF"
 					item: {
 						count: 1
@@ -2271,11 +2272,11 @@
 					type: "item"
 				}
 			]
-			x: 19.12314733466468d
-			y: 19.875d
+			x: 19.030055229401523d
+			y: 17.375d
 		}
 		{
-			dependencies: ["141847EF47D2FFFE"]
+			dependencies: ["1146CDF4923F7CED"]
 			icon: {
 				id: "argo:sceau_acte6_energie"
 			}
@@ -2289,6 +2290,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					id: "39E94E6F621BF224"
 					item: {
 						count: 1
@@ -2297,11 +2299,11 @@
 					type: "item"
 				}
 			]
-			x: 17.62314733466468d
-			y: 17.375d
+			x: 17.530055229401523d
+			y: 18.625d
 		}
 		{
-			dependencies: ["141847EF47D2FFFE"]
+			dependencies: ["1146CDF4923F7CED"]
 			icon: {
 				id: "argo:sceau_acte6_nuit"
 			}
@@ -2315,6 +2317,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					id: "3818D635BE05E352"
 					item: {
 						count: 1
@@ -2323,11 +2326,11 @@
 					type: "item"
 				}
 			]
-			x: 17.62314733466468d
+			x: 17.530055229401523d
 			y: 19.875d
 		}
 		{
-			dependencies: ["141847EF47D2FFFE"]
+			dependencies: ["1146CDF4923F7CED"]
 			icon: {
 				id: "argo:sceau_acte6_exploration"
 			}
@@ -2341,6 +2344,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					id: "355004FA2757F919"
 					item: {
 						count: 1
@@ -2349,11 +2353,11 @@
 					type: "item"
 				}
 			]
-			x: 17.62314733466468d
+			x: 17.530055229401523d
 			y: 21.125d
 		}
 		{
-			dependencies: ["141847EF47D2FFFE"]
+			dependencies: ["1146CDF4923F7CED"]
 			icon: {
 				id: "argo:sceau_acte6_contrats"
 			}
@@ -2367,6 +2371,7 @@
 			]
 			tasks: [
 				{
+					consume_items: true
 					id: "46058153AC0EDC00"
 					item: {
 						count: 1
@@ -2375,8 +2380,32 @@
 					type: "item"
 				}
 			]
-			x: 17.62314733466468d
+			x: 17.530055229401523d
 			y: 22.375d
+		}
+		{
+			dependencies: ["7C2E1492E280AE84", "77C05A80E06975ED", "1BCA0C8153CBC97C", "1A5160FCD429962B", "2DD3AB29795DE259"]
+			icon: {
+				id: "minecraft:vault"
+			}
+			id: "63A554E03BEB1C1F"
+			min_required_dependencies: 3
+			rewards: [
+				{
+					id: "273464EDBEB31F15"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			tasks: [
+				{
+					id: "17DD2C2FFFA0CBED"
+					type: "checkmark"
+				}
+			]
+			x: 20.530055229401523d
+			y: 19.875d
 		}
 	]
 }

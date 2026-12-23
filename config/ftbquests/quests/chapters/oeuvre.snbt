@@ -976,7 +976,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["042C8699C4EF13AC", "7BAC05BB581F3AAA"]
+			dependencies: ["042C8699C4EF13AC", "7BAC05BB581F3AAA", "63A554E03BEB1C1F"]
 			icon: {
 				id: "argo:oeuvre"
 			}
@@ -1029,34 +1029,6 @@
 				}
 			]
 			x: 5.75d
-			y: 0.0d
-		}
-		{
-			dependencies: ["59E7A8F865E462EF"]
-			icon: {
-				id: "argo:etoile_argo"
-			}
-			id: "66E4AD1EF060DB08"
-			optional: true
-			rewards: [
-				{
-					id: "13244702D9350763"
-					type: "xp"
-					xp: 1000
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "628911DEB5FF78F5"
-					item: {
-						count: 1
-						id: "argo:etoile_argo"
-					}
-					type: "item"
-				}
-			]
-			x: 8.0d
 			y: 0.0d
 		}
 	]

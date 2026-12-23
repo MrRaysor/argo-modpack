@@ -114,6 +114,7 @@
 	image.17A1561FA6780791.title: "&f&lLa fondation"
 	image.180D2844816957C6.title: "&f&lL'arrivée"
 	image.18670FB4E598D23C.title: "&f&lL'autocrafting"
+	image.18B8F316A8C22A64.title: "&f&lLes sceaux de l'Œuvre"
 	image.18CCCE1765FC87C1.title: "&f&lLes festins"
 	image.1A5418FB8791E2FD.title: "&f&lLe Nether"
 	image.1A557C2FF0925267.title: "&f&lRayons et bras articulés"
@@ -249,7 +250,6 @@
 	image.641ADD658849ACE4.title: "&f&lBoucliers"
 	image.64E71845E7CA107F.title: "&f&lRangs"
 	image.652CCCC09C707830.title: "&f&lLe nickel d'abord"
-	image.6554C1378852C31A.title: "&f&lLes constellations"
 	image.656E0A64C3B112E4.title: "&f&lLes niveaux"
 	image.65991B94C21234A3.title: "&f&lPremiers pas"
 	image.66323E5382ADA727.title: "&f&lLes premières graines"
@@ -442,7 +442,7 @@
 	quest.042A1C873DDACA36.quest_desc: ["&eVoid Assault&r (Wither Assault et Void Core d'un Ender Golem) : obus du vide et runes, environ 64 par seconde sur une grosse cible, 49 sur une petite.", "", "Arcs : &eEnder Bow&r avec des &eFury Arrows&r, 57,3 par seconde ; &eAwakened Supremium Crossbow&r avec des &eDragonbone Arrows&r, 48,4."]
 	quest.042A1C873DDACA36.quest_subtitle: "Environ 57 dégâts par seconde"
 	quest.042A1C873DDACA36.title: "À distance : Void Assault"
-	quest.042C8699C4EF13AC.quest_desc: ["Six merveilles accomplies, six éclats en main. Il ne manque plus que les étoiles."]
+	quest.042C8699C4EF13AC.quest_desc: ["Six merveilles accomplies, six éclats en main. Il ne manque plus que les étoiles, et trois de leurs sceaux."]
 	quest.042C8699C4EF13AC.quest_subtitle: "La moitié du chemin des douze"
 	quest.042C8699C4EF13AC.title: "Six merveilles"
 	quest.0450DE254AB893F7.quest_desc: ["Un cube de murs de coffre, un seul cœur colossal dans la paroi : un coffre immense. Une interface dans le mur laisse entrer tuyaux et entonnoirs."]
@@ -964,6 +964,9 @@
 	quest.113762A3BC59C571.quest_desc: ["Le fondeur cuit les minerais de la colonie. Au niveau 3, il traite les blocs de minerai comme une pioche Fortune II."]
 	quest.113762A3BC59C571.quest_subtitle: "Bien fondu"
 	quest.113762A3BC59C571.title: "La fonderie"
+	quest.1146CDF4923F7CED.quest_desc: ["Cet acte n'a pas de clé : après les étoiles, il n'y a plus de porte. Ses sceaux ouvrent autre chose, l'Œuvre elle-même.", "", "Cinq voies, cinq sceaux : l'énergie, l'exploration, la nuit, les contrats, la récolte. Trois suffisent, au choix. Chacun se rend à sa quête, qui le garde."]
+	quest.1146CDF4923F7CED.quest_subtitle: "La dernière serrure"
+	quest.1146CDF4923F7CED.title: "Les sceaux de l'Œuvre"
 	quest.1150241EA814F3BD.quest_desc: ["Du sucre et du prudentium autour d'un augment vierge, et vous courez plus vite. Les augments de vitesse montent ensuite de palier en palier."]
 	quest.1150241EA814F3BD.quest_subtitle: "Le premier augment"
 	quest.1150241EA814F3BD.title: "Vitesse"
@@ -1102,9 +1105,6 @@
 	quest.1416273441CF75B7.quest_desc: ["La pâte de blé, passée au couteau sur la planche, donne des pâtes ; la marmite fait le reste avec du bœuf haché et la sauce."]
 	quest.1416273441CF75B7.quest_subtitle: "La pâte et la sauce"
 	quest.1416273441CF75B7.title: "Spaghettis bolognaise"
-	quest.141847EF47D2FFFE.quest_desc: ["Les anciens voyaient dans le ciel du sud une nef immense, Argo, faite de cinq constellations : la Carène, la Voile, la Poupe, la Boussole et le Mât.", "", "Chaque sceau de cet acte est la clé d'une de ces constellations. Gardez-les : une fois l'Œuvre posée, un clic droit sur son socle, le sceau en main, allume sa constellation autour de la sphère, pour toujours et pour tout l'équipage. On dit que le ciel s'ouvre à qui en réunit trois."]
-	quest.141847EF47D2FFFE.quest_subtitle: "Le ciel des anciens"
-	quest.141847EF47D2FFFE.title: "Les constellations"
 	quest.147319B57E8FE47F.quest_desc: ["Huit morceaux d'Apalachia pour le plastron : la première armure des royaumes profonds."]
 	quest.147319B57E8FE47F.quest_subtitle: "Le violet des hauteurs"
 	quest.147319B57E8FE47F.title: "Armure d'Apalachia"
@@ -1366,8 +1366,8 @@
 	quest.1A34B7FA2462497C.quest_desc: ["Elle double chaque tir, à trente blocs. Prévoyez la facture d'électricité."]
 	quest.1A34B7FA2462497C.quest_subtitle: "Tourelle ultime"
 	quest.1A34B7FA2462497C.title: "Deux tirs pour un"
-	quest.1A5160FCD429962B.quest_desc: ["Sonner le Horde Horn of the Stars et tenir la nuit de horde jusqu'à l'aube sans y mourir : la victoire donne ce sceau. Il allume la Poupe."]
-	quest.1A5160FCD429962B.quest_subtitle: "La Poupe"
+	quest.1A5160FCD429962B.quest_desc: ["Sonner le Horde Horn of the Stars et tenir la nuit de horde jusqu'à l'aube sans y mourir : la victoire donne ce sceau. Rendez-le ici : il compte pour l'Œuvre."]
+	quest.1A5160FCD429962B.quest_subtitle: "Tenir jusqu'à l'aube"
 	quest.1A5160FCD429962B.title: "Le sceau de la nuit"
 	quest.1A53652C09BE7D89.quest_desc: ["Un coffre colossal de fer d'au moins dix blocs de côté : une salle entière de murs, et plus de place qu'il n'en faut à toute une équipe."]
 	quest.1A53652C09BE7D89.quest_subtitle: "Défi : dix blocs de côté"
@@ -1435,8 +1435,8 @@
 	quest.1BC1F1D6F0745D4E.quest_desc: ["Hydrogène, oxygène, acides : les produits chimiques de Mekanism ont leurs propres disques, faits d'osmium. Plus de réservoirs qui débordent."]
 	quest.1BC1F1D6F0745D4E.quest_subtitle: "Les gaz de Mekanism"
 	quest.1BC1F1D6F0745D4E.title: "Disque chimique"
-	quest.1BCA0C8153CBC97C.quest_desc: ["Certaines structures des &eVenus Wastelands&r, sur Vénus, gardent chacune un fragment, toujours le même pour toute l'équipe. Quatre fragments différents, l'aube, le zénith, le crépuscule et le nadir, s'assemblent sans établi spécial en ce sceau. Il allume la Boussole."]
-	quest.1BCA0C8153CBC97C.quest_subtitle: "La Boussole"
+	quest.1BCA0C8153CBC97C.quest_desc: ["Certaines structures des &eVenus Wastelands&r, sur Vénus, gardent chacune un fragment, toujours le même pour toute l'équipe. Quatre fragments différents, l'aube, le zénith, le crépuscule et le nadir, s'assemblent sans établi spécial en ce sceau. Rendez-le ici : il compte pour l'Œuvre."]
+	quest.1BCA0C8153CBC97C.quest_subtitle: "Quatre fragments de Vénus"
 	quest.1BCA0C8153CBC97C.title: "Le sceau de l'exploration"
 	quest.1BCD26AFC5A0B1AB.quest_desc: ["Des blocs de torridite, liés de barres d'ombre. Elle ouvre la voie à une armure plus dure encore."]
 	quest.1BCD26AFC5A0B1AB.quest_subtitle: "Le métal du feu"
@@ -2173,8 +2173,8 @@
 	quest.2DAE7ADE877A59BE.quest_desc: ["Fondue, la poignée du Gardien donne un métal dont on fait des golems. Les flèches rebondissent dessus."]
 	quest.2DAE7ADE877A59BE.quest_subtitle: "Métal en fusion"
 	quest.2DAE7ADE877A59BE.title: "Une ancre au four"
-	quest.2DD3AB29795DE259.quest_desc: ["Huit contrats différents de l'acte VI (chapitre « Contrats ») : la série achevée donne ce sceau. Il allume le Mât."]
-	quest.2DD3AB29795DE259.quest_subtitle: "Le Mât"
+	quest.2DD3AB29795DE259.quest_desc: ["Huit contrats différents de l'acte VI (chapitre « Contrats ») : la série achevée donne ce sceau. Rendez-le ici : il compte pour l'Œuvre."]
+	quest.2DD3AB29795DE259.quest_subtitle: "Une série de huit"
 	quest.2DD3AB29795DE259.title: "Le sceau des contrats"
 	quest.2DF0681F7AA8468E.quest_desc: ["De temps en temps, il fait pousser ce qui l'entoure, comme une poudre d'os. Un bloc d'os en offrande, et ce sont les petits animaux qu'il fait grandir."]
 	quest.2DF0681F7AA8468E.quest_subtitle: "Une pluie de poudre d'os"
@@ -3979,7 +3979,7 @@
 	quest.59BEC2C3EB4A344F.quest_desc: ["Activée, elle attire objets et expérience ; tenue clic droit enfoncé, elle aspire bien plus loin."]
 	quest.59BEC2C3EB4A344F.quest_subtitle: "Tout vient à vous"
 	quest.59BEC2C3EB4A344F.title: "La pièce de fortune"
-	quest.59E7A8F865E462EF.quest_desc: ["Les étoiles sont conquises. Rendez six éclats, une étoile du Nether et un bloc de calorite : l'Œuvre naîtra.", "", "Posez-la au sol, sous trois blocs de haut libres : sur son socle de nuit et d'or, la nef Argo vogue dans sa sphère d'étoiles, couronnée des six éclats, et l'inscription garde le nom de l'équipage. Un clic droit sur le socle annonce au serveur entier que le voyage est accompli."]
+	quest.59E7A8F865E462EF.quest_desc: ["Les étoiles sont conquises, trois sceaux de l'acte VI rendus. Rendez six éclats, une étoile du Nether et un bloc de calorite : l'Œuvre naîtra.", "", "Posez-la au sol, sous trois blocs de haut libres : sur son socle de nuit et d'or, la nef Argo vogue dans sa sphère d'étoiles, couronnée des six éclats, et l'inscription garde le nom de l'équipage. Un clic droit sur le socle annonce au serveur entier que le voyage est accompli."]
 	quest.59E7A8F865E462EF.quest_subtitle: "Fin du voyage"
 	quest.59E7A8F865E462EF.title: "L'Œuvre"
 	quest.59ECA790C516F9C4.quest_desc: ["Ils chassent en cercle. Vous êtes le centre."]
@@ -4357,6 +4357,9 @@
 	quest.639EBB2267CA6E16.quest_desc: ["La source se cristallise en gemmes."]
 	quest.639EBB2267CA6E16.quest_subtitle: "La magie en bloc"
 	quest.639EBB2267CA6E16.title: "Gemmes de source"
+	quest.63A554E03BEB1C1F.quest_desc: ["Trois sceaux rendus sur les cinq, dans l'ordre qu'on veut. Deux fois le même n'en fait qu'un.", "", "L'Œuvre n'attend plus que ses six éclats et la chute des gardiens. Un quatrième sceau, un cinquième ? Pour l'expérience, et pour l'honneur."]
+	quest.63A554E03BEB1C1F.quest_subtitle: "Trois sur cinq, au choix"
+	quest.63A554E03BEB1C1F.title: "Trois sceaux"
 	quest.63AAD5B9D58E1C6D.quest_desc: ["À l'acte IV, le plafond monte à &e58 dégâts par seconde&r. Les colosses de Cataclysm donnent les meilleures armes de l'acte. Un coup de colosse retire environ un quart de la vie d'un joueur équipé pour l'acte ; sans cet équipement, le combat tourne court."]
 	quest.63AAD5B9D58E1C6D.quest_subtitle: "Plafond : 58 dégâts par seconde"
 	quest.63AAD5B9D58E1C6D.title: "Acte IV : l'autre ciel et les colosses"
@@ -4408,7 +4411,7 @@
 	quest.64E9DCBBE4F6D43A.quest_desc: ["Un totem d'immortalité fondu au haut fourneau donne de l'or totémique. Réfléchissez avant : le totem, lui, ne reviendra pas."]
 	quest.64E9DCBBE4F6D43A.quest_subtitle: "Fondre l'immortalité"
 	quest.64E9DCBBE4F6D43A.title: "L'or totémique"
-	quest.64FCB39B8870B8C4.quest_desc: ["Au bout des six actes, une dernière fabrication : l'Œuvre. Elle demande six merveilles parmi les douze de ce chapitre, chacune un grand projet qui occupera des semaines.", "", "Choisissez celles qui vous amusent. Chaque merveille accomplie donne un &6éclat de l'Œuvre&r ; quand les étoiles seront conquises, six éclats s'assembleront."]
+	quest.64FCB39B8870B8C4.quest_desc: ["Au bout des six actes, une dernière fabrication : l'Œuvre. Elle demande six merveilles parmi les douze de ce chapitre, chacune un grand projet qui occupera des semaines.", "", "Choisissez celles qui vous amusent. Chaque merveille accomplie donne un &6éclat de l'Œuvre&r ; quand les étoiles seront conquises et trois sceaux du dernier acte rendus, six éclats s'assembleront."]
 	quest.64FCB39B8870B8C4.quest_subtitle: "Le but du voyage"
 	quest.64FCB39B8870B8C4.title: "Le grand dessein"
 	quest.6518A663C5950CB4.quest_desc: ["Émeraude, émeraude, or : chaque jour, les blocs naturels sous le cercle prennent la forme d'un autre de leur classe, terre en sable, diamant en émeraude. Les blocs du Nether et de l'End n'y entrent qu'à leur acte."]
@@ -4471,9 +4474,6 @@
 	quest.66D4F98F20579152.quest_desc: ["Poulet cuit, pain, carottes, pomme de terre au four, œuf et oignon autour d'un bol : un plat qui ne se mange pas seul."]
 	quest.66D4F98F20579152.quest_subtitle: "Le premier festin"
 	quest.66D4F98F20579152.title: "Le poulet rôti"
-	quest.66E4AD1EF060DB08.quest_desc: ["Trois constellations différentes brillent autour de la sphère (chapitre de l'acte VI, « Les constellations ») : le ciel s'ouvre. Accroupi, un clic droit sur le socle, les mains vides, et les étoiles mettent l'équipage à l'épreuve, près de l'Œuvre.", "", "Elle se rejoue autant qu'on veut. On n'y gagne que de la gloire : une Étoile d'Argo par traversée réussie."]
-	quest.66E4AD1EF060DB08.quest_subtitle: "Le ciel s'ouvre"
-	quest.66E4AD1EF060DB08.title: "L'épreuve des étoiles"
 	quest.66E5961F3B81F193.quest_desc: ["Des perles de l'Ender en nombre : une ferme les rend faciles, la chasse aussi."]
 	quest.66E5961F3B81F193.quest_subtitle: "Livraison"
 	quest.66E5961F3B81F193.title: "Un sac de perles"
@@ -5158,8 +5158,8 @@
 	quest.77BBC9F6BCC4ACA3.quest_desc: ["Litière et planches font un lit qu'on lui attribue ; il sait y retourner dormir. La litière sert aussi d'engrais dans les pots de botanique."]
 	quest.77BBC9F6BCC4ACA3.quest_subtitle: "Un tas de feuilles à lui"
 	quest.77BBC9F6BCC4ACA3.title: "Le lit du hamster"
-	quest.77C05A80E06975ED.quest_desc: ["Chargé dans l'Energizing Orb de Powah : un bloc de cristal nitro, un lingot de calorite, un lingot d'ostrum et &e5 000 milliards de FE&r, cinq fois le sceau de l'acte V. La production fait la durée : un jour et demi pour quatre réacteurs nitro, une nuit pour seize. Il allume la Voile."]
-	quest.77C05A80E06975ED.quest_subtitle: "La Voile"
+	quest.77C05A80E06975ED.quest_desc: ["Chargé dans l'Energizing Orb de Powah : un bloc de cristal nitro, un lingot de calorite, un lingot d'ostrum et &e5 000 milliards de FE&r, cinq fois le sceau de l'acte V. La production fait la durée : un jour et demi pour quatre réacteurs nitro, une nuit pour seize. Une fois fabriqué, rendez-le ici : il compte pour l'Œuvre."]
+	quest.77C05A80E06975ED.quest_subtitle: "Cinq mille milliards"
 	quest.77C05A80E06975ED.title: "Le sceau de l'énergie"
 	quest.77CEB274A4A49FD4.quest_desc: ["Trois âmes dures à prendre, et de l'imperium pour les faire pousser. Bâtons de blaze, larmes de ghast et perles de l'Ender viendront désormais des champs."]
 	quest.77CEB274A4A49FD4.quest_subtitle: "Blaze, ghast, enderman"
@@ -5338,8 +5338,8 @@
 	quest.7C2991468D40901E.quest_desc: ["Deux cent cinquante, jusqu'à l'autre ciel. Peu de savants sont allés si loin."]
 	quest.7C2991468D40901E.quest_subtitle: "250 créatures"
 	quest.7C2991468D40901E.title: "Encyclopédiste"
-	quest.7C2E1492E280AE84.quest_desc: ["Le prix de la plus grande récolte du voyage. Il allume la Carène, la coque qui porte la cargaison."]
-	quest.7C2E1492E280AE84.quest_subtitle: "La Carène"
+	quest.7C2E1492E280AE84.quest_desc: ["Le prix de la plus grande récolte du voyage. Rendez-le ici : il compte pour l'Œuvre."]
+	quest.7C2E1492E280AE84.quest_subtitle: "La plus grande moisson"
 	quest.7C2E1492E280AE84.title: "Le sceau de la récolte"
 	quest.7C4C13F22E8E33D5.quest_desc: ["Vous l'avez déjà vu : il est sur le tableau. Appelez-le, puis gardez les yeux en l'air."]
 	quest.7C4C13F22E8E33D5.quest_subtitle: "Le Monarque"
@@ -5561,13 +5561,13 @@
 	reward_table.4018554964BEA2E8.title: "Prime d'un contrat de l'acte II"
 	reward_table.50F1BF075D8FF871.title: "Prime d'un contrat de l'acte IV"
 	reward_table.601ADE3BC48D4D5F.title: "Prime d'un contrat de l'acte VI"
+	task.049F3C56E354ACE4.title: "Lu"
 	task.0A46C67F8CAB30CB.title: "Lu"
 	task.0A524778C2044925.title: "Affronter un mutant"
 	task.16C83B127ED89400.title: "Conquis"
 	task.22D459A667062B91.title: "Entrer dans une fosse océanique"
 	task.2645C4F4AAF610D2.title: "Lu"
 	task.327665FE13B0D5FF.title: "Lu"
-	task.47211C2860F1B290.title: "Lu"
 	task.4A414F4E884777D3.title: "Six merveilles"
 	task.54ADC7F6ADB1892B.title: "Lu"
 	task.5519B698A73B1000.title: "Lu"
